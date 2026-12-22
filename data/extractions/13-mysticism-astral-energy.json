@@ -1,0 +1,2444 @@
+{
+  "domain_id": "13-mysticism-astral-energy",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-my-astral-body",
+      "name": "Astral Body & Silver Cord",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Subtle Body",
+        "Etheric Double",
+        "Second Body",
+        "Parasomatic Body"
+      ],
+      "origin_or_realm": "Interface between physical waking body and non-physical astral realms (reported during OBEs and sleep transitions)",
+      "role_and_alleged_intent": "Purported non-physical vehicle of perception and locomotion that detaches from the physical body during out-of-body experiences while remaining tethered by an elastic luminous 'silver cord.'",
+      "detailed_profile": "Codified for modern audiences by Sylvan Muldoon and psychical researcher Hereward Carrington in The Projection of the Astral Body (1929), the astral body is described as an exact energetic double capable of separating during deep relaxation, sleep paralysis, medical anesthesia, or lucid dreaming. Muldoon emphasized the 'silver cord'—an extensible tether maintaining vital connection within 'cord-activity range'—while Oliver Fox (1962) and Robert Bruce (1999) detailed vibrational exit states and the 'Mind-Split Effect' separating physical-brain memory from the projected double. Celia Green's 1968 Oxford analysis of ~400 spontaneous cases refined the taxonomy by distinguishing 'parasomatic' (second-body) OBEs from purely 'ecsomatic' (bodiless point-of-view) experiences, noting that silver-cord sightings are far rarer than esoteric manuals imply. Cognitive neuroscientists—led by Olaf Blanke (2002, 2004) and Susan Blackmore (1982)—interpret the felt double and separation sensation as an internal body-schema illusion generated when multisensory and vestibular integration breaks down at the right temporoparietal junction (TPJ).",
+      "source_ids": [
+        "src-my-muldoon-carrington-projection",
+        "src-my-fox-astral-projection",
+        "src-my-bruce-astral-dynamics",
+        "src-my-green-obe",
+        "src-my-blanke-nature-2002",
+        "src-my-blackmore-beyond-body"
+      ],
+      "related_entity_ids": [
+        "ent-my-astral-plane",
+        "ent-my-sylvan-muldoon",
+        "ent-my-robert-bruce",
+        "ent-my-tpj-obe-mechanism"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Robert Monroe's 'Second Body' and NDE autoscopic separation",
+        "06-esotericism: Theosophical etheric/astral sheaths and Hermetic subtle vehicles",
+        "02-remote-viewing: Non-local spatial perception without physical locomotion"
+      ]
+    },
+    {
+      "entity_id": "ent-my-astral-plane",
+      "name": "Astral Plane & Real-Time Zone (RTZ)",
+      "entity_type": "realm_or_density",
+      "aliases": [
+        "Astral Realm",
+        "Real-Time Zone",
+        "Thought-Responsive Continuum",
+        "Non-Physical Consensus Realms"
+      ],
+      "origin_or_realm": "Purported multidimensional non-physical continuum adjacent to physical spacetime",
+      "role_and_alleged_intent": "Stratified environment reported by OBE explorers, transitioning from a near-physical 'Real-Time Zone' overlapping waking geography into thought-responsive consensus cities and higher luminous realms.",
+      "detailed_profile": "Across twentieth- and twenty-first-century OBE cartographies—from Yram (1926) and William Buhlman (1996, 2001) to Robert Bruce (1999) and Jurgen Ziewe (2008, 2015)—explorers describe a graded spectrum of non-physical locales rather than a single flat plane. Immediately adjacent to waking matter lies Bruce's 'Real-Time Zone' (RTZ), where projectors report viewing physical rooms albeit often with subtle architectural distortions ('reality fluctuations'). Beyond the RTZ lie thought-responsive consensus realms, symbolic landscapes, lower shadow zones, and luminous cities echoing Emanuel Swedenborg and Robert Monroe's Focus 23–27 territories. Pragmatic researcher Michael Raduga (2012/2014) subsumes all such landscapes under 'The Phase,' treating them functionally as hyper-vivid immersive simulations accessible through REM awakening windows without requiring literal metaphysical dualism.",
+      "source_ids": [
+        "src-my-buhlman-adventures",
+        "src-my-buhlman-secret-soul",
+        "src-my-bruce-astral-dynamics",
+        "src-my-ziewe-multidimensional",
+        "src-my-ziewe-vistas",
+        "src-my-raduga-the-phase",
+        "src-my-yram-practical-astral"
+      ],
+      "related_entity_ids": [
+        "ent-my-astral-body",
+        "ent-my-william-buhlman",
+        "ent-my-robert-bruce",
+        "ent-my-tpj-obe-mechanism"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Monroe's Belief System Territories and Focus 27",
+        "10-psychedelics-shamanism: DMT hyperspace and hyper-real non-ordinary worlds",
+        "01-channeling: Seth's Framework 2 and Law of One time/space planes"
+      ]
+    },
+    {
+      "entity_id": "ent-my-charles-tart",
+      "name": "Charles T. Tart",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Charles Tart"
+      ],
+      "origin_or_realm": "University of California, Davis / Institute of Transpersonal Psychology",
+      "role_and_alleged_intent": "Pioneer of states-of-consciousness psychology and laboratory OBE testing, best known for the 1968 'Miss Z' EEG veridical-target experiment.",
+      "detailed_profile": "Psychologist and parapsychologist Charles T. Tart conducted one of the earliest controlled sleep-laboratory investigations of out-of-body experiences in his 1968 JASPR paper on 'Miss Z,' a young woman with lifelong spontaneous OBEs. Wired to EEG electrodes across four nights, Miss Z exhibited an unusual 'alphoid' Stage-1 non-REM pattern devoid of rapid eye movements during her reported OBEs; on the fourth night she reported floating upward and accurately stated the randomly generated 5-digit target number (25132) placed on a high shelf above her bed. While Tart viewed the 1-in-100,000 hit as intriguing preliminary evidence warranting tighter replication, skeptics including Susan Blackmore noted the absence of continuous video surveillance and the theoretical possibility of glancing at a reflection or dislodging electrodes. Tart's study remains the canonical benchmark in the empirical OBE debate.",
+      "source_ids": [
+        "src-my-tart-miss-z",
+        "src-my-blackmore-beyond-body"
+      ],
+      "related_entity_ids": [
+        "ent-my-astral-body",
+        "ent-my-olaf-blanke",
+        "ent-my-tpj-obe-mechanism"
+      ],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Tart's collaboration with Russell Targ and Harold Puthoff at SRI",
+        "07-afterlife-nde: Precursor to hospital AWARE visual-target studies during cardiac arrest"
+      ]
+    },
+    {
+      "entity_id": "ent-my-olaf-blanke",
+      "name": "Olaf Blanke",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Olaf Blanke"
+      ],
+      "origin_or_realm": "Swiss Federal Institute of Technology (EPFL) & University Hospital of Geneva",
+      "role_and_alleged_intent": "Cognitive neuroscientist who localized neurological out-of-body experiences and autoscopic illusions to the right temporoparietal junction (TPJ).",
+      "detailed_profile": "In a landmark 2002 Nature brief communication and a comprehensive 2004 Brain study, neurologist Olaf Blanke and colleagues demonstrated that focal electrical stimulation or structural lesions of the right temporoparietal junction (TPJ)—specifically near the right angular gyrus—reliably induce vivid out-of-body experiences in awake patients. During cortical stimulation, an epilepsy patient reported floating near the ceiling looking down at her own body and experiencing illusory limb shortening. Blanke's subsequent virtual-reality full-body-illusion experiments showed that conflicting visuotactile cues can shift perceived self-location even in healthy subjects. While Blanke's findings provide the strongest neurobiological explanation for OBE phenomenology, parapsychologists and NDE researchers argue that clinical TPJ illusions often involve distorted body geometry and do not resolve rare cases of corroborated veridical perception.",
+      "source_ids": [
+        "src-my-blanke-nature-2002",
+        "src-my-blanke-brain-2004"
+      ],
+      "related_entity_ids": [
+        "ent-my-tpj-obe-mechanism",
+        "ent-my-astral-body",
+        "ent-my-charles-tart"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Primary neuroscientific counter-explanation for NDE autoscopic separation",
+        "12-consciousness-physics: Embodied self-location and predictive-processing models of selfhood"
+      ]
+    },
+    {
+      "entity_id": "ent-my-tpj-obe-mechanism",
+      "name": "Temporoparietal Junction (TPJ) Multisensory Disintegration",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Right Angular Gyrus OBE",
+        "Vestibular-Body-Schema Mismatch"
+      ],
+      "origin_or_realm": "Right temporoparietal cortex (human brain)",
+      "role_and_alleged_intent": "Neurocognitive mechanism whereby disrupted integration of vestibular, proprioceptive, tactile, and visual inputs generates an illusory elevated viewpoint outside the physical body.",
+      "detailed_profile": "Synthesizing Olaf Blanke's cortical stimulation and lesion studies (2002, 2004) with Susan Blackmore's cognitive-reconstruction model (1982), mainstream neuroscience explains OBEs as a transient breakdown in the brain's multisensory self-location system centered at the right temporoparietal junction (TPJ). Normally, the TPJ fuses gravity/vestibular signals from the inner ear with proprioceptive limb position and visual perspective to anchor the 'I' inside the physical torso. Under sleep paralysis, epileptic discharge, hypoxia, migraine, or sensory deprivation, this integration fails; the brain resolves the mismatch by rendering a third-person 'bird's-eye' spatial model reconstructed from memory. This mechanism accounts parsimoniously for floating sensations, autoscopy, and ceiling viewpoints, though critics debate whether it suffices for veridical perception reports.",
+      "source_ids": [
+        "src-my-blanke-nature-2002",
+        "src-my-blanke-brain-2004",
+        "src-my-blackmore-beyond-body"
+      ],
+      "related_entity_ids": [
+        "ent-my-olaf-blanke",
+        "ent-my-astral-body",
+        "ent-my-astral-plane"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Competing materialist vs non-local interpretations of NDE OBEs",
+        "10-psychedelics-shamanism: Ketamine and dissociative body-schema disruption"
+      ]
+    },
+    {
+      "entity_id": "ent-my-stephen-laberge",
+      "name": "Stephen LaBerge",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Stephen LaBerge"
+      ],
+      "origin_or_realm": "Stanford University / The Lucidity Institute",
+      "role_and_alleged_intent": "Psychophysiologist who proved the objective reality of lucid dreaming during REM sleep and developed structured induction protocols (MILD, reality testing).",
+      "detailed_profile": "Before Stephen LaBerge's 1981 Perceptual and Motor Skills paper (and Keith Hearne's parallel British work), orthodox sleep science largely dismissed lucid dreaming—coined by Frederik van Eeden in 1913—as brief micro-awakenings rather than true dreaming. Exploiting the fact that extraocular muscles are spared from REM muscle atonia, LaBerge trained lucid dreamers (including himself) to execute pre-agreed left-right-left-right eye-movement sequences upon realizing they were dreaming. Polysomnography confirmed the signals occurred during unequivocal REM sleep. Through Lucid Dreaming (1985), Exploring the World of Lucid Dreaming (1990), and the Lucidity Institute, LaBerge popularized MILD and WILD protocols, demonstrated that dreamed time closely tracks real clock time, and laid the experimental foundation for Ursula Voss's 40 Hz gamma tACS studies (2014) and Karen Konkoly's two-way REM dialogue (2021).",
+      "source_ids": [
+        "src-my-laberge-1981-paper",
+        "src-my-laberge-lucid-dreaming",
+        "src-my-laberge-rheingold-exploring",
+        "src-my-lucidity-institute",
+        "src-my-konkoly-rem-dialogue-2021"
+      ],
+      "related_entity_ids": [
+        "ent-my-lucidity-institute",
+        "ent-my-tibetan-dream-yoga",
+        "ent-my-maimonides-dream-lab"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: First-person/third-person neurophenomenological verification",
+        "06-esotericism: Scientific validation of states long practiced in Tibetan Dream Yoga"
+      ]
+    },
+    {
+      "entity_id": "ent-my-tibetan-dream-yoga",
+      "name": "Tibetan Dream Yoga & Sleep Yoga (Milam & Ösel)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Milam",
+        "Clear-Light Sleep Yoga",
+        "Ösel"
+      ],
+      "origin_or_realm": "Tibetan Bön Mother Tantra and Vajrayana Six Yogas of Naropa lineages",
+      "role_and_alleged_intent": "Nocturnal contemplative discipline using dream lucidity and dreamless clear-light awareness to realize the illusory nature of phenomena and train for liberation in the post-mortem bardo.",
+      "detailed_profile": "Expounded for Western readers by Tenzin Wangyal Rinpoche (1998), Chögyal Namkhai Norbu (1992), and Andrew Holecek (2016), Tibetan Dream Yoga (milam) goes far beyond Western lucid-dream recreation. Practitioners cultivate daytime 'illusory-body' recognition, visualize subtle-channel focal syllables at the throat or heart before sleep, and learn upon becoming lucid to dissolve dream objects, transform fearsome apparitions, and ultimately drop dream imagery altogether into Sleep Yoga (ösel)—abiding in non-dual clear-light awareness during deep dreamless sleep. Philosophically, waking, dreaming, and dying form a single continuum: stabilizing awareness across nocturnal dissolution directly rehearses the dissolution of the elements at death described in the Bardo Thodol. Philosopher Evan Thompson (2014) engages Dream Yoga as a rigorous test case for neurophenomenology while remaining agnostic on its literal rebirth metaphysics.",
+      "source_ids": [
+        "src-my-wangyal-tibetan-yogas",
+        "src-my-holecek-dream-yoga",
+        "src-my-norbu-dream-yoga",
+        "src-my-thompson-waking-dreaming"
+      ],
+      "related_entity_ids": [
+        "ent-my-stephen-laberge",
+        "ent-my-nondual-awareness",
+        "ent-my-chakra-nadi-system"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Tibetan Book of the Dead (Bardo Thodol) clear-light death transition",
+        "10-psychedelics-shamanism: Leary/Metzner/Alpert adaptation of Bardo states"
+      ]
+    },
+    {
+      "entity_id": "ent-my-maimonides-dream-lab",
+      "name": "Maimonides Medical Center Dream Laboratory",
+      "entity_type": "organization",
+      "aliases": [
+        "Maimonides Dream Lab"
+      ],
+      "origin_or_realm": "Maimonides Medical Center, Brooklyn, New York (1962–1978)",
+      "role_and_alleged_intent": "Clinical sleep laboratory directed by Montague Ullman and Stanley Krippner testing telepathic and precognitive incorporation of target art prints into REM dreams.",
+      "detailed_profile": "Operating for over a decade in Brooklyn under psychiatrist Montague Ullman and psychologist Stanley Krippner (later chronicled with Alan Vaughan in Dream Telepathy, 1973), the Maimonides Dream Laboratory conducted some of the most cited controlled parapsychology experiments of the twentieth century. Sleeping receivers monitored by EEG were awakened at the end of REM periods to report dreams while an isolated 'agent' in another room focused on a randomly selected art reproduction (or, in precognitive series with Malcolm Bessent, a target selected only the next morning). Blinded outside judges matched dream transcripts to target sets at statistically significant overall hit rates (roughly 63% binary hits across formal series). Skeptics such as C.E.M. Hansel and Susan Blackmore criticized target-handling protocols in early sessions and highlighted sparse independent replication, leaving Maimonides a perennial touchstone in non-local consciousness debates.",
+      "source_ids": [
+        "src-my-ullman-krippner-dream-telepathy"
+      ],
+      "related_entity_ids": [
+        "ent-my-stephen-laberge",
+        "ent-my-jw-dunne",
+        "ent-my-charles-tart"
+      ],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Direct methodological precursor to SRI remote viewing and Ganzfeld ESP",
+        "12-consciousness-physics: Non-local information transfer meta-analyses (Dean Radin, Jessica Utts)"
+      ]
+    },
+    {
+      "entity_id": "ent-my-jw-dunne",
+      "name": "J. W. Dunne",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "John William Dunne"
+      ],
+      "origin_or_realm": "United Kingdom (early 20th-century aeronautical engineering & philosophy of time)",
+      "role_and_alleged_intent": "Engineer who systematically logged apparent precognitive dreams and formulated 'Serialism'—a multi-dimensional theory of time and consciousness.",
+      "detailed_profile": "In An Experiment with Time (1927), pioneering British aircraft designer John William Dunne documented striking dreams that appeared to foreshadow major disasters (including the 1902 Mount Pelée volcanic eruption) and mundane future newspaper items. Treating the phenomenon experimentally, Dunne instituted an immediate-upon-waking dream-journaling protocol and recruited colleagues to test whether dreams naturally blend fragments of both past and future experience. To explain this without fatalism, he proposed 'Serial Time'—an infinite hierarchy of higher temporal dimensions and corresponding higher observers. While analytical philosophers (C.D. Broad, Max Black) rejected Serialism's infinite regress and psychologists attribute dream precognition to selective recall and confirmation bias, Dunne's book profoundly shaped twentieth-century literature (Borges, Priestley) and modern precognitive-dream research.",
+      "source_ids": [
+        "src-my-dunne-experiment-time"
+      ],
+      "related_entity_ids": [
+        "ent-my-maimonides-dream-lab",
+        "ent-my-stephen-laberge"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: Block universe, retrocausality, and precognition experiments",
+        "02-remote-viewing: Precognitive remote viewing and associative remote viewing (ARV)"
+      ]
+    },
+    {
+      "entity_id": "ent-my-kundalini-shakti",
+      "name": "Kundalini Shakti",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Serpent Power",
+        "Physio-Kundalini",
+        "Evolutionary Energy"
+      ],
+      "origin_or_realm": "Classical Indian Tantric/Yogic subtle body (coiled at base of spine / Muladhara)",
+      "role_and_alleged_intent": "Latent psycho-spiritual energy believed to ascend the central Sushumna channel, pierce the chakras, and catalyze radical non-dual awakening—often accompanied by intense physiological and psychological upheaval.",
+      "detailed_profile": "Introduced to Western esotericism via Sir John Woodroffe's The Serpent Power (1919) and dramatized as a lived physiological ordeal in Gopi Krishna's Kundalini: The Evolutionary Energy in Man (1967), Kundalini Shakti is depicted in Shakta and Hatha Yoga traditions as dormant cosmic power coiled at the pelvic floor. When aroused through pranayama, intense meditation, trauma, or near-death crisis, practitioners report burning spinal currents, involuntary movements (kriyas), internal lights, roaring sounds, and dramatic ego-restructuring. Psychiatrist Lee Sannella (1976) coined 'physio-kundalini syndrome' to distinguish these somatic-mystical crises from classic schizophrenia, and UVA psychiatrist Bruce Greyson (1993) documented significantly elevated physio-kundalini scores among NDE survivors. Modern clinical research by Willoughby Britton and Jared Lindahl (2017) confirms that meditation-induced energetic surges and involuntary somatic phenomena are real and sometimes functionally impairing, though mainstream neuroscience attributes them to autonomic/somatosensory dysregulation rather than a literal subtle fluid.",
+      "source_ids": [
+        "src-my-gopi-krishna-kundalini",
+        "src-my-woodroffe-serpent-power",
+        "src-my-sannella-kundalini-experience",
+        "src-my-greyson-physio-kundalini-1993",
+        "src-my-lindahl-britton-vce-2017"
+      ],
+      "related_entity_ids": [
+        "ent-my-chakra-nadi-system",
+        "ent-my-gopi-krishna",
+        "ent-my-taoist-neidan-qi",
+        "ent-my-dark-night-vce"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Greyson (1993) documented post-NDE physio-kundalini symptoms",
+        "10-psychedelics-shamanism: Energetic spinal surges reported in 5-MeO-DMT and ayahuasca sessions"
+      ]
+    },
+    {
+      "entity_id": "ent-my-chakra-nadi-system",
+      "name": "Chakra & Nadi Subtle-Body System",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Seven Chakras",
+        "Sushumna Ida Pingala",
+        "Subtle Body",
+        "Energy Centers"
+      ],
+      "origin_or_realm": "Medieval Indic Tantric and Hatha Yoga contemplative cartographies",
+      "role_and_alleged_intent": "Subtle energetic architecture of channels (nadis) and focal vortices (chakras) mediating prana, consciousness, and psycho-spiritual transformation.",
+      "detailed_profile": "The familiar Western model of seven rainbow-colored chakras aligned vertically from Muladhara (root) to Sahasrara (crown) along the central Sushumna nadi flanked by lunar Ida and solar Pingala owes its global standardization to Sir John Woodroffe's 1919 translation of the 16th-century Bengali Sat-Cakra-Nirupana fused with Theosophical writings (C.W. Leadbeater) and modern energy-healing texts (Barbara Brennan 1987). Parapsychologist Hiroshi Motoyama (1981) attempted to detect chakra emissions electrophysiologically with his AMI device, while popular teacher Joe Dispenza (2017) reframes them as neuroendocrine 'energy centers.' Crucially, landmark philological scholarship by James Mallinson & Mark Singleton (Roots of Yoga, 2017) and Christopher Wallis (Tantra Illuminated, 2012) demonstrates that classical Sanskrit traditions actually taught dozens of competing chakra counts (4, 5, 6, 9, 12, 27+) as prescriptive contemplative visualization templates rather than a single literal biomedical anatomy.",
+      "source_ids": [
+        "src-my-woodroffe-serpent-power",
+        "src-my-motoyama-theories-chakras",
+        "src-my-brennan-hands-of-light",
+        "src-my-dispenza-becoming-supernatural",
+        "src-my-mallinson-singleton-roots-yoga",
+        "src-my-wallis-tantra-illuminated"
+      ],
+      "related_entity_ids": [
+        "ent-my-kundalini-shakti",
+        "ent-my-taoist-neidan-qi",
+        "ent-my-biofield-construct"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Law of One seven 'energy centers' (red through violet ray)",
+        "06-esotericism: Kabbalistic Tree of Life sefirot and Theosophical subtle bodies"
+      ]
+    },
+    {
+      "entity_id": "ent-my-taoist-neidan-qi",
+      "name": "Taoist Nei Dan & Microcosmic Orbit (Qi)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Internal Alchemy",
+        "Microcosmic Orbit",
+        "Golden Flower",
+        "Qi / Chi"
+      ],
+      "origin_or_realm": "Chinese Taoist Internal Alchemy (Nei Dan) and Qigong lineages",
+      "role_and_alleged_intent": "Circular subtle-energy cultivation refining Jing (essence), Qi (vital breath), and Shen (spirit) through the Governing and Conception vessels to forge spiritual immortality or radiant clarity.",
+      "detailed_profile": "Whereas Indian Kundalini Yoga emphasizes vertical ascent up the spine, Chinese Taoist Nei Dan ('Internal Alchemy') emphasizes continuous circular circulation and refinement. Introduced to the West through Richard Wilhelm and C.G. Jung's The Secret of the Golden Flower (1929)—which translated the Qing-dynasty Taiyi Jinhua Zongzhi ('Turning the Light Around')—and operationalized by Mantak Chia in Awaken Healing Energy Through the Tao (1983), Nei Dan trains practitioners to gather qi in the Lower Dan Tien and circulate it up the spinal Governing Vessel (Du Mai) and down the front Conception Vessel (Ren Mai) in the 'Microcosmic Orbit.' Jung interpreted the 'golden flower' and 'diamond body' psychologically as symbols of individuation, whereas traditional Taoist masters and Sinologists view Nei Dan as a rigorous psychosomatic transformation discipline. Mainstream biomedicine recognizes autonomic relaxation and vagal benefits of Qigong breathwork while finding no physical meridian vessels.",
+      "source_ids": [
+        "src-my-wilhelm-jung-golden-flower",
+        "src-my-chia-awaken-healing"
+      ],
+      "related_entity_ids": [
+        "ent-my-kundalini-shakti",
+        "ent-my-chakra-nadi-system",
+        "ent-my-biofield-construct"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: Western Hermetic alchemy (Great Work / Philosopher's Stone) parallels noted by Jung",
+        "05-ancient-myth: Classical Taoist immortality and Dao De Jing cosmology"
+      ]
+    },
+    {
+      "entity_id": "ent-my-biofield-construct",
+      "name": "The Biofield & Human Energy Field (HEF)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Human Energy Field",
+        "Subtle Energy Field",
+        "Aura"
+      ],
+      "origin_or_realm": "Integrative medicine, energy-healing literature, and contested biophysics",
+      "role_and_alleged_intent": "Hypothesized endogenous organizing energy-information field surrounding and interpenetrating living organisms, proposed as the mechanism for Reiki, Therapeutic Touch, and subtle healing.",
+      "detailed_profile": "Adopted by a 1992 U.S. National Institutes of Health (NIH) panel and formally reviewed by biophysicist Beverly Rubik and colleagues in 2015, the 'biofield' concept attempts to provide a scientific umbrella for traditional vitalist ideas (prana, qi) and modern aura-healing systems like Barbara Ann Brennan's seven-layered Human Energy Field (Hands of Light, 1987). Stanford materials scientist William Tiller (1997) and the ISSSEEM journal explored theoretical conjugate-space physics and electrostatic anomalies to model subtle intention, while HeartMath's Rollin McCraty (2017) studied measurable cardiac electromagnetic fields and HRV coherence. However, the biofield hypothesis faces sharp empirical skepticism: in the famous 1998 JAMA study by 9-year-old Emily Rosa and colleagues, 21 experienced Therapeutic Touch practitioners performed no better than chance (44% accuracy across 280 blinded trials) at detecting an experimenter's hovering hand behind a screen—underscoring the divide between validated bioelectromagnetism (ECG/EEG) and unverified 'subtle energy' perception.",
+      "source_ids": [
+        "src-my-rubik-biofield-2015",
+        "src-my-brennan-hands-of-light",
+        "src-my-tiller-science-human-transformation",
+        "src-my-issseem-subtle-energies",
+        "src-my-rosa-therapeutic-touch-1998"
+      ],
+      "related_entity_ids": [
+        "ent-my-heartmath-institute",
+        "ent-my-chakra-nadi-system",
+        "ent-my-taoist-neidan-qi"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: Biophoton research and Rupert Sheldrake's morphic resonance",
+        "06-esotericism: Mesmerism, Franz Anton Mesmer's animal magnetism, and Odic force"
+      ]
+    },
+    {
+      "entity_id": "ent-my-heartmath-institute",
+      "name": "HeartMath Institute",
+      "entity_type": "organization",
+      "aliases": [
+        "Global Coherence Initiative",
+        "HeartMath"
+      ],
+      "origin_or_realm": "Boulder Creek, California (founded 1991)",
+      "role_and_alleged_intent": "Research and educational institute investigating heart-rate variability (HRV) cardiac coherence, heart-brain neurocardiology, and hypothesized interpersonal/geomagnetic field synchronization.",
+      "detailed_profile": "Led scientifically by Director of Research Rollin McCraty, the HeartMath Institute bridges mainstream psychophysiology and frontier biofield speculation. On the clinically validated side, HeartMath's HRV biofeedback protocols—inducing smooth, sine-wave-like ~0.1 Hz cardiac rhythms ('physiological coherence') via paced breathing and positive-emotion focus—have demonstrated reproducible benefits for autonomic balance, vagal tone, and stress regulation in peer-reviewed journals (e.g., McCraty 2017). More controversially, HeartMath's Global Coherence Initiative deploys worldwide magnetometer arrays to test whether collective human emotion interacts with Earth's geomagnetic resonances and whether cardiac electromagnetic fields transmit non-verbal emotional signals between nearby people—claims that remain unproven and debated in mainstream cardiology and biophysics.",
+      "source_ids": [
+        "src-my-mccraty-coherence-2017",
+        "src-my-heartmath-institute"
+      ],
+      "related_entity_ids": [
+        "ent-my-biofield-construct",
+        "ent-my-chakra-nadi-system"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: Global Consciousness Project random-event generator correlations",
+        "nondual-mysticism-classical: Hesychast 'prayer of the heart' psychosomatic focus"
+      ]
+    },
+    {
+      "entity_id": "ent-my-charles-fort",
+      "name": "Charles Fort",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Father of Forteana"
+      ],
+      "origin_or_realm": "New York & London archival libraries (1874–1932)",
+      "role_and_alleged_intent": "Archivist of anomalous 'damned' data excluded by orthodox science, pioneering modern comparative anomalistics with deliberate epistemological irony.",
+      "detailed_profile": "Spending decades combing scientific journals and newspapers at the New York Public Library and British Museum, Charles Fort assembled four landmark volumes—The Book of the Damned (1919), New Lands (1923), Lo! (1931), and Wild Talents (1932)—cataloging falls of fish, frogs, and gelatinous 'star jelly,' pre-aviation sky craft, impossible artifacts, spontaneous disappearances, and poltergeist fires. Fort coined the word 'teleportation,' proposed the ironic 'Super-Sargasso Sea' and the chilling remark 'I think we're property,' and founded the anti-dogmatic stance that scientific paradigms routinely exclude inconvenient anomalies. Though many of Fort's clippings reflect 19th-century hoaxes or misidentified meteorology, his method of cross-referencing disparate anomalies directly birthed the interdimensional/ultraterrestrial school of Jacques Vallée, John Keel, Loren Coleman, and Joshua Cutchin.",
+      "source_ids": [
+        "src-my-fort-book-damned",
+        "src-my-fort-lo",
+        "src-my-fort-wild-talents"
+      ],
+      "related_entity_ids": [
+        "ent-my-ultraterrestrials",
+        "ent-my-mothman",
+        "ent-my-rspk-poltergeist"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Pre-1947 anomalous aerial phenomena archive",
+        "08-modern-lore: 'Earth as property/farm' motif echoed in modern prison-planet and Loosh lore"
+      ]
+    },
+    {
+      "entity_id": "ent-my-ultraterrestrials",
+      "name": "Ultraterrestrials & The Cosmic Trickster",
+      "entity_type": "nhi_species",
+      "aliases": [
+        "Superspectrum Entities",
+        "Interdimensional Tricksters",
+        "Control System Agents"
+      ],
+      "origin_or_realm": "Hypothesized coexisting non-physical or superspectrum domain overlapping Earth",
+      "role_and_alleged_intent": "Culturally adaptive, deceptive, or myth-shaping intelligences hypothesized to wear shifting masks—fairies, angels, djinn, airships, aliens, cryptids—to interact with or condition human consciousness.",
+      "detailed_profile": "Dissatisfied with the literal 'nuts-and-bolts extraterrestrial' hypothesis, Fortean investigators John Keel (The Eighth Tower, 1975) and Jacques Vallée (with Chris Aubeck in Wonders in the Sky, 2009) argued that high-strangeness phenomena behave less like interstellar visitors and more like a local, shape-shifting 'control system' or 'ultraterrestrial' presence. Drawing on W.Y. Evans-Wentz's Celtic Fairy-Faith (1911), Rosemary Ellen Guiley's Djinn comparisons (2011), and Joshua Cutchin's folkloric syntheses (Thieves in the Night, 2018; Ecology of Souls, 2022), this school highlights recurring absurdities, time-slips, trickster riddles, and death-realm motifs across centuries. While offering a unified explanation for why UFOs, Mothman, fairies, and poltergeists share identical structural tropes, skeptics argue the unifying factor is not an external trickster intelligence but universal human neurology, folklore transmission, and pattern-seeking psychology.",
+      "source_ids": [
+        "src-my-keel-eighth-tower",
+        "src-my-vallee-aubeck-wonders",
+        "src-my-cutchin-thieves-night",
+        "src-my-cutchin-ecology-souls",
+        "src-my-evans-wentz-fairy-faith",
+        "src-my-guiley-vengeful-djinn"
+      ],
+      "related_entity_ids": [
+        "ent-my-charles-fort",
+        "ent-my-celtic-sidhe",
+        "ent-my-djinn",
+        "ent-my-mothman",
+        "ent-my-skinwalker-ranch"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Jacques Vallée's Passport to Magonia and Patrick Harpur's Daimonic Reality",
+        "10-psychedelics-shamanism: DMT jester/trickster entity encounters"
+      ]
+    },
+    {
+      "entity_id": "ent-my-celtic-sidhe",
+      "name": "The Sidhe (Celtic Fairy-Faith Entities)",
+      "entity_type": "mythological_being",
+      "aliases": [
+        "The Good People",
+        "Fair Folk",
+        "Aos Sí",
+        "Gentry"
+      ],
+      "origin_or_realm": "Celtic Otherworld / Tir na nÓg / Megalithic mounds (Ireland, Scotland, Wales, Brittany)",
+      "role_and_alleged_intent": "Liminal non-human inhabitants of a parallel realm reported to abduct mortals or infants, induce severe time dilation, and enforce strict hospitality and food taboos.",
+      "detailed_profile": "Documented firsthand across rural Ireland, Scotland, Wales, Cornwall, Man, and Brittany by Oxford anthropologist W.Y. Evans-Wentz in The Fairy-Faith in Celtic Countries (1911), the Sidhe ('Good People') were treated by traditional informants not as whimsical Victorian sprites but as a formidable parallel race inhabiting hills, mounds, and an unseen dimension adjacent to ours. Eyewitness folklore consistently reported missing time (hours inside a fairy hill equaling years outside), glowing orbs, infant/child abductions (changelings), and strict prohibitions against eating fairy food. Evans-Wentz controversially proposed an animistic-psychical reality behind the reports; decades later, Jacques Vallée and Joshua Cutchin (2018, 2022) demonstrated near-1:1 structural correspondence between Celtic Sidhe encounters and twentieth-century alien abduction narratives.",
+      "source_ids": [
+        "src-my-evans-wentz-fairy-faith",
+        "src-my-cutchin-thieves-night",
+        "src-my-cutchin-ecology-souls"
+      ],
+      "related_entity_ids": [
+        "ent-my-ultraterrestrials",
+        "ent-my-djinn"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Missing time, luminous beings, and hybrid/changeling abduction tropes",
+        "05-ancient-myth: Tuatha Dé Danann and subterranean mound cosmology"
+      ]
+    },
+    {
+      "entity_id": "ent-my-skinwalker-ranch",
+      "name": "Skinwalker Ranch & The Hitchhiker Effect",
+      "entity_type": "location",
+      "aliases": [
+        "Sherman Ranch",
+        "Uinta Basin Hotspot",
+        "Paranormal Contagion"
+      ],
+      "origin_or_realm": "Uinta Basin, Northeastern Utah, USA",
+      "role_and_alleged_intent": "High-strangeness hotspot investigated by NIDS and the Pentagon's AAWSAP/BAASS program, notable for alleged multi-modal UAP/cryptid/poltergeist clustering and the contagious 'Hitchhiker Effect.'",
+      "detailed_profile": "A 512-acre property in Utah's Uinta Basin acquired by aerospace entrepreneur Robert Bigelow in 1996, Skinwalker Ranch became the focal point of the National Institute for Discovery Science (NIDS) and later the Defense Intelligence Agency's $22M Advanced Aerospace Weapon System Applications Program (AAWSAP, 2008–2012). In Skinwalkers at the Pentagon (2021), former DIA official James Lacatski, biochemist Colm Kelleher, and journalist George Knapp reported that investigators encountered not only luminous orbs and UAPs but bizarre cryptids, electromagnetic interference, and the 'Hitchhiker Effect'—wherein anomalous poltergeist activity, shadow figures, and biomedical symptoms allegedly followed defense personnel home to their families across the United States. Skeptics and the Pentagon's 2024 AARO historical review emphasize that these dramatic claims rest on unverified witness narratives without publicly peer-reviewed physical sensor proof.",
+      "source_ids": [
+        "src-my-lacatski-kelleher-knapp-skinwalkers"
+      ],
+      "related_entity_ids": [
+        "ent-my-ultraterrestrials",
+        "ent-my-rspk-poltergeist",
+        "ent-my-mothman"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Pentagon AAWSAP/AATIP/AARO government UAP investigations",
+        "08-modern-lore: Modern cryptid and paranormal hotspot media lore"
+      ]
+    },
+    {
+      "entity_id": "ent-my-rspk-poltergeist",
+      "name": "Recurrent Spontaneous Psychokinesis (RSPK / Poltergeist)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Poltergeist Phenomenon",
+        "Noisy Ghost",
+        "Living-Agent PK"
+      ],
+      "origin_or_realm": "Localized domestic or workplace environments centered around a living 'focus person'",
+      "role_and_alleged_intent": "Parapsychological model attributing violent rapping, object projection, and electrical anomalies to unconscious psychokinetic discharge from a psychologically stressed living agent rather than a discarnate spirit.",
+      "detailed_profile": "Building on Nandor Fodor's psychoanalytic reframing (1951), parapsychologist William G. Roll (The Poltergeist, 1972) analyzed 116 cases—including the 1958 Seaford, New York and 1967 Miami warehouse disturbances—to formulate Recurrent Spontaneous Psychokinesis (RSPK). Roll and later cluster-analysts Alan Gauld & A.D. Cornell (1979, 500 cases) noted that classic poltergeist bursts typically last only weeks or months, follow a specific living individual (often an adolescent under repressed emotional stress) across locations, and exhibit an inverse-distance 'attenuation effect' around that agent—exemplified in Europe by Hans Bender's 1967–1968 Rosenheim law-office investigation. Conversely, the famous 1977–1979 Enfield case (Guy Lyon Playfair, 1980) blurred RSPK and discarnate possession, while skeptical investigators (Joe Nickell, Anita Gregory) and acoustic findings (Vic Tandy's 19 Hz infrasound, 1998) demonstrate that juvenile trickery, misattributed acoustics, and electrical faults account for numerous celebrated cases.",
+      "source_ids": [
+        "src-my-roll-the-poltergeist",
+        "src-my-gauld-cornell-poltergeists",
+        "src-my-bender-rosenheim",
+        "src-my-fodor-haunted-people",
+        "src-my-playfair-this-house-haunted",
+        "src-my-tandy-infrasound-1998"
+      ],
+      "related_entity_ids": [
+        "ent-my-enfield-poltergeist",
+        "ent-my-spr",
+        "ent-my-infrasound-haunting",
+        "ent-my-skinwalker-ranch"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: Macro-psychokinesis and mind-matter interaction debates",
+        "07-afterlife-nde: Living-agent psi vs discarnate survival hypotheses"
+      ]
+    },
+    {
+      "entity_id": "ent-my-nondual-awareness",
+      "name": "Non-Dual Awareness (Brahman / Rigpa / Godhead)",
+      "entity_type": "realm_or_density",
+      "aliases": [
+        "Advaita",
+        "Pure Consciousness Event",
+        "Uncreated Light",
+        "Gottheit",
+        "Sahaja Samadhi"
+      ],
+      "origin_or_realm": "Trans-conceptual ground of consciousness reported across classical Asian and Western contemplative traditions",
+      "role_and_alleged_intent": "Direct realization in which the subject-object divide between observer and world dissolves into boundless, timeless, self-luminous awareness.",
+      "detailed_profile": "Across remarkably diverse historical cultures, classical contemplative manuals converge on descriptions of a non-dual recognition transcending ordinary egoic perception: Advaita Vedanta's Brahman-Atman identity (Bhagavad Gita, Ashtavakra Gita, Avadhuta Gita, Ramana Maharshi, Nisargadatta Maharaj), Sōtō Zen's Being-Time and 'dropping off body and mind' (Dōgen's Shōbōgenzō), Kashmir Shaivism's universal Bhairava consciousness (Vijnana Bhairava Tantra), Eastern Orthodox union with Uncreated Light (The Philokalia, The Way of a Pilgrim), and Western apophatic 'luminous darkness' and Godhead (Pseudo-Dionysius, Meister Eckhart, The Cloud of Unknowing). Perennialist philosophers (William James, W.T. Stace, Ken Wilber) interpret these parallels as a universal 'common core' of human consciousness, whereas constructivist scholars led by Steven T. Katz (1978) argue that doctrinal conditioning fundamentally shapes every mystical event, leaving no truly unmediated experience.",
+      "source_ids": [
+        "src-my-cloud-of-unknowing",
+        "src-my-bhagavad-gita",
+        "src-my-ashtavakra-gita",
+        "src-my-dogen-shobogenzo",
+        "src-my-philokalia",
+        "src-my-eckhart-sermons",
+        "src-my-ramana-talks",
+        "src-my-nisargadatta-i-am-that",
+        "src-my-stace-mysticism-philosophy",
+        "src-my-katz-mysticism-analysis"
+      ],
+      "related_entity_ids": [
+        "ent-my-dogen",
+        "ent-my-meister-eckhart",
+        "ent-my-ramana-maharshi",
+        "ent-my-ken-wilber",
+        "ent-my-dark-night-vce"
+      ],
+      "cross_domain_parallels": [
+        "10-psychedelics-shamanism: 5-MeO-DMT non-dual dissolution and Johns Hopkins MEQ30 unity scores",
+        "07-afterlife-nde: Unitive light and ego-transcendence in deep NDEs",
+        "01-channeling: Law of One 'Infinite Creator' unity metaphysics"
+      ]
+    },
+    {
+      "entity_id": "ent-my-ken-wilber",
+      "name": "Ken Wilber",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Integral Theory Founder"
+      ],
+      "origin_or_realm": "Contemporary transpersonal psychology & Integral Philosophy (USA)",
+      "role_and_alleged_intent": "Cartographer integrating Eastern contemplative state-maps (gross, subtle, causal, non-dual) with Western developmental psychology (AQAL / Wilber-Combs Lattice).",
+      "detailed_profile": "Beginning with The Spectrum of Consciousness (1977) and culminating in Integral Spirituality (2006), philosopher Ken Wilber constructed the most influential modern meta-map of mysticism and psychological development. Wilber's crucial conceptual breakthrough—the Wilber-Combs Lattice—separates temporary phenomenological 'states' (waking/gross, dreaming/subtle, deep-sleep/causal, witnessing/non-dual) from enduring vertical developmental 'stages' of moral and cognitive complexity, explaining how a person at an ethnocentric developmental stage can still access genuine subtle or non-dual mystical states and interpret them through their stage's lens. While widely adopted by contemplative practitioners and transpersonal theorists, academic religious historians critique Wilber's neo-perennialist hierarchy as overly teleological and insufficiently grounded in critical ethnography.",
+      "source_ids": [
+        "src-my-wilber-spectrum",
+        "src-my-wilber-integral-spirituality"
+      ],
+      "related_entity_ids": [
+        "ent-my-nondual-awareness",
+        "ent-my-daniel-ingram",
+        "ent-my-dark-night-vce"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: Integral consciousness cartography",
+        "06-esotericism: Synthesis of Vedanta koshas, Aurobindo, and perennial philosophy"
+      ]
+    },
+    {
+      "entity_id": "ent-my-dark-night-vce",
+      "name": "The Contemplative Dark Night & Meditation-Related Challenges",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Dark Night of the Soul",
+        "Dukkha Nanas",
+        "Varieties of Contemplative Experience",
+        "Spiritual Emergency"
+      ],
+      "origin_or_realm": "Cross-traditional contemplative psychology & clinical neuroscience (Brown University / Cheetah House)",
+      "role_and_alleged_intent": "Recurrent phase of existential terror, affective flattening, somatic energy surges, or depersonalization triggered by intensive meditation, Kundalini arousal, or ego-dissolution.",
+      "detailed_profile": "Long recognized within classical contemplative traditions—from St. John of the Cross's 16th-century Dark Night of the Soul to the Theravada Vipassana 'Knowledges of Suffering' (Dukkha Nanas) popularized by Daniel Ingram (Mastering the Core Teachings of the Buddha, 2008/2018)—intensive meditative deconstruction of the self can precipitate profound psychological and physiological distress. In 2017, Brown University neuroscientist Willoughby Britton and religious-studies scholar Jared Lindahl published the landmark PLOS ONE Varieties of Contemplative Experience (VCE) study, cataloging 59 categories of meditation-related challenges across 7 domains—including involuntary somatic energy movements, panic, perceptual hypersensitivity, and enduring depersonalization—and founded Cheetah House to provide clinical support. Together with Lee Sannella's physio-kundalini clinical work and Bernadette Roberts's nuanced account of Christian no-self (1982), the VCE research provides an indispensable evidence-based corrective to naive portrayals of meditation as risk-free.",
+      "source_ids": [
+        "src-my-john-cross-dark-night",
+        "src-my-ingram-mctb",
+        "src-my-lindahl-britton-vce-2017",
+        "src-my-cheetah-house",
+        "src-my-sannella-kundalini-experience",
+        "src-my-roberts-experience-no-self"
+      ],
+      "related_entity_ids": [
+        "ent-my-cheetah-house-org",
+        "ent-my-daniel-ingram",
+        "ent-my-kundalini-shakti",
+        "ent-my-nondual-awareness"
+      ],
+      "cross_domain_parallels": [
+        "10-psychedelics-shamanism: Challenging psychedelic trips and post-ayahuasca/DMT ontological shock",
+        "07-afterlife-nde: Distressing NDEs and difficult post-NDE reintegration"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-my-001",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "astral-projection-mechanics",
+      "claim_title": "Muldoon & Carrington's Elastic Silver Cord and Astral Body Separation",
+      "claim_text": "Sylvan Muldoon and Hereward Carrington claim that during out-of-body projection a subtle 'astral body' detaches from the physical organism while remaining tethered by an elastic luminous 'silver cord' that regulates vitality and pulls the double back upon shock or physical disturbance.",
+      "source_ids": [
+        "src-my-muldoon-carrington-projection",
+        "src-my-muldoon-carrington-phenomena"
+      ],
+      "entity_ids": [
+        "ent-my-astral-body",
+        "ent-my-sylvan-muldoon"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Muldoon & Carrington (1929), The Projection of the Astral Body, Ch. 3–6",
+      "agrees_with_hints": [
+        "Robert Monroe's Second Body narratives",
+        "Theosophical etheric-double cosmology"
+      ],
+      "contradicts_hints": [
+        "Olaf Blanke TPJ multisensory-illusion model",
+        "Celia Green's finding that most spontaneous OBEs report no silver cord"
+      ]
+    },
+    {
+      "id": "clm-my-002",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "obe-neuroscience",
+      "claim_title": "Right Temporoparietal Junction (TPJ) Stimulation Induces Illusory OBEs",
+      "claim_text": "Olaf Blanke and colleagues demonstrated in Nature (2002) and Brain (2004) that focal electrical stimulation or lesions of the right temporoparietal junction (TPJ) reliably trigger vivid out-of-body experiences of floating near the ceiling by disrupting vestibular, proprioceptive, and visual self-location integration.",
+      "source_ids": [
+        "src-my-blanke-nature-2002",
+        "src-my-blanke-brain-2004"
+      ],
+      "entity_ids": [
+        "ent-my-olaf-blanke",
+        "ent-my-tpj-obe-mechanism"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Blanke et al. (2002), Nature 419:269–270; Blanke et al. (2004), Brain 127:243–258",
+      "agrees_with_hints": [
+        "Susan Blackmore's cognitive body-model reconstruction theory",
+        "Michael Raduga's brain-simulation framing of The Phase"
+      ],
+      "contradicts_hints": [
+        "Literal astral-body detachment models (Muldoon, Buhlman, Bruce)",
+        "Charles Tart's veridical Miss Z target reading"
+      ]
+    },
+    {
+      "id": "clm-my-003",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "obe-laboratory-testing",
+      "claim_title": "Charles Tart's Miss Z Sleep-Lab Veridical 5-Digit Target Hit",
+      "claim_text": "Charles Tart reported in 1968 that selected subject 'Miss Z,' exhibiting an unusual non-REM 'alphoid' Stage-1 EEG pattern during a reported out-of-body experience, accurately read a randomly generated 5-digit number (25132) placed on a high shelf out of her supine line of sight.",
+      "source_ids": [
+        "src-my-tart-miss-z"
+      ],
+      "entity_ids": [
+        "ent-my-charles-tart",
+        "ent-my-astral-body"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Tart (1968), Journal of the American Society for Psychical Research 62:3–27",
+      "agrees_with_hints": [
+        "Veridical NDE perception claims",
+        "SRI remote-viewing non-local perception trials"
+      ],
+      "contradicts_hints": [
+        "Susan Blackmore's critique citing lack of continuous video monitoring",
+        "Olaf Blanke's localized TPJ illusion model"
+      ]
+    },
+    {
+      "id": "clm-my-004",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "astral-plane-cartography",
+      "claim_title": "Thought-Responsive Multidimensional Continuum and Real-Time Zone",
+      "claim_text": "William Buhlman, Robert Bruce, and Jurgen Ziewe map non-physical exploration as a layered continuum extending from a near-physical 'Real-Time Zone' (overlapping waking geography) into thought-responsive consensus cities and higher luminous vibrational strata.",
+      "source_ids": [
+        "src-my-buhlman-adventures",
+        "src-my-bruce-astral-dynamics",
+        "src-my-ziewe-multidimensional"
+      ],
+      "entity_ids": [
+        "ent-my-astral-plane",
+        "ent-my-william-buhlman",
+        "ent-my-robert-bruce"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Buhlman (1996), Adventures Beyond the Body; Bruce (1999), Astral Dynamics; Ziewe (2008), Multidimensional Man",
+      "agrees_with_hints": [
+        "Robert Monroe's Focus 23–27 consensus territories",
+        "Emanuel Swedenborg's spiritual spheres"
+      ],
+      "contradicts_hints": [
+        "Mainstream neuroscience classifying non-physical cities as hyper-vivid lucid dreams"
+      ]
+    },
+    {
+      "id": "clm-my-005",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "lucid-dreaming-verification",
+      "claim_title": "Volitional REM Eye-Movement Signaling Proves Lucid Dreaming Objectively",
+      "claim_text": "Stephen LaBerge and colleagues (1981) objectively verified that lucid dreaming occurs during unequivocal REM sleep by having trained dreamers transmit pre-arranged volitional eye-movement patterns recorded via electrooculography (EOG).",
+      "source_ids": [
+        "src-my-laberge-1981-paper",
+        "src-my-laberge-lucid-dreaming"
+      ],
+      "entity_ids": [
+        "ent-my-stephen-laberge",
+        "ent-my-lucidity-institute"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "LaBerge, Nagel, Dement & Zarcone (1981), Perceptual and Motor Skills 52:727–732",
+      "agrees_with_hints": [
+        "Konkoly et al. (2021) two-way REM dialogue",
+        "Ursula Voss et al. (2014) 40 Hz gamma tACS lucidity study"
+      ],
+      "contradicts_hints": [
+        "Pre-1980 orthodox sleep-science dismissal of lucid dreaming as micro-arousals"
+      ]
+    },
+    {
+      "id": "clm-my-006",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "lucid-dreaming-neuroscience",
+      "claim_title": "Two-Way Real-Time Dialogue and 40 Hz Gamma Activity in Lucid REM Sleep",
+      "claim_text": "Multi-lab polysomnography by Konkoly et al. (2021) demonstrated real-time two-way mathematical dialogue with lucid dreamers during REM sleep, while Voss et al. (2014) linked dream self-awareness to frontotemporal 25–40 Hz gamma oscillations.",
+      "source_ids": [
+        "src-my-konkoly-rem-dialogue-2021",
+        "src-my-voss-gamma-lucid-2014"
+      ],
+      "entity_ids": [
+        "ent-my-stephen-laberge"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Konkoly et al. (2021), Current Biology 31:1417–1427; Voss et al. (2014), Nature Neuroscience 17:810–812",
+      "agrees_with_hints": [
+        "LaBerge's 1981 REM ocular signaling",
+        "Evan Thompson's neurophenomenological bridge"
+      ],
+      "contradicts_hints": [
+        "Claims that lucid dreams require leaving the physical brain to operate"
+      ]
+    },
+    {
+      "id": "clm-my-007",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "nocturnal-esp",
+      "claim_title": "Maimonides Dream Laboratory Reports Statistically Significant Dream Telepathy",
+      "claim_text": "Montague Ullman and Stanley Krippner's 1962–1978 Maimonides Dream Laboratory series reported statistically significant blinded judging matches between REM-awakened dream transcripts and randomly selected art prints viewed by isolated remote senders.",
+      "source_ids": [
+        "src-my-ullman-krippner-dream-telepathy"
+      ],
+      "entity_ids": [
+        "ent-my-maimonides-dream-lab"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Ullman, Krippner & Vaughan (1973), Dream Telepathy",
+      "agrees_with_hints": [
+        "SRI remote-viewing target-matching statistics",
+        "Ganzfeld telepathy meta-analyses"
+      ],
+      "contradicts_hints": [
+        "Skeptical critiques (C.E.M. Hansel, Susan Blackmore) citing protocol flaws and sparse replication"
+      ]
+    },
+    {
+      "id": "clm-my-008",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "subtle-energy-biofield",
+      "claim_title": "NIH Biofield Construct Proposes Endogenous Organizing Energy-Information Fields",
+      "claim_text": "Beverly Rubik and colleagues (2015) define the 'biofield' as a complex endogenous energy and information field proposed to regulate living homeodynamics and mediate biofield healing therapies beyond purely biochemical reductionism.",
+      "source_ids": [
+        "src-my-rubik-biofield-2015",
+        "src-my-tiller-science-human-transformation",
+        "src-my-issseem-subtle-energies"
+      ],
+      "entity_ids": [
+        "ent-my-biofield-construct"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Rubik, Muehsam, Hammerschlag & Jain (2015), Global Advances in Health and Medicine 4(Suppl):8–14",
+      "agrees_with_hints": [
+        "Barbara Brennan's Human Energy Field cartography",
+        "Hiroshi Motoyama's chakra electrophysiology"
+      ],
+      "contradicts_hints": [
+        "Emily Rosa's 1998 JAMA Therapeutic Touch blinding test",
+        "Mainstream biomedical physics"
+      ]
+    },
+    {
+      "id": "clm-my-009",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "biofield-skeptical-testing",
+      "claim_title": "Emily Rosa's 1998 JAMA Study Falsifies Manual Detection of Human Energy Fields",
+      "claim_text": "In a blinded 1998 JAMA study across 280 trials, 21 experienced Therapeutic Touch practitioners correctly identified which of their hands sat beneath an experimenter's hovering hand only 44% of the time—no better than chance—undermining claims of a manually palpable human energy field.",
+      "source_ids": [
+        "src-my-rosa-therapeutic-touch-1998"
+      ],
+      "entity_ids": [
+        "ent-my-biofield-construct"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Rosa, Rosa, Sarner & Barrett (1998), JAMA 279(13):1005–1010",
+      "agrees_with_hints": [
+        "Mainstream biomedical skepticism toward aura healing and Joe Dispenza's quantum-field claims"
+      ],
+      "contradicts_hints": [
+        "Barbara Brennan's Hands of Light HEF perception claims",
+        "Therapeutic Touch clinical assumptions"
+      ]
+    },
+    {
+      "id": "clm-my-010",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "poltergeist-rspk",
+      "claim_title": "William Roll's RSPK Model Attributes Poltergeists to Living Psychologically Stressed Agents",
+      "claim_text": "Analyzing 116 cases, William G. Roll proposed that poltergeist object-movement and electrical bursts stem from Recurrent Spontaneous Psychokinesis (RSPK)—unconscious psychokinetic discharges centered on a living, emotionally stressed focus person rather than a discarnate ghost.",
+      "source_ids": [
+        "src-my-roll-the-poltergeist",
+        "src-my-gauld-cornell-poltergeists",
+        "src-my-bender-rosenheim"
+      ],
+      "entity_ids": [
+        "ent-my-rspk-poltergeist"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Roll (1972), The Poltergeist; Gauld & Cornell (1979), Poltergeists",
+      "agrees_with_hints": [
+        "Nandor Fodor's psychoanalytic poltergeist theory",
+        "Charles Fort's Wild Talents"
+      ],
+      "contradicts_hints": [
+        "Traditional discarnate-spirit haunting models",
+        "Skeptical explanations attributing adolescent poltergeists to sleight-of-hand"
+      ]
+    },
+    {
+      "id": "clm-my-011",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "environmental-hauntings",
+      "claim_title": "19 Hz Infrasound and Suggestibility Explain Many Localized Hauntings and Sensed Presences",
+      "claim_text": "Vic Tandy (1998) demonstrated that inaudible ~19 Hz infrasound standing waves resonate with the human eyeball to produce peripheral grey apparitions and dread, while Pehr Granqvist et al. (2005) showed in double-blind trials that 'God Helmet' sensed presences are driven by suggestibility rather than weak magnetic fields.",
+      "source_ids": [
+        "src-my-tandy-infrasound-1998",
+        "src-my-granqvist-god-helmet-2005"
+      ],
+      "entity_ids": [
+        "ent-my-infrasound-haunting"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Tandy & Lawrence (1998), JSPR 62(851); Granqvist et al. (2005), Neuroscience Letters 379:1–6",
+      "agrees_with_hints": [
+        "Richard Wiseman's environmental haunting investigations",
+        "Cognitive-psychology explanations of apparitions"
+      ],
+      "contradicts_hints": [
+        "Discarnate haunting models",
+        "Michael Persinger's geomagnetic/temporal-lobe God Helmet hypothesis"
+      ]
+    },
+    {
+      "id": "clm-my-012",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "integral-consciousness-cartography",
+      "claim_title": "Wilber-Combs Lattice Separates Contemplative States from Developmental Stages",
+      "claim_text": "Ken Wilber's Integral Spirituality (2006) proposes that horizontal phenomenological states (gross, subtle, causal, non-dual) are accessible at any vertical stage of human psychological development, explaining why mystics interpret identical states through different cultural or moral worldviews.",
+      "source_ids": [
+        "src-my-wilber-integral-spirituality",
+        "src-my-wilber-spectrum"
+      ],
+      "entity_ids": [
+        "ent-my-ken-wilber",
+        "ent-my-nondual-awareness"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Wilber (2006), Integral Spirituality, Ch. 2–4",
+      "agrees_with_hints": [
+        "W.T. Stace's introvertive/extrovertive typology",
+        "Vedanta gross-subtle-causal body maps"
+      ],
+      "contradicts_hints": [
+        "Steven Katz's strict constructivism denying state-stage separability"
+      ]
+    },
+    {
+      "id": "clm-my-013",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "advaita-nondual-ontology",
+      "claim_title": "Advaita Vedanta Posits Non-Dual Witness-Consciousness as the Sole Unborn Reality",
+      "claim_text": "Classical Advaita scriptures—including the Bhagavad Gita, Ashtavakra Gita, and Avadhuta Gita, echoed by Ramana Maharshi and Nisargadatta Maharaj—declare that non-dual consciousness (Brahman/Atman) is the sole uncreated ground of the cosmos, with space, time, and multiplicity appearing within it like waves in an ocean.",
+      "source_ids": [
+        "src-my-bhagavad-gita",
+        "src-my-ashtavakra-gita",
+        "src-my-avadhuta-gita",
+        "src-my-ramana-talks",
+        "src-my-nisargadatta-i-am-that"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness",
+        "ent-my-ramana-maharshi"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Ashtavakra Gita Ch. 1–2; Nisargadatta Maharaj (1973), I Am That",
+      "agrees_with_hints": [
+        "Analytic idealism (Bernardo Kastrup)",
+        "Law of One Infinite Creator unity cosmology"
+      ],
+      "contradicts_hints": [
+        "Physicalist materialism",
+        "Dualistic Abrahamic creation ex nihilo ontologies"
+      ]
+    },
+    {
+      "id": "clm-my-014",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "apophatic-christian-mysticism",
+      "claim_title": "Western Apophatic Mysticism Points to a Nameless Godhead Beyond All Concepts",
+      "claim_text": "Pseudo-Dionysius's Mystical Theology, Meister Eckhart's sermons on the Godhead (Gottheit), and The Cloud of Unknowing assert that the ultimate source of reality transcends all affirmative and negative concepts and can only be entered through 'luminous darkness' and unknowing.",
+      "source_ids": [
+        "src-my-pseudo-dionysius-mystical",
+        "src-my-eckhart-sermons",
+        "src-my-cloud-of-unknowing"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness",
+        "ent-my-meister-eckhart"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Pseudo-Dionysius (c. 500 CE), Mystical Theology; Anonymous (c. 1375), The Cloud of Unknowing",
+      "agrees_with_hints": [
+        "Advaita Neti-Neti ('not this, not this')",
+        "Tao Te Ching ineffable Dao"
+      ],
+      "contradicts_hints": [
+        "Cataphatic literalist theology",
+        "Steven Katz's constructivist reading of Christian mysticism"
+      ]
+    },
+    {
+      "id": "clm-my-015",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "kashmir-shaivism-spanda",
+      "claim_title": "Kashmir Shaivism Frames the Cosmos as Dynamic Self-Vibration of Consciousness",
+      "claim_text": "Non-dual Kashmir Shaiva texts such as the Vijnana Bhairava Tantra (reconstructed by Christopher Wallis) portray the universe not as a mere illusion but as the dynamic pulsation (spanda) of universal consciousness (Shiva-Shakti) expressing itself in every sensory threshold and breath pause.",
+      "source_ids": [
+        "src-my-vijnana-bhairava-tantra",
+        "src-my-wallis-tantra-illuminated"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness",
+        "ent-my-chakra-nadi-system"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Vijnana Bhairava Tantra (c. 8th c. CE); Wallis (2012), Tantra Illuminated",
+      "agrees_with_hints": [
+        "Tantric Kundalini Shakti cosmology",
+        "Process philosophy and panpsychism"
+      ],
+      "contradicts_hints": [
+        "World-negating ascetic readings of Advaita Maya",
+        "Mechanistic materialism"
+      ]
+    },
+    {
+      "id": "clm-my-016",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "perennialism-vs-constructivism",
+      "claim_title": "Constructivist Philosophy Challenges the Existence of an Unmediated Mystical Core",
+      "claim_text": "Steven T. Katz (1978) argues against William James and W.T. Stace's perennialism that there are no pure, unmediated mystical experiences: a mystic's pre-existing religious language, metaphysics, and expectations actively construct what they experience as ultimate reality.",
+      "source_ids": [
+        "src-my-katz-mysticism-analysis",
+        "src-my-stace-mysticism-philosophy",
+        "src-my-james-varieties"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Katz (1978), Mysticism and Philosophical Analysis, pp. 22–74",
+      "agrees_with_hints": [
+        "Cognitive predictive-processing theories of religious experience",
+        "Critical religious studies"
+      ],
+      "contradicts_hints": [
+        "W.T. Stace's common-core perennialism",
+        "Ken Wilber's universal subtle/causal/non-dual states"
+      ]
+    },
+    {
+      "id": "clm-my-017",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "seth-dream-universe",
+      "claim_title": "Seth Claims Consciousness Constructs Physical Reality Out of a Primary Dream Universe",
+      "claim_text": "In Seth, Dreams and Projections of Consciousness (1986), Jane Roberts's channeled entity Seth states that physical matter is a secondary projection crystallized from a deeper non-physical 'dream universe' (Framework 2) where consciousness continuously tests probable realities.",
+      "source_ids": [
+        "src-my-roberts-seth-dreams"
+      ],
+      "entity_ids": [
+        "ent-my-astral-plane"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Roberts (1986), Seth, Dreams and Projections of Consciousness",
+      "agrees_with_hints": [
+        "Tibetan Dream Yoga view of waking life as dream-like",
+        "Donald Hoffman's interface theory of perception"
+      ],
+      "contradicts_hints": [
+        "Standard physicalist cosmology"
+      ]
+    },
+    {
+      "id": "clm-my-018",
+      "core_question": "afterlife",
+      "topic_cluster": "dream-yoga-bardo-rehearsal",
+      "claim_title": "Tibetan Dream and Sleep Yoga Serve as Direct Rehearsal for the Post-Mortem Bardo",
+      "claim_text": "Tenzin Wangyal Rinpoche, Chögyal Namkhai Norbu, and Andrew Holecek teach that maintaining lucid awareness in dreams (milam) and clear light in dreamless sleep (ösel) directly prepares consciousness to recognize the Clear Light of Death and navigate the intermediate bardo state.",
+      "source_ids": [
+        "src-my-wangyal-tibetan-yogas",
+        "src-my-holecek-dream-yoga",
+        "src-my-norbu-dream-yoga"
+      ],
+      "entity_ids": [
+        "ent-my-tibetan-dream-yoga",
+        "ent-my-nondual-awareness"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Wangyal Rinpoche (1998), The Tibetan Yogas of Dream and Sleep; Holecek (2016), Dream Yoga",
+      "agrees_with_hints": [
+        "Bardo Thodol (Tibetan Book of the Dead)",
+        "William Buhlman's OBE post-mortem preparation"
+      ],
+      "contradicts_hints": [
+        "Neuroscientific extinction models of consciousness at brain death"
+      ]
+    },
+    {
+      "id": "clm-my-019",
+      "core_question": "afterlife",
+      "topic_cluster": "obe-afterlife-cartography",
+      "claim_title": "OBE Explorers Map Post-Mortem Consensus Territories Accessible Before Death",
+      "claim_text": "William Buhlman (2001) and Jurgen Ziewe (2008, 2015) report visiting structured non-physical afterlife communities populated by deceased individuals during deliberate OBEs, claiming that beliefs and emotional habits shape one's initial post-mortem environment.",
+      "source_ids": [
+        "src-my-buhlman-secret-soul",
+        "src-my-ziewe-multidimensional",
+        "src-my-ziewe-vistas"
+      ],
+      "entity_ids": [
+        "ent-my-astral-plane",
+        "ent-my-william-buhlman"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Buhlman (2001), The Secret of the Soul; Ziewe (2015), Vistas of Infinity",
+      "agrees_with_hints": [
+        "Robert Monroe's Focus 23–27 territories",
+        "Emanuel Swedenborg's Heaven and Hell"
+      ],
+      "contradicts_hints": [
+        "Susan Blackmore's psychological OBE model",
+        "Materialist neuroscience"
+      ]
+    },
+    {
+      "id": "clm-my-020",
+      "core_question": "afterlife",
+      "topic_cluster": "crisis-apparitions-spr",
+      "claim_title": "SPR Phantasms of the Living and 1894 Census Report Above-Chance Death-Coincident Apparitions",
+      "claim_text": "Edmund Gurney, Frederic Myers, Frank Podmore (1886), and Henry Sidgwick's 1894 Census of Hallucinations (17,000 respondents) documented hundreds of vetted 'crisis apparitions' coinciding with a distant individual's death at rates calculated to exceed chance by over 400-fold.",
+      "source_ids": [
+        "src-my-spr-phantasms-living",
+        "src-my-sidgwick-census-hallucinations",
+        "src-my-spr-portal"
+      ],
+      "entity_ids": [
+        "ent-my-spr"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Gurney, Myers & Podmore (1886), Phantasms of the Living; Sidgwick et al. (1894), Proc. SPR 10",
+      "agrees_with_hints": [
+        "Modern bereavement and deathbed-vision studies",
+        "G.N.M. Tyrrell's telepathic idea-pattern model"
+      ],
+      "contradicts_hints": [
+        "Cognitive-psychology critiques citing selective recall and coincidence underestimation"
+      ]
+    },
+    {
+      "id": "clm-my-021",
+      "core_question": "afterlife",
+      "topic_cluster": "nde-kundalini-overlap",
+      "claim_title": "Near-Death Experiencers Exhibit Elevated Physio-Kundalini Syndrome Symptoms",
+      "claim_text": "Bruce Greyson's 1993 peer-reviewed study demonstrated that individuals who have had a near-death experience report significantly higher rates of physio-kundalini symptoms—energetic spinal sensations, internal heat, inner sounds, and altered perception—than matched non-NDE controls.",
+      "source_ids": [
+        "src-my-greyson-physio-kundalini-1993",
+        "src-my-sannella-kundalini-experience"
+      ],
+      "entity_ids": [
+        "ent-my-kundalini-shakti"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Greyson (1993), Journal of Religion and Health 32(4):277–290",
+      "agrees_with_hints": [
+        "Gopi Krishna's Kundalini phenomenology",
+        "Willoughby Britton's VCE somatic meditation findings"
+      ],
+      "contradicts_hints": [
+        "Purely cultural-constructivist models separating NDEs from yogic energetic crises"
+      ]
+    },
+    {
+      "id": "clm-my-022",
+      "core_question": "afterlife",
+      "topic_cluster": "ecology-of-souls-threshold",
+      "claim_title": "Joshua Cutchin Links Paranormal Encounters to a Mythic 'Ecology of Death'",
+      "claim_text": "In Ecology of Souls (2022), Joshua Cutchin synthesizes UFO encounters, fairy-faith lore, psychopomp animals, and NDEs to argue that high-strangeness phenomena consistently cluster around the liminal threshold between embodied life and the afterlife.",
+      "source_ids": [
+        "src-my-cutchin-ecology-souls",
+        "src-my-evans-wentz-fairy-faith"
+      ],
+      "entity_ids": [
+        "ent-my-ultraterrestrials",
+        "ent-my-celtic-sidhe"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Cutchin (2022), Ecology of Souls, Vols. 1–2",
+      "agrees_with_hints": [
+        "W.Y. Evans-Wentz's Celtic Otherworld as realm of the dead",
+        "DMT/NDE convergence research"
+      ],
+      "contradicts_hints": [
+        "Nuts-and-bolts extraterrestrial UFO models",
+        "Strict materialist folklore theories"
+      ]
+    },
+    {
+      "id": "clm-my-023",
+      "core_question": "afterlife",
+      "topic_cluster": "taoist-diamond-body",
+      "claim_title": "Taoist Nei Dan Aims to Forge an Immortal Subtle 'Diamond Body' Surviving Physical Death",
+      "claim_text": "The Secret of the Golden Flower (Wilhelm & Jung 1929) describes Taoist internal alchemy ('Turning the Light Around') as consolidating the ethereal hun soul and vital qi into a luminous 'diamond body' capable of conscious continuity beyond bodily dissolution.",
+      "source_ids": [
+        "src-my-wilhelm-jung-golden-flower",
+        "src-my-chia-awaken-healing"
+      ],
+      "entity_ids": [
+        "ent-my-taoist-neidan-qi"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Wilhelm & Jung (1929/1931), The Secret of the Golden Flower",
+      "agrees_with_hints": [
+        "Tibetan Rainbow Body traditions",
+        "Hermetic solar-body alchemy"
+      ],
+      "contradicts_hints": [
+        "Jung's strictly psychological reading of the diamond body as symbolic individuation"
+      ]
+    },
+    {
+      "id": "clm-my-024",
+      "core_question": "afterlife",
+      "topic_cluster": "enfield-poltergeist-dispute",
+      "claim_title": "The Enfield Poltergeist Highlights the Fault Line Between Discarnate Spirits, RSPK, and Juvenile Trickery",
+      "claim_text": "Guy Lyon Playfair's This House Is Haunted (1980) documented anomalous furniture movement and the gravelly 'Bill Wilkins' voice in North London as genuine poltergeist phenomena, whereas skeptical SPR colleagues (Anita Gregory, John Beloff) documented instances of deliberate faking by the Hodgson children.",
+      "source_ids": [
+        "src-my-playfair-this-house-haunted"
+      ],
+      "entity_ids": [
+        "ent-my-enfield-poltergeist",
+        "ent-my-rspk-poltergeist"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Playfair (1980), This House Is Haunted",
+      "agrees_with_hints": [
+        "William Roll's observation that adolescent focus agents occasionally mix pranksterism with claimed RSPK"
+      ],
+      "contradicts_hints": [
+        "Uncritical supernatural interpretations of Enfield",
+        "Purely skeptical dismissals of all investigator-witnessed events"
+      ]
+    },
+    {
+      "id": "clm-my-025",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "kundalini-evolutionary-drive",
+      "claim_title": "Gopi Krishna Proposes Kundalini as a Latent Biological Mechanism Driving Human Spiritual Evolution",
+      "claim_text": "Drawing on his intense 1937 spontaneous awakening, Gopi Krishna argued that Kundalini is not merely a mystical metaphor but a dormant psychobiological evolutionary faculty guiding humanity toward higher cosmic consciousness and ethical maturity.",
+      "source_ids": [
+        "src-my-gopi-krishna-kundalini"
+      ],
+      "entity_ids": [
+        "ent-my-gopi-krishna",
+        "ent-my-kundalini-shakti"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Gopi Krishna (1967), Kundalini: The Evolutionary Energy in Man",
+      "agrees_with_hints": [
+        "Sri Aurobindo's evolutionary supramental consciousness",
+        "Ken Wilber's developmental consciousness spectrum"
+      ],
+      "contradicts_hints": [
+        "Mainstream evolutionary biology and neuropsychiatry"
+      ]
+    },
+    {
+      "id": "clm-my-026",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "meditation-adverse-effects",
+      "claim_title": "Brown University VCE Study Documents 59 Categories of Meditation-Related Challenges",
+      "claim_text": "Jared Lindahl, Willoughby Britton, and colleagues (2017) demonstrated in PLOS ONE that intensive contemplative practice can trigger 59 distinct challenging experiences—including somatic energy surges, fear, panic, and enduring depersonalization—requiring trauma-informed clinical support rather than uniform praise.",
+      "source_ids": [
+        "src-my-lindahl-britton-vce-2017",
+        "src-my-cheetah-house"
+      ],
+      "entity_ids": [
+        "ent-my-dark-night-vce",
+        "ent-my-cheetah-house-org"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Lindahl, Fisher, Cooper, Rosen & Britton (2017), PLOS ONE 12(5):e0176239",
+      "agrees_with_hints": [
+        "St. John of the Cross's Dark Night of the Soul",
+        "Daniel Ingram's Dukkha Nanas",
+        "Lee Sannella's physio-kundalini crises"
+      ],
+      "contradicts_hints": [
+        "Commercial mindfulness marketing portraying meditation as universally benign"
+      ]
+    },
+    {
+      "id": "clm-my-027",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "pragmatic-dharma-progress-of-insight",
+      "claim_title": "Daniel Ingram Maps Contemplative Awakening via the Theravada 16-Stage Progress of Insight",
+      "claim_text": "In Mastering the Core Teachings of the Buddha (2008/2018), Daniel Ingram reframes Buddhist liberation as a replicable, technically mappable progression through concentration jhanas, the Arising and Passing Away event, the Dark Night (Dukkha Nanas), and four-path awakening.",
+      "source_ids": [
+        "src-my-ingram-mctb",
+        "src-my-young-science-enlightenment"
+      ],
+      "entity_ids": [
+        "ent-my-daniel-ingram",
+        "ent-my-dark-night-vce"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Ingram (2018), Mastering the Core Teachings of the Buddha, 2nd ed., Part IV",
+      "agrees_with_hints": [
+        "Shinzen Young's algorithmic mindfulness taxonomy",
+        "Jeffery Martin's PNSE Four Locations"
+      ],
+      "contradicts_hints": [
+        "Radical Neo-Advaita rejecting all progressive stage maps (Ashtavakra Gita)",
+        "Traditional monastic cautions against 'map-chasing'"
+      ]
+    },
+    {
+      "id": "clm-my-028",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "christian-no-self",
+      "claim_title": "Bernadette Roberts Reports a Permanent State of 'No-Self' Beyond Unitive Mysticism",
+      "claim_text": "Former Carmelite nun Bernadette Roberts (1982) documented an irreversible falling away of reflective self-consciousness that transcended traditional Christian union with God, establishing a rare experiential bridge between St. John of the Cross and Buddhist anatta (no-self).",
+      "source_ids": [
+        "src-my-roberts-experience-no-self",
+        "src-my-john-cross-dark-night",
+        "src-my-teresa-interior-castle"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness",
+        "ent-my-dark-night-vce"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Roberts (1982), The Experience of No-Self",
+      "agrees_with_hints": [
+        "Buddhist anatta realization",
+        "Jeffery Martin's persistent non-symbolic experience (PNSE)"
+      ],
+      "contradicts_hints": [
+        "Traditional dualistic Christian theology insisting on an eternal distinct soul-self"
+      ]
+    },
+    {
+      "id": "clm-my-029",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "hesychast-prayer-of-the-heart",
+      "claim_title": "Orthodox Hesychasm Cultivates Unceasing Inner Stillness and Union with Uncreated Light",
+      "claim_text": "The Philokalia (1782) and The Way of a Pilgrim (1881) map the purpose of contemplative life as theosis (divinization)—achieved by uniting breath, watchfulness (nepsis), and the Jesus Prayer inside the heart until the practitioner beholds the Uncreated Light.",
+      "source_ids": [
+        "src-my-philokalia",
+        "src-my-way-of-a-pilgrim"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "The Philokalia, Vols. 1–4; Anonymous (1881), The Way of a Pilgrim",
+      "agrees_with_hints": [
+        "HeartMath psychosomatic heart-focus",
+        "Tantric mantra and breath-synchronized contemplation"
+      ],
+      "contradicts_hints": [
+        "Impersonal monistic Advaita rejecting a personal Trinity"
+      ]
+    },
+    {
+      "id": "clm-my-030",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "self-inquiry-presence",
+      "claim_title": "Ramana Maharshi's Self-Inquiry and Ram Dass's Presence Point to Immediate Awakening",
+      "claim_text": "Ramana Maharshi's Atma Vichara ('Who am I?') and Ram Dass's Be Here Now (1971) teach that the ultimate human purpose is not accumulating peak states or psychic powers but dissolving egoic identification into continuous present-moment awareness.",
+      "source_ids": [
+        "src-my-ramana-talks",
+        "src-my-ram-dass-be-here-now",
+        "src-my-nisargadatta-i-am-that"
+      ],
+      "entity_ids": [
+        "ent-my-ramana-maharshi",
+        "ent-my-nondual-awareness"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Ramana Maharshi (1935–1939), Talks; Ram Dass (1971), Be Here Now",
+      "agrees_with_hints": [
+        "Dōgen's shikantaza ('just sitting')",
+        "Ashtavakra Gita direct recognition"
+      ],
+      "contradicts_hints": [
+        "Technique-heavy astral or siddhi-pursuit systems"
+      ]
+    },
+    {
+      "id": "clm-my-031",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "heart-coherence-self-regulation",
+      "claim_title": "HeartMath HRV Coherence Links Positive Emotion to Autonomic Balance and Social Synchronization",
+      "claim_text": "Rollin McCraty (2017) reports that intentional heart-focused positive emotions shift heart-rate variability into a smooth ~0.1 Hz 'coherent' pattern that enhances autonomic stability, cognitive clarity, and—more speculatively—interpersonal physiological synchronization.",
+      "source_ids": [
+        "src-my-mccraty-coherence-2017",
+        "src-my-heartmath-institute"
+      ],
+      "entity_ids": [
+        "ent-my-heartmath-institute",
+        "ent-my-biofield-construct"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "McCraty (2017), Frontiers in Public Health 5:267",
+      "agrees_with_hints": [
+        "Clinical vagal-tone and HRV biofeedback literature"
+      ],
+      "contradicts_hints": [
+        "Skeptical biophysics questioning interpersonal cardiac-field signaling and global geomagnetic coherence"
+      ]
+    },
+    {
+      "id": "clm-my-032",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "dispenza-quantum-placebo-debate",
+      "claim_title": "Joe Dispenza's Supernatural Healing Claims Are Critiqued as Quantum Mysticism and Amplified Placebo",
+      "claim_text": "While Joe Dispenza's Becoming Supernatural (2017) claims meditation, chakra energy centers, and heart-brain coherence tap a 'quantum field' for miraculous healing, scientists and medical critics attribute reported benefits to stress reduction, neuroplasticity, and expectancy/placebo effects lacking independent clinical replication.",
+      "source_ids": [
+        "src-my-dispenza-becoming-supernatural",
+        "src-my-rosa-therapeutic-touch-1998"
+      ],
+      "entity_ids": [
+        "ent-my-chakra-nadi-system",
+        "ent-my-biofield-construct"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Dispenza (2017), Becoming Supernatural (paired with mainstream biomedical/physics critiques)",
+      "agrees_with_hints": [
+        "Popular New Age manifestation and energy-healing movements"
+      ],
+      "contradicts_hints": [
+        "Mainstream quantum physics",
+        "Evidence-based clinical medicine"
+      ]
+    },
+    {
+      "id": "clm-my-033",
+      "core_question": "other-civilizations",
+      "topic_cluster": "ultraterrestrial-superspectrum",
+      "claim_title": "John Keel Proposes Ultraterrestrials Operating Across an Electromagnetic Superspectrum",
+      "claim_text": "In The Eighth Tower (1975), John Keel argued that UFOs, Mothman, Men in Black, and cryptids are not extraterrestrial spacecraft from distant stars but transient manifestations projected by coexisting 'ultraterrestrials' manipulating an invisible electromagnetic superspectrum.",
+      "source_ids": [
+        "src-my-keel-eighth-tower",
+        "src-my-coleman-mothman"
+      ],
+      "entity_ids": [
+        "ent-my-ultraterrestrials",
+        "ent-my-mothman"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Keel (1975), The Eighth Tower; Coleman (2002), Mothman and Other Curious Encounters",
+      "agrees_with_hints": [
+        "Jacques Vallée's interdimensional control system",
+        "Rosemary Ellen Guiley's Djinn synthesis"
+      ],
+      "contradicts_hints": [
+        "Nuts-and-bolts extraterrestrial hypothesis (ETH)",
+        "Skeptical explanations of Mothman as misidentified sandhill cranes/owls"
+      ]
+    },
+    {
+      "id": "clm-my-034",
+      "core_question": "other-civilizations",
+      "topic_cluster": "celtic-fairy-abduction-parallels",
+      "claim_title": "Celtic Fairy-Faith Lore Mirrors Modern Abductions with Time-Slips and Changeling Motifs",
+      "claim_text": "W.Y. Evans-Wentz's 1911 ethnographic fieldwork and Joshua Cutchin's Thieves in the Night (2018) show that pre-modern accounts of the Celtic Sidhe—abduction into luminous subterranean halls, missing time, and stolen infants—closely mirror twentieth-century alien abduction narratives.",
+      "source_ids": [
+        "src-my-evans-wentz-fairy-faith",
+        "src-my-cutchin-thieves-night"
+      ],
+      "entity_ids": [
+        "ent-my-celtic-sidhe",
+        "ent-my-ultraterrestrials"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Evans-Wentz (1911), The Fairy-Faith in Celtic Countries; Cutchin (2018), Thieves in the Night",
+      "agrees_with_hints": [
+        "Jacques Vallée's Passport to Magonia",
+        "Budd Hopkins and John Mack abduction motifs"
+      ],
+      "contradicts_hints": [
+        "Skeptical psychology attributing both fairy and alien lore to sleep paralysis and universal folklore archetypes"
+      ]
+    },
+    {
+      "id": "clm-my-035",
+      "core_question": "other-civilizations",
+      "topic_cluster": "djinn-interdimensional-synthesis",
+      "claim_title": "Djinn Lore Is Linked to Shadow People, Poltergeists, and Interdimensional UFOs",
+      "claim_text": "Rosemary Ellen Guiley and Philip Imbrogno (2011) compare traditional Islamic and Arabian accounts of the Djinn—free-willed beings of 'smokeless fire' inhabiting a parallel realm—with contemporary shadow-figure sightings, poltergeists, and deceptive UFO encounters.",
+      "source_ids": [
+        "src-my-guiley-vengeful-djinn"
+      ],
+      "entity_ids": [
+        "ent-my-djinn",
+        "ent-my-ultraterrestrials"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Guiley & Imbrogno (2011), The Vengeful Djinn",
+      "agrees_with_hints": [
+        "John Keel's ultraterrestrials",
+        "Nick Redfern's Collins Elite demonic-UFO thesis"
+      ],
+      "contradicts_hints": [
+        "Mainstream Islamic scholarship distinguishing classical Djinn theology from modern ufology"
+      ]
+    },
+    {
+      "id": "clm-my-036",
+      "core_question": "other-civilizations",
+      "topic_cluster": "skinwalker-hitchhiker-effect",
+      "claim_title": "AAWSAP Insiders Report Multi-Modal High Strangeness and the Contagious 'Hitchhiker Effect'",
+      "claim_text": "James Lacatski, Colm Kelleher, and George Knapp (2021) claim that Pentagon AAWSAP/BAASS investigators at Utah's Skinwalker Ranch documented clustered UAPs, cryptids, orbs, and a contagious 'Hitchhiker Effect' that followed military personnel home as household poltergeists and biomedical anomalies.",
+      "source_ids": [
+        "src-my-lacatski-kelleher-knapp-skinwalkers"
+      ],
+      "entity_ids": [
+        "ent-my-skinwalker-ranch",
+        "ent-my-ultraterrestrials",
+        "ent-my-rspk-poltergeist"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Lacatski, Kelleher & Knapp (2021), Skinwalkers at the Pentagon",
+      "agrees_with_hints": [
+        "Traditional folklore of fairy/djinn attachment",
+        "Jacques Vallée's psycho-physical UAP effects"
+      ],
+      "contradicts_hints": [
+        "Pentagon AARO 2024 historical review and skeptical critiques noting lack of public peer-reviewed sensor proof"
+      ]
+    },
+    {
+      "id": "clm-my-037",
+      "core_question": "other-civilizations",
+      "topic_cluster": "missing-411-vs-sar-statistics",
+      "claim_title": "Missing 411 Wilderness Disappearance Claims Are Rebutted by Search-and-Rescue Base-Rate Audits",
+      "claim_text": "While David Paulides's Missing 411 series implies an anomalous agency behind national-park disappearances sharing 'profile points' (boulder fields, missing shoes, bad weather), data scientist Kyle Polich (2017) and SAR experts show the rates are statistically unremarkable and fully consistent with hypothermia (paradoxical undressing), falls, and terrain hazards.",
+      "source_ids": [
+        "src-my-paulides-missing-411",
+        "src-my-polich-missing411-critique"
+      ],
+      "entity_ids": [
+        "ent-my-missing-411-phenomenon"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Paulides (2011–2020), Missing 411; Polich (2017), Skeptical Inquirer",
+      "agrees_with_hints": [
+        "Search-and-rescue behavioral statistics (Robert Koester)"
+      ],
+      "contradicts_hints": [
+        "Paranormal/cryptid/portal interpretations of national-park disappearances"
+      ]
+    },
+    {
+      "id": "clm-my-038",
+      "core_question": "other-civilizations",
+      "topic_cluster": "brad-steiger-paraphysical-contact",
+      "claim_title": "Brad Steiger Frames UFOs and Star People as Paraphysical Consciousness Catalysts",
+      "claim_text": "In Gods of Aquarius (1976), Brad Steiger proposed that UFO sightings, mystical visions, and 'Star People' intuitions reflect a paraphysical intelligence accelerating human consciousness evolution rather than purely mechanical extraterrestrial craft.",
+      "source_ids": [
+        "src-my-steiger-gods-aquarius",
+        "src-my-clelland-messengers"
+      ],
+      "entity_ids": [
+        "ent-my-ultraterrestrials"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Steiger (1976), Gods of Aquarius; Clelland (2015), The Messengers",
+      "agrees_with_hints": [
+        "Law of One Wanderer/Starseed narratives",
+        "Carl Jung's Flying Saucers psychological-archetype model"
+      ],
+      "contradicts_hints": [
+        "Strict nuts-and-bolts ufology",
+        "Skeptical psychology"
+      ]
+    },
+    {
+      "id": "clm-my-039",
+      "core_question": "civilization-management",
+      "topic_cluster": "fortean-property-hypothesis",
+      "claim_title": "Charles Fort's Ironic 'We Are Property' Hypothesis Challenges Human Sovereignty",
+      "claim_text": "Compiling thousands of anomalous sky falls, unaccountable disappearances, and pre-aviation aerial objects in The Book of the Damned (1919), Charles Fort famously speculated—with characteristic irony—'I think we're property,' suggesting Earth may be owned or monitored by unseen external intelligences.",
+      "source_ids": [
+        "src-my-fort-book-damned",
+        "src-my-fort-lo"
+      ],
+      "entity_ids": [
+        "ent-my-charles-fort",
+        "ent-my-ultraterrestrials"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Fort (1919), The Book of the Damned, Ch. 12",
+      "agrees_with_hints": [
+        "Modern 'Earth as farm/loosh' and Prison Planet lore",
+        "Jacques Vallée's Control System hypothesis"
+      ],
+      "contradicts_hints": [
+        "Fort's own anti-dogmatic disclaimer ('I believe nothing of my own that I have ever written')",
+        "Orthodox secular history"
+      ]
+    },
+    {
+      "id": "clm-my-040",
+      "core_question": "civilization-management",
+      "topic_cluster": "vallee-cultural-control-system",
+      "claim_title": "Vallée & Aubeck Document 500 Pre-1880 Aerial Wonders Supporting a Cultural-Masking Control System",
+      "claim_text": "In Wonders in the Sky (2009), Jacques Vallée and Chris Aubeck catalog 500 historical aerial anomalies from antiquity to 1879, arguing that an enduring non-human 'control system' adapts its visual disguise (chariots, shields, airships, saucers) to each era's cultural expectations to steer human belief.",
+      "source_ids": [
+        "src-my-vallee-aubeck-wonders"
+      ],
+      "entity_ids": [
+        "ent-my-ultraterrestrials"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Vallée & Aubeck (2009), Wonders in the Sky",
+      "agrees_with_hints": [
+        "John Keel's cosmic trickster",
+        "Charles Fort's anomalous sky archive"
+      ],
+      "contradicts_hints": [
+        "Astronomical and historical explanations citing parhelia, comets, bolides, and religious allegory"
+      ]
+    },
+    {
+      "id": "clm-my-041",
+      "core_question": "civilization-management",
+      "topic_cluster": "collins-elite-pentagon-faction",
+      "claim_title": "Nick Redfern Reports an Informal Pentagon Faction Viewing UFOs as Demonic/Interdimensional Deception",
+      "claim_text": "In Final Events (2010), Nick Redfern recounts insider claims that an informal group of religious defense officials dubbed the 'Collins Elite' concluded that UFOs and abductions represent malevolent interdimensional or demonic intelligences seeking to manipulate human souls.",
+      "source_ids": [
+        "src-my-redfern-final-events"
+      ],
+      "entity_ids": [
+        "ent-my-ultraterrestrials"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Redfern (2010), Final Events",
+      "agrees_with_hints": [
+        "Traditional Christian/Islamic demonological readings of high strangeness",
+        "Cultural tensions within Pentagon UAP programs"
+      ],
+      "contradicts_hints": [
+        "Benevolent Federation/Confederation channeling narratives",
+        "Lack of official government documentation confirming an organized Collins Elite"
+      ]
+    },
+    {
+      "id": "clm-my-042",
+      "core_question": "civilization-management",
+      "topic_cluster": "global-coherence-collective-field",
+      "claim_title": "HeartMath Global Coherence Initiative Hypothesizes Collective Human Emotion Interacts with Earth's Field",
+      "claim_text": "The HeartMath Institute's Global Coherence Initiative deploys magnetometer networks to investigate whether synchronized human cardiac coherence and mass emotional events correlate with fluctuations in Earth's geomagnetic field.",
+      "source_ids": [
+        "src-my-heartmath-institute",
+        "src-my-mccraty-coherence-2017"
+      ],
+      "entity_ids": [
+        "ent-my-heartmath-institute",
+        "ent-my-biofield-construct"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "HeartMath Institute, Global Coherence Initiative Research Portal",
+      "agrees_with_hints": [
+        "Global Consciousness Project (Roger Nelson) mass-event correlations",
+        "Transcendental Meditation 'Maharishi Effect' claims"
+      ],
+      "contradicts_hints": [
+        "Mainstream geophysics and biophysics finding no plausible coupling mechanism between human emotion and planetary magnetospheres"
+      ]
+    },
+    {
+      "id": "clm-my-043",
+      "core_question": "human-history",
+      "topic_cluster": "historical-chakra-pluralism",
+      "claim_title": "Critical Indology Shows Classical Yoga Taught Diverse Chakra Counts Rather Than One 7-Chakra Anatomy",
+      "claim_text": "James Mallinson and Mark Singleton (Roots of Yoga, 2017) alongside Christopher Wallis (Tantra Illuminated, 2012) demonstrate from primary Sanskrit texts that medieval Indian yoga traditions taught competing chakra systems (4, 5, 6, 9, 12, 27+) as visualization templates, and that the modern 7-chakra rainbow canon emerged from Woodroffe (1919) and Theosophy.",
+      "source_ids": [
+        "src-my-mallinson-singleton-roots-yoga",
+        "src-my-wallis-tantra-illuminated",
+        "src-my-woodroffe-serpent-power"
+      ],
+      "entity_ids": [
+        "ent-my-chakra-nadi-system"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Mallinson & Singleton (2017), Roots of Yoga, Ch. 5; Wallis (2012), Tantra Illuminated",
+      "agrees_with_hints": [
+        "Academic history of modern yoga and Theosophical syncretism"
+      ],
+      "contradicts_hints": [
+        "New Age claims that the 7-chakra rainbow model is an unchanging 5,000-year-old medical anatomy"
+      ]
+    },
+    {
+      "id": "clm-my-044",
+      "core_question": "human-history",
+      "topic_cluster": "continuous-aerial-wonders-antiquity",
+      "claim_title": "Historical Chronicles Record Anomalous Aerial Phenomena Continuously from Classical Antiquity to 1880",
+      "claim_text": "Jacques Vallée and Chris Aubeck's archival survey of Roman prodigy lists, medieval chronicles, and early modern broadsheets (such as the 1561 Nuremberg celestial battle) argues that UAP-like sightings are a continuous feature of human history rather than a post-1947 Cold War invention.",
+      "source_ids": [
+        "src-my-vallee-aubeck-wonders",
+        "src-my-fort-book-damned"
+      ],
+      "entity_ids": [
+        "ent-my-ultraterrestrials",
+        "ent-my-charles-fort"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Vallée & Aubeck (2009), Wonders in the Sky, Parts I–III",
+      "agrees_with_hints": [
+        "Ancient-myth sky-chariot and prodigy traditions"
+      ],
+      "contradicts_hints": [
+        "Historians of science interpreting pre-modern 'wonders' as atmospheric optics, meteors, and apocalyptic woodcut rhetoric"
+      ]
+    },
+    {
+      "id": "clm-my-045",
+      "core_question": "human-history",
+      "topic_cluster": "mystical-cartography-evolution",
+      "claim_title": "Comparative Scholars Map Recurring Five-Stage Contemplative Trajectories Across Centuries",
+      "claim_text": "Evelyn Underhill (1911) and William James (1902) synthesized centuries of Western and Eastern mystical biographies into recurring experiential marks (ineffability, noetic quality) and developmental phases (Awakening, Purgation, Illumination, Dark Night, Union).",
+      "source_ids": [
+        "src-my-underhill-mysticism",
+        "src-my-james-varieties",
+        "src-my-teresa-interior-castle"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness",
+        "ent-my-dark-night-vce"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "James (1902), Varieties of Religious Experience; Underhill (1911), Mysticism",
+      "agrees_with_hints": [
+        "Johns Hopkins MEQ30 mystical-experience psychometrics",
+        "Ken Wilber's Integral stages"
+      ],
+      "contradicts_hints": [
+        "Steven Katz's contextualist critique of cross-cultural stage generalizations"
+      ]
+    },
+    {
+      "id": "clm-my-046",
+      "core_question": "earth-history",
+      "topic_cluster": "fortean-anomalous-falls-and-clusters",
+      "claim_title": "Fortean Archives Document Recurring Anomalous Sky Falls and Window-Area Hotspots Across Earth",
+      "claim_text": "Charles Fort's catalogs of unexplained organic falls (fish, frogs, gelatinous matter) and John Keel's mapping of persistent geographic 'window areas' (like Point Pleasant and the Uinta Basin) propose that specific terrestrial zones repeatedly exhibit localized geophysical and perceptual anomalies.",
+      "source_ids": [
+        "src-my-fort-book-damned",
+        "src-my-keel-eighth-tower",
+        "src-my-lacatski-kelleher-knapp-skinwalkers"
+      ],
+      "entity_ids": [
+        "ent-my-charles-fort",
+        "ent-my-skinwalker-ranch",
+        "ent-my-mothman"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Fort (1919), The Book of the Damned; Keel (1975), The Eighth Tower",
+      "agrees_with_hints": [
+        "Earth-lights and tectonic-strain hypotheses (Michael Persinger, Paul Devereux)"
+      ],
+      "contradicts_hints": [
+        "Meteorological waterspout explanations for animal rains and media-contagion explanations for 'flap' hotspots"
+      ]
+    },
+    {
+      "id": "clm-my-047",
+      "core_question": "time-travel-future",
+      "topic_cluster": "precognitive-dreams-serial-time",
+      "claim_title": "J.W. Dunne's Dream-Journal Protocol Claims Sleeping Minds Sample Future Events Along Serial Time",
+      "claim_text": "In An Experiment with Time (1927), J.W. Dunne documented apparent precognitive dreams and proposed 'Serialism'—an infinite hierarchy of higher-dimensional time axes enabling dreaming consciousness to scan both past and future points along an individual's timeline.",
+      "source_ids": [
+        "src-my-dunne-experiment-time",
+        "src-my-moss-conscious-dreaming"
+      ],
+      "entity_ids": [
+        "ent-my-jw-dunne"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Dunne (1927), An Experiment with Time, Ch. 1–12",
+      "agrees_with_hints": [
+        "Maimonides precognitive dream trials (Malcolm Bessent)",
+        "Retrocausal interpretations in foundations of physics"
+      ],
+      "contradicts_hints": [
+        "C.D. Broad's logical critique of Serialism's infinite regress",
+        "Confirmation-bias explanations of precognitive dreams"
+      ]
+    },
+    {
+      "id": "clm-my-048",
+      "core_question": "time-travel-future",
+      "topic_cluster": "dogen-being-time-nonlinearity",
+      "claim_title": "Dōgen's 'Being-Time' (Uji) Dissolves Linear Past-Present-Future Separation in Non-Dual Awareness",
+      "claim_text": "In the Uji fascicle of the Shōbōgenzō (1240), Zen master Eihei Dōgen rejects the notion of time as an empty conveyor belt flowing from past to future, teaching that existence itself IS time—each 'dharma-position' contains all past and future moments non-linearly.",
+      "source_ids": [
+        "src-my-dogen-shobogenzo"
+      ],
+      "entity_ids": [
+        "ent-my-dogen",
+        "ent-my-nondual-awareness"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Dōgen (1240), Shōbōgenzō, Fascicle 'Uji' (Being-Time)",
+      "agrees_with_hints": [
+        "Block-universe timelessness in relativity physics",
+        "Mystical timelessness reported in NDEs and deep samadhi"
+      ],
+      "contradicts_hints": [
+        "Ordinary Newtonian linear-time assumptions"
+      ]
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-my-astral-subtle-bodies",
+      "tradition_name": "Astral & Subtle Bodies Spectrum (Muldoon, Buhlman, Bruce, Ziewe vs. Blanke TPJ)",
+      "source_ids": [
+        "src-my-muldoon-carrington-projection",
+        "src-my-buhlman-adventures",
+        "src-my-bruce-astral-dynamics",
+        "src-my-ziewe-multidimensional",
+        "src-my-raduga-the-phase",
+        "src-my-blanke-brain-2004"
+      ],
+      "spacetime_framework": "Graded frequency-density continuum extending from dense physical spacetime through a near-physical 'Real-Time Zone' into thought-responsive consensus realms and luminous non-dual strata—countered by cognitive neuroscience's TPJ multisensory body-schema model.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Physical Waking Body & Baseline Spacetime",
+          "description": "Ordinary embodied perception anchored by vestibular, proprioceptive, and visual integration at the right temporoparietal junction (Blanke 2002/2004).",
+          "comparable_to": [
+            "Law of One 3rd Density space/time",
+            "Monroe Focus 1 (C-1 waking state)"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Vibrational Threshold / Sleep Paralysis & The Phase",
+          "description": "Hypnagogic/REM-awakening transition characterized by sleep atonia, roaring internal vibrations, and felt separation (Muldoon astral catalepsy, Bruce rope exit, Raduga's Phase).",
+          "comparable_to": [
+            "Monroe Focus 10 (Mind Awake, Body Asleep)",
+            "LaBerge WILD hypnagogic transition"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Real-Time Zone (RTZ) / Etheric Overlap",
+          "description": "Immediate near-physical layer mirroring waking rooms and geography, often exhibiting subtle architectural anomalies and tethered by the reported 'silver cord' (Muldoon, Bruce).",
+          "comparable_to": [
+            "Theosophical Etheric Plane",
+            "Autoscopic NDE hospital-room perspective"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Lower & Middle Astral Consensus Territories",
+          "description": "Thought-responsive non-physical landscapes and cities shaped by collective belief, emotional resonance, and habit (Buhlman, Ziewe's Multidimensional Man).",
+          "comparable_to": [
+            "Monroe Focus 23–26 Belief System Territories",
+            "Swedenborg's World of Spirits"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Higher Luminous Astral & Causal Strata",
+          "description": "Radiant, ego-transcending domains of instantaneous telepathic communion, healing, and non-dual dissolution (Ziewe's Vistas of Infinity, Buhlman's higher energy continuum).",
+          "comparable_to": [
+            "Monroe Focus 27 and Beyond",
+            "Vedanta Causal Body (Karana Sharira)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-my-kundalini-chakra-nadi",
+      "tradition_name": "Kundalini, Chakra & Nadi Energy Architecture (Indic Tantra, Taoist Nei Dan & Biofield)",
+      "source_ids": [
+        "src-my-woodroffe-serpent-power",
+        "src-my-gopi-krishna-kundalini",
+        "src-my-wilhelm-jung-golden-flower",
+        "src-my-chia-awaken-healing",
+        "src-my-motoyama-theories-chakras",
+        "src-my-mallinson-singleton-roots-yoga"
+      ],
+      "spacetime_framework": "Subtle psycho-energetic anatomy (sukshma sharira) mediating between gross physical physiology and pure consciousness via vertical spinal channels (Ida, Pingala, Sushumna) or circular Taoist meridians (Microcosmic Orbit)—historically pluralistic across classical Sanskrit sources.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Gross Physical Body & Autonomic Nervous System",
+          "description": "Anatomical endocrine, vagal, and neural substrate where HRV coherence (HeartMath) and somatic kriyas manifest measurably.",
+          "comparable_to": [
+            "Vedanta Annamaya Kosha (food sheath)",
+            "Taoist Jing (physical essence)"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Pranic / Meridian Network (Nadis & Microcosmic Orbit)",
+          "description": "Subtle conduits circulating vital force—lunar Ida, solar Pingala, central Sushumna in Tantra; Governing (Du) and Conception (Ren) vessels in Taoist Nei Dan (Mantak Chia).",
+          "comparable_to": [
+            "Vedanta Pranamaya Kosha",
+            "NIH Biofield regulatory network (Rubik 2015)"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Lower Chakras & Lower Dan Tien (Muladhara–Manipura)",
+          "description": "Pelvic, sacral, and solar-plexus focal centers associated with survival, vitality, coiled Kundalini Shakti, and foundational qi storage.",
+          "comparable_to": [
+            "Law of One Red, Orange, and Yellow Ray energy centers"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Heart & Throat Bridges (Anahata–Vishuddha / Middle Dan Tien)",
+          "description": "Relational, emotional-coherence, and expressive centers where Hesychast 'prayer of the heart' and HeartMath cardiac coherence focus attention.",
+          "comparable_to": [
+            "Law of One Green and Blue Ray centers",
+            "Sufi Lataif of the Heart"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Ajna, Sahasrara & Golden Flower Crown Realization",
+          "description": "Brow and crown culmination where ascending Kundalini Shakti unites with Shiva (Woodroffe) or Taoist light turns around to forge the luminous 'diamond body' (Wilhelm & Jung).",
+          "comparable_to": [
+            "Law of One Indigo and Violet Ray centers",
+            "Non-dual Sahaja Samadhi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-my-tibetan-dream-yoga",
+      "tradition_name": "Tibetan Dream Yoga & Sleep-Death Continuum (Bön / Vajrayana & Neurophenomenology)",
+      "source_ids": [
+        "src-my-wangyal-tibetan-yogas",
+        "src-my-holecek-dream-yoga",
+        "src-my-norbu-dream-yoga",
+        "src-my-laberge-1981-paper",
+        "src-my-thompson-waking-dreaming"
+      ],
+      "spacetime_framework": "Nested continuum of waking, dreaming, deep dreamless sleep, and dying in which gross sensory appearances dissolve step-by-step into non-dual Clear Light (ösel / rigpa), making nightly sleep a direct training ground for the post-mortem bardo.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Ordinary Waking State (Daytime Illusory-Form Practice)",
+          "description": "Waking sensory reality reframed as dream-like and empty of inherent solidity to seed nocturnal recognition (Wangyal, Holecek).",
+          "comparable_to": [
+            "Mandukya Upanishad Vaishvanara (waking state)",
+            "LaBerge daytime reality testing"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Non-Lucid Samsaric Dreaming",
+          "description": "Unconscious nocturnal replay of karmic traces (vasanas) mistaken for solid reality during REM sleep.",
+          "comparable_to": [
+            "Mandukya Upanishad Taijasa (dreaming state)",
+            "Ordinary REM sleep"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Lucid Dreaming & Dream Yoga (Milam)",
+          "description": "Conscious recognition inside REM sleep (verified via LaBerge ocular signaling and Konkoly two-way dialogue), advancing in Tibetan practice to dissolving fearsome dream apparitions and transcending dream-ego control.",
+          "comparable_to": [
+            "LaBerge/Voss frontotemporal gamma lucid REM",
+            "Robert Moss Active Dreaming"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Clear-Light Sleep Yoga (Ösel)",
+          "description": "Dissolving all dream imagery while maintaining unbroken non-dual witness awareness throughout deep dreamless NREM sleep (Namkhai Norbu, Wangyal).",
+          "comparable_to": [
+            "Mandukya Upanishad Prajna (witnessed deep sleep)",
+            "Evan Thompson's witnessing-sleep neurophenomenology"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Clear Light of Death & Bardo Liberation",
+          "description": "Final dissolution of gross and subtle winds at physical death, where stabilized clear-light recognition yields liberation directly into Dharmakaya rather than involuntary rebirth.",
+          "comparable_to": [
+            "Bardo Thodol Chikhai Bardo",
+            "Deep unitive light in NDEs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-my-fortean-ultraterrestrial",
+      "tradition_name": "Fortean & Ultraterrestrial High-Strangeness Continuum (Fort, Evans-Wentz, Keel, Vallée, Cutchin)",
+      "source_ids": [
+        "src-my-fort-book-damned",
+        "src-my-evans-wentz-fairy-faith",
+        "src-my-keel-eighth-tower",
+        "src-my-vallee-aubeck-wonders",
+        "src-my-cutchin-ecology-souls",
+        "src-my-lacatski-kelleher-knapp-skinwalkers"
+      ],
+      "spacetime_framework": "Permeable liminal boundary between consensus physical reality and a coexisting 'superspectrum' or Otherworld inhabited by culturally adaptive, trickster-like intelligences that manifest across folklore, cryptids, poltergeists, and UAPs.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Consensus Mundane Reality & Base-Rate Hazards",
+          "description": "Ordinary physical environment governed by standard physics, meteorology, and statistical base rates (e.g., Vic Tandy's infrasound, Kyle Polich's SAR audits).",
+          "comparable_to": [
+            "Mainstream scientific naturalism"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Window Areas & Liminal Thresholds",
+          "description": "Geographic and psychological 'thin places' (Point Pleasant, Skinwalker Ranch, Celtic fairy mounds) where high-strangeness anomalies, synchronicities, and time-slips cluster.",
+          "comparable_to": [
+            "Megalithic sacred landscapes",
+            "Shamanic axis mundi"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Culturally Masked Manifestations (Fairies, Djinn, Cryptids, UAPs)",
+          "description": "Transient, era-adapted forms—Celtic Sidhe, smokeless-fire Djinn, Mothman, medieval sky ships, modern saucers—projected across John Keel's 'superspectrum' or Vallée's Control System.",
+          "comparable_to": [
+            "Jacques Vallée's Passport to Magonia",
+            "Patrick Harpur's Daimonic Reality"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Contagious Psycho-Physical & Death-Ecology Interface",
+          "description": "Deepest stratum where household poltergeists (RSPK), the AAWSAP 'Hitchhiker Effect,' and Joshua Cutchin's 'ecology of souls' converge with human mortality and non-ordinary consciousness.",
+          "comparable_to": [
+            "William Roll's RSPK field",
+            "Shamanic underworld / NDE threshold"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-my-01-bhagavad-gita",
+      "era_bucket": "ancient-contact",
+      "date_label": "c. 200 BCE–200 CE",
+      "sort_order": -100,
+      "title": "Composition of the Bhagavad Gita",
+      "description": "The 700-verse Sanskrit scripture synthesizes Karma, Bhakti, Jnana, and Dhyana Yoga, articulating non-dual Atman-Brahman consciousness and the cosmic Vishvarupa vision.",
+      "tradition": "Indic Vedanta / Yoga",
+      "source_ids": [
+        "src-my-bhagavad-gita"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness"
+      ]
+    },
+    {
+      "id": "tl-my-02-pseudo-dionysius",
+      "era_bucket": "historical-esoteric",
+      "date_label": "c. 500 CE",
+      "sort_order": 500,
+      "title": "Pseudo-Dionysius Writes The Mystical Theology",
+      "description": "A Syrian Christian Neoplatonist establishes Western apophatic (via negativa) mysticism, defining union with the divine as entering 'luminous darkness' beyond all concepts.",
+      "tradition": "Christian Apophatic Mysticism",
+      "source_ids": [
+        "src-my-pseudo-dionysius-mystical"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness"
+      ]
+    },
+    {
+      "id": "tl-my-03-dogen-shobogenzo",
+      "era_bucket": "historical-esoteric",
+      "date_label": "1231–1253 CE",
+      "sort_order": 1240,
+      "title": "Eihei Dōgen Composes the Shōbōgenzō",
+      "description": "Founder of Japanese Sōtō Zen authors 95 fascicles including 'Uji' (Being-Time) and 'Genjōkōan,' articulating practice-enlightenment non-duality and 'dropping off body and mind.'",
+      "tradition": "Sōtō Zen Buddhism",
+      "source_ids": [
+        "src-my-dogen-shobogenzo"
+      ],
+      "entity_ids": [
+        "ent-my-dogen",
+        "ent-my-nondual-awareness"
+      ]
+    },
+    {
+      "id": "tl-my-04-eckhart-cloud",
+      "era_bucket": "historical-esoteric",
+      "date_label": "c. 1300–1375 CE",
+      "sort_order": 1350,
+      "title": "Meister Eckhart's Sermons & The Cloud of Unknowing",
+      "description": "Fourteenth-century Rhineland and English mystics articulate the apophatic Godhead (Gottheit), detachment (Gelassenheit), and non-conceptual contemplation beneath a 'cloud of forgetting.'",
+      "tradition": "Medieval Christian Non-Dualism",
+      "source_ids": [
+        "src-my-eckhart-sermons",
+        "src-my-cloud-of-unknowing"
+      ],
+      "entity_ids": [
+        "ent-my-meister-eckhart",
+        "ent-my-nondual-awareness"
+      ]
+    },
+    {
+      "id": "tl-my-05-teresa-john-cross",
+      "era_bucket": "historical-esoteric",
+      "date_label": "1577–1585 CE",
+      "sort_order": 1580,
+      "title": "Teresa of Ávila & St. John of the Cross Map the Interior Castle and Dark Night",
+      "description": "Carmelite reformers codify the seven mansions of contemplative interiority and the arduous 'Dark Night of the Soul,' establishing the classic Western taxonomy of mystical crisis and union.",
+      "tradition": "Carmelite Contemplative Mysticism",
+      "source_ids": [
+        "src-my-teresa-interior-castle",
+        "src-my-john-cross-dark-night"
+      ],
+      "entity_ids": [
+        "ent-my-dark-night-vce",
+        "ent-my-nondual-awareness"
+      ]
+    },
+    {
+      "id": "tl-my-06-philokalia",
+      "era_bucket": "historical-esoteric",
+      "date_label": "1782 CE",
+      "sort_order": 1782,
+      "title": "Publication of The Philokalia in Venice",
+      "description": "St. Nikodemos and St. Makarios compile fourteen centuries of Eastern Orthodox Hesychast texts on nepsis (watchfulness), the Jesus Prayer, and union with Uncreated Light.",
+      "tradition": "Eastern Orthodox Hesychasm",
+      "source_ids": [
+        "src-my-philokalia",
+        "src-my-way-of-a-pilgrim"
+      ],
+      "entity_ids": [
+        "ent-my-nondual-awareness"
+      ]
+    },
+    {
+      "id": "tl-my-07-spr-phantasms",
+      "era_bucket": "modern-era",
+      "date_label": "1882–1894",
+      "sort_order": 1886,
+      "title": "Founding of the SPR, Phantasms of the Living & Census of Hallucinations",
+      "description": "London's Society for Psychical Research launches the first systematic statistical investigations of crisis apparitions and spontaneous telepathy across 17,000 respondents.",
+      "tradition": "Classical Psychical Research",
+      "source_ids": [
+        "src-my-spr-phantasms-living",
+        "src-my-sidgwick-census-hallucinations",
+        "src-my-spr-portal"
+      ],
+      "entity_ids": [
+        "ent-my-spr"
+      ]
+    },
+    {
+      "id": "tl-my-08-james-evans-wentz-van-eeden",
+      "era_bucket": "modern-era",
+      "date_label": "1902–1913",
+      "sort_order": 1911,
+      "title": "William James, Celtic Fairy-Faith & Coining of 'Lucid Dream'",
+      "description": "William James defines the four marks of mysticism (1902), W.Y. Evans-Wentz publishes The Fairy-Faith in Celtic Countries (1911), and Frederik van Eeden coins 'lucid dream' before the SPR (1913).",
+      "tradition": "Comparative Mysticism, Folklore & Dream Studies",
+      "source_ids": [
+        "src-my-james-varieties",
+        "src-my-evans-wentz-fairy-faith",
+        "src-my-van-eeden-study-dreams"
+      ],
+      "entity_ids": [
+        "ent-my-celtic-sidhe",
+        "ent-my-spr"
+      ]
+    },
+    {
+      "id": "tl-my-09-fort-woodroffe",
+      "era_bucket": "modern-era",
+      "date_label": "1919",
+      "sort_order": 1919,
+      "title": "Charles Fort's Book of the Damned & Woodroffe's The Serpent Power",
+      "description": "In the same year, Charles Fort inaugurates modern anomalistics while Sir John Woodroffe's translation of the Sat-Cakra-Nirupana introduces the seven-chakra Kundalini model to the West.",
+      "tradition": "Forteana & Tantric Indology",
+      "source_ids": [
+        "src-my-fort-book-damned",
+        "src-my-woodroffe-serpent-power"
+      ],
+      "entity_ids": [
+        "ent-my-charles-fort",
+        "ent-my-chakra-nadi-system",
+        "ent-my-kundalini-shakti"
+      ]
+    },
+    {
+      "id": "tl-my-10-dunne-muldoon-golden-flower",
+      "era_bucket": "modern-era",
+      "date_label": "1927–1929",
+      "sort_order": 1929,
+      "title": "Dunne's Experiment with Time, Muldoon's Astral Body & Secret of the Golden Flower",
+      "description": "Three foundational esoteric-empirical texts appear within two years: J.W. Dunne's precognitive dream study (1927), Muldoon & Carrington's astral-projection manual (1929), and Wilhelm & Jung's Taoist Nei Dan translation (1929).",
+      "tradition": "Dream Precognition, Astral Projection & Taoist Alchemy",
+      "source_ids": [
+        "src-my-dunne-experiment-time",
+        "src-my-muldoon-carrington-projection",
+        "src-my-wilhelm-jung-golden-flower"
+      ],
+      "entity_ids": [
+        "ent-my-jw-dunne",
+        "ent-my-sylvan-muldoon",
+        "ent-my-astral-body",
+        "ent-my-taoist-neidan-qi"
+      ]
+    },
+    {
+      "id": "tl-my-11-maimonides-tart-krishna",
+      "era_bucket": "modern-era",
+      "date_label": "1962–1973",
+      "sort_order": 1968,
+      "title": "Maimonides Dream Lab, Tart's Miss Z OBE Test, Gopi Krishna & Roll's RSPK",
+      "description": "Laboratory parapsychology peaks with Maimonides dream telepathy, Charles Tart's 1968 Miss Z EEG 5-digit target hit, Celia Green's OBE taxonomy (1968), Gopi Krishna's Kundalini memoir (1967), and William Roll's RSPK poltergeist model (1972).",
+      "tradition": "Empirical Parapsychology & Kundalini Studies",
+      "source_ids": [
+        "src-my-tart-miss-z",
+        "src-my-green-obe",
+        "src-my-gopi-krishna-kundalini",
+        "src-my-roll-the-poltergeist",
+        "src-my-ullman-krippner-dream-telepathy"
+      ],
+      "entity_ids": [
+        "ent-my-charles-tart",
+        "ent-my-maimonides-dream-lab",
+        "ent-my-gopi-krishna",
+        "ent-my-rspk-poltergeist"
+      ]
+    },
+    {
+      "id": "tl-my-12-keel-enfield-katz-laberge",
+      "era_bucket": "modern-era",
+      "date_label": "1975–1982",
+      "sort_order": 1981,
+      "title": "Keel's Eighth Tower, Enfield Poltergeist, Katz's Critique & LaBerge's REM Verification",
+      "description": "John Keel proposes ultraterrestrials (1975), the Enfield Poltergeist erupts (1977–1979), Steven Katz launches constructivist mysticism critiques (1978), and Stephen LaBerge objectively verifies lucid dreaming via REM eye-signaling (1981).",
+      "tradition": "High Strangeness, Philosophy of Mysticism & Sleep Science",
+      "source_ids": [
+        "src-my-keel-eighth-tower",
+        "src-my-playfair-this-house-haunted",
+        "src-my-katz-mysticism-analysis",
+        "src-my-laberge-1981-paper",
+        "src-my-roberts-experience-no-self"
+      ],
+      "entity_ids": [
+        "ent-my-ultraterrestrials",
+        "ent-my-enfield-poltergeist",
+        "ent-my-stephen-laberge"
+      ]
+    },
+    {
+      "id": "tl-my-13-buhlman-rosa-tandy-wangyal",
+      "era_bucket": "modern-era",
+      "date_label": "1996–1999",
+      "sort_order": 1998,
+      "title": "Modern OBE Manuals, Tibetan Dream Yoga, Emily Rosa JAMA & Tandy Infrasound",
+      "description": "William Buhlman (1996), Tenzin Wangyal Rinpoche (1998), and Robert Bruce (1999) popularize astral and dream-yoga cartographies just as Emily Rosa's JAMA Therapeutic Touch test (1998) and Vic Tandy's 19 Hz infrasound paper (1998) sharpen skeptical scrutiny.",
+      "tradition": "Modern OBE/Dream Cartography & Skeptical Science",
+      "source_ids": [
+        "src-my-buhlman-adventures",
+        "src-my-wangyal-tibetan-yogas",
+        "src-my-bruce-astral-dynamics",
+        "src-my-rosa-therapeutic-touch-1998",
+        "src-my-tandy-infrasound-1998"
+      ],
+      "entity_ids": [
+        "ent-my-william-buhlman",
+        "ent-my-tibetan-dream-yoga",
+        "ent-my-biofield-construct",
+        "ent-my-infrasound-haunting"
+      ]
+    },
+    {
+      "id": "tl-my-14-blanke-granqvist-wilber-ingram",
+      "era_bucket": "modern-era",
+      "date_label": "2002–2009",
+      "sort_order": 2005,
+      "title": "Blanke's TPJ OBE Discovery, Granqvist God Helmet Study, Integral Spirituality & MCTB",
+      "description": "Olaf Blanke localizes neurological OBEs to the right TPJ (2002, 2004) and Granqvist et al. refute weak magnetic-field mystical induction (2005), while Ken Wilber (2006), Daniel Ingram (2008), and Vallée & Aubeck (2009) release landmark cartographies.",
+      "tradition": "Cognitive Neuroscience & Pragmatic Contemplation",
+      "source_ids": [
+        "src-my-blanke-nature-2002",
+        "src-my-blanke-brain-2004",
+        "src-my-granqvist-god-helmet-2005",
+        "src-my-wilber-integral-spirituality",
+        "src-my-ingram-mctb",
+        "src-my-vallee-aubeck-wonders"
+      ],
+      "entity_ids": [
+        "ent-my-olaf-blanke",
+        "ent-my-tpj-obe-mechanism",
+        "ent-my-ken-wilber",
+        "ent-my-daniel-ingram"
+      ]
+    },
+    {
+      "id": "tl-my-15-voss-rubik-vce-roots",
+      "era_bucket": "modern-era",
+      "date_label": "2014–2017",
+      "sort_order": 2017,
+      "title": "Gamma Lucid tACS, Biofield Review, Brown VCE Study & Roots of Yoga",
+      "description": "Voss et al. (2014) link 40 Hz frontal gamma to dream lucidity, Rubik et al. (2015) codify biofield terminology, Mallinson & Singleton (2017) demystify historical chakra pluralism, and Lindahl & Britton's PLOS ONE VCE study (2017) maps 59 meditation-related challenges.",
+      "tradition": "Contemplative Neuroscience & Critical Indology",
+      "source_ids": [
+        "src-my-voss-gamma-lucid-2014",
+        "src-my-rubik-biofield-2015",
+        "src-my-lindahl-britton-vce-2017",
+        "src-my-mallinson-singleton-roots-yoga",
+        "src-my-polich-missing411-critique"
+      ],
+      "entity_ids": [
+        "ent-my-dark-night-vce",
+        "ent-my-cheetah-house-org",
+        "ent-my-chakra-nadi-system"
+      ]
+    },
+    {
+      "id": "tl-my-16-konkoly-skinwalkers-ecology",
+      "era_bucket": "modern-era",
+      "date_label": "2021–2022",
+      "sort_order": 2021,
+      "title": "Two-Way REM Dream Dialogue, Skinwalkers at the Pentagon & Ecology of Souls",
+      "description": "Konkoly et al. (2021) achieve real-time two-way communication with lucid dreamers in REM sleep; Lacatski, Kelleher & Knapp (2021) reveal the AAWSAP 'Hitchhiker Effect'; and Joshua Cutchin (2022) synthesizes death and high strangeness in Ecology of Souls.",
+      "tradition": "Interactive Sleep Neuroscience & Comparative High Strangeness",
+      "source_ids": [
+        "src-my-konkoly-rem-dialogue-2021",
+        "src-my-lacatski-kelleher-knapp-skinwalkers",
+        "src-my-cutchin-ecology-souls"
+      ],
+      "entity_ids": [
+        "ent-my-stephen-laberge",
+        "ent-my-skinwalker-ranch",
+        "ent-my-ultraterrestrials"
+      ]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-my-tpj-vs-veridical-obe",
+      "title": "Right TPJ Multisensory Illusions vs. Veridical OBE Perception (Blanke vs. Tart & NDEs)",
+      "level": 5,
+      "summary": "A decisive fault line separates Olaf Blanke's cortical stimulation studies (Nature 2002, Brain 2004)—which prove that disrupting vestibular-proprioceptive integration at the right temporoparietal junction manufactures vivid ceiling-perspective OBEs—from parapsychological claims of non-local veridical perception like Charles Tart's 1968 Miss Z 5-digit target hit and rare corroborated surgical NDE reports. Comparing both bodies of data reveals that neurological OBEs typically exhibit distorted limb geometry and illusory visual content, whereas proponents of non-local consciousness argue only prospective, video-monitored target protocols (such as AWARE-II) can arbitrate whether genuine out-of-body perception ever occurs.",
+      "newly_discovered_sources": [
+        "Olaf Blanke & Thomas Metzinger (2009), 'Full-body illusions and minimal phenomenal selfhood', Trends in Cognitive Sciences",
+        "Janice Miner Holden (2009), 'Veridical Perception in Apparently Nonphysical Veridical NDEs', The Handbook of Near-Death Experiences",
+        "Sam Parnia et al. (2023), 'AWAreness during REsuscitation - II (AWARE-II)', Resuscitation"
+      ],
+      "linked_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics",
+        "02-remote-viewing"
+      ],
+      "linked_entity_ids": [
+        "ent-my-olaf-blanke",
+        "ent-my-tpj-obe-mechanism",
+        "ent-my-charles-tart",
+        "ent-my-astral-body"
+      ]
+    },
+    {
+      "id": "rh-my-interactive-rem-dream-yoga",
+      "title": "Two-Way Interactive REM Dialogue Meets Tibetan Dream Yoga & Maimonides Nocturnal ESP",
+      "level": 5,
+      "summary": "Karen Konkoly and colleagues' 2021 Current Biology breakthrough—holding real-time mathematical conversations with lucid dreamers inside verified REM sleep—transforms Stephen LaBerge's 1981 ocular signaling into an experimental bridge to ancient contemplative and parapsychological claims. For the first time, sleep laboratories can probe Tibetan Clear-Light Sleep Yoga (Tenzin Wangyal, Andrew Holecek) during NREM/REM transitions in real time and re-test Maimonides-style dream telepathy or J.W. Dunne's precognitive dreams without retrospective morning-after memory distortion.",
+      "newly_discovered_sources": [
+        "Martin Dresler et al. (2012), 'Neural correlates of dream lucidity obtained from contrasting lucid versus non-lucid REM sleep', Sleep",
+        "Benjamin Baird, Sergio Mota-Rolim & Martin Dresler (2019), 'The cognitive neuroscience of lucid dreaming', Neuroscience & Biobehavioral Reviews",
+        "Eric Wargo (2018), Time Loops: Precognition, Retrocausation, and the Unconscious"
+      ],
+      "linked_domains": [
+        "12-consciousness-physics",
+        "07-afterlife-nde",
+        "02-remote-viewing"
+      ],
+      "linked_entity_ids": [
+        "ent-my-stephen-laberge",
+        "ent-my-tibetan-dream-yoga",
+        "ent-my-maimonides-dream-lab",
+        "ent-my-jw-dunne"
+      ]
+    },
+    {
+      "id": "rh-my-kundalini-vce-neurobiology",
+      "title": "Physio-Kundalini Syndrome, Post-NDE Aftereffects & Meditation-Related Challenges (VCE)",
+      "level": 5,
+      "summary": "Cross-referencing Gopi Krishna's 1967 Kundalini crisis, Lee Sannella's physio-kundalini clinical taxonomy (1976), Bruce Greyson's 1993 finding of elevated Kundalini symptoms in NDE survivors, and Willoughby Britton & Jared Lindahl's 2017 Brown University VCE study (PLOS ONE) uncovers a striking somatic-neurological convergence. Across yogic, Buddhist, Christian Dark Night, and NDE contexts, intense autonomic/attentional shifts reliably provoke spinal heat, involuntary motor kriyas, inner lights, and temporary or enduring depersonalization—calling for trauma-informed clinical frameworks like Cheetah House rather than either reductive pathologizing or uncritical spiritual romanticization.",
+      "newly_discovered_sources": [
+        "Bonnie Greenwell (1990), Energies of Transformation: A Guide to the Kundalini Process",
+        "Jared Lindahl, Willoughby Britton et al. (2020), 'Challenging and adverse meditation experiences: Toward a person-centered approach', American Psychologist",
+        "Stanislav Grof & Christina Grof (1989), Spiritual Emergency: When Personal Transformation Becomes a Crisis"
+      ],
+      "linked_domains": [
+        "07-afterlife-nde",
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-my-kundalini-shakti",
+        "ent-my-gopi-krishna",
+        "ent-my-dark-night-vce",
+        "ent-my-cheetah-house-org"
+      ]
+    },
+    {
+      "id": "rh-my-chakra-philology-vs-biofield",
+      "title": "Historical Chakra Pluralism vs. Modern Biofield Science & Blinded Falsification",
+      "level": 5,
+      "summary": "Juxtaposing modern Indology (Mallinson & Singleton 2017; Wallis 2012) with integrative biofield science (Rubik 2015; McCraty 2017) and blinded clinical skepticism (Emily Rosa's 1998 JAMA study) clarifies three distinct layers often conflated in popular wellness culture: (1) classical Sanskrit chakra systems were historically diverse contemplative visualization maps, not a single fixed 7-chakra anatomy; (2) measurable physiological bioelectromagnetism and HRV cardiac coherence (HeartMath) are clinically real; and (3) claims of manually palpable non-electromagnetic 'human energy fields' or quantum-field miraculous healing (Brennan, Dispenza) have repeatedly failed blinded empirical tests.",
+      "newly_discovered_sources": [
+        "C. W. Leadbeater (1927), The Chakras",
+        "Shamini Jain et al. (2015), 'Clinical Studies of Biofield Therapies: Summary, Methodological Challenges, and Recommendations', Global Advances in Health and Medicine",
+        "Thomas Cleary (1991), The Secret of the Golden Flower (complete translation)"
+      ],
+      "linked_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-my-chakra-nadi-system",
+        "ent-my-biofield-construct",
+        "ent-my-heartmath-institute",
+        "ent-my-taoist-neidan-qi"
+      ]
+    },
+    {
+      "id": "rh-my-hitchhiker-fairy-trickster",
+      "title": "The AAWSAP 'Hitchhiker Effect', Celtic Sidhe & The Ultraterrestrial Trickster Continuum",
+      "level": 5,
+      "summary": "When Pentagon AAWSAP insiders (Lacatski, Kelleher & Knapp 2021) reported that Skinwalker Ranch UAP and cryptid encounters 'followed' defense personnel home as household poltergeists and shadow figures, they unwittingly echoed centuries of folklore documented by W.Y. Evans-Wentz (Celtic Fairy-Faith, 1911), Arabian Djinn lore (Guiley 2011), John Keel's ultraterrestrials (1975), and Joshua Cutchin's Ecology of Souls (2022). Whether interpreted as a shape-shifting non-human intelligence, living-agent RSPK triggered by extreme psychological shock (Roll 1972), or culturally patterned contagion amplified by environmental triggers (Tandy 1998), the structural continuity across eras is unmistakable.",
+      "newly_discovered_sources": [
+        "Patrick Harpur (1994), Daimonic Reality: A Field Guide to the Otherworld",
+        "George P. Hansen (2001), The Trickster and the Paranormal",
+        "AARO (2024), Report on the Historical Record of U.S. Government Involvement with UAP, Vol. 1"
+      ],
+      "linked_domains": [
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "05-ancient-myth",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-my-skinwalker-ranch",
+        "ent-my-ultraterrestrials",
+        "ent-my-celtic-sidhe",
+        "ent-my-rspk-poltergeist"
+      ]
+    },
+    {
+      "id": "rh-my-perennialism-constructivism-noself",
+      "title": "Perennialism vs. Constructivism & The Cross-Traditional Convergence on Non-Dual No-Self",
+      "level": 5,
+      "summary": "Comparing Advaita Vedanta (Ashtavakra Gita, Ramana Maharshi), Sōtō Zen (Dōgen), apophatic Christianity (Eckhart, Cloud of Unknowing), and Bernadette Roberts's remarkable account of Christian 'no-self' (1982) puts the central philosophical debate in mysticism into sharp relief. While Steven Katz's 1978 constructivism rightly demonstrates that doctrinal language shapes mystical interpretation, the striking functional convergence across isolated contemplative lineages—now being mapped via Wilber's state-stage lattice, Ingram's pragmatic dharma, and ultra-high-field 7T fMRI cessation studies—suggests invariant neuro-phenomenological mechanisms of self-model dissolution.",
+      "newly_discovered_sources": [
+        "Robert K. C. Forman (ed.) (1990), The Problem of Pure Consciousness: Mysticism and Philosophy",
+        "Winson F. Z. Yang, Matthew D. Sacchet et al. (2024), 'Intensive whole-brain 7T MRI case study of volitional control of brain activity in deep absorptive meditation states', Cerebral Cortex",
+        "Ruben Laukkonen et al. (2023), 'Cessations of consciousness in meditation: Advancing a scientific understanding of nirodha samapatti', Progress in Brain Research"
+      ],
+      "linked_domains": [
+        "06-esotericism",
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-my-nondual-awareness",
+        "ent-my-ken-wilber",
+        "ent-my-daniel-ingram",
+        "ent-my-ramana-maharshi"
+      ]
+    }
+  ]
+}

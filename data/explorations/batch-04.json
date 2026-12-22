@@ -1,0 +1,455 @@
+{
+  "batch_id": "batch-04",
+  "category": "Consciousness, Death, Dreams & Mind",
+  "topics": [
+    {
+      "id": "exp-19-loosh-soul-trap-genealogy",
+      "number": 19,
+      "slug": "loosh-soul-trap-genealogy",
+      "category": "Consciousness, Death, Dreams & Mind",
+      "question": "Is the 'loosh' / soul-trap idea a misread metaphor, a garbled warning, or a modern myth stitched from unrelated sources?",
+      "short_title": "The Loosh & Soul-Trap Debate",
+      "why_it_emerged": "Reading across the corpus, 'food for the Moon' (Gurdjieff), 'loosh' (Monroe), the Gnostic Archons, Farsight's 'Death Traps' project and Wes Penre's reincarnation-trap model keep converging on one claim: death is a harvest or a recycling loop. The NDE and channeled-love literature says the opposite, so the two camps collide.",
+      "corpus_consensus": "No source in the corpus independently confirms a literal soul-trap. The genealogy runs Gnostic archontic myth -> Gurdjieff's cosmic 'food' economy -> Monroe's loosh -> internet/RV/Penre systematisation. Experiencer and channeled sources overwhelmingly report an unconditional-love reception after death and treat the trap as a fear-based or polarity-testing frame, not a settled fact.",
+      "who_said_what": [
+        {
+          "voice": "G.I. Gurdjieff",
+          "domain_id": "06-esotericism",
+          "take": "Organic life on Earth transmutes energy that feeds the Moon and the cosmic order; humanity serves a mechanical purpose unless it develops soul through work.",
+          "source_id": "src-es-gurdjieff-beelzebubs-tales"
+        },
+        {
+          "voice": "Robert Monroe",
+          "domain_id": "02-remote-viewing",
+          "take": "Describes 'loosh' as an energy by-product of human emotional life that other intelligences harvest, and reports being unsettled by the implication that Earth is a 'school' with a purpose beyond ours.",
+          "source_id": "src-rv-monroe-far-journeys"
+        },
+        {
+          "voice": "Nag Hammadi (Hypostasis of the Archons)",
+          "domain_id": "05-ancient-myth",
+          "take": "Rulers (archons) created in imitation of the divine, hold humans in ignorance and claim authority over the world; liberation is gnosis, not obedience.",
+          "source_id": "src-am-hypostasis-archons"
+        },
+        {
+          "voice": "Farsight Institute",
+          "domain_id": "02-remote-viewing",
+          "take": "The 'Death Traps' remote-viewing project reports a post-mortem 'prison' structure, presented as session data from tasked viewers; its methodology is contested.",
+          "source_id": "src-rv-farsight-death-traps"
+        },
+        {
+          "voice": "Wes Penre",
+          "domain_id": "08-modern-lore",
+          "take": "Frames reincarnation as an engineered recycling system run by hostile controllers, with the 'light tunnel' as a lure.",
+          "source_id": "src-ml-wes-penre-papers"
+        },
+        {
+          "voice": "Raymond Moody",
+          "domain_id": "07-afterlife-nde",
+          "take": "Collected NDE accounts feature a being of light, warmth and life review, with no coercion or harvest reported.",
+          "source_id": "src-nd-moody-life-after-life"
+        },
+        {
+          "voice": "Michael Newton",
+          "domain_id": "07-afterlife-nde",
+          "take": "Hypnotic 'life between lives' subjects describe guided review with soul groups and councils, not entrapment; free will governs the return.",
+          "source_id": "src-nd-newton-journey-of-souls"
+        }
+      ],
+      "key_agreements": [
+        "Many sources hold that Earth life has a purpose, and some purpose beyond the personal.",
+        "Authority structures that claim to speak for the 'afterlife' should be questioned (Gnostic and Gurdjieffian stance).",
+        "Fear, belief and expectation shape post-mortem experience in nearly every account."
+      ],
+      "key_contradictions": [
+        "Gurdjieff's 'food for the Moon' is allegory about mechanical living; Penre and others read it literally.",
+        "Monroe's loosh is a single, hedged observation, but the later trap model treats it as established.",
+        "Farsight RV data conflicts with NDE reports of love, and neither side can falsify the other.",
+        "Gnostic archons are partly psychological and cosmological, not necessarily literal predators."
+      ],
+      "external_context": "Distressing NDEs are reported in a minority of cases, and the metaphor of the 'trap' may draw on them. There is no controlled evidence for a soul-harvest. The skeptical view treats the trap as a modern syncretism of Gnostic and Gurdjieffian motifs that echoes conspiracy-style thinking.",
+      "linked_domains": [
+        "06-esotericism",
+        "02-remote-viewing",
+        "05-ancient-myth",
+        "07-afterlife-nde",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-rv-loosh",
+        "ent-es-gi-gurdjieff",
+        "ent-rv-robert-monroe",
+        "ent-am-archons",
+        "ent-ml-wes-penre",
+        "ent-rv-farsight-institute",
+        "ent-nd-raymond-moody",
+        "ent-nd-michael-newton",
+        "ent-nd-distressing-nde"
+      ],
+      "cited_source_ids": [
+        "src-am-gnosis-nhl",
+        "src-am-hypostasis-archons",
+        "src-es-gurdjieff-beelzebubs-tales",
+        "src-ml-wes-penre-papers",
+        "src-nd-bush-dancing-past-dark",
+        "src-nd-moody-life-after-life",
+        "src-nd-newton-journey-of-souls",
+        "src-rv-farsight-death-traps",
+        "src-rv-monroe-far-journeys"
+      ]
+    },
+    {
+      "id": "exp-20-shared-death-terminal-lucidity",
+      "number": 20,
+      "slug": "shared-death-terminal-lucidity",
+      "category": "Consciousness, Death, Dreams & Mind",
+      "question": "Do shared death experiences and terminal lucidity show consciousness behaving independently of a failing brain?",
+      "short_title": "Shared Death Experiences & Terminal Lucidity",
+      "why_it_emerged": "Deathbed phenomena appear in clinical, NDE and channeled sources alike: bystanders who perceive the dying person's passage, and patients with severe brain disease who briefly become lucid before dying. These two challenge the assumption that the dying brain is simply shutting down.",
+      "corpus_consensus": "The corpus agrees these events are documented, recurrent and not yet explained. The disagreement concerns interpretation: transmission model (the brain filters consciousness) versus a surge of residual neural activity.",
+      "who_said_what": [
+        {
+          "voice": "Raymond Moody",
+          "domain_id": "07-afterlife-nde",
+          "take": "Coined and popularised 'shared death experience' in Glimpses of Eternity, with bystanders reporting light, life-review fragments and a perceived passage.",
+          "source_id": "src-nd-exp-moody-perry-glimpses-eternity"
+        },
+        {
+          "voice": "William Peters",
+          "domain_id": "07-afterlife-nde",
+          "take": "Shared Death Project: collects first-person SDEs from caregivers and families and categorises their features.",
+          "source_id": "src-nd-exp-peters-at-heavens-door"
+        },
+        {
+          "voice": "Michael Nahm & Bruce Greyson",
+          "domain_id": "07-afterlife-nde",
+          "take": "Reviewed cases of terminal lucidity, including patients with chronic schizophrenia, who regained apparent clarity shortly before death.",
+          "source_id": "src-nd-exp-nahm-greyson-terminal-lucidity-2012"
+        },
+        {
+          "voice": "Jimo Borjigin",
+          "domain_id": "07-afterlife-nde",
+          "take": "Reported surges of gamma coherence and connectivity in dying human brains, framing them as a neural substrate that may underlie vivid experience.",
+          "source_id": "src-nd-borjigin-human-2023"
+        },
+        {
+          "voice": "Dean, Borjigin et al.",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Rodent work reporting endogenous DMT synthesis in the brain, sometimes invoked as a candidate chemistry of dying-brain visions; the link to NDEs is speculative.",
+          "source_id": "src-ps-dean-borjigin-dmt-2019"
+        },
+        {
+          "voice": "Osis & Haraldsson",
+          "domain_id": "07-afterlife-nde",
+          "take": "Surveyed deathbed apparitions seen by the dying and by attendants, across cultures.",
+          "source_id": "src-nd-exp-osis-haraldsson-hour-of-death"
+        },
+        {
+          "voice": "Seth (Jane Roberts)",
+          "domain_id": "01-channeling",
+          "take": "Death is a transition of focus, and deathbed visitors are real and meet the dying person in a continuing life.",
+          "source_id": "src-ch-seth-speaks"
+        }
+      ],
+      "key_agreements": [
+        "Deathbed phenomena are cross-cultural and recurrent.",
+        "Experiences are usually positive and consoling, and often change those who witness them.",
+        "Current neuroscience does not fully explain either terminal lucidity or the content of SDEs."
+      ],
+      "key_contradictions": [
+        "Borjigin's gamma surge supports a physical-correlate reading, while the transmission reading sees it as the gateway for something non-local.",
+        "SDEs involve shared content among healthy bystanders, and the neural model gives no mechanism for that.",
+        "Case collections are retrospective and reported, with no prospective SDE study yet."
+      ],
+      "external_context": "Borjigin's findings come from a small number of patients on life support. Terminal lucidity has been documented since the 19th century, with a review of ~80 cases in 2012. Hallucination, expectation, and anecdote selection remain the main skeptical points.",
+      "linked_domains": [
+        "07-afterlife-nde",
+        "01-channeling"
+      ],
+      "linked_entity_ids": [
+        "ent-nd-raymond-moody",
+        "ent-nd-bruce-greyson",
+        "ent-nd-exp-deathbed-visions",
+        "ent-ch-seth",
+        "ent-nd-greyson-scale"
+      ],
+      "cited_source_ids": [
+        "src-ch-seth-speaks",
+        "src-nd-borjigin-human-2023",
+        "src-nd-exp-borjigin-rodent-2013",
+        "src-nd-exp-moody-perry-glimpses-eternity",
+        "src-nd-exp-nahm-greyson-terminal-lucidity-2009",
+        "src-nd-exp-nahm-greyson-terminal-lucidity-2012",
+        "src-nd-exp-osis-haraldsson-hour-of-death",
+        "src-nd-exp-peters-at-heavens-door",
+        "src-nd-parnia-lucid-dying",
+        "src-ps-dean-borjigin-dmt-2019"
+      ]
+    },
+    {
+      "id": "exp-21-walkins-oversoul",
+      "number": 21,
+      "slug": "walkins-oversoul",
+      "category": "Consciousness, Death, Dreams & Mind",
+      "question": "Is the Higher Self / Oversoul a coherent architecture across channeled, hypnotic and mediumistic sources, and do walk-ins fit in?",
+      "short_title": "Walk-Ins, Soul Braiding & Oversoul Architecture",
+      "why_it_emerged": "Seth's oversoul, Ra's 'higher self' at sixth density, Newton's soul groups and Cannon's volunteer 'walk-in' souls all describe a larger self that sends aspects into life, and sometimes swaps or braids with another soul mid-life.",
+      "corpus_consensus": "Strong convergence on a layered self: the personality is a fragment of a larger identity that persists. Walk-in specifics, such as mid-life soul exchange, rest almost entirely on Cannon-style regression and the Ruth Montgomery lineage.",
+      "who_said_what": [
+        {
+          "voice": "Seth (Jane Roberts)",
+          "domain_id": "01-channeling",
+          "take": "The entity or oversoul is a multi-dimensional self from which many personalities, in many times, are drawn simultaneously.",
+          "source_id": "src-ch-seth-speaks"
+        },
+        {
+          "voice": "Ra (Law of One)",
+          "domain_id": "01-channeling",
+          "take": "The higher self is a sixth-density aspect of the individual that helps with the review of incarnation and the healing of lessons.",
+          "source_id": "src-ch-ra-material-book-3"
+        },
+        {
+          "voice": "Michael Newton",
+          "domain_id": "07-afterlife-nde",
+          "take": "Hypnosis subjects describe a primary soul with a portion kept in the spirit world, and soul groups of about 15 members.",
+          "source_id": "src-nd-newton-destiny-of-souls"
+        },
+        {
+          "voice": "Dolores Cannon",
+          "domain_id": "07-afterlife-nde",
+          "take": "Reports volunteer souls entering adult bodies by prior agreement, and a 'three waves' of volunteers arriving for Earth's shift.",
+          "source_id": "src-nd-cannon-three-waves"
+        },
+        {
+          "voice": "C.G. Jung",
+          "domain_id": "06-esotericism",
+          "take": "Aion maps the Self as a totality larger than the ego, a psychological precursor to higher-self models.",
+          "source_id": "src-es-exp-jung-aion"
+        },
+        {
+          "voice": "Anna Sundberg",
+          "domain_id": "07-afterlife-nde",
+          "take": "First-person account of living as a walk-in and what the exchange felt like.",
+          "source_id": "src-nd-sundberg-walk-in-physical"
+        },
+        {
+          "voice": "Jane Roberts (fiction)",
+          "domain_id": "01-channeling",
+          "take": "The Oversoul Seven trilogy dramatises the oversoul concept, with a single consciousness inhabiting multiple lives.",
+          "source_id": "src-ch-exp-oversoul-seven-trilogy"
+        }
+      ],
+      "key_agreements": [
+        "The self is larger than the one incarnation and carries on beyond it.",
+        "Soul-level agreements or planning precede life.",
+        "Experience of 'higher self' contact is guided by intuitive or dream-like states."
+      ],
+      "key_contradictions": [
+        "Seth and Ra treat all lives as simultaneous or evolutionary, but walk-in accounts require sequential occupants.",
+        "Newton's guided review differs from Ra's more systemic density schema.",
+        "Walk-in claims are unverifiable except through narrative consistency and can resemble dissociation."
+      ],
+      "external_context": "Psychologists compare this with dissociative identity states and fantasy-prone cognition. Jung's Self and Myers' subliminal self are conceptual precursors. Hypnotic regression has a documented risk of confabulation.",
+      "linked_domains": [
+        "01-channeling",
+        "07-afterlife-nde"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-seth",
+        "ent-ch-ra",
+        "ent-nd-michael-newton",
+        "ent-nd-newton-institute",
+        "ent-nd-dolores-cannon"
+      ],
+      "cited_source_ids": [
+        "src-ch-exp-oversoul-seven-trilogy",
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-3",
+        "src-ch-seth-speaks",
+        "src-es-exp-jung-aion",
+        "src-nd-cannon-three-waves",
+        "src-nd-newton-destiny-of-souls",
+        "src-nd-newton-journey-of-souls",
+        "src-nd-sundberg-walk-in-physical"
+      ]
+    },
+    {
+      "id": "exp-22-precognitive-dreams-timeloops",
+      "number": 22,
+      "slug": "precognitive-dreams-timeloops",
+      "category": "Consciousness, Death, Dreams & Mind",
+      "question": "Could precognitive dreams and presentiment be evidence of retrocausal or time-loop structure in consciousness?",
+      "short_title": "Precognitive Dreams, Time Loops & Retrocausality",
+      "why_it_emerged": "Dream precognition shows up in J.W. Dunne's journals, the Maimonides lab, Seth's dream training, and modern 'time loop' proposals, which cite quantum retrocausality (Aharonov's two-state vector) as a possible mechanism.",
+      "corpus_consensus": "There is a consistent claim, from diary studies to lab work, that experience sometimes seems to anticipate its stimulus. It remains a minority-scientific position, and physics retrocausality does not directly establish psychological precognition.",
+      "who_said_what": [
+        {
+          "voice": "J.W. Dunne",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Dunne's dream diaries led him to propose that dreams draw from past and future experience in roughly equal proportion.",
+          "source_id": "src-my-dunne-experiment-time"
+        },
+        {
+          "voice": "Eric Wargo",
+          "domain_id": "02-remote-viewing",
+          "take": "Time Loops proposes that precognitive impressions are caused by the future experience they foreshadow, forming a loop through the unconscious.",
+          "source_id": "src-rv-wargo-time-loops"
+        },
+        {
+          "voice": "Eric Wargo",
+          "domain_id": "12-consciousness-physics",
+          "take": "Precognitive Dreamwork treats dream content as a message from the 'long self' across time.",
+          "source_id": "src-cp-wargo-precognitive-dreamwork-2021"
+        },
+        {
+          "voice": "Ullman & Krippner",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "The Maimonides laboratory ran controlled dream-telepathy and clairvoyance experiments with significant hit rates in reports.",
+          "source_id": "src-my-ullman-krippner-dream-telepathy"
+        },
+        {
+          "voice": "Julia Mossbridge",
+          "domain_id": "12-consciousness-physics",
+          "take": "Meta-analysis of presentiment: physiological responses precede unpredictable emotional stimuli.",
+          "source_id": "src-cp-mossbridge-presentiment-2012"
+        },
+        {
+          "voice": "Yakir Aharonov et al.",
+          "domain_id": "12-consciousness-physics",
+          "take": "Quantum measurement can be time-symmetric: boundary conditions from both past and future can describe a system.",
+          "source_id": "src-cp-aharonov-bergmann-lebowitz-1964"
+        },
+        {
+          "voice": "Seth (Jane Roberts)",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Dreams are a domain of actual events and probable realities, and precognition arises because time is a construct.",
+          "source_id": "src-my-roberts-seth-dreams"
+        }
+      ],
+      "key_agreements": [
+        "Time is not experienced or structured as simply linear.",
+        "Dreams are a privileged channel for anticipatory information.",
+        "Retrocausality is mathematically allowed in some formulations of quantum theory."
+      ],
+      "key_contradictions": [
+        "Physics retrocausality works at the microscopic level, with no accepted bridge to the brain.",
+        "Seth's probable-future model predicts changeable futures, while Wargo's loop model implies a fixed one.",
+        "Presentiment meta-analysis is challenged on replication and expectation bias.",
+        "Dream anecdotes suffer from hindsight and selective recall."
+      ],
+      "external_context": "Presentiment replication has been mixed. Retrocausal interpretations (Price, Leifer-Pusey) are minority views in physics. Decades of Bem-style psi debate shaped methodological reform.",
+      "linked_domains": [
+        "13-mysticism-astral-energy",
+        "02-remote-viewing",
+        "12-consciousness-physics",
+        "01-channeling"
+      ],
+      "linked_entity_ids": [
+        "ent-my-jw-dunne",
+        "ent-my-maimonides-dream-lab",
+        "ent-cp-two-state-vector-formalism",
+        "ent-cp-yakir-aharonov",
+        "ent-ch-seth",
+        "ent-cp-closed-timelike-curves"
+      ],
+      "cited_source_ids": [
+        "src-cp-aharonov-bergmann-lebowitz-1964",
+        "src-cp-leifer-pusey-retrocausality-2017",
+        "src-cp-mossbridge-premonition-code-2018",
+        "src-cp-mossbridge-presentiment-2012",
+        "src-cp-wargo-precognitive-dreamwork-2021",
+        "src-my-dunne-experiment-time",
+        "src-my-roberts-seth-dreams",
+        "src-my-ullman-krippner-dream-telepathy",
+        "src-rv-wargo-time-loops"
+      ]
+    },
+    {
+      "id": "exp-23-xenoglossy-savants-akashic",
+      "number": 23,
+      "slug": "xenoglossy-savants-akashic",
+      "category": "Consciousness, Death, Dreams & Mind",
+      "question": "Do xenoglossy, acquired savant skills and Akashic-style readings point to non-local memory, or to ordinary brain latent capacities?",
+      "short_title": "Xenoglossy, Savants & Non-Local Memory",
+      "why_it_emerged": "Children's past-life memories, spontaneous skill or language appearing without learning, Cayce's readings and the 'Akashic field' share the question: can memory or skill be stored or accessed outside an individual brain?",
+      "corpus_consensus": "The corpus holds that memory may be more than a brain-stored trace, supported by Stevenson-type cases, field theories and channeled traditions. Conventional neuroscience reads these same data as latent brain capacity, cryptomnesia and reporting bias.",
+      "who_said_what": [
+        {
+          "voice": "Ian Stevenson",
+          "domain_id": "07-afterlife-nde",
+          "take": "Documented children's past-life statements, birthmarks and some claimed responsive xenoglossy, verifying details in hundreds of cases.",
+          "source_id": "src-nd-stevenson-twenty-cases"
+        },
+        {
+          "voice": "Ian Stevenson",
+          "domain_id": "07-afterlife-nde",
+          "take": "Argued that birthmarks and phobias in these cases point to a link between biology and previous-life memory.",
+          "source_id": "src-nd-stevenson-biology"
+        },
+        {
+          "voice": "Edgar Cayce",
+          "domain_id": "06-esotericism",
+          "take": "Trance readings framed as access to the Akashic Records, covering reincarnation and health.",
+          "source_id": "src-es-cayce-are-readings-archive"
+        },
+        {
+          "voice": "Ervin László",
+          "domain_id": "06-esotericism",
+          "take": "Proposes an Akashic field, a cosmic information substrate that records and conveys all experience.",
+          "source_id": "src-es-laszlo-science-akashic-field"
+        },
+        {
+          "voice": "Rupert Sheldrake",
+          "domain_id": "02-remote-viewing",
+          "take": "Morphic resonance: memory is inherent in nature, with past forms influencing similar present forms.",
+          "source_id": "src-rv-sheldrake-new-science"
+        },
+        {
+          "voice": "Edward Kelly et al.",
+          "domain_id": "07-afterlife-nde",
+          "take": "Irreducible Mind argues that extraordinary mental phenomena, including savant-like abilities, strain a purely brain-produced model.",
+          "source_id": "src-nd-kelly-irreducible-mind"
+        },
+        {
+          "voice": "Jim Tucker",
+          "domain_id": "07-afterlife-nde",
+          "take": "Continues Stevenson's work, collecting US cases of children who recall previous lives.",
+          "source_id": "src-nd-tucker-life-before-life"
+        }
+      ],
+      "key_agreements": [
+        "Memory and skill are not fully explained by current brain-storage models.",
+        "The 'filter' or field model of the brain recurs across traditions.",
+        "Strong cases require pre-verifiable statements."
+      ],
+      "key_contradictions": [
+        "Stevenson's rigorous case method differs from Cayce's unverifiable trance readings.",
+        "László's field is a physics-style hypothesis, whereas Sheldrake's morphic resonance is biological, and both lack consensus.",
+        "Acquired savants usually show brain injury, which is a physical route and not evidence of a non-local one.",
+        "Responsive xenoglossy is rare, and the best cases are weakly documented."
+      ],
+      "external_context": "Acquired savant syndrome (Treffert, Snyder) is explained through disinhibition of left-hemisphere networks, a conventional mechanism. Cryptomnesia, leading questions and cultural contamination are the main skeptical explanations for past-life cases.",
+      "linked_domains": [
+        "07-afterlife-nde",
+        "06-esotericism",
+        "02-remote-viewing"
+      ],
+      "linked_entity_ids": [
+        "ent-nd-ian-stevenson",
+        "ent-es-edgar-cayce",
+        "ent-es-akashic-records",
+        "ent-rv-rupert-sheldrake"
+      ],
+      "cited_source_ids": [
+        "src-es-cayce-are-readings-archive",
+        "src-es-cerminara-many-mansions",
+        "src-es-laszlo-science-akashic-field",
+        "src-nd-kelly-irreducible-mind",
+        "src-nd-stevenson-biology",
+        "src-nd-stevenson-twenty-cases",
+        "src-nd-tucker-life-before-life",
+        "src-nd-uva-dops-website",
+        "src-rv-sheldrake-new-science"
+      ]
+    }
+  ]
+}

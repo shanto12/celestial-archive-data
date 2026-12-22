@@ -1,0 +1,546 @@
+{
+  "batch_id": "batch-01",
+  "category": "Cosmic Architecture & Mechanics",
+  "topics": [
+    {
+      "id": "exp-01-veil-of-forgetting",
+      "number": 1,
+      "slug": "veil-of-forgetting",
+      "category": "Cosmic Architecture & Mechanics",
+      "question": "Why Do Souls Forget Before Incarnation? (The Veil of Forgetting)",
+      "short_title": "The Veil of Forgetting",
+      "why_it_emerged": "Channeled, mythic, regression and near-death sources all independently describe a deliberate memory loss at the threshold of birth, even though they disagree on who imposes it. The question surfaced repeatedly when tracing 'why would a soul choose ignorance?' across domains.",
+      "corpus_consensus": "Across the corpus, forgetting is treated as a feature rather than a defect. The Ra Material presents the 'veil' as a deliberate design that makes choice meaningful: with full memory of the Creator, faith and free will would have no room to operate. Plato's Myth of Er pictures souls drinking from the River of Lethe (forgetfulness) before rebirth, while Newton's regression subjects describe memory being muted, not erased, as the soul enters a body.\n\nNDE and walk-in literatures add that the veil is permeable. Near-death experiencers often report suddenly remembering their 'real' identity and purpose, and Christian Sundberg's account of arriving in a new body describes forgetting as an abrupt, disorienting transition. Seth frames forgetting as a focusing of attention: the personality concentrates on physical reality and screens out other layers of the self.\n\nWhere sources differ is on the mechanism and the moral color. Ra and Newton treat it as consensual and designed; Plato's version partly implies ordinary souls forget through carelessness or thirst; some Gnostic and Hermetic strands treat forgetting as a trap to be escaped, and the Bardo Thodol treats rebirth as driven by confusion and karmic habit.",
+      "who_said_what": [
+        {
+          "voice": "Ra / The Law of One (Book I-IV; veil sessions incl. 77, 82)",
+          "domain_id": "01-channeling",
+          "take": "The veil of forgetting is a deliberate intervention that makes the density of choice possible; it conceals the unity of Creator and self so that choice carries real weight.",
+          "source_id": "src-ch-ra-material-book-4"
+        },
+        {
+          "voice": "Ra / The Law of One (Book I)",
+          "domain_id": "01-channeling",
+          "take": "Early sessions tie the forgetting to the Law of Confusion: distortion of free will requires that the incarnate not be certain of the larger reality.",
+          "source_id": "src-ch-ra-material-book-1"
+        },
+        {
+          "voice": "Plato, Myth of Er (Republic X)",
+          "domain_id": "05-ancient-myth",
+          "take": "Souls choose their next lives, then drink from the River of Lethe and forget before being born anew.",
+          "source_id": "src-am-plato-republic-er"
+        },
+        {
+          "voice": "Christian Sundberg (walk-in account)",
+          "domain_id": "07-afterlife-nde",
+          "take": "Describes entering an incarnated body with a sense of dense, narrowed awareness and having to relearn who he was, presenting forgetting as a lived transition.",
+          "source_id": "src-nd-sundberg-walk-in-physical"
+        },
+        {
+          "voice": "Michael Newton, Journey of Souls / Destiny of Souls",
+          "domain_id": "07-afterlife-nde",
+          "take": "Hypnotized subjects report that memory of the spirit world is partially suppressed on incarnation, with only fragments resurfacing as intuition or déjà vu.",
+          "source_id": "src-nd-newton-journey-of-souls"
+        },
+        {
+          "voice": "Pim van Lommel (NDE research)",
+          "domain_id": "07-afterlife-nde",
+          "take": "Experiencers describe a sudden recovery of expanded memory and identity during the NDE, implying ordinary forgetting is a function of the embodied state.",
+          "source_id": "src-nd-van-lommel-consciousness-beyond-life"
+        },
+        {
+          "voice": "Seth / Jane Roberts",
+          "domain_id": "01-channeling",
+          "take": "The embodied ego focuses attention on one reality and filters out the larger self by design, not because the larger self is absent.",
+          "source_id": "src-ch-seth-speaks"
+        }
+      ],
+      "key_agreements": [
+        "Forgetting is deliberate and structural, not accidental.",
+        "Memory is described as veiled or suppressed rather than destroyed; fragments can leak through dreams, intuition, NDEs and regression.",
+        "The purpose is tied to meaningful choice, learning or free will within physical life."
+      ],
+      "key_contradictions": [
+        "Who imposes the veil: self-chosen (Ra, Newton, Seth) vs. imposed by a ritual or authority (Lethe, some Gnostic and Tibetan accounts).",
+        "Is forgetting beneficial (Ra, Seth) or a trap to be broken (Hermetic and Gnostic liberation traditions)?",
+        "Fidelity of recovered memory: regression and NDE recollections are unverifiable and may be shaped by expectation and hypnotic suggestion."
+      ],
+      "external_context": "Developmental psychology attributes infantile amnesia to brain immaturity, and critics of hypnotic regression cite confabulation; NDE researchers note that reports are collected retrospectively.",
+      "linked_domains": [
+        "01-channeling",
+        "05-ancient-myth",
+        "07-afterlife-nde"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-seth",
+        "ent-nd-michael-newton",
+        "ent-nd-newton-institute",
+        "ent-nd-pim-van-lommel",
+        "ent-nd-raymond-moody",
+        "ent-es-akashic-records"
+      ],
+      "cited_source_ids": [
+        "src-ch-ra-material-book-4",
+        "src-ch-ra-material-book-1",
+        "src-am-plato-republic-er",
+        "src-nd-sundberg-walk-in-physical",
+        "src-nd-newton-journey-of-souls",
+        "src-nd-van-lommel-consciousness-beyond-life",
+        "src-ch-seth-speaks",
+        "src-nd-plato-myth-of-er",
+        "src-nd-newton-destiny-of-souls",
+        "src-nd-bardo-thodol"
+      ]
+    },
+    {
+      "id": "exp-02-law-of-confusion-quarantine",
+      "number": 2,
+      "slug": "law-of-confusion-quarantine",
+      "category": "Cosmic Architecture & Mechanics",
+      "question": "The Law of Confusion & Why External Beings Don't Publicly Land",
+      "short_title": "The Law of Confusion & Quarantine",
+      "why_it_emerged": "Contact narratives keep returning to the same puzzle: if non-human intelligences exist, why do they stay ambiguous? Channeled non-interference, the Zoo Hypothesis and Vallée's control-system model all answer that ambiguity is intentional.",
+      "corpus_consensus": "The channeled strand, led by the Ra Material, holds that the Confederation is bound by a Law of Confusion (non-interference): open landing would overwhelm the free will of Earth's population, so contact is limited to subtle, deniable channels and to those who call. Ball's 1973 Zoo Hypothesis arrives at a structurally similar conclusion from astrophysics: advanced civilizations may leave Earth deliberately unobserved or unengaged.\n\nVallée reaches an ambiguity conclusion from a different angle. His 'control system' reading holds that UFO phenomena behave like a symbolic, belief-shaping process that stays just below the threshold of proof, which preserves social structures rather than disrupting them. Contactee and abduction literatures report the same pattern at the personal level: encounters are intensely real to the witness but tend to evade corroboration.\n\nThe agreement is on ambiguity being structural. The disagreement is moral: channelers describe benevolent restraint, Vallée and critics worry about manipulation, and skeptics note the same evidence is what one expects if nothing is there at all.",
+      "who_said_what": [
+        {
+          "voice": "Ra / The Law of One (Book I)",
+          "domain_id": "01-channeling",
+          "take": "The Law of Confusion forbids infringing on free will; the Confederation therefore offers presence only where it is invited and avoids landing publicly.",
+          "source_id": "src-ch-ra-material-book-1"
+        },
+        {
+          "voice": "Ra / The Law of One (Book II)",
+          "domain_id": "01-channeling",
+          "take": "Quarantine of Earth is described as protective of the planet's free-will development, with some entities able to intervene only within the limits of that law.",
+          "source_id": "src-ch-ra-material-book-2"
+        },
+        {
+          "voice": "John Ball, Zoo Hypothesis (1973)",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Advanced civilizations may intentionally avoid contact, leaving Earth as a preserve or zoo, which would explain the Fermi silence.",
+          "source_id": "src-ma-ball-zoo-hypothesis-1973"
+        },
+        {
+          "voice": "Jacques Vallée, Dimensions / Messengers of Deception",
+          "domain_id": "04-contact-abduction",
+          "take": "The phenomenon acts as a control system that modifies belief and culture while remaining ambiguous, rather than an extraterrestrial landing program.",
+          "source_id": "src-ca-vallee-dimensions"
+        },
+        {
+          "voice": "Jacques Vallée, Messengers of Deception",
+          "domain_id": "04-contact-abduction",
+          "take": "Contactee messages are inconsistent and theatrical, suggesting the aim is staged ambiguity and social conditioning.",
+          "source_id": "src-ca-vallee-messengers"
+        },
+        {
+          "voice": "Budd Hopkins / abduction research (Hill case)",
+          "domain_id": "04-contact-abduction",
+          "take": "Abduction narratives show beings controlling memory and evidence, consistent with a deliberate policy of deniability.",
+          "source_id": "src-ca-hill-interrupted-journey"
+        },
+        {
+          "voice": "Dolores Cannon, The Custodians",
+          "domain_id": "07-afterlife-nde",
+          "take": "Hypnosis subjects describe watchers who manage contact to avoid shock, while insisting humans must learn without rescue.",
+          "source_id": "src-nd-cannon-custodians"
+        }
+      ],
+      "key_agreements": [
+        "Ambiguity appears structural rather than accidental across channeled, theoretical and witness sources.",
+        "Free will or social stability is invoked as the reason for the restraint.",
+        "Contact is more available to individuals than to institutions or the public."
+      ],
+      "key_contradictions": [
+        "Benevolent restraint (Ra, Cannon) vs. manipulative control (Vallée) as the interpretation of the same ambiguity.",
+        "Quarantine imposed from outside (Zoo, Confederation) vs. a self-generated cultural and psychological phenomenon.",
+        "Non-falsifiability: any absence of evidence can be absorbed into the model."
+      ],
+      "external_context": "The Fermi paradox has many proposed resolutions; Zoo-style explanations are criticized as unfalsifiable and requiring coordination among all advanced civilizations.",
+      "linked_domains": [
+        "01-channeling",
+        "04-contact-abduction",
+        "07-afterlife-nde",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-confederation-of-planets",
+        "ent-ufo-jacques-vallee",
+        "ent-ma-dyson-sphere-fermi",
+        "ent-ufo-ultraterrestrial-hypothesis",
+        "ent-ch-galactic-federation",
+        "ent-nd-dolores-cannon"
+      ],
+      "cited_source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ma-ball-zoo-hypothesis-1973",
+        "src-ca-vallee-dimensions",
+        "src-ca-vallee-messengers",
+        "src-ca-hill-interrupted-journey",
+        "src-nd-cannon-custodians"
+      ]
+    },
+    {
+      "id": "exp-03-spacetime-vs-timespace",
+      "number": 3,
+      "slug": "spacetime-vs-timespace",
+      "category": "Cosmic Architecture & Mechanics",
+      "question": "Space/Time vs. Time/Space: The Inverted Mirror Universe",
+      "short_title": "Space/Time vs. Time/Space",
+      "why_it_emerged": "Ra's 'time/space' realm, Larson-style reciprocal physics, holographic models and timeless NDE reports all describe a counterpart domain in which time and space roles are reversed. The convergence prompted a comparison of what each model actually claims.",
+      "corpus_consensus": "Ra describes the physical universe as space/time, where space is the stable dimension and time moves; its mirror is time/space, where time is the stable dimension and location is fluid. The inner planes, afterlife processes and healing are said to occur in time/space, with incarnation and physical learning in space/time.\n\nBohm's implicate order offers a physics-flavored parallel: manifest reality unfolds from a deeper enfolded order. Gateway-process material points in a related direction, describing an altered state where time and location become flexible. NDE accounts often report timelessness and instantaneous life review, matching the idea of a time-dominant realm.\n\nThe comparison is strongest as analogy. Larson-style reciprocal system physics is a fringe model, mainstream physics treats time as a dimension, and none of the metaphysical sources produce testable predictions that distinguish their picture from standard physics.",
+      "who_said_what": [
+        {
+          "voice": "Ra / The Law of One (Book I)",
+          "domain_id": "01-channeling",
+          "take": "Space/time and time/space are two reciprocal aspects of the One; consciousness moves between them in the incarnation cycle.",
+          "source_id": "src-ch-ra-material-book-1"
+        },
+        {
+          "voice": "Ra / The Law of One (Book II)",
+          "domain_id": "01-channeling",
+          "take": "Time/space is where the metaphysical structure of an incarnation is set and healed, while space/time is where it is tested.",
+          "source_id": "src-ch-ra-material-book-2"
+        },
+        {
+          "voice": "David Bohm, Wholeness and the Implicate Order",
+          "domain_id": "12-consciousness-physics",
+          "take": "Visible space and time unfold from an enfolded order beyond them; the explicate world is a surface abstraction.",
+          "source_id": "src-cp-bohm-implicate-order-1980"
+        },
+        {
+          "voice": "CIA Gateway Process analysis (1983)",
+          "domain_id": "02-remote-viewing",
+          "take": "The report describes consciousness transcending ordinary time and space using a holographic model, with Hemi-Sync as the access method.",
+          "source_id": "src-rv-cia-gateway-1983"
+        },
+        {
+          "voice": "Robert Monroe, Far Journeys",
+          "domain_id": "02-remote-viewing",
+          "take": "Out-of-body travel is reported across non-physical locales where distance behaves as state of mind rather than geometry.",
+          "source_id": "src-rv-monroe-far-journeys"
+        },
+        {
+          "voice": "Pim van Lommel (NDE)",
+          "domain_id": "07-afterlife-nde",
+          "take": "Experiencers commonly report timelessness, simultaneous perception and instantaneous life review during cardiac arrest.",
+          "source_id": "src-nd-van-lommel-lancet-2001"
+        },
+        {
+          "voice": "Itzhak Bentov, Stalking the Wild Pendulum",
+          "domain_id": "06-esotericism",
+          "take": "Describes consciousness as an oscillating system whose ordinary spacetime view is a limited projection.",
+          "source_id": "src-es-bentov-stalking-wild-pendulum"
+        }
+      ],
+      "key_agreements": [
+        "A second, time-dominant or timeless domain exists in addition to ordinary spacetime.",
+        "Consciousness can shift between these domains, especially at death and in altered states.",
+        "The apparent physical world is a derivative or surface layer."
+      ],
+      "key_contradictions": [
+        "Literal location (Ra's time/space is a place) vs. metaphor for a mode of experience (Bohm, Bentov).",
+        "Reciprocal-system physics is outside mainstream consensus and not endorsed by Bohm or the CIA analysis.",
+        "NDE timelessness could be explained by brain processing rather than a separate domain."
+      ],
+      "external_context": "Mainstream physics treats time as a coordinate of spacetime; the 'reciprocal' theory by Dewey Larson is not accepted, and Bohm's implicate order remains an interpretive proposal.",
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "06-esotericism",
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-ra",
+        "ent-cp-david-bohm",
+        "ent-cp-implicate-order",
+        "ent-rv-hemi-sync",
+        "ent-rv-robert-monroe",
+        "ent-ch-densities",
+        "ent-nd-pim-van-lommel"
+      ],
+      "cited_source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-cp-bohm-implicate-order-1980",
+        "src-rv-cia-gateway-1983",
+        "src-rv-monroe-far-journeys",
+        "src-nd-van-lommel-lancet-2001",
+        "src-es-bentov-stalking-wild-pendulum",
+        "src-ch-ra-material-book-3"
+      ]
+    },
+    {
+      "id": "exp-04-wanderers-starseeds",
+      "number": 4,
+      "slug": "wanderers-starseeds",
+      "category": "Cosmic Architecture & Mechanics",
+      "question": "Wanderers, Starseeds & The Three Waves of Volunteers",
+      "short_title": "Wanderers, Starseeds & Three Waves",
+      "why_it_emerged": "Several unrelated lineages describe souls from elsewhere incarnating on Earth to help. The overlap between Ra's Wanderers, Cannon's volunteers and online starseed culture raised the question of origin and psychological function.",
+      "corpus_consensus": "Ra describes Wanderers as beings from higher densities who volunteered to incarnate on Earth during its harvest period, submitting to the veil and often feeling alienated, homesick or out of place. Dolores Cannon's regression work independently claims three waves of volunteers: souls arriving to raise Earth's vibration, with the third wave arriving most recently and tending to be gentle and anxious.\n\nScott Mandelker and Newton-style regression literature present a more differentiated map in which some souls are new to Earth and others are experienced elsewhere. Wanderer handbooks and starseed communities build on these templates with checklists of traits.\n\nThe pattern is that feeling like an outsider is the shared marker. Psychological analyses note that the narrative also gives meaning to alienation and sensitivity, and the checklists apply broadly (Barnum effect), so the framework is unfalsifiable.",
+      "who_said_what": [
+        {
+          "voice": "Ra / The Law of One (Book I)",
+          "domain_id": "01-channeling",
+          "take": "Wanderers are higher-density beings who chose Earth incarnation to serve and take on the veil, often experiencing alienation and a sense of mission.",
+          "source_id": "src-ch-ra-material-book-1"
+        },
+        {
+          "voice": "Dolores Cannon, The Three Waves of Volunteers",
+          "domain_id": "07-afterlife-nde",
+          "take": "Three waves of souls have come to Earth to help during its ascension; the third wave arrived recently with less karma and more fragility.",
+          "source_id": "src-nd-cannon-three-waves"
+        },
+        {
+          "voice": "Dolores Cannon, The Convoluted Universe",
+          "domain_id": "07-afterlife-nde",
+          "take": "Subjects describe many origins, including souls from other planets, that do not follow a single hierarchy.",
+          "source_id": "src-nd-cannon-convoluted-universe"
+        },
+        {
+          "voice": "Scott Mandelker, From Elsewhere",
+          "domain_id": "08-modern-lore",
+          "take": "Presents interviews and analysis of people who identify as extraterrestrial souls living on Earth.",
+          "source_id": "src-ml-exp-scott-mandelker"
+        },
+        {
+          "voice": "Michael Newton, Journey of Souls",
+          "domain_id": "07-afterlife-nde",
+          "take": "Subjects describe souls assigned by the Council to difficult lives; some choose challenging worlds, though the structure is of soul groups, not a mission wave.",
+          "source_id": "src-nd-newton-journey-of-souls"
+        },
+        {
+          "voice": "Wanderer's Handbook",
+          "domain_id": "01-channeling",
+          "take": "Provides a trait-based guide for identifying Wanderers, including alienation, sensitivity and longing for home.",
+          "source_id": "src-ch-wanderers-handbook"
+        },
+        {
+          "voice": "Starseed community (Reddit)",
+          "domain_id": "08-modern-lore",
+          "take": "Community discussions treat starseed as an identity category and compare experience across origins.",
+          "source_id": "src-ml-exp-r-starseeds"
+        }
+      ],
+      "key_agreements": [
+        "Souls originating beyond Earth volunteer to help during a planetary transition.",
+        "They experience alienation, sensitivity and a sense of mission.",
+        "The forgetting veil hides the origin until awakening."
+      ],
+      "key_contradictions": [
+        "Ra's Wanderers come from higher densities with a harvest-centered purpose; Cannon's waves emphasize raising vibration with no harvest; Newton's sources lack the concept.",
+        "Traits listed in handbooks overlap with ordinary introversion, sensitivity and trauma responses.",
+        "Origin claims are not verifiable and vary with the facilitator's frame."
+      ],
+      "external_context": "Psychology notes that the Barnum effect and a need for meaning can explain the appeal of trait lists, and hypnotic regression is vulnerable to suggestion.",
+      "linked_domains": [
+        "01-channeling",
+        "07-afterlife-nde",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-ra",
+        "ent-nd-dolores-cannon",
+        "ent-nd-three-waves",
+        "ent-nd-michael-newton",
+        "ent-ch-densities"
+      ],
+      "cited_source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-nd-cannon-three-waves",
+        "src-nd-cannon-convoluted-universe",
+        "src-ml-exp-scott-mandelker",
+        "src-nd-newton-journey-of-souls",
+        "src-ch-wanderers-handbook",
+        "src-ml-exp-r-starseeds",
+        "src-ch-starseed-transmissions"
+      ]
+    },
+    {
+      "id": "exp-05-densities-vs-dimensions",
+      "number": 5,
+      "slug": "densities-vs-dimensions",
+      "category": "Cosmic Architecture & Mechanics",
+      "question": "Densities vs. Dimensions vs. Planes vs. Focus Levels",
+      "short_title": "Densities vs. Dimensions vs. Planes",
+      "why_it_emerged": "Every tradition maps non-physical reality differently, and online discussion routinely conflates densities, dimensions and planes. The exploration asks why the maps differ and whether they describe the same thing.",
+      "corpus_consensus": "Ra's seven densities are stages of consciousness evolution inside a single octave, with each density defined by a lesson (awareness, growth, choice, love, wisdom, unity). Theosophy and later Bailey and Steiner systems describe planes and subtle bodies, which are layers of structure through which the self expresses. Monroe's Focus Levels are a state-based map tied to a specific training technology (Hemi-Sync), and physicists use 'dimension' to mean a mathematical degree of freedom.\n\nThese uses overlap but differ: density is developmental, plane is ontological layering, focus level is experiential state, and dimension is geometric. Vallée's use of 'dimensions' for the UFO phenomenon blends the physics sense with an ontological claim.\n\nThe consensus is that reality is layered and graded. The differences are that the maps are organized by different axes, so exact mappings (3rd density = 3D, etc.) are popular but not endorsed by any primary source.",
+      "who_said_what": [
+        {
+          "voice": "Ra / The Law of One (Book I)",
+          "domain_id": "01-channeling",
+          "take": "Seven densities form an octave of consciousness evolution; third density is the choice-making density in which Earth currently resides.",
+          "source_id": "src-ch-ra-material-book-1"
+        },
+        {
+          "voice": "Ra / The Law of One (Book V)",
+          "domain_id": "01-channeling",
+          "take": "Distinguishes densities from the 'inner planes' and describes how energy centers and body complexes map to each stage of growth.",
+          "source_id": "src-ch-ra-material-book-5"
+        },
+        {
+          "voice": "H. P. Blavatsky, The Secret Doctrine",
+          "domain_id": "06-esotericism",
+          "take": "Describes seven planes and principles of cosmos and human constitution, derived from Eastern and occult sources.",
+          "source_id": "src-es-blavatsky-secret-doctrine"
+        },
+        {
+          "voice": "Alice Bailey, Esoteric Psychology",
+          "domain_id": "06-esotericism",
+          "take": "Elaborates seven planes with subplanes, associating them with rays and human evolution.",
+          "source_id": "src-es-bailey-esoteric-psychology"
+        },
+        {
+          "voice": "Robert Monroe, Far Journeys",
+          "domain_id": "02-remote-viewing",
+          "take": "Describes Focus levels as states of awareness that correspond to non-physical locales, not units of a metaphysical hierarchy.",
+          "source_id": "src-rv-monroe-far-journeys"
+        },
+        {
+          "voice": "Jacques Vallée, Dimensions",
+          "domain_id": "04-contact-abduction",
+          "take": "Argues that the UFO phenomenon may be better understood as arising from other dimensions of reality, not other planets.",
+          "source_id": "src-ca-vallee-dimensions"
+        },
+        {
+          "voice": "Juan Maldacena (AdS/CFT)",
+          "domain_id": "12-consciousness-physics",
+          "take": "Provides a physics sense of dimension, where a theory in extra dimensions can be equivalent to a lower-dimensional one.",
+          "source_id": "src-cp-maldacena-ads-cft-1997"
+        }
+      ],
+      "key_agreements": [
+        "Reality is graded or layered and consciousness participates in the layers.",
+        "Numbers (seven, nine, twelve) vary but the idea of a progressive ladder recurs.",
+        "Access to higher layers depends on state or development of the self."
+      ],
+      "key_contradictions": [
+        "Different axes: developmental (density), structural (plane), experiential (focus), geometric (dimension).",
+        "Number of levels differs: seven densities, seven or nine planes, 'Focus 3 to 49', 10 or 11 dimensions in string theory.",
+        "Popular conversion tables (3D = 3rd density) are not in the primary sources and conflict with Ra's wording."
+      ],
+      "external_context": "String and M-theory use 10 or 11 spatial and temporal dimensions as mathematical structure, which is unrelated to spiritual dimensions despite the shared word.",
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "04-contact-abduction",
+        "06-esotericism",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-densities",
+        "ent-ch-ra",
+        "ent-rv-focus-levels",
+        "ent-my-astral-plane",
+        "ent-ufo-jacques-vallee",
+        "ent-cp-juan-maldacena",
+        "ent-rv-hemi-sync"
+      ],
+      "cited_source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-5",
+        "src-es-blavatsky-secret-doctrine",
+        "src-es-bailey-esoteric-psychology",
+        "src-rv-monroe-far-journeys",
+        "src-ca-vallee-dimensions",
+        "src-cp-maldacena-ads-cft-1997"
+      ]
+    },
+    {
+      "id": "exp-06-holographic-fractal-cosmos",
+      "number": 6,
+      "slug": "holographic-fractal-cosmos",
+      "category": "Cosmic Architecture & Mechanics",
+      "question": "The Holographic Universe & Fractal 'As Above, So Below'",
+      "short_title": "The Holographic & Fractal Cosmos",
+      "why_it_emerged": "The Hermetic axiom 'as above, so below', Bohm's holomovement, Pribram's holonomic brain and AdS/CFT all describe wholes encoded in parts. The CIA's Gateway report even adopts this vocabulary.",
+      "corpus_consensus": "The Emerald Tablet's 'that which is above is like that which is below' is the oldest statement of the idea: macrocosm and microcosm mirror each other. Bohm's implicate order and Pribram's holonomic brain gave it a twentieth-century technical form, in which each region of space or brain contains information about the whole, a metaphor popularized by Talbot.\n\nMaldacena's AdS/CFT correspondence and the holographic principle formalized a related mathematical result: a gravitational theory in a volume can be described by a theory on its boundary. Bentov's pendulum model and the CIA's 1983 Gateway analysis explicitly use hologram language to explain consciousness and altered states.\n\nThe parallels are suggestive but each is a different claim: a hermetic analogy, a speculative interpretation, a mathematical duality in a model universe that differs from ours, and an intelligence analysis. The holographic metaphors are not a validated theory of mind.",
+      "who_said_what": [
+        {
+          "voice": "Emerald Tablet (Hermes Trismegistus)",
+          "domain_id": "05-ancient-myth",
+          "take": "'That which is above is like that which is below', making macrocosm and microcosm correspondent.",
+          "source_id": "src-am-emerald-tablet"
+        },
+        {
+          "voice": "The Kybalion",
+          "domain_id": "06-esotericism",
+          "take": "Formulates the Principle of Correspondence as a universal law linking planes of existence.",
+          "source_id": "src-es-kybalion"
+        },
+        {
+          "voice": "David Bohm, Wholeness and the Implicate Order",
+          "domain_id": "12-consciousness-physics",
+          "take": "Each part enfolds the whole; the holomovement is the underlying undivided reality.",
+          "source_id": "src-cp-bohm-implicate-order-1980"
+        },
+        {
+          "voice": "Karl Pribram, Languages of the Brain",
+          "domain_id": "12-consciousness-physics",
+          "take": "Proposes holographic-like distributed memory storage in the brain, inspired by holography.",
+          "source_id": "src-cp-pribram-languages-of-the-brain-1971"
+        },
+        {
+          "voice": "Juan Maldacena, AdS/CFT (1997)",
+          "domain_id": "12-consciousness-physics",
+          "take": "Shows a duality between gravity in an anti-de Sitter volume and a conformal field theory on its boundary.",
+          "source_id": "src-cp-maldacena-ads-cft-1997"
+        },
+        {
+          "voice": "Itzhak Bentov, Stalking the Wild Pendulum",
+          "domain_id": "06-esotericism",
+          "take": "Models the universe and consciousness as nested oscillating systems exhibiting self-similar structure.",
+          "source_id": "src-es-bentov-stalking-wild-pendulum"
+        },
+        {
+          "voice": "CIA Gateway Process report (1983)",
+          "domain_id": "02-remote-viewing",
+          "take": "Uses a holographic universe model to explain how Hemi-Sync could produce consciousness operating beyond ordinary perception.",
+          "source_id": "src-rv-cia-gateway-1983"
+        }
+      ],
+      "key_agreements": [
+        "Whole and part reflect each other.",
+        "Ordinary perception is a surface projection of a deeper informational order.",
+        "Consciousness is intimately linked with this deeper order."
+      ],
+      "key_contradictions": [
+        "Hermetic analogy vs. mathematical physics: AdS/CFT is a precise duality in a model universe, not our universe.",
+        "Pribram's holonomic brain model has not been widely supported by neuroscience.",
+        "Popular holographic claims (Talbot) often overreach relative to Bohm and Pribram's careful statements."
+      ],
+      "external_context": "The holographic principle is a serious proposal in quantum gravity, but its relevance to consciousness is not established, and the Gateway report is an analysis, not an experimental result.",
+      "linked_domains": [
+        "02-remote-viewing",
+        "05-ancient-myth",
+        "06-esotericism",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-am-hermes-thoth",
+        "ent-es-law-of-correspondences",
+        "ent-cp-david-bohm",
+        "ent-cp-implicate-order",
+        "ent-cp-karl-pribram",
+        "ent-cp-juan-maldacena",
+        "ent-es-itzhak-bentov",
+        "ent-rv-hemi-sync"
+      ],
+      "cited_source_ids": [
+        "src-am-emerald-tablet",
+        "src-es-kybalion",
+        "src-cp-bohm-implicate-order-1980",
+        "src-cp-pribram-languages-of-the-brain-1971",
+        "src-cp-maldacena-ads-cft-1997",
+        "src-es-bentov-stalking-wild-pendulum",
+        "src-rv-cia-gateway-1983",
+        "src-cp-talbot-holographic-universe-1991",
+        "src-cp-bousso-holographic-principle-2002"
+      ]
+    }
+  ]
+}

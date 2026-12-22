@@ -1,0 +1,976 @@
+{
+  "section": "nhi_species_civilizations",
+  "entries": [
+    {
+      "id": "bg-nhi-small-greys",
+      "name": "Small Greys (Zeta Reticulans / EBENs)",
+      "aliases": ["Zetas", "Small Grays", "EBENs", "Visitors", "Short Greys", "Roswell Greys"],
+      "category": "nhi_species",
+      "claimed_origin": "Zeta Reticuli binary star system / Orion / Biological drones / Future humans (varies by source)",
+      "reported_appearance_and_traits": "Witness and abduction accounts typically describe Small Greys as roughly 3.5 to 4.5 feet tall with slender, hairless grey or pale bodies, disproportionately large bulbous heads, large dark wrap-around eyes, vestigial noses and mouths, and telepathic communication. Classic reports include Betty and Barney Hill (1961), Whitley Strieber, Travis Walton, and accounts associated with the 1947 Roswell lore and Bob Lazar's claims regarding Sector 4.",
+      "alleged_intent_and_debates": "Interpretations diverge sharply across ufology and psychology: researchers such as David Jacobs and Budd Hopkins frame them as executors of a covert hybridization program, while John Mack and Dolores Cannon highlight transformative or spiritual awakenings reported by experiencers. In channelings and whistle-blower lore, they are often depicted as engineered biological drones operating under Tall Greys or Mantids. Cognitive psychologists such as Susan Clancy and Richard McNally point to sleep paralysis, hypnagogic imagery, false memory formation under hypnosis, and cultural scripts as parsimonious non-extraterrestrial explanations.",
+      "key_witnesses_or_sources": ["Betty & Barney Hill", "Whitley Strieber", "Budd Hopkins", "John Mack", "David Jacobs", "Bob Lazar", "Susan Clancy"],
+      "source_ids": [
+        "src-ca-hill-interrupted-journey",
+        "src-ca-dickinson-zeta-reticuli",
+        "src-ca-strieber-communion",
+        "src-ca-hopkins-intruders",
+        "src-ca-mack-abduction",
+        "src-ca-jacobs-threat",
+        "src-ca-clancy-abducted",
+        "src-ufo-lazar-dreamland-2019"
+      ],
+      "entity_id": "ent-ca-greys"
+    },
+    {
+      "id": "bg-nhi-tall-greys",
+      "name": "Tall Greys",
+      "aliases": ["Tall Grays", "Senior Greys", "Eben Commanders", "Tall Zetas"],
+      "category": "nhi_species",
+      "claimed_origin": "Zeta Reticuli / Orion / Extradimensional or future-human lineages (varies by source)",
+      "reported_appearance_and_traits": "Abduction researchers and modern contactees describe Tall Greys as 5 to 7 feet tall, gaunt, pale to greyish-white, with elongated crania, large almond-shaped dark eyes, and a calm, authoritative demeanor compared to Small Greys. In hierarchical encounter narratives, they are frequently placed in supervisory or diplomatic roles overseeing smaller Grey technicians.",
+      "alleged_intent_and_debates": "Proponents of the hybridization thesis (such as David Jacobs) argue Tall Greys direct medical procedures and manage human-alien hybrid development, whereas contactee narratives like Project Serpo lore depict diplomatic or scientific exchange. Critics and folklorists note that the neat taxonomy separating 'Short' and 'Tall' Greys crystallized largely in late-20th-century hypnotic regression literature and lacks independent physical corroboration.",
+      "key_witnesses_or_sources": ["Budd Hopkins", "David Jacobs", "Raymond Fowler", "John Mack", "Project Serpo lore"],
+      "source_ids": [
+        "src-ca-hopkins-missing-time",
+        "src-ca-jacobs-secret-life",
+        "src-ca-fowler-andreasson",
+        "src-ca-mack-abduction",
+        "src-ufo-project-serpo-lore",
+        "src-ca-exp-kasten-planet-serpo-2013"
+      ],
+      "entity_id": "ent-ca-greys"
+    },
+    {
+      "id": "bg-nhi-nordics-plejaren",
+      "name": "Nordics / Plejaren",
+      "aliases": ["Space Brothers", "Tall Blondes", "Plejaren", "Venusians (1950s contactees)", "Nordic Aliens"],
+      "category": "nhi_species",
+      "claimed_origin": "Pleiades / Plejaren star cluster (shifted from Venus/Mars in 1950s contactee lore)",
+      "reported_appearance_and_traits": "Described in 1950s contactee accounts (George Adamski, George Van Tassel, Orfeo Angelucci) and later by Billy Meier as tall, human-looking beings with fair skin, blonde or light hair, blue eyes, and radiant or serene features, often wearing form-fitting jumpsuits. Meier's FIGU material later clarified his alleged contacts ('Plejaren') came from a parallel dimension slightly shifted from the visible Pleiades.",
+      "alleged_intent_and_debates": "Early contactees framed Nordics as benevolent 'Space Brothers' warning humanity against nuclear weapons and offering spiritual guidance. Subsequent abductee accounts occasionally placed Nordic-looking figures alongside Greys or Reptilians, complicating their uniformly benevolent image. Skeptics and investigators such as Kal Korff have documented extensive photo-hoax allegations around Meier and noted strong parallels between 1950s Nordic imagery and mid-century esoteric and racialized utopian tropes.",
+      "key_witnesses_or_sources": ["George Adamski", "Billy Meier", "George Van Tassel", "Elizabeth Klarer", "Kal Korff"],
+      "source_ids": [
+        "src-ca-adamski-landed",
+        "src-ca-adamski-inside",
+        "src-ca-meier-figu",
+        "src-ca-meier-futureofmankind",
+        "src-ca-korff-spaceships-pleiades",
+        "src-ca-van-tassel-rode"
+      ],
+      "entity_id": "ent-ch-pleiadians"
+    },
+    {
+      "id": "bg-nhi-tall-whites",
+      "name": "Tall Whites (Charles Hall)",
+      "aliases": ["Tall White Aliens", "Range Four Visitors"],
+      "category": "nhi_species",
+      "claimed_origin": "Near Arcturus / deep-space star system (claimed by Charles Hall)",
+      "reported_appearance_and_traits": "In his self-published Millennial Hospitality series, former U.S. Air Force weather observer Charles James Hall describes Tall Whites as roughly 6 to 8 feet tall, extraordinarily pale with chalk-white skin, thin wispy hair, large eyes that wrap slightly around the temples, and fragile bones adapted to lower gravity. Hall states they wore reflective suits and communicated through a mix of broken English and mechanical voice-box translators.",
+      "alleged_intent_and_debates": "Hall characterizes the Tall Whites as pragmatic, deeply protective of their children, and engaged in a long-standing secretive agreement with the U.S. military at Indian Springs (now Creech AFB) near Nellis Range in Nevada. Critics note that Hall's claims rely solely on uncorroborated personal testimony published decades after his 1965–1967 service, with no declassified records, radar logs, or independent military witnesses confirming the alleged base interactions.",
+      "key_witnesses_or_sources": ["Charles James Hall", "Paola Harris (interviews)"],
+      "source_ids": [
+        "src-ca-hall-millennial-hospitality",
+        "src-ca-dolan-alien-agendas"
+      ],
+      "entity_id": "ent-ca-tall-whites"
+    },
+    {
+      "id": "bg-nhi-mantids-insectoids",
+      "name": "Mantids / Insectoids",
+      "aliases": ["Mantis Beings", "Praying Mantis Entities", "Insectoid NHI", "Mantodeans"],
+      "category": "nhi_species",
+      "claimed_origin": "Interdimensional / Sombrero Galaxy / Draco-Orion sector / Unknown (varies by source)",
+      "reported_appearance_and_traits": "Experiencers describe Mantids as tall (6 to 9 feet) bipedal beings resembling praying mantises, with triangular heads, large glossy compound or dark almond eyes, slender articulated limbs, folded forearms, and sometimes purple or dark robes. Reports appear across abduction testimony, hypnotic regressions, and high-dose psychedelic (especially DMT) entity encounters.",
+      "alleged_intent_and_debates": "Within abduction research, Mantids are frequently depicted as calm, senior 'overseers,' geneticists, or surgeons directing Small Greys during procedures. Some experiencers in the FREE survey and John Mack's files describe them as compassionate healers or mentors, while others (such as Karla Turner and David Jacobs) interpret their calm detachment as manipulative or clinical. Cognitive and psychedelic researchers note the striking structural convergence of insectoid archetypes across altered states without assuming literal biological extraterrestrials.",
+      "key_witnesses_or_sources": ["David Jacobs", "Karla Turner", "John Mack", "FREE / CCRI Survey", "Andrew Gallimore"],
+      "source_ids": [
+        "src-ca-jacobs-walking",
+        "src-ca-turner-into-fringe",
+        "src-ca-mack-abduction",
+        "src-ca-free-beyond-ufos",
+        "src-ps-davis-dmt-entity-survey-2020"
+      ],
+      "entity_id": "ent-ca-mantids"
+    },
+    {
+      "id": "bg-nhi-reptilians-draconians",
+      "name": "Reptilians / Draconians / Ciakar",
+      "aliases": ["Draco", "Draconians", "Ciakar", "Alpha Draconians", "Lizard People", "Reptoids"],
+      "category": "nhi_species",
+      "claimed_origin": "Alpha Draconis (Thuban) / Orion / Lower fourth density / Subterranean Earth (varies by source)",
+      "reported_appearance_and_traits": "Modern lore portrays Reptilians as tall (6 to 12 feet) bipedal humanoids with scaly green, brown, or white skin, vertical-slit pupils, ridged skulls, claws, and occasionally tails or wings (in 'Ciakar' royal caste accounts). They figure prominently in David Icke's conspiracy writings, Alex Collier's Andromeda lore, Elena Danaan's star-nation taxonomy, and certain abduction accounts such as Kelly Cahill's.",
+      "alleged_intent_and_debates": "Most esoteric and conspiracy narratives cast Alpha Draconians as predatory, hierarchical, or 'Service-to-Self' manipulators feeding on human fear ('loosh') or controlling institutions behind the scenes; by contrast, a minority of channeled sources portray some reptilian lineages as neutral or evolving. Historians of conspiracy and folklore (Michael Barkun, David Rothschild) trace modern 'lizard elite' motifs to Robert E. Howard's 1929 pulp fiction, theosophical serpent myths, and antisemitic tropes repurposed in late-20th-century conspiracy culture.",
+      "key_witnesses_or_sources": ["David Icke", "Alex Collier", "Kelly Cahill", "Elena Danaan", "Michael Barkun"],
+      "source_ids": [
+        "src-ca-icke-biggest-secret",
+        "src-ml-david-icke-platform",
+        "src-ca-collier-sacred-ground",
+        "src-ca-exp-kelly-cahill-1996",
+        "src-ca-danaan-gift-stars",
+        "src-ml-exp-barkun-culture-of-conspiracy-2003"
+      ],
+      "entity_id": "ent-ca-reptilians"
+    },
+    {
+      "id": "bg-nhi-subterranean-reptilians-lacerta",
+      "name": "Subterranean Reptilians (Lacerta Files)",
+      "aliases": ["Lacerta", "Indigenous Reptilians", "Saurian Terrestrials"],
+      "category": "nhi_species",
+      "claimed_origin": "Subterranean caverns of Earth (allegedly evolved from Cretaceous dinosaurs)",
+      "reported_appearance_and_traits": "According to the anonymously circulated 1999–2000 'Lacerta Files' internet interviews, 'Lacerta' claimed to be a female member of an indigenous reptilian species that evolved alongside primates and retreated underground roughly 65 million years ago. The text describes smooth greenish-beige scales, slit pupils, cold-blooded thermoregulation, and a telepathic ability to project a human-looking mental disguise.",
+      "alleged_intent_and_debates": "Unlike the Draconian invader mythos, the Lacerta text depicts subterranean reptilians as territorial, technologically advanced Earth natives who are wary of both humans and alleged extraterrestrial factions (such as the 'Illojim'). Online folklore analysts treat the files as a classic turn-of-the-millennium internet hoax/creative-fiction narrative signed by 'Ole K.' in Sweden, with no verifiable witnesses, physical artifacts, or corroborated geological evidence.",
+      "key_witnesses_or_sources": ["'Ole K.' (Lacerta Files, 1999–2000)"],
+      "source_ids": [
+        "src-ml-lacerta-files-1999-2000",
+        "src-ca-tonnies-cryptoterrestrials"
+      ],
+      "entity_id": "ent-ml-lacerta"
+    },
+    {
+      "id": "bg-nhi-pleiadians",
+      "name": "Pleiadians",
+      "aliases": ["Pleiadian Collectives", "Family of Taygeta", "Seven Sisters Beings"],
+      "category": "nhi_species",
+      "claimed_origin": "Pleiades open star cluster (Taygeta, Maia, Alcyone, etc.) / Higher density or future timeline",
+      "reported_appearance_and_traits": "Channeled sources such as Barbara Marciniak, Barbara Hand Clow, Lyssa Royal Holt, and modern social-media account Kabamur (Family of Taygeta) describe Pleiadians as luminous, human-like beings residing in higher vibrational densities or future evolutionary timelines. Visually, they are commonly likened to Nordic-type humanoids associated with sound, light-language, emotional healing, and galactic ancestry lore.",
+      "alleged_intent_and_debates": "Marciniak's Pleiadians frame themselves as 'renegades' and descendants of future humans assisting Earth's shift from a controlled frequency into greater consciousness, emphasizing sovereignty and DNA metaphors. Skeptical scholars of modern esotericism observe that 'Pleiadian' cosmologies synthesize 1950s contactee imagery, theosophical root-race evolution, and late-20th-century New Age therapeutic language, while astronomers note the Pleiades cluster is far too young (roughly 100 million years old) to have hosted complex biological evolution on rocky planets.",
+      "key_witnesses_or_sources": ["Barbara Marciniak", "Barbara Hand Clow", "Lyssa Royal Holt", "Kabamur / Family of Taygeta", "Billy Meier"],
+      "source_ids": [
+        "src-ch-marciniak-family-of-light",
+        "src-ch-marciniak-earth",
+        "src-ch-pleiadian-agenda",
+        "src-ch-prism-of-lyra",
+        "src-cp-r3-family-of-taygeta-shift",
+        "src-is-r3-kabamur-taygeta-x"
+      ],
+      "entity_id": "ent-ch-pleiadians"
+    },
+    {
+      "id": "bg-nhi-arcturians",
+      "name": "Arcturians",
+      "aliases": ["Arcturian Council", "Arcturian Collective", "Keepers of the Fifth Dimension"],
+      "category": "nhi_species",
+      "claimed_origin": "Arcturus (Alpha Boötis) star system / 5th–9th density non-physical realms",
+      "reported_appearance_and_traits": "Channeled accounts (e.g., Edgar Cayce's early references, David K. Miller, Tom Kenyon, and Daniel Scranton) depict Arcturians as tall, slender, blue-skinned or radiant non-physical light beings with elongated heads and serene almond eyes. Many sources describe them as operating primarily in 5th-to-9th-dimensional energy states rather than solid biological bodies.",
+      "alleged_intent_and_debates": "Arcturian messages almost universally emphasize spiritual healing, heart-centered ascension, emotional processing, and guidance through humanity's 'frequency shift,' functioning as therapeutic-esoteric teachings. Outside channeling communities, astrophysicists note Arcturus is an ancient metal-poor red giant star unlikely to support Earth-like biospheres, and historians classify Arcturian lore as an offshoot of late-20th-century New Age channeling built on Edgar Cayce's brief 1930s remarks.",
+      "key_witnesses_or_sources": ["Edgar Cayce", "David K. Miller", "Tom Kenyon", "Norma Milanovich"],
+      "source_ids": [
+        "src-ch-exp-kenyon-arcturian-anthology",
+        "src-ch-exp-miller-connecting-arcturians",
+        "src-es-cayce-are-readings-archive",
+        "src-ca-free-beyond-ufos"
+      ],
+      "entity_id": "ent-ch-arcturian-council"
+    },
+    {
+      "id": "bg-nhi-sirians",
+      "name": "Sirians",
+      "aliases": ["Sirian High Council", "Sirius A & B Beings", "Dog Star Civilizations"],
+      "category": "nhi_species",
+      "claimed_origin": "Sirius binary star system (Sirius A / Sirius B) / Sirius C (esoteric lore)",
+      "reported_appearance_and_traits": "Across esoteric and channeled traditions, Sirians are portrayed diversely: sometimes as tall blue-skinned or feline/canine-featured humanoids, sometimes as aquatic or cetacean-linked intelligences (echoing Dogon Nommo mythology popularized by Robert Temple), and in other sources as geometric light beings. Patricia Cori, Ashayana Deane, and Lyssa Royal Holt describe distinct factions associated with Sirius A and B.",
+      "alleged_intent_and_debates": "Sirians are frequently credited in esoteric lore with seeding ancient Egyptian mystery schools, sacred geometry, and spiritual stewardship alongside the Pleiadians, while some channeled sources (such as Ra or Deane) mention complex karmic or genetic interventions. Anthropologists—most notably Walter van Beek—critique the claim that Dogon traditions preserved prehistoric knowledge of Sirius B's white-dwarf orbit, arguing those details likely entered Dogon accounts through 20th-century European contact.",
+      "key_witnesses_or_sources": ["Robert Temple", "Patricia Cori", "Lyssa Royal Holt", "Sheldan Nidle", "Walter van Beek (critique)"],
+      "source_ids": [
+        "src-am-temple-sirius-mystery",
+        "src-am-van-beek-dogon-critique",
+        "src-ch-exp-cori-cosmos-of-soul",
+        "src-ch-nidle-galactic-human",
+        "src-ch-prism-of-lyra"
+      ],
+      "entity_id": "ent-ca-sirians"
+    },
+    {
+      "id": "bg-nhi-lyrans",
+      "name": "Lyrans",
+      "aliases": ["Lyran-Vega Lineages", "Elder Humanoids", "Feline Lyrans"],
+      "category": "nhi_species",
+      "claimed_origin": "Lyra constellation (historic seed-world of galactic humanoids in modern esoteric lore)",
+      "reported_appearance_and_traits": "In Lyssa Royal Holt's Prism of Lyra (1989) and subsequent star-nation mythologies, Lyrans are described as the ancient, tall, broad-shouldered progenitor humanoid species from which Pleiadians, Vegans, Sirians, and terrestrial humans allegedly descend. Later SSP and galactic-history writers (e.g., Alex Collier, Elena Danaan) added leonine or feline-humanoid archetypes alongside classic humanoids.",
+      "alleged_intent_and_debates": "Lyran lore serves primarily as an origin myth within modern channeled galactic history, depicting an ancient cradle civilization shattered by conflicts with Draconian or Orion empires, triggering diaspora migrations across the Milky Way. Historians of religion and skepticism treat the Lyran narrative as a modern myth-making synthesis combining sci-fi space-opera tropes with theosophical root-race genealogy.",
+      "key_witnesses_or_sources": ["Lyssa Royal Holt", "Alex Collier", "Elena Danaan", "Ashayana Deane"],
+      "source_ids": [
+        "src-ch-prism-of-lyra",
+        "src-ch-lyssa-royal-contact-books",
+        "src-ca-collier-sacred-ground",
+        "src-ca-danaan-gift-stars"
+      ],
+      "entity_id": "ent-ch-lyran-civilization"
+    },
+    {
+      "id": "bg-nhi-vegans",
+      "name": "Vegans",
+      "aliases": ["Vega Star System Beings", "Vega-Lyran Lineage"],
+      "category": "nhi_species",
+      "claimed_origin": "Vega (Alpha Lyrae) in the constellation Lyra",
+      "reported_appearance_and_traits": "Derived largely from Lyssa Royal Holt's Prism of Lyra and mid-to-late-20th-century galactic-lore syntheses, Vegans are portrayed as tall, darker-skinned, often slender humanoids with high cheekbones and distinct eyes, described as disciplined, philosophical, and deeply attuned to ritual and law. They are framed as a sister branch to the lighter-complected Lyran-Pleiadian diaspora.",
+      "alleged_intent_and_debates": "Within channeled galactic history, Vegans are typically depicted as ancient mediators, mystics, and scientists who split philosophically from mainstream Lyrans before seeding colonies across Orion and Sirius. Outside esoteric literature, there is no observational or historical evidence for a Vegan civilization; astronomers note Vega is a very young A-type star (~455 million years old) with a dusty debris disk.",
+      "key_witnesses_or_sources": ["Lyssa Royal Holt", "Keith Priest", "Elena Danaan"],
+      "source_ids": [
+        "src-ch-prism-of-lyra",
+        "src-ch-lyssa-royal-contact-books",
+        "src-ca-danaan-gift-stars"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-nhi-andromedans",
+      "name": "Andromedans (Alex Collier)",
+      "aliases": ["Zenatae Andromedans", "Moraney & Vissaeus (Collier's contacts)"],
+      "category": "nhi_species",
+      "claimed_origin": "Andromeda constellation (specifically the Zenatae star system, per Alex Collier)",
+      "reported_appearance_and_traits": "Contactee Alex Collier describes the Andromedans he allegedly met beginning in childhood as tall (up to 7–8 feet), hairless, light-blue-skinned humanoids who communicate holographically and telepathically. They are described as residing on massive biosphere mother-ships and living for thousands of Earth years within a fifth-density society.",
+      "alleged_intent_and_debates": "Collier portrays Andromedans as benevolent educators and members of an Andromeda Council advocating human self-responsibility, warning against alleged Draconian and Grey genetic manipulation, and lecturing on suppressed Earth history. Critics point out that Collier's claims lack physical evidence, independent witnesses, or verifiable astronomical predictions, and note that his narratives blend 1990s exopolitics with New Age ascension and conspiracy themes.",
+      "key_witnesses_or_sources": ["Alex Collier", "Val Valerian (interviews)"],
+      "source_ids": [
+        "src-ca-collier-sacred-ground",
+        "src-ca-collier-site",
+        "src-ca-dolan-alien-agendas"
+      ],
+      "entity_id": "ent-ca-alex-collier"
+    },
+    {
+      "id": "bg-nhi-essassani",
+      "name": "Essassani (Bashar)",
+      "aliases": ["Sassani", "Bashar's Civilization", "Third Hybrid Race"],
+      "category": "nhi_species",
+      "claimed_origin": "Essassani (parallel-reality planet allegedly in the Orion sector, ~500 light-years away)",
+      "reported_appearance_and_traits": "Channeled exclusively through Darryl Anka since 1983, Bashar describes the Essassani as a quasi-physical, fifth-density hybrid species combining human and Grey genetics, standing roughly 5 feet tall with pale greyish-tinted skin, large dark eyes, and minimal hair. They are depicted as living in a harmonious, telepathic civilization focused on joy, synchronicity, and parallel-reality mechanics.",
+      "alleged_intent_and_debates": "Bashar's teachings serve primarily as pragmatic self-help and metaphysical philosophy centered on the 'Formula' (acting on one's highest excitement with zero insistence on outcome), framing open contact with Earth as a probabilistic future event. Skeptics classify the Essassani as a classic creative-channeling persona, noting Anka's background as a Hollywood special-effects artist and the unfalsifiability of parallel-reality contact timelines.",
+      "key_witnesses_or_sources": ["Darryl Anka (Bashar)", "First Contact documentary (2016)"],
+      "source_ids": [
+        "src-ch-bashar-blueprint",
+        "src-ch-bashar-new-metaphysics",
+        "src-ch-bashar-first-contact-doc",
+        "src-ch-bashar-formula-seminars",
+        "src-ch-bashar-org"
+      ],
+      "entity_id": "ent-ch-essassani"
+    },
+    {
+      "id": "bg-nhi-krulians",
+      "name": "Krulians (Mythi)",
+      "aliases": ["Mythi", "Krulian Civilizations", "Andromeda-Sector Allies (Captain Bill)"],
+      "category": "nhi_species",
+      "claimed_origin": "Krul / Andromeda-associated star system (per Captain Bill's online transcripts)",
+      "reported_appearance_and_traits": "Introduced in the early 2010s through online Q&A posts attributed to 'Captain Bill' (a Brazilian interlocutor), the Krulian envoy 'Mythi' is described as an older, wise, human-like extraterrestrial scientist working aboard a deep-space survey vessel near Earth. The transcripts portray Krulians as pragmatic, dry-humored engineers operating within a vast multi-species 'Galactic Community' managing planetary quarantines.",
+      "alleged_intent_and_debates": "Unlike overtly devotional New Age channelings, the Mythi/Krulian transcripts frame cosmic governance in starkly technocratic terms—describing solar cycles, colony transfers, geopolitical elites, and non-interference treaties. Because the material appeared solely as anonymous blog and YouTube text logs without independent witnesses or physical documentation, researchers treat it as modern internet exopolitics lore rather than corroborated contact.",
+      "key_witnesses_or_sources": ["Captain Bill", "Mythi archive mirrors"],
+      "source_ids": [
+        "src-ch-mythi-captain-bill",
+        "src-ch-mythi-archive-mirrors",
+        "src-ml-captain-bill-mythi"
+      ],
+      "entity_id": "ent-ch-mythi"
+    },
+    {
+      "id": "bg-nhi-blue-avians",
+      "name": "Blue Avians (SSP Lore)",
+      "aliases": ["Sphere Being Alliance", "Raw-Tear-Eir", "Sixth-Density Bird Beings"],
+      "category": "nhi_species",
+      "claimed_origin": "Sixth-density / Cosmic 'Sphere Being Alliance' (per Corey Goode)",
+      "reported_appearance_and_traits": "Popularized in 2014–2015 by Secret Space Program (SSP) claimant Corey Goode and promoted on Gaia TV's Cosmic Disclosure alongside David Wilcock, Blue Avians are described as roughly 8-foot-tall humanoid birds covered in iridescent blue feathers, communicating telepathically with hand gestures and linked to the Law of One's 'Ra' entity. Goode also alleged they operated giant invisible spheres regulating solar-system energy.",
+      "alleged_intent_and_debates": "Goode depicted Blue Avians as benevolent guides demanding humans shift toward love, forgiveness, and 'Service-to-Others' before receiving full cosmic disclosure. However, the Blue Avian narrative has faced intense scrutiny and public dispute: veteran ufologists rejected its lack of evidence, critics noted its heavy borrowing from LL Research's Law of One, and federal trademark/defamation litigation (Corey Goode v. Gaia, Inc. / Roger Richards, 2020–2023) surfaced depositions where Goode acknowledged elements of his SSP stories functioned as intellectual property and personal mythos.",
+      "key_witnesses_or_sources": ["Corey Goode", "David Wilcock", "Gaia TV Cosmic Disclosure", "Federal litigation records"],
+      "source_ids": [
+        "src-ca-goode-blue-avians-litigation",
+        "src-ml-corey-goode-ssp-lawsuit",
+        "src-ml-exp-wilcock-ascension-mysteries-2016",
+        "src-ch-ra-material-book-1"
+      ],
+      "entity_id": "ent-ca-blue-avians"
+    },
+    {
+      "id": "bg-nhi-hybrids-hubrids",
+      "name": "Hybrids / Hubrids",
+      "aliases": ["Human-Alien Hybrids", "Hybrid Children", "Hubrids (David Jacobs)", "Star Kids"],
+      "category": "nhi_species",
+      "claimed_origin": "Alleged genetic-engineering programs combining human and Grey/NHI DNA",
+      "reported_appearance_and_traits": "In abduction literature, Hybrids are described across developmental stages from frail, pale, large-headed infants in nursery rooms to nearly indistinguishable human-looking adults ('Hubrids' in David Jacobs's terminology) who allegedly retain subtle telepathic abilities and unusual eyes or demeanor. Experiencers often report recurring dreams or regressions of being asked to hold, nurse, or mentor these children.",
+      "alleged_intent_and_debates": "The alleged agenda behind hybridization represents the sharpest fracture in abduction studies: David Jacobs and Budd Hopkins frame Hubrids as a covert replacement or infiltration force integrating into human society, while Bashar, Dolores Cannon, and John Mack's spiritual-awakening cases interpret hybrids as evolutionary bridges, compassionate caregivers, or future-earth adaptations. Skeptical psychologists attribute hybrid narratives to deep emotional scripts around parenthood, hypnosis-induced confabulation, and shared cultural tropes.",
+      "key_witnesses_or_sources": ["David Jacobs", "Budd Hopkins", "John Mack", "Dolores Cannon", "Darryl Anka (Bashar)"],
+      "source_ids": [
+        "src-ca-jacobs-walking",
+        "src-ca-jacobs-threat",
+        "src-ca-hopkins-intruders",
+        "src-ca-mack-abduction",
+        "src-nd-cannon-custodians",
+        "src-ch-bashar-first-contact-doc"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-nhi-anunnaki",
+      "name": "Anunnaki (Sumerian vs. Sitchin)",
+      "aliases": ["Anunna", "Anunnaku", "Those Who from Heaven to Earth Came (Sitchin gloss)"],
+      "category": "nhi_species",
+      "claimed_origin": "Mesopotamian underworld/heavenly pantheon (academic) vs. Planet Nibiru (Sitchin)",
+      "reported_appearance_and_traits": "In authentic Sumerian and Akkadian cuneiform texts (such as Enki and Ninhursag, Atrahasis, and Enuma Elish), the Anunnaki are the senior chthonic and cosmic deities of the Mesopotamian pantheon, depicted anthropomorphically as great kings and judges dwelling in heaven and the underworld. Zecharia Sitchin's 1976 The 12th Planet reinterpreted them as flesh-and-blood ancient astronauts from a rogue 10th planet, 'Nibiru,' who supposedly came to Earth 450,000 years ago to mine gold.",
+      "alleged_intent_and_debates": "Sitchin claimed the Anunnaki (led by Enlil and Enki) genetically engineered Homo sapiens as slave laborers and fought dynastic nuclear wars across the ancient Near East. Assyriologists and ancient-languages scholars—most famously Michael Heiser—exhaustively refute Sitchin's etymologies and astronomical claims, demonstrating that Sumerian texts never describe Nibiru as a 3,600-year inhabited planet, gold-mining expeditions, or astronaut genetics.",
+      "key_witnesses_or_sources": ["Sumerian & Akkadian cuneiform tablets", "Zecharia Sitchin", "Michael Heiser (critique)", "Irving Finkel"],
+      "source_ids": [
+        "src-am-atrahasis-dalley",
+        "src-am-enuma-elish",
+        "src-am-exp-enki-and-ninhursag",
+        "src-am-sitchin-12th-planet",
+        "src-am-heiser-sitchiniswrong",
+        "src-am-etcsl"
+      ],
+      "entity_id": "ent-am-anunnaki"
+    },
+    {
+      "id": "bg-nhi-igigi",
+      "name": "Igigi",
+      "aliases": ["Igigu", "Younger Gods of Heaven"],
+      "category": "nhi_species",
+      "claimed_origin": "Mesopotamian heavenly realm (junior divine labor class)",
+      "reported_appearance_and_traits": "In Old Babylonian texts such as the Atrahasis epic and Enuma Elish, the Igigi are the younger, lesser gods tasked with heavy labor—digging the Tigris and Euphrates rivers and maintaining the cosmos—under the authority of the elder Anunnaki. In modern ancient-astronaut reinterpretations, the Igigi are cast as orbital shuttle crews, Martian base workers, or lower-ranking extraterrestrial technicians.",
+      "alleged_intent_and_debates": "According to Atrahasis, the Igigi staged a violent labor strike and surrounded Enlil's house, prompting Enki to fashion humanity from clay and the blood of a slain god to assume the gods' toil. Mainstream Assyriology reads this strictly as a mythic etiology explaining human mortality, labor, and cultic sacrifice, whereas alternative-history authors (e.g., Sitchin, Billy Carson) literalize the myth as an off-world worker revolt.",
+      "key_witnesses_or_sources": ["Atrahasis Epic", "Enuma Elish", "Stephanie Dalley (translation)"],
+      "source_ids": [
+        "src-am-atrahasis-dalley",
+        "src-am-enuma-elish",
+        "src-am-sitchin-12th-planet",
+        "src-am-heiser-sitchiniswrong"
+      ],
+      "entity_id": "ent-am-igigi"
+    },
+    {
+      "id": "bg-nhi-watchers-nephilim",
+      "name": "Watchers / Nephilim",
+      "aliases": ["Grigori", "Benei Elohim", "Sons of God", "Fallen Angels", "Giants (Gibborim)"],
+      "category": "nhi_species",
+      "claimed_origin": "Heavenly Divine Council (Second Temple Judaism & Apocrypha) / Extraterrestrials (ancient-alien lore)",
+      "reported_appearance_and_traits": "The Book of Watchers in 1 Enoch, the Book of Jubilees, and the Qumran Book of Giants describe the Watchers (led by Semyaza and Azazel) as heavenly angels who descended to Mount Hermon, took human wives, and fathered giant offspring known as the Nephilim. Genesis 6:1–4 preserves a terse, enigmatic parallel mentioning 'sons of God' and 'mighty men of old.'",
+      "alleged_intent_and_debates": "In apocalyptic Second Temple theology, the Watchers corrupted humanity by revealing forbidden arts (metallurgy, weaponry, cosmetics, sorcery, and astrology), provoking the Great Flood and the binding of rogue angels. Ancient-astronaut writers (Erich von Däniken, Paul Wallis) reinterpret the Watchers as physical extraterrestrials transferring advanced technology and hybridizing with humans. Biblical scholars like Michael Heiser analyze them strictly within ancient Near Eastern divine-council polemics rather than as literal UFO visitors.",
+      "key_witnesses_or_sources": ["1 Enoch", "Book of Giants (Dead Sea Scrolls)", "Book of Jubilees", "Michael Heiser"],
+      "source_ids": [
+        "src-am-1-enoch",
+        "src-am-book-of-giants",
+        "src-am-book-of-jubilees",
+        "src-am-heiser-unseen-realm",
+        "src-am-r3-reed-fallen-angels",
+        "src-am-von-daniken-chariots"
+      ],
+      "entity_id": "ent-am-watchers"
+    },
+    {
+      "id": "bg-nhi-extratempestrials-jrod",
+      "name": "Extratempestrials / Future Humans (Masters; P-45 & P-52 J-Rod Lore)",
+      "aliases": ["Future Humans", "Time-Traveling Hominids", "J-Rod", "P-45", "P-52"],
+      "category": "nhi_species",
+      "claimed_origin": "Future Earth timelines (ranging from tens of thousands to millions of years ahead)",
+      "reported_appearance_and_traits": "Biological anthropologist Michael Masters argues that the bipedal, large-headed, small-faced morphology reported for 'Greys' mirrors long-term evolutionary trends in human encephalization and neoteny, proposing they could be future-human 'extratempestrials.' Separately, late-1990s/2000s online whistle-blower lore attributed to Dan Burisch describes captive future-human 'J-Rod' entities from timelines 45,000 ('P-45') and 52,000 ('P-52') years ahead.",
+      "alleged_intent_and_debates": "Masters frames future-human visits as anthropological or genetic-salvage missions conducted with strict temporal caution, treating the hypothesis as an exploratory scientific alternative to interstellar travel. Conversely, the Burisch P-45/P-52 J-Rod lore—complete with 'Project Looking Glass' and S-4 stargate narratives—has drawn heavy skeptical scrutiny for inconsistent credentials, unverified claims, and absence of independent corroboration.",
+      "key_witnesses_or_sources": ["Michael P. Masters", "Dan Burisch (P-45/P-52 J-Rod lore)", "Richard Dolan"],
+      "source_ids": [
+        "src-ca-masters-ifo",
+        "src-cp-r3-masters-tempestrial-2022",
+        "src-cp-r3-burisch-p45-p52-jrod-lore",
+        "src-cp-r3-burisch-skeptical-scrutiny",
+        "src-ml-project-looking-glass-burisch"
+      ],
+      "entity_id": "ent-ml-j-rod"
+    },
+    {
+      "id": "bg-nhi-dmt-machine-elves",
+      "name": "DMT Machine Elves / Tykes",
+      "aliases": ["Self-Transforming Machine Elves", "Clockwork Elves", "Fractilian Tykes", "DMT Entities"],
+      "category": "nhi_species",
+      "claimed_origin": "DMT hyperspace / Neuro-phenomenological endogenous realm (debated)",
+      "reported_appearance_and_traits": "Coined by Terence McKenna after high-dose smoked N,N-DMT experiences, 'self-transforming machine elves' are described as hyper-animated, jeweled, geometric, trickster-like beings that sing or fold impossible visual objects into existence while urging observers to 'pay attention' and 'do what we are doing.' Clinical studies by Rick Strassman (1990s) and large-scale surveys by Alan Davis et al. (2020) show frequent reports of intelligent, communicative entities during breakthrough DMT states.",
+      "alleged_intent_and_debates": "Neuropharmacologists and cognitive scientists (e.g., Robin Carhart-Harris, Christopher Timmermann) view machine elves as dramatic predictive-processing artifacts generated by disrupted cortical hierarchy and heightened serotonin-2A signaling. Philosophers and theorists like Andrew Gallimore propose an 'alien information theory' model wherein DMT may tune brain receivers into non-ordinary informational environments. Experiencers themselves remain divided between viewing them as autonomous intelligences and as symbolic facets of the psyche.",
+      "key_witnesses_or_sources": ["Terence McKenna", "Rick Strassman", "Andrew Gallimore", "Alan Davis et al. (2020)", "Christopher Timmermann"],
+      "source_ids": [
+        "src-ps-mckenna-true-hallucinations",
+        "src-ps-strassman-spirit-molecule",
+        "src-ps-davis-dmt-entity-survey-2020",
+        "src-ps-gallimore-alien-info-theory",
+        "src-ps-michael-luke-dmt-other-2021",
+        "src-ps-timmermann-dmt-eeg-2019"
+      ],
+      "entity_id": "ent-ps-machine-elves"
+    },
+    {
+      "id": "bg-nhi-ayahuasca-mother-serpent",
+      "name": "Ayahuasca Mother / Cosmic Serpent",
+      "aliases": ["Madre Ayahuasca", "La Madre", "Cosmic Serpent", "Mother Vine"],
+      "category": "nhi_species",
+      "claimed_origin": "Amazonian shamanic spirit realm / Entheogenic visionary ecology",
+      "reported_appearance_and_traits": "Across indigenous Amazonian vegetalismo (such as Shipibo-Conibo traditions) and modern Western ayahuasca ceremonies, participants frequently encounter a towering, intelligent feminine presence ('Madre Ayahuasca') or gigantic iridescent serpents (anacondas/boas) entwined with luminous geometric patterns (kené). The entity is commonly described as teaching through visions, visceral purging, melodies (icaros), and uncompromising emotional truth.",
+      "alleged_intent_and_debates": "Traditional curanderos regard the Mother/Serpent as a literal, sentient plant-teacher spirit mediating healing, divination, and ecological wisdom. Anthropologist Jeremy Narby famously speculated that serpent visions reflect intuitive perception of DNA's double helix, whereas cognitive psychologist Benny Shanon interprets them as culturally primed archetypes emerging from amplified associative cognition and visual-cortex excitation.",
+      "key_witnesses_or_sources": ["Luis Eduardo Luna", "Pablo Amaringo", "Jeremy Narby", "Benny Shanon", "Michael Harner"],
+      "source_ids": [
+        "src-ps-narby-cosmic-serpent",
+        "src-ps-luna-vegetalismo",
+        "src-ps-luna-amaringo-visions",
+        "src-ps-shanon-antipodes",
+        "src-ps-harner-hallucinogens-shamanism"
+      ],
+      "entity_id": "ent-ps-ayahuasca-mother"
+    },
+    {
+      "id": "bg-nhi-salvia-entities",
+      "name": "Salvia Entities",
+      "aliases": ["Lady Salvia", "La Pastora", "Shepherdess", "Salvia Wheel Entities"],
+      "category": "nhi_species",
+      "claimed_origin": "Dissociative-visionary state induced by Salvia divinorum (kappa-opioid receptor agonist)",
+      "reported_appearance_and_traits": "Users of Salvia divinorum—and Mazatec traditional practitioners who honor the plant as 'La Pastora' (the Shepherdess)—describe bizarre architectural or conveyor-belt realms populated by flat, cartoonish, or faceless beings, towering wheels, and an unmistakable watchful feminine presence. Unlike classic serotonergic psychedelics, Salvia visions often involve sensations of being unzipped, merged into furniture, or observed by amused, slightly aloof entities.",
+      "alleged_intent_and_debates": "Ethnobotanists such as Daniel Siebert and folklorists document how Mazatec rituals treat La Pastora as a gentle healing spirit best approached with chewing/tincture methods in quiet darkness. Neuroscientists point to Salvia's unique active compound (salvinorin A) selectively activating kappa-opioid receptors in the claustrum, disrupting conscious integration and producing striking somatic-dissociative agency illusions without invoking literal external entities.",
+      "key_witnesses_or_sources": ["Daniel Siebert", "Salvia entity-lore archives"],
+      "source_ids": [
+        "src-ps-siebert-salvia-1994",
+        "src-ps-arthur-salvia-entity-lore"
+      ],
+      "entity_id": "ent-ps-salvia-entities"
+    },
+    {
+      "id": "bg-nhi-shadow-beings",
+      "name": "Shadow Beings",
+      "aliases": ["Shadow People", "Hat Man", "Old Hag", "Night-Terror Intruders"],
+      "category": "nhi_species",
+      "claimed_origin": "Liminal astral/interdimensional threshold vs. sleep-paralysis neurology",
+      "reported_appearance_and_traits": "Across cultures and historical eras, witnesses report silhouette-like humanoids—often darker than the surrounding darkness—standing at the foot of the bed, darting across peripheral vision, or wearing a wide-brimmed hat or trench coat (the modern 'Hat Man'). They are rarely associated with detailed facial features and almost always evoke sudden dread, freezing, or pressure on the chest.",
+      "alleged_intent_and_debates": "Paranormal investigators and esoteric authors sometimes interpret shadow beings as low-vibrational astral entities, djinn, or interdimensional observers feeding on fear. Sleep medicine and folklore researchers decisively link the vast majority of bedroom shadow-figure encounters to REM sleep paralysis coupled with threat-activated vigilance circuitry in the amygdala and hypnagogic hallucinations—though anomalous waking, daytime, and shared-witness reports keep debate alive in paranormal subcultures.",
+      "key_witnesses_or_sources": ["Susan Clancy", "Rosemary Ellen Guiley", "Patrick Harpur", "Coast to Coast AM archives"],
+      "source_ids": [
+        "src-ca-clancy-abducted",
+        "src-ca-mcnally-clancy-2005",
+        "src-my-guiley-vengeful-djinn",
+        "src-ca-exp-harpur-daimonic-reality-1994"
+      ],
+      "entity_id": "ent-ca-shadow-beings"
+    },
+    {
+      "id": "bg-nhi-fairies-tuatha-de-danann",
+      "name": "Fairies / Sídhe / Tuatha Dé Danann",
+      "aliases": ["The Good Folk", "Aos Sí", "Celtic Sídhe", "Tuatha Dé Danann", "Gentry"],
+      "category": "nhi_species",
+      "claimed_origin": "Otherworld / Hollow hills (sídhe mounds) / Parallel dimension (folklore & Vallee)",
+      "reported_appearance_and_traits": "In the medieval Irish Lebor Gabála Érenn, the Tuatha Dé Danann are a radiant, magically gifted race who arrive in Ireland on dark clouds, rule before the Milesians, and eventually retreat underground into burial mounds as the Aos Sí (fairies). Folklorist W.Y. Evans-Wentz cataloged centuries of oral testimony describing both diminutive and tall, aristocratic, glittering beings capable of glamour, abductions, and distorting time ('fairy time').",
+      "alleged_intent_and_debates": "Folklore portrays the Sídhe as deeply ambiguous—alternately generous, jealous, mischievous, and dangerous, exchanging human infants for changelings or holding travelers for decades in perceived hours. In Passport to Magonia (1969), Jacques Vallée famously mapped striking structural parallels between medieval fairy-abduction lore and modern UFO/Grey abductions, proposing a single enduring non-human 'control system' wearing culturally updated masks. Mainstream historians treat the Tuatha Dé Danann as euhemerized pre-Christian Celtic deities.",
+      "key_witnesses_or_sources": ["Lebor Gabála Érenn", "W.Y. Evans-Wentz", "Jacques Vallée", "Patrick Harpur"],
+      "source_ids": [
+        "src-am-exp-lebor-gabala-erenn",
+        "src-ca-evans-wentz-fairy-faith",
+        "src-ca-vallee-magonia",
+        "src-my-evans-wentz-fairy-faith",
+        "src-ca-exp-harpur-daimonic-reality-1994"
+      ],
+      "entity_id": "ent-ca-fairies-djinn"
+    },
+    {
+      "id": "bg-nhi-djinn",
+      "name": "Djinn (Jinn)",
+      "aliases": ["Jinn", "Genii", "Ifrit", "Marid", "Smokeless-Fire Beings"],
+      "category": "nhi_species",
+      "claimed_origin": "Parallel subtle-physical realm described in pre-Islamic Arabian & Quranic cosmology",
+      "reported_appearance_and_traits": "According to the Quran (e.g., Surah Al-Hijr 15:27, Surah Ar-Rahman 55:15) and classical Islamic tradition, Djinn are intelligent beings possessing free will, created from 'smokeless fire' (subtle energy or plasma-like substance). They are traditionally described as normally invisible to human eyes yet capable of shapeshifting into humans, animals (especially black dogs or serpents), shadows, or luminous orbs.",
+      "alleged_intent_and_debates": "Like humans, Djinn are regarded in Islamic theology as morally varied—including pious believers, mischievous tricksters, and hostile Shayatin—living in parallel societies near ruins, deserts, and water. Modern paranormal investigators (e.g., Rosemary Ellen Guiley, Jacques Vallée) frequently compare Djinn characteristics—shapeshifting, tricksterism, poltergeist activity, and intimate attachments—to UFO/high-strangeness and abduction reports.",
+      "key_witnesses_or_sources": ["Quran & classical Hadith", "Ibn Arabi", "Rosemary Ellen Guiley", "Jacques Vallée"],
+      "source_ids": [
+        "src-am-r3-quran-iblis-angels",
+        "src-ca-guiley-djinn-connection",
+        "src-my-guiley-vengeful-djinn",
+        "src-am-r3-awn-satans-tragedy-iblis"
+      ],
+      "entity_id": "ent-my-djinn"
+    },
+    {
+      "id": "bg-nhi-cryptoterrestrials",
+      "name": "Cryptoterrestrials",
+      "aliases": ["Hidden Terrestrials", "Earth-Bound NHI", "CTH Entities"],
+      "category": "hidden_or_interdimensional_civ",
+      "claimed_origin": "Earth (hidden subterranean, undersea, remote, or ancient-hominin lineages)",
+      "reported_appearance_and_traits": "Coined and systematized by Mac Tonnies in The Cryptoterrestrials (2010), the hypothesis proposes that many alleged 'aliens' are actually indigenous, technologically advanced non-human or divergent-hominin civilizations sharing Earth secretly alongside humanity. In 2024, Harvard researchers Tim Lomas, Brendan Case, and Michael Paul Masters published an exploratory paper reviewing four broad subtypes: human, hominid/theropod, former extraterrestrial, and magical/earth-spirit cryptoterrestrials.",
+      "alleged_intent_and_debates": "Proponents argue a terrestrial origin solves the vast energetic barrier of interstellar travel and explains why alleged NHI look remarkably humanoid, breathe Earth's air, and exhibit keen interest in nuclear sites and oceans. Skeptics counter that maintaining an undetectable, technologically superior civilization on Earth leaves no credible genomic, archaeological, or satellite footprint, and critics treated Lomas et al. (2024) as speculative thought-experimentation rather than empirical evidence.",
+      "key_witnesses_or_sources": ["Mac Tonnies", "Tim Lomas, Brendan Case & Michael Masters (2024)", "Hal Puthoff (2022 paper)"],
+      "source_ids": [
+        "src-ca-tonnies-cryptoterrestrials",
+        "src-ca-lomas-cryptoterrestrial-2024",
+        "src-ufo-puthoff-ultraterrestrial-2022"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-nhi-ultraterrestrials",
+      "name": "Ultraterrestrials (John Keel)",
+      "aliases": ["UTs", "Superspectrum Entities", "Interdimensional Tricksters", "Mothman-era Entities"],
+      "category": "hidden_or_interdimensional_civ",
+      "claimed_origin": "Adjacent electromagnetic/frequency domains ('superspectrum') coexisting with Earth",
+      "reported_appearance_and_traits": "Popularized by journalist John Keel in UFOs: Operation Trojan Horse (1970), The Eighth Tower (1975), and The Mothman Prophecies (1975), ultraterrestrials are theorized not as nuts-and-bolts astronauts from distant stars, but as protean, shape-shifting intelligences native to unseen bands of reality. They allegedly manifest as airships, glowing orbs, Men in Black, Mothman, winged creatures, and classic aliens depending on the witness's cultural expectations.",
+      "alleged_intent_and_debates": "Keel argued these entities deliberately stage theatrical absurdities and contradictory messages to manipulate human belief systems, acting like a cosmic trickster phenomenon. Hal Puthoff (2022) and Jacques Vallée later echoed aspects of the ultraterrestrial/interdimensional framework as a broader hypothesis for UAP high strangeness. Materialist critics reject the 'superspectrum' concept as unfalsifiable folklore-blending lacking physical predictive power.",
+      "key_witnesses_or_sources": ["John Keel", "Jacques Vallée", "Hal Puthoff", "George Hansen"],
+      "source_ids": [
+        "src-ca-keel-trojan-horse",
+        "src-ca-keel-eighth-tower",
+        "src-ca-keel-mothman",
+        "src-ufo-puthoff-ultraterrestrial-2022",
+        "src-ca-exp-hansen-trickster-2001"
+      ],
+      "entity_id": "ent-my-ultraterrestrials"
+    },
+    {
+      "id": "bg-nhi-interdimensional-plasmoids",
+      "name": "Interdimensional / Plasmoid Entities",
+      "aliases": ["Plasma Lifeforms", "Hessdalen Lights", "Orbs", "Foo Fighters", "Living Plasmas"],
+      "category": "nhi_species",
+      "claimed_origin": "Upper atmosphere / Earth magnetosphere / Interdimensional plasma fields",
+      "reported_appearance_and_traits": "Described across decades of UAP field research (such as Norway's Hessdalen Valley, Skinwalker Ranch, Colares, and NASA shuttle-tether footage) as luminous, pulsating orbs or filamentary plasmas capable of sudden acceleration, color changes, splitting, and merging. Speculative papers by Rhawn Joseph and colleagues, alongside discussions by Garry Nolan and atmospheric physicists, hypothesize that complex dusty plasmas in space or the thermosphere could self-organize into proto-living behaviors.",
+      "alleged_intent_and_debates": "Proponents point to apparent responsiveness during laser-tracking, CE5, and military encounters (e.g., Colares 1977) as evidence of non-human intelligence or interdimensional probes. Atmospheric physicists and skeptics maintain that many orb sightings stem from ball lightning, piezoelectric earth lights, ice crystals, satellites, or out-of-focus bokeh—and caution that calling dusty plasmas 'alive' remains a highly speculative leap without reproducible laboratory or telemetry proof.",
+      "key_witnesses_or_sources": ["Project Hessdalen", "Colares / Operation Prato", "Skinwalker Ranch researchers", "Garry Nolan"],
+      "source_ids": [
+        "src-ufo-exp-hessdalen-project",
+        "src-ufo-kelleher-knapp-skinwalker",
+        "src-my-lacatski-kelleher-knapp-skinwalkers",
+        "src-ufo-nolan-vallee-materials-2022"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-nhi-ai-synthetic-probes",
+      "name": "AI / Synthetic Probes (von Neumann / Loeb)",
+      "aliases": ["Self-Replicating Probes", "Bracewell Probes", "Technosignature Artifacts", "Light-Sail Hypothesis"],
+      "category": "nhi_species",
+      "claimed_origin": "Extragalactic or interstellar technological civilizations (non-biological)",
+      "reported_appearance_and_traits": "Building on John von Neumann's mathematical theory of self-replicating automata and Ronald Bracewell's concept of autonomous interstellar messengers, Harvard astrophysicist Avi Loeb (with Shmuel Bialy, 2018) famously argued that the anomalous acceleration and flattened geometry of interstellar object 1I/'Oumuamua could be consistent with an artificial light sail or derelict probe. Similarly, contemporary UAP theorists suggest many observed craft may be AI-controlled reconnaissance drones rather than crewed biological ships.",
+      "alleged_intent_and_debates": "The synthetic-probe hypothesis appeals to mainstream scientists who find biological interstellar travel improbable given radiation and transit times, inspiring systematic sensor searches such as Loeb's Galileo Project. However, the majority of planetary scientists (including the 2019 ISSI 'Oumuamua team) conclude 'Oumuamua is fully explainable as a natural interstellar body exhibiting outgassing, criticizing Loeb's artificial-origin claims as premature.",
+      "key_witnesses_or_sources": ["Avi Loeb", "Shmuel Bialy", "John von Neumann", "ISSI 'Oumuamua Team (2019)"],
+      "source_ids": [
+        "src-ma-bialy-loeb-2018-apjl",
+        "src-ma-loeb-extraterrestrial-2021",
+        "src-ma-issi-oumuamua-2019",
+        "src-cp-von-neumann-1932"
+      ],
+      "entity_id": "ent-ma-oumuamua"
+    },
+    {
+      "id": "bg-nhi-nommo",
+      "name": "Nommo (Dogon Cosmology)",
+      "aliases": ["Nummo", "Masters of Water", "Amphibious Ancestors"],
+      "category": "nhi_species",
+      "claimed_origin": "Sirius star system (in Robert Temple's ancient-astronaut reading) / Primordial creator Amma (Dogon myth)",
+      "reported_appearance_and_traits": "In West African Dogon mythology recorded by French anthropologists Marcel Griaule and Germaine Dieterlen, the Nommo are primordial, amphibious, hermaphroditic ancestral spirits born from the sky god Amma, described with serpent-like or fish-like lower bodies, glowing eyes, and an association with water, speech, and weaving. In Robert Temple's The Sirius Mystery (1976), they are reinterpreted as aquatic extraterrestrials visiting Earth in an ark from Sirius.",
+      "alleged_intent_and_debates": "Griaule and Dieterlen presented Dogon esoteric lore as encoding deep astronomical knowledge, including Sirius B ('Po Tolo'). However, later fieldwork by anthropologist Walter van Beek (1991) found Dogon elders did not share the Sirius B cosmology depicted in Griaule's texts, suggesting contamination by European astronomy, missionary schools, and leading interview methods rather than prehistoric interstellar contact.",
+      "key_witnesses_or_sources": ["Marcel Griaule & Germaine Dieterlen", "Robert Temple", "Walter van Beek (critique)"],
+      "source_ids": [
+        "src-am-griaule-pale-fox",
+        "src-am-temple-sirius-mystery",
+        "src-am-van-beek-dogon-critique"
+      ],
+      "entity_id": "ent-am-nommo"
+    },
+    {
+      "id": "bg-nhi-oannes-apkallu",
+      "name": "Oannes / Apkallu",
+      "aliases": ["Abgal", "Seven Sages of Eridu", "Fish-Cloaked Sages", "Adapa"],
+      "category": "nhi_species",
+      "claimed_origin": "Persian Gulf / Abzu (freshwater abyss of Enki) in Mesopotamian tradition",
+      "reported_appearance_and_traits": "In the 3rd-century BCE Babyloniaca of Berossus (surviving through later excerpts), Oannes is a sage emerging from the Erythraean Sea with the body of a fish beneath a human head and feet, spending his days instructing early humans before returning to the waves at dusk. Earlier Mesopotamian reliefs depict the seven antediluvian Apkallu ('Abgal') as winged bird-headed or fish-cloaked protective sages associated with the god Enki of Eridu.",
+      "alleged_intent_and_debates": "Mesopotamian sources credit Oannes and the Apkallu with bestowing writing, mathematics, law, agriculture, and temple-building upon humanity before the Great Flood. Ancient-astronaut writers cite them as evidence of non-human amphibious instructors, while Assyriologists interpret them as mythic archetypes legitimizing scribal knowledge, priestly ritual purity, and royal lineages derived from divine wisdom.",
+      "key_witnesses_or_sources": ["Berossus (Babyloniaca)", "Adapa Myth", "Eridu Genesis", "Sumerian & Neo-Assyrian reliefs"],
+      "source_ids": [
+        "src-am-exp-berossus-babyloniaca",
+        "src-am-adapa-myth",
+        "src-am-eridu-genesis",
+        "src-am-etcsl"
+      ],
+      "entity_id": "ent-am-exp-oannes-apkallu"
+    },
+    {
+      "id": "bg-nhi-confederation-of-planets",
+      "name": "Confederation of Planets in Service to the Infinite Creator",
+      "aliases": ["The Confederation", "Confederation of Planets", "Service-to-Others Coalition"],
+      "category": "star_alliance",
+      "claimed_origin": "Multi-density coalition spanning Milky Way star systems (per LL Research / Law of One)",
+      "reported_appearance_and_traits": "Central to L/L Research's channeling archives (beginning in 1974 with Hatonn, Latwii, Laitos, and peaking in the 1981–1984 Ra Material), the Confederation is described as a loose, non-hierarchical alliance of fourth-, fifth-, and sixth-density social memory complexes unified by the polarity of 'Service to Others.' Member groups include Ra, Hatonn, Latwii, Oxal, and later Q'uo, communicating primarily through love/light philosophy and free-will non-intervention.",
+      "alleged_intent_and_debates": "The Confederation strictly claims to abide by the 'Law of Confusion' (free will), refraining from mass physical landings that would override human spiritual choice, and instead offering philosophical messages to aid Earth's 'Harvest' into fourth density. Admirers view its teachings as remarkably consistent and ethically restrained compared to sensationalist contact lore; skeptics note its reliance on trance channeling and lack of testable physical evidence.",
+      "key_witnesses_or_sources": ["L/L Research (Don Elkins, Carla Rueckert, Jim McCarty)", "Ra Material", "Q'uo transcripts"],
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-ra-contact-2018",
+        "src-ch-voices-of-the-confederation",
+        "src-ch-exp-ll-research-podcasts",
+        "src-ch-aaron-quo-dialogues"
+      ],
+      "entity_id": "ent-ch-confederation-of-planets"
+    },
+    {
+      "id": "bg-nhi-orion-group",
+      "name": "Orion Group",
+      "aliases": ["Orion Empire", "Service-to-Self Crusaders", "Negative Polarity Collective"],
+      "category": "star_alliance",
+      "claimed_origin": "Constellation of Orion (channeled fourth- and fifth-density negative faction)",
+      "reported_appearance_and_traits": "In the Law of One (Ra Material) and subsequent channeling frameworks (such as the Cassiopaean transcripts), the Orion Group is depicted as an empire-building coalition polarized toward 'Service to Self'—operating through hierarchy, domination, and elite control rather than open conquest. Members are described across multiple densities and species, including humanoid, reptilian, and fifth-density thought-form strategists.",
+      "alleged_intent_and_debates": "Unlike the Confederation's non-intervention, the Orion Group allegedly sends thought-forms and subtle impulses to ambitious Earth leaders to consolidate power, foster division, and harvest negatively polarized souls—yet remains paradoxically bound by free-will rules and balanced by Earth's planetary quarantine. Critics observe that the Orion Group functions cosmologically as a modern esoteric counterpart to fallen angels or archontic powers, warning of its susceptibility to conspiratorial projection.",
+      "key_witnesses_or_sources": ["L/L Research (Ra Material)", "Cassiopaean transcripts", "Lyssa Royal Holt"],
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-3",
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-prism-of-lyra"
+      ],
+      "entity_id": "ent-ch-orion-group"
+    },
+    {
+      "id": "bg-nhi-galactic-federation",
+      "name": "Galactic Federation of Worlds / Light",
+      "aliases": ["Galactic Federation", "Galactic Federation of Light (GFL)", "GFW"],
+      "category": "star_alliance",
+      "claimed_origin": "Milky Way multi-species coalition (modern New Age & exopolitics lore)",
+      "reported_appearance_and_traits": "Popularized in the 1990s by channeler Sheldan Nidle and later expanded by exopolitics writers (Michael Salla, Elena Danaan) and mainstream media attention following former Israeli space-security chief Haim Eshed's 2020 remarks, the Galactic Federation is depicted as a vast interstellar governing alliance of Pleiadian, Sirian, Arcturian, Andromedan, and other humanoid/non-humanoid civilizations. Its aesthetic blends Star Trek-style diplomacy with light-worker ascension mythology.",
+      "alleged_intent_and_debates": "Proponents claim the Federation oversees planetary quarantine, counters Draconian/Orion agendas, and awaits humanity's readiness for 'First Contact' and global financial resets (sometimes conflated with NESARA/GESARA lore). Skeptics, journalists, and even competing esotericists criticize GFL messaging for decades of failed 'imminent disclosure/reset' predictions, commercialization, and absorption into modern political conspiracy movements such as QAnon and 'conspirituality.'",
+      "key_witnesses_or_sources": ["Sheldan Nidle", "Elena Danaan", "Michael Salla", "Haim Eshed (2020 interview)"],
+      "source_ids": [
+        "src-ch-nidle-galactic-human",
+        "src-ch-nidle-paoweb",
+        "src-ca-danaan-gift-stars",
+        "src-ml-michael-salla-exopolitics",
+        "src-ml-r3-nesara-qfs-factchecks",
+        "src-am-r3-ward-voas-conspirituality"
+      ],
+      "entity_id": "ent-ch-galactic-federation"
+    },
+    {
+      "id": "bg-nhi-council-of-saturn",
+      "name": "Council of Saturn",
+      "aliases": ["Saturn Council", "Keepers of the Quarantine", "Ring-of-Saturn Guardians"],
+      "category": "star_alliance",
+      "claimed_origin": "Inner/outer rings of Saturn (higher-density administrative realm in Law of One)",
+      "reported_appearance_and_traits": "In the Ra Material (Sessions 6–7, 1981), the Council of Saturn is described as an assembly of nine primary higher-density beings—aided by Masters and Guardians—stationed within the rings of Saturn (in an eighth/timeless or non-physical octave). It is portrayed as the regional tribunal overseeing Earth's planetary quarantine and granting or denying permission for off-world entities to breach the quarantine veil.",
+      "alleged_intent_and_debates": "Unlike sinister 'Saturn-Moon Matrix' conspiracy theories (popularized by David Icke and Wayne Bush) that frame Saturn as a loosh-harvesting prison emitter, the Law of One depicts the Council of Saturn strictly as an impartial guardian of free will, letting balanced 'windows' open so both positive and negative polarities can operate without overwhelming human choice. Skeptics view both versions as modern cosmological myths projecting human judicial/surveillance metaphors onto the solar system's ringed giant.",
+      "key_witnesses_or_sources": ["L/L Research (Ra Material)", "David Icke (contrasting Saturn-Moon Matrix lore)"],
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-exp-ra-concept-guide",
+        "src-ca-icke-biggest-secret",
+        "src-ml-tricked-by-the-light"
+      ],
+      "entity_id": "ent-ch-confederation-of-planets"
+    },
+    {
+      "id": "bg-nhi-council-of-nine",
+      "name": "Council of Nine",
+      "aliases": ["The Nine", "Ennead", "Tom (spokesperson entity)", "Lab Nine"],
+      "category": "star_alliance",
+      "claimed_origin": "Non-physical cosmic realm / Deep space (per Andrija Puharich & Phyllis Schlemmer)",
+      "reported_appearance_and_traits": "Channeled beginning in the early 1950s at Andrija Puharich's Round Table Foundation (through Dr. D.G. Vinod) and extensively in the 1970s–1990s through Phyllis Schlemmer (The Only Planet of Choice), the Council of Nine presented itself as nine supreme non-physical intelligences associated with the Egyptian Ennead (Atum, etc.). Sessions drew notable attendees including Gene Roddenberry, Uri Geller, and Sir John Whitmore.",
+      "alleged_intent_and_debates": "The Nine claimed responsibility for guiding human evolution and periodically intervening through ancient civilizations while warning of ecological collapse and nuclear war. Skeptics and investigative journalists (e.g., Lynn Picknett & Clive Prince in The Stargate Conspiracy) highlighted troubling links to intelligence-adjacent researchers, cult-like dynamics, and striking parallels between the Nine's vocabulary and mid-century science-fiction tropes (including Roddenberry's Star Trek).",
+      "key_witnesses_or_sources": ["Andrija Puharich", "Phyllis Schlemmer", "Uri Geller", "Gene Roddenberry (attendee)"],
+      "source_ids": [
+        "src-ch-exp-puharich-uri-nine",
+        "src-ch-ra-material-book-1"
+      ],
+      "entity_id": "ent-ch-council-of-nine"
+    },
+    {
+      "id": "bg-nhi-guardian-alliance",
+      "name": "Guardian Alliance",
+      "aliases": ["GA", "Emerald Covenant", "Interdimensional Association of Free Worlds", "Keylontic Guardians"],
+      "category": "star_alliance",
+      "claimed_origin": "15-dimensional Time Matrix (per Ashayana Deane's Voyagers / Keylontic Science)",
+      "reported_appearance_and_traits": "Detailed in Ashayana Deane's Voyagers I & II (1999–2002) and later adapted in Lisa Renee's Energetic Synthesis, the Guardian Alliance is described as a sprawling coalition of angelic-humanoid, feline, aquatic, and higher-dimensional founder races protecting Earth's 'Stargate' network under an ancient treaty called the Emerald Covenant. Its lore relies on intricate technical diagrams involving harmonic universes, morphogenetic grids, and DNA template activations.",
+      "alleged_intent_and_debates": "The GA portrays Earth as the battleground of a multi-billion-year war between Emerald Covenant guardians and fallen 'Intruders' (Dracos, Annunaki, Zetas) attempting to hijack Earth's ascension cycle. Outsiders and mainstream scholars critique the system's unfalsifiable complexity, apocalyptic deadlines (such as the 2012–2017 'Stellar Activation Cycle' that passed without global catastrophe), and susceptibility to high-control esoteric group dynamics.",
+      "key_witnesses_or_sources": ["Ashayana Deane (E'Asha Ashayana)", "Lisa Renee (Energetic Synthesis)"],
+      "source_ids": [
+        "src-ch-exp-deane-voyagers-1",
+        "src-ch-exp-deane-voyagers-2",
+        "src-cp-r3-energetic-synthesis-renee",
+        "src-ml-r3-energetic-synthesis"
+      ],
+      "entity_id": "ent-ch-exp-guardian-alliance"
+    },
+    {
+      "id": "bg-nhi-ashtar-command",
+      "name": "Ashtar Command",
+      "aliases": ["Ashtar Galactic Command", "Ashtar Sheran", "Fleet of the Radiant Ones"],
+      "category": "star_alliance",
+      "claimed_origin": "Interstellar fleet orbiting Earth (channeled since 1952 via George Van Tassel)",
+      "reported_appearance_and_traits": "Originated in 1952 when contactee George Van Tassel at Giant Rock, California, claimed to receive a telepathic message from 'Ashtar, commandant quadra sector, patrol station Schare.' Over subsequent decades, hundreds of independent channelers (including Tuella, Thelma Terrell, and modern social media accounts) built a decentralized mythos portraying Ashtar as a tall Nordic-looking commander leading millions of ships protecting Earth.",
+      "alleged_intent_and_debates": "Ashtar Command messages typically combine anti-nuclear warnings, imminent mass-evacuation narratives, spiritual brotherhood, and alignment with 'Sananda' (an esoteric Jesus figure). Sociologists and researchers note that Ashtar Command functioned as one of the earliest decentralized UFO-religions, spawning decades of contradictory prophecies—most famously the 1977 Southern Television broadcast hijacking hoax in the UK—and illustrating how contactee lore evolves virally through independent channels.",
+      "key_witnesses_or_sources": ["George Van Tassel", "Giant Rock archives", "Tuella", "Modern Ashtar Command Crew lore"],
+      "source_ids": [
+        "src-ca-van-tassel-rode",
+        "src-ch-van-tassel-i-rode",
+        "src-ml-r3-ashtar-command-crew",
+        "src-ch-nidle-galactic-human"
+      ],
+      "entity_id": "ent-ch-ashtar-command"
+    },
+    {
+      "id": "bg-nhi-intergalactic-confederation",
+      "name": "Intergalactic Confederation",
+      "aliases": ["IC", "Intergalactic Seeders", "Extragalactic Council"],
+      "category": "star_alliance",
+      "claimed_origin": "Multiple galaxies beyond the Milky Way (per modern exopolitics / Danaan & Salla)",
+      "reported_appearance_and_traits": "Featured prominently in contemporary exopolitics narratives (notably Elena Danaan's Gift from the Stars and The Seeders, amplified by Michael Salla), the Intergalactic Confederation is described as a higher-tier coalition of advanced civilizations from neighboring galaxies—including the 'Alteans' and 'Pa-Taal'—who seeded humanoid life across the Milky Way. Members are often depicted as serene, luminous beings traveling aboard enormous crystalline or geometric ark ships.",
+      "alleged_intent_and_debates": "In these recent accounts, the Intergalactic Confederation allegedly returned to our solar system around 2021 to assist the Galactic Federation of Worlds in liberating Earth from Orion/Draconian control and handing stewardship back to humanity. Critics and mainstream ufologists note the complete absence of independent telemetry, physical evidence, or corroborating whistle-blowers, treating the IC as an imaginative escalation of existing space-opera galactic-federation mythology.",
+      "key_witnesses_or_sources": ["Elena Danaan", "Michael Salla"],
+      "source_ids": [
+        "src-ca-danaan-gift-stars",
+        "src-ml-michael-salla-exopolitics"
+      ],
+      "entity_id": "ent-ch-galactic-federation"
+    },
+    {
+      "id": "bg-nhi-breakaway-civilization",
+      "name": "Breakaway Civilization (Richard Dolan)",
+      "aliases": ["Secret Space Program (SSP)", "Covert Aerospace Elite", "Black-Budget Civilization"],
+      "category": "hidden_or_interdimensional_civ",
+      "claimed_origin": "Earth (20th-century covert military-industrial-financial programs)",
+      "reported_appearance_and_traits": "Formalized by historian Richard Dolan in UFOs and the National Security State and A.D. After Disclosure (2010), the Breakaway Civilization hypothesis proposes that decades of classified black-budget reverse-engineering (allegedly stemming from recovered craft) created a sequestered technological elite possessing advanced propulsion, energy, and information systems far ahead of public science. Unlike extraterrestrial alliances, it is composed of terrestrial humans operating beyond democratic oversight.",
+      "alleged_intent_and_debates": "Dolan grounds the concept in documented realities of U.S. secrecy—massive unacknowledged special access programs (USAPs), trillions in missing Pentagon accounting entries, and historical aerospace leaps like stealth technology. Skeptics argue that maintaining a genuinely separate spacefaring infrastructure (launch facilities, supply chains, semiconductor fabs, thousands of engineers) without leaking physical proof or astronomical signatures is logistically implausible.",
+      "key_witnesses_or_sources": ["Richard Dolan", "Joseph P. Farrell", "David Grusch (indirectly USAP allegations)"],
+      "source_ids": [
+        "src-ml-dolan-breakaway-civilization-2016",
+        "src-ml-dolan-zabel-after-disclosure-2010",
+        "src-ml-exp-farrell-breakaway-2012",
+        "src-ufo-dolan-national-security-v1",
+        "src-ufo-debrief-grusch-2023"
+      ],
+      "entity_id": "ent-ml-breakaway-civilization"
+    },
+    {
+      "id": "bg-nhi-solar-warden",
+      "name": "Solar Warden (SSP Lore)",
+      "aliases": ["Gary McKinnon Solar Warden", "U.S. Navy Secret Space Fleet", "Non-Terrestrial Officers"],
+      "category": "star_alliance",
+      "claimed_origin": "Alleged covert U.S./multinational space-defense fleet (Earth orbit & solar system)",
+      "reported_appearance_and_traits": "Entering modern UFO lore in 2006 after Scottish hacker Gary McKinnon claimed to find an Excel spreadsheet titled 'Non-Terrestrial Officers' and references to 'fleet-to-fleet transfers' on NASA/U.S. Navy computers, 'Solar Warden' was subsequently elaborated by SSP claimants (Corey Goode, William Tompkins, Michael Salla) into an alleged fleet of massive cigar-shaped aerospace carriers patrolling the solar system. No authenticated document bearing the name 'Solar Warden' has been publicly verified.",
+      "alleged_intent_and_debates": "SSP lore casts Solar Warden as humanity's defensive patrol fleet guarding against extraterrestrial threats or enforcing off-world trade treaties. Skeptics and aerospace historians point out that McKinnon provided no screenshots or leaked files, noting that 'Non-Terrestrial Officers'—if it existed—could refer to mundane space-command billets or administrative designations rather than starships. The later expansion of Solar Warden lore by Corey Goode has been heavily discredited through lack of evidence and litigation.",
+      "key_witnesses_or_sources": ["Gary McKinnon", "Michael Salla", "Corey Goode", "Richard Dolan (commentary)"],
+      "source_ids": [
+        "src-ml-michael-salla-exopolitics",
+        "src-ml-corey-goode-ssp-lawsuit",
+        "src-ml-dolan-breakaway-civilization-2016",
+        "src-ca-goode-blue-avians-litigation"
+      ],
+      "entity_id": "ent-ml-solar-warden"
+    },
+    {
+      "id": "bg-nhi-atlantis",
+      "name": "Atlantis",
+      "aliases": ["Poseidonis", "Atlantean Civilization", "Island of Atlas"],
+      "category": "lost_civilization",
+      "claimed_origin": "Atlantic Ocean beyond the Pillars of Heracles (Plato) / Richat Structure / Caribbean / Azores (modern proposals)",
+      "reported_appearance_and_traits": "First recorded in Plato's dialogues Timaeus and Critias (c. 360 BCE), Atlantis is depicted as a wealthy, maritime, concentric-ringed island empire possessing bronze/orichalcum architecture and vast naval power roughly 9,000 years before Solon, ultimately sunk in a single day and night of earthquakes and floods. Over two millennia later, Ignatius Donnelly (1882), Helena Blavatsky, Edgar Cayce, and Rudolf Steiner expanded Atlantis into a technologically advanced crystal-powered, airship-flying mother civilization.",
+      "alleged_intent_and_debates": "Alternative historians (e.g., Graham Hancock, Randall Carlson) connect Atlantean flood memories to the Younger Dryas boundary (~12,800–11,600 BP) and post-glacial meltwater pulses, while enthusiasts debate candidates such as Mauritania's Richat Structure. Classicists and geologists decisively regard Plato's Atlantis as a philosophical allegory contrasting imperial hubris with an idealized ancient Athens—noting the complete absence of archaeological remains, submerged continental crust in the mid-Atlantic, or independent pre-Platonic references.",
+      "key_witnesses_or_sources": ["Plato (Timaeus & Critias)", "Ignatius Donnelly", "Edgar Cayce", "Graham Hancock", "Kenneth Feder (critique)"],
+      "source_ids": [
+        "src-am-plato-timaeus",
+        "src-am-plato-critias",
+        "src-am-donnelly-atlantis",
+        "src-es-edgar-evans-cayce-atlantis",
+        "src-ma-richat-atlantis-hypothesis",
+        "src-rv-farsight-atlantis",
+        "src-am-feder-frauds-myths"
+      ],
+      "entity_id": "ent-am-atlantis"
+    },
+    {
+      "id": "bg-nhi-lemuria-mu",
+      "name": "Lemuria / Mu",
+      "aliases": ["Motherland of Mu", "Lost Continent of Lemuria", "Kumari Kandam (Tamil tradition analog)"],
+      "category": "lost_civilization",
+      "claimed_origin": "Indian Ocean (Sclater's Lemuria) / Pacific Ocean (Churchward's Mu)",
+      "reported_appearance_and_traits": "Lemuria began in 1864 as a scientific hypothesis by zoologist Philip Sclater to explain lemur fossil distributions across Madagascar and India before plate tectonics existed. Augustus Le Plongeon and James Churchward later fused it with 'Mu'—a vast, vanished Pacific continent allegedly home to 64 million inhabitants and the source of global pyramid-building—while Helena Blavatsky incorporated Lemuria as the home of the 'Third Root Race' in The Secret Doctrine (1888).",
+      "alleged_intent_and_debates": "Esoteric traditions and modern channelings (such as Telos lore at Mount Shasta) depict Lemurians as peaceful, heart-centered, telepathic mystics destroyed by cataclysmic earth changes or rival conflicts with Atlantis. Modern geology and plate tectonics unequivocally rule out sunken continental landmasses in the Indian or Pacific Oceans, and archaeologists demonstrate Churchward's 'Naacal tablets' translations have no basis in actual Mesoamerican or Asian epigraphy.",
+      "key_witnesses_or_sources": ["James Churchward", "Helena Blavatsky", "W. Scott-Elliot", "Augustus Le Plongeon", "Kenneth Feder (critique)"],
+      "source_ids": [
+        "src-am-churchward-mu",
+        "src-am-le-plongeon-queen-moo",
+        "src-es-blavatsky-secret-doctrine",
+        "src-es-scott-elliot-lost-lemuria",
+        "src-am-feder-frauds-myths"
+      ],
+      "entity_id": "ent-es-lemuria"
+    },
+    {
+      "id": "bg-nhi-hyperborea",
+      "name": "Hyperborea",
+      "aliases": ["Land Beyond the North Wind", "Ultima Thule (associated lore)", "Polarian Root Race (Theosophy)"],
+      "category": "lost_civilization",
+      "claimed_origin": "Far northern / Arctic regions in classical Greek geography & esotericism",
+      "reported_appearance_and_traits": "In classical Greek sources (Herodotus, Pindar, Diodorus Siculus), Hyperborea ('beyond Boreas,' the North Wind) was a mythical paradise of perpetual sunlight where Apollo spent the winters among tall, long-lived, serene people free of war and sickness. Nineteenth- and twentieth-century esotericists—including Blavatsky (who equated it with the Second Root Race), René Guénon, and Julius Evola—reframed it as a primordial polar homeland of spiritual wisdom.",
+      "alleged_intent_and_debates": "Mainstream classicists and historians read Hyperborea strictly as an idealized Greek utopian geography situated beyond the known Scythian north. Modern historians of esotericism and fascism emphasize how the 'Hyperborean/Thule' myth was tragically co-opted by early-20th-century Völkisch and Nazi occultists seeking fabricated 'Aryan' polar origins, making critical historical context essential when discussing the lore.",
+      "key_witnesses_or_sources": ["Herodotus & classical Greek texts", "Helena Blavatsky", "René Guénon"],
+      "source_ids": [
+        "src-es-blavatsky-secret-doctrine",
+        "src-es-exp-guenon-king-of-the-world",
+        "src-am-feder-frauds-myths"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-nhi-pre-cataclysmic-mars",
+      "name": "Pre-Cataclysmic Mars (1M BC RV / Ra)",
+      "aliases": ["Mars 1 Million Years B.C.", "Cydonia Monuments", "Martian Civilization (Law of One)"],
+      "category": "lost_civilization",
+      "claimed_origin": "Mars (specifically the Cydonia region, ~1M BC in CIA RV / ~75,000 BP in Ra Material)",
+      "reported_appearance_and_traits": "On May 22, 1984, during a declassified CIA/Stargate remote-viewing session, viewer Joseph McMoneagle—blindly tasked with coordinates on Mars labeled '1 million years B.C.'—described colossal pyramids, obelisks, roads, and very tall, thin beings sheltering inside structures during a severe planetary catastrophe before sending scouts to find a new home. Independently, the 1981 Ra Material claimed a bellicose third-density Martian civilization destroyed its atmosphere around 75,000 years ago, requiring souls to be transferred to Earth.",
+      "alleged_intent_and_debates": "Exopolitics and anomaly researchers (e.g., Richard Hoagland) linked McMoneagle's session and Ra's claims to low-resolution 1976 Viking Orbiter images of Cydonia's 'Face on Mars' and nearby pyramidal mounds. High-resolution imaging from NASA's Mars Global Surveyor, Mars Express, and Mars Reconnaissance Orbiter (HiRISE) subsequently demonstrated that the 'Face' and pyramids are natural eroded mesas and buttes, while planetary scientists confirm Mars lost its magnetic field and thick atmosphere billions—not thousands or a million—of years ago.",
+      "key_witnesses_or_sources": ["Joseph McMoneagle", "Declassified CIA Mars 1984 transcript", "Ra Material", "Richard Hoagland", "NASA MGS / HiRISE"],
+      "source_ids": [
+        "src-rv-cia-mars-1984",
+        "src-rv-mcmoneagle-mind-trek",
+        "src-ch-ra-material-book-1",
+        "src-ma-hoagland-monuments-mars",
+        "src-ma-nasa-cydonia-mgs-hirise"
+      ],
+      "entity_id": "ent-rv-mars-cydonia-1mbc"
+    },
+    {
+      "id": "bg-nhi-maldek",
+      "name": "Maldek",
+      "aliases": ["Malona (Billy Meier)", "Tiamat (ancient-astronaut parallel)", "Destroyed Asteroid-Belt Planet"],
+      "category": "lost_civilization",
+      "claimed_origin": "Former planetary orbit between Mars and Jupiter (now the Asteroid Belt)",
+      "reported_appearance_and_traits": "Featured in the 1981 Ra Material, Billy Meier's Plejaren notes (as 'Malona'), and numerous channeled histories, Maldek is described as a lush, Earth-like planet situated between Mars and Jupiter inhabited by a technologically advanced but intensely warlike third-density civilization. According to these narratives, Maldek's inhabitants detonated weapons that shattered the planet into the present-day asteroid belt roughly 500,000 to 705,000 years ago.",
+      "alleged_intent_and_debates": "In the Law of One, surviving Maldekian souls spent millennia in karmic 'knot of fear' before being incarnated on Earth—framing Earth's ongoing conflict and nuclear risk as a cautionary echo of Maldek's fate. Planetary astronomers decisively refute the exploded-planet model: the total mass of the main asteroid belt is only ~3–4% that of Earth's Moon, and chemical/orbital evidence shows asteroids are primitive planetesimals prevented from accreting by Jupiter's gravitational perturbations.",
+      "key_witnesses_or_sources": ["Ra Material (Sessions 9–11)", "Billy Meier", "Channeled galactic histories"],
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-exp-ra-concept-guide",
+        "src-ca-meier-futureofmankind"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-nhi-agartha-inner-earth",
+      "name": "Agartha / Inner Earth",
+      "aliases": ["Agharta", "Agarthi", "Hollow Earth Kingdom", "World of the King of the World"],
+      "category": "hidden_or_interdimensional_civ",
+      "claimed_origin": "Subterranean caverns beneath Earth's crust / Hollow Earth interior (lore)",
+      "reported_appearance_and_traits": "Popularized in Western esotericism by Alexandre Saint-Yves d'Alveydre (Mission de l'Inde, 1886) and Ferdynand Ossendowski (Beasts, Men and Gods, 1922), Agartha is depicted as an immense subterranean realm of illuminated cities, vast libraries, and spiritually advanced inhabitants ruled by the 'King of the World.' Later writers such as Raymond Bernard fused Agartha with 19th-century Hollow Earth fiction (like William Reed, Marshall Gardner, and Willis George Emerson's The Smoky God) and misquoted Admiral Richard E. Byrd's polar diaries.",
+      "alleged_intent_and_debates": "Esoteric lore depicts Agartha as a sanctuary preserving humanity's primordial knowledge during surface catastrophes and quietly influencing spiritual teachers. Seismology unequivocally confirms Earth is not hollow—comprising a dense mantle and iron-nickel core—and historians have documented that the supposed 'secret diary' of Admiral Byrd's 1947 flight into a polar opening is a posthumous fabrication.",
+      "key_witnesses_or_sources": ["Alexandre Saint-Yves d'Alveydre", "Ferdynand Ossendowski", "Raymond Bernard", "Willis George Emerson", "Admiral Byrd diary debunk"],
+      "source_ids": [
+        "src-am-st-yves-mission-inde",
+        "src-am-ossendowski-beasts",
+        "src-am-bernard-hollow-earth",
+        "src-am-emerson-smoky-god",
+        "src-am-byrd-diary-debunk"
+      ],
+      "entity_id": "ent-am-agartha"
+    },
+    {
+      "id": "bg-nhi-shambhala",
+      "name": "Shambhala",
+      "aliases": ["Shambala", "Shangri-La (fictional derivative)", "Kingdom of the Kalachakra", "Chang Shambhala"],
+      "category": "hidden_or_interdimensional_civ",
+      "claimed_origin": "Central Asia / Himalayas / Subtle energetic dimension (Tibetan Kalachakra Tantra)",
+      "reported_appearance_and_traits": "In the Tibetan Buddhist Kalachakra Tantra, Shambhala is described as a ringed, lotus-shaped hidden kingdom (beyul) surrounded by snow peaks where the Kulika kings preserve supreme esoteric teachings until a prophesied future battle restoring a golden age. In the 19th and 20th centuries, Helena Blavatsky, Alice Bailey, and Nicholas Roerich adapted Shambhala into Western Theosophy as the ethereal headquarters of the 'Great White Brotherhood' and Sanat Kumara.",
+      "alleged_intent_and_debates": "Traditional Tibetan lamas interpret Shambhala across outer, inner, and secret levels—viewing it simultaneously as a sacred hidden sanctuary and as a pure state of enlightened awareness accessible through meditation rather than geographic expeditions. Historians distinguish authentic Indo-Tibetan Kalachakra texts from later Western occult fantasies and James Hilton's fictionalized Shangri-La.",
+      "key_witnesses_or_sources": ["Kalachakra Tantra", "Nicholas Roerich", "Helena Blavatsky", "Alice Bailey"],
+      "source_ids": [
+        "src-am-kalachakra-tantra",
+        "src-es-roerich-shambhala",
+        "src-es-roerich-heart-of-asia",
+        "src-es-blavatsky-secret-doctrine",
+        "src-es-bailey-externalisation-hierarchy"
+      ],
+      "entity_id": "ent-am-shambhala"
+    },
+    {
+      "id": "bg-nhi-telos-mount-shasta",
+      "name": "Telos / Mount Shasta",
+      "aliases": ["Lemurian City of Telos", "Mount Shasta Hidden City", "Adama of Telos"],
+      "category": "hidden_or_interdimensional_civ",
+      "claimed_origin": "Subterranean caverns beneath Mount Shasta, Northern California",
+      "reported_appearance_and_traits": "Beginning with Frederick S. Oliver's 1894 manuscript A Dweller on Two Planets, expanded by the 'I AM' Activity of Guy Ballard in the 1930s, and popularized globally by Aurelia Louise Jones's Telos trilogy (2001–2005), Telos is portrayed as a five-level crystalline subterranean metropolis beneath Mount Shasta housing tall, white-robed survivors of sunken Lemuria. In these accounts, Lemurian high priest 'Adama' communicates telepathically about ascension, longevity, and planetary healing.",
+      "alleged_intent_and_debates": "Devotees view Mount Shasta as a major planetary vortex and future point of reunion between surface humans and Telosians. Volcanologists and geologists note Mount Shasta is an active stratovolcano filled with magma conduits and hydrothermal systems—not hollow crystal caverns—and religious scholars trace Telos lore directly to 19th-century occult fiction and Ballard's theosophical spin-off movement.",
+      "key_witnesses_or_sources": ["Aurelia Louise Jones", "Guy Ballard ('I AM' Activity)", "Frederick S. Oliver"],
+      "source_ids": [
+        "src-ch-exp-jones-telos-trilogy",
+        "src-am-churchward-mu",
+        "src-es-scott-elliot-lost-lemuria"
+      ],
+      "entity_id": "ent-es-mount-shasta"
+    },
+    {
+      "id": "bg-nhi-zep-tepi",
+      "name": "Zep Tepi (First Time Egypt)",
+      "aliases": ["The First Time", "Tep Zepi", "Age of Leo (~10,500 BCE)", "Shemsu Hor Era"],
+      "category": "lost_civilization",
+      "claimed_origin": "Nile Valley / Giza Plateau (mythic primordial era before dynastic Egypt)",
+      "reported_appearance_and_traits": "In ancient Egyptian Pyramid Texts, Coffin Texts, and the Turin Royal Canon, Zep Tepi ('the First Time') denotes the mythic golden age when the gods (Neteru—Ptah, Atum, Osiris, Horus) and the 'Followers of Horus' (Shemsu Hor) directly ruled Egypt before human pharaohs. Alternative-history authors such as Robert Bauval, Graham Hancock, and John Anthony West argue that Giza's Great Pyramid and Sphinx reflect a real lost civilization around ~10,500 BCE (the 'Orion Correlation').",
+      "alleged_intent_and_debates": "Geologist Robert Schoch controversially argued that vertical precipitation-induced weathering on the Great Sphinx enclosure predates the Old Kingdom by millennia, whereas Egyptologists and most geologists attribute the erosion to Old Kingdom quarrying, salt exfoliation, and varied limestone strata hardness. Astronomers (e.g., Edwin Krupp) and archaeologists (Flint Dibble, Mark Lehner) also challenge the 10,500 BCE Orion alignment as cherry-picked and contradicted by abundant Old Kingdom quarry, village, and radiocarbon data.",
+      "key_witnesses_or_sources": ["Pyramid Texts", "Robert Bauval", "Graham Hancock", "Robert Schoch", "Edwin Krupp (critique)"],
+      "source_ids": [
+        "src-am-pyramid-texts-faulkner",
+        "src-am-schoch-sphinx",
+        "src-ma-bauval-orion-mystery",
+        "src-ma-krupp-orion-critique",
+        "src-am-hancock-fingerprints",
+        "src-is-r3-jre-2136-dibble-hancock"
+      ],
+      "entity_id": "ent-am-exp-zep-tepi"
+    },
+    {
+      "id": "bg-nhi-gobekli-tepe-builders",
+      "name": "Göbekli Tepe Builders",
+      "aliases": ["Taş Tepeler Culture", "Karahan Tepe Builders", "Pre-Pottery Neolithic A/B Builders"],
+      "category": "lost_civilization",
+      "claimed_origin": "Upper Mesopotamia / Şanlıurfa region, southeastern Anatolia (c. 9600–8200 BCE)",
+      "reported_appearance_and_traits": "Excavated starting in 1995 by German archaeologist Klaus Schmidt and designated a UNESCO World Heritage site, Göbekli Tepe features monumental circular enclosures containing T-shaped carved limestone pillars weighing up to 16 tons, adorned with foxes, vultures, scorpions, and boars—predating Stonehenge by roughly 6,000 years. Neighboring Taş Tepeler sites such as Karahan Tepe confirm a broader Pre-Pottery Neolithic network of sophisticated stone architecture.",
+      "alleged_intent_and_debates": "Alternative-history writers (e.g., Graham Hancock) speculate that survivors of an earlier lost Ice Age civilization transferred architectural and astronomical knowledge to hunter-gatherers shortly after the Younger Dryas, citing pillar reliefs like the 'Vulture Stone' as comet-impact records. Mainstream archaeologists point to continuous local domestic structures, stone tools, grinding stones, and gradual evolutionary precursors across the Levant and Anatolia, demonstrating that hunter-gatherers built the sites through cooperative seasonal feasting without external or lost-civilization assistance.",
+      "key_witnesses_or_sources": ["Klaus Schmidt", "UNESCO World Heritage archive", "Graham Hancock", "Flint Dibble (debate)"],
+      "source_ids": [
+        "src-am-gobekli-tepe-unesco",
+        "src-ma-schmidt-gobekli-tepe",
+        "src-am-hancock-magicians",
+        "src-is-r3-jre-2136-dibble-hancock"
+      ],
+      "entity_id": "ent-am-gobekli-tepe"
+    },
+    {
+      "id": "bg-nhi-tartaria-mudflood",
+      "name": "Tartaria / Mudflood Lore",
+      "aliases": ["Greater Tartary", "Tartarian Empire", "Mud Flood Reset", "Reset Civilization"],
+      "category": "lost_civilization",
+      "claimed_origin": "Historically a broad European cartographic term for Central/North Asia; alleged global empire in 2010s internet lore",
+      "reported_appearance_and_traits": "In viral 2010s–2020s online conspiracy lore (YouTube, Reddit, TikTok), 'Tartaria' is imagined as a technologically advanced, free-energy-powered global empire destroyed in the 18th or 19th century by a sudden 'Mudflood' cataclysm. Proponents point to neoclassical 19th-century architecture, ornate domes, and World's Fair pavilions (like the 1893 Chicago Expo) as allegedly inherited Tartarian ruins whose lower stories were buried in mud.",
+      "alleged_intent_and_debates": "Historians, architects, and debunkers completely refute the Tartarian Empire / Mudflood theory: on historical maps, 'Tartary' was merely a generic European exonym for poorly mapped regions of Central and Northern Asia inhabited by diverse Turkic, Mongolic, and Tungusic peoples—never a unified global superpower. Every building cited as 'Tartarian' has extensive contemporary photographic construction records, architectural blueprints, municipal budgets, and standard daylight-basement engineering explaining sub-grade windows.",
+      "key_witnesses_or_sources": ["Online social media archives", "Jason Colavito & archaeological debunkers", "Michael Barkun (conspiracy framework)"],
+      "source_ids": [
+        "src-is-r3-jason-colavito-blog",
+        "src-am-r3-barkun-culture-of-conspiracy",
+        "src-am-feder-frauds-myths"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-nhi-oceanic-uso-civilization",
+      "name": "Oceanic / USO Civilization",
+      "aliases": ["Undersea NHI", "Submerged UAP Base", "Abyssal Civilization", "Transmedium Objects"],
+      "category": "hidden_or_interdimensional_civ",
+      "claimed_origin": "Earth's deep oceans and oceanic trenches (e.g., Bermuda Triangle, Pacific, Catalina Basin)",
+      "reported_appearance_and_traits": "Documented by Ivan T. Sanderson in Invisible Residents (1970), Richard Dolan in A History of USOs (2024), and U.S. Navy oceanographer Rear Adm. Tim Gallaudet (2024), Unidentified Submerged Objects (USOs) are reported entering and exiting oceans at extreme speeds without apparent splash or acoustic cavitation ('transmedium' travel). Anonymous 2023 online lore (e.g., the '4chan underwater UAP facility' post) further speculated about a vast automated mobile factory beneath the Atlantic fabricating bespoke craft.",
+      "alleged_intent_and_debates": "Proponents note that over 70% of Earth's surface is ocean and less than a quarter of the seafloor is mapped in high resolution, making deep seas an ideal refuge for a non-human or breakaway presence away from terrestrial surveillance. Skeptics point out that most modern USO reports lack publicly released multi-sensor sonar/satellite data, and that online 'underwater factory' posts are unverified anonymous fiction without corroborating chain-of-custody.",
+      "key_witnesses_or_sources": ["Ivan T. Sanderson", "Richard Dolan", "Tim Gallaudet", "4chan underwater UAP thread (2023)"],
+      "source_ids": [
+        "src-ca-exp-sanderson-invisible-residents-1970",
+        "src-ca-exp-dolan-history-usos-2024",
+        "src-ufo-gallaudet-beneath-surface",
+        "src-ml-exp-4chan-underwater-uap-2023"
+      ],
+      "entity_id": "ent-ufo-transmedium-uso"
+    },
+    {
+      "id": "bg-nhi-hopi-ant-people",
+      "name": "Hopi Ant People (Anu-sinom)",
+      "aliases": ["Anu-sinom", "Ant Friends", "Inner-Earth Protectors (Hopi)"],
+      "category": "hidden_or_interdimensional_civ",
+      "claimed_origin": "Underground chambers beneath the American Southwest (Hopi oral tradition)",
+      "reported_appearance_and_traits": "In Hopi oral history compiled by Frank Waters in Book of the Hopi (1963), the Ant People ('Anu-sinom') are benevolent subterranean beings who sheltered the ancestors of the Hopi during the destructions of the First and Second Worlds (by fire and ice). Described as industrious, disciplined, and resourceful, they shared stored food and taught survivors how to cultivate corn and live harmoniously underground until the surface recovered.",
+      "alleged_intent_and_debates": "Within indigenous cultural studies, the Ant People are respected as sacred mythic teachers embodying humility, preparedness, and ecological reciprocity; Hopi scholars also caution that Waters's Book of the Hopi blended authentic interviews with idiosyncratic interpretations. Ancient-astronaut writers frequently compare the Ant People's morphology and subterranean shelters to modern Grey/Mantid abductions and underground-base lore—a comparison anthropologists view as decontextualized syncretism.",
+      "key_witnesses_or_sources": ["Frank Waters (Book of the Hopi)", "Hopi oral tradition"],
+      "source_ids": [
+        "src-am-waters-book-of-hopi"
+      ],
+      "entity_id": "ent-am-hopi-ant-people"
+    }
+  ]
+}

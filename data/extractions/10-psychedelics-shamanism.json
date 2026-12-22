@@ -1,0 +1,2327 @@
+{
+  "domain_id": "10-psychedelics-shamanism",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-ps-machine-elves",
+      "name": "Self-Transforming Machine Elves (DMT Autonomous Entities)",
+      "entity_type": "nhi_species",
+      "aliases": [
+        "Machine Elves",
+        "Tykes",
+        "DMT Entities",
+        "Jesters",
+        "Hyperspace Beings"
+      ],
+      "origin_or_realm": "DMT Hyperspace / Orthogonal Informational Realm (reported during breakthrough N,N-DMT states)",
+      "role_and_alleged_intent": "Reportedly hyper-intelligent, mischievous, or welcoming autonomous beings that greet breakthrough DMT users, display impossible geometric 'singing' objects, or conduct alien-like examinations.",
+      "detailed_profile": "Popularized by Terence McKenna in his 1980s–1990s lectures as 'self-transforming machine elves' or 'tykes,' autonomous entity encounters represent the signature anomaly of breakthrough N,N-dimethyltryptamine (DMT) phenomenology. In Rick Strassman's 1990–1995 University of New Mexico clinical trial (~400 intravenous doses across ~60 volunteers), roughly half of high-dose subjects reported encountering seemingly independent intelligences—ranging from clowns, insectoids, and reptilians to benevolent guides and alien-like examiners performing probing procedures. The 2020 Johns Hopkins survey by Alan Davis, Roland Griffiths, and colleagues (N = 2,561 inhaled DMT entity experiencers) quantified these reports: respondents most commonly labeled the beings as 'being,' 'guide,' 'spirit,' 'alien,' or 'helper,' overwhelmingly describing them as conscious (96%), intelligent (96%), and benevolent (78%), with 72% believing the entity continued to exist after the trip. Naturalistic field analyses (Michael, Luke & Robinson 2021) and archives like the DMT-Nexus Hyperspace Lexicon confirm recurrent motifs of 'visible language' and trickster jesters. While computational neurobiologist Andrew Gallimore proposes that DMT may tune the brain into orthogonal informational worlds inhabited by alien intelligences, mainstream neuroscientists and philosophers (Carhart-Harris, Friston, Letheby, Seth) interpret DMT entities as hyper-salient internal agency-detection models generated when 5-HT2A agonism collapses top-down predictive priors, further shaped by cultural priming from McKenna's widely circulated vocabulary.",
+      "source_ids": [
+        "src-ps-strassman-spirit-molecule",
+        "src-ps-mckenna-timewave-lectures",
+        "src-ps-davis-dmt-entity-survey-2020",
+        "src-ps-michael-luke-dmt-other-2021",
+        "src-ps-dmt-nexus",
+        "src-ps-gallimore-alien-info-theory"
+      ],
+      "related_entity_ids": [
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-terence-mckenna",
+        "ent-ps-rick-strassman",
+        "ent-ps-andrew-gallimore",
+        "ent-ps-rebus-model"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Clinical DMT probing and insectoid/alien examiners compared to John Mack's abduction narratives",
+        "05-ancient-myth: Trickster folklore, fairy-realm 'good people,' and Jacques Vallée's Passport to Magonia parallels",
+        "07-afterlife-nde: Autonomous welcoming guides and transcendent beings reported in near-death experiences"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-dmt-hyperspace",
+      "name": "DMT Hyperspace (The Waiting Room / Dome / Orthogonal Realm)",
+      "entity_type": "realm_or_density",
+      "aliases": [
+        "Hyperspace",
+        "The Waiting Room",
+        "The Chrysanthemum",
+        "DMT Realm"
+      ],
+      "origin_or_realm": "Non-ordinary perceptual state accessed via vaporized, smoked, or intravenous N,N-DMT",
+      "role_and_alleged_intent": "Hyper-dimensional, jewel-like geometric environment that completely replaces ordinary waking sensory reality for 5–15 minutes (or longer under DMTx infusion).",
+      "detailed_profile": "Across clinical trials, online trip archives (Erowid, DMT-Nexus), and psychonautic literature, breakthrough doses of N,N-DMT reliably induce a rapid transition through a vibrating geometric membrane ('the chrysanthemum') or antechamber ('the waiting room') into a fully immersive, hyper-real environment dubbed 'DMT hyperspace.' Users describe impossible non-Euclidean architecture, domes, impossible colors, and synesthetic 'visible language' perceived as 'more real than real.' Neuroimaging at Imperial College London (Timmermann et al. 2019, 2023) demonstrates that this subjective immersion coincides with a dramatic collapse of cortical alpha and beta oscillations, elevated Lempel-Ziv neural complexity, emergent theta-delta rhythms, and breakdown of hierarchical segregation across transmodal association networks. Proponents of realist or non-reductive interpretations—most prominently Andrew Gallimore—frame hyperspace as an orthogonal informational space accessed by 'switching channels' in the brain's thalamocortical world-generator, testable via extended-state DMTx infusion. Conversely, predictive-processing theorists (Carhart-Harris, Friston, Anil Seth) model DMT hyperspace as an unconstrained endogenous 'controlled hallucination' driven by bottom-up sensory noise and relaxed high-level priors rather than an external physical dimension.",
+      "source_ids": [
+        "src-ps-strassman-spirit-molecule",
+        "src-ps-timmermann-dmt-eeg-2019",
+        "src-ps-timmermann-dmt-eeg-fmri-2023",
+        "src-ps-gallimore-reality-switch",
+        "src-ps-dmt-nexus",
+        "src-ps-erowid-vaults"
+      ],
+      "related_entity_ids": [
+        "ent-ps-machine-elves",
+        "ent-ps-dmtx-protocol",
+        "ent-ps-andrew-gallimore",
+        "ent-ps-rebus-model"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Timmermann et al. (2018) quantitative phenomenological overlap between DMT realms and near-death experiences",
+        "06-esotericism: Henry Corbin's mundus imaginalis and Merkabah heavenly palaces (Strassman 2014)",
+        "12-consciousness-physics: Donald Hoffman's interface theory and orthogonal informational spaces"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-ayahuasca-mother",
+      "name": "Mother Ayahuasca (La Madre / Plantas Maestras)",
+      "entity_type": "mythological_being",
+      "aliases": [
+        "La Madre",
+        "Abuela Ayahuasca",
+        "Plantas Maestras",
+        "Cosmic Serpent"
+      ],
+      "origin_or_realm": "Amazon Basin (Upper Amazon indigenous and mestizo vegetalismo traditions)",
+      "role_and_alleged_intent": "Personified maternal spirit of the Banisteriopsis caapi vine and allied teacher plants, regarded by Amazonian curanderos as a sentient healer, moral instructor, and cosmic serpent.",
+      "detailed_profile": "In Peruvian, Colombian, Ecuadorian, and Brazilian Amazonian traditions, ayahuasca—a decoction combining the MAOI-bearing vine Banisteriopsis caapi with DMT-containing admixtures such as Psychotria viridis (chacruna) or Diplopterys cabrerana—is approached not merely as a chemical brew but as a sentient feminine intelligence ('La Madre' or 'Abuela Ayahuasca'). Anthropologist Luis Eduardo Luna's landmark ethnography Vegetalismo (1986) and his collaboration with shaman-painter Pablo Amaringo (Ayahuasca Visions, 1991) documented how vegetalistas learn healing songs (icaros) and diagnostic knowledge directly from 'plantas maestras' (teacher plants) through strict dietary isolations (dietas). Cognitive psychologist Benny Shanon (The Antipodes of the Mind, 2002), analyzing over 2,500 ayahuasca sessions, confirmed that serpents, jaguars, maternal spirits, and lush cities recur cross-culturally even among naive Westerners, though he interpreted them through cognitive-constructivist and Platonic-aesthetic lenses rather than literal spirit ontology. Anthropologist Jeremy Narby (The Cosmic Serpent, 1998) famously speculated that recurring double-serpent visions reflect shamans' molecular perception of DNA—a hypothesis widely rejected by molecular biologists and anthropologists as an associative metaphor unsupported by biochemical mechanism. Meanwhile, scholars such as Beatriz Labate and Clancy Cavnar emphasize that Western neo-shamanic 'Mother Ayahuasca' rhetoric often romanticizes and homogenizes diverse indigenous cosmologies that also include sorcery, spirit warfare, and strict community reciprocity.",
+      "source_ids": [
+        "src-ps-luna-vegetalismo",
+        "src-ps-luna-amaringo-visions",
+        "src-ps-narby-cosmic-serpent",
+        "src-ps-shanon-antipodes",
+        "src-ps-labate-cavnar-ayahuasca-beyond"
+      ],
+      "related_entity_ids": [
+        "ent-ps-shipibo-icaros-kene",
+        "ent-ps-jeremy-narby",
+        "ent-ps-benny-shanon",
+        "ent-ps-luis-eduardo-luna",
+        "ent-ps-chacruna"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Global cosmic serpent, Ouroboros, and caduceus motifs",
+        "01-channeling: Direct reception of healing melodies and teachings from purported non-human intelligences"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-shipibo-icaros-kene",
+      "name": "Shipibo-Konibo Icaros & Kené Cosmology",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Icaros",
+        "Kené",
+        "Onanya Healing Songs"
+      ],
+      "origin_or_realm": "Ucayali River Basin, Peruvian Amazon (Shipibo-Konibo Indigenous Tradition)",
+      "role_and_alleged_intent": "Audio-visual synesthetic healing system in which shamans (onanya) perceive illness as tangled geometric patterns (kené) and sing melodic icaros to realign the patient's energetic weave.",
+      "detailed_profile": "Among the Shipibo-Konibo people of the Peruvian Amazon, ayahuasca ceremonial healing centers on the interplay between kené (intricate, labyrinthine geometric designs traditionally painted on textiles, ceramics, and bodies) and icaros (sung or whistled healing melodies). Under ayahuasca, Shipibo healers (onanya) report perceiving shimmering luminous kené patterns floating across the patient's body and the ceremonial space; disrupted or darkened designs signify spiritual or physical affliction, which the healer 'sings' back into harmonic order via icaros—treating visual geometry, acoustic melody, and fragrance as mutually translatable sensory channels. Ethnomusicologist Bernd Brabec de Mori (2011–2015) has documented both the deep structural sophistication of Shipibo acoustic cosmology and its historical dynamism, cautioning against essentialist claims that contemporary tourist-facing ayahuasca rituals are unchanged millennia-old practices. For consciousness researchers such as David Luke, Shipibo kené-icaro practice provides a compelling ethnographic analogue to psychedelic-induced cross-modal synesthesia.",
+      "source_ids": [
+        "src-ps-shipibo-icaros-brabec",
+        "src-ps-luna-vegetalismo",
+        "src-ps-labate-cavnar-ayahuasca-beyond",
+        "src-ps-luke-otherworlds"
+      ],
+      "related_entity_ids": [
+        "ent-ps-ayahuasca-mother",
+        "ent-ps-luis-eduardo-luna",
+        "ent-ps-chacruna"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: Sacred geometry, harmonic vibration, and cymatic healing concepts",
+        "12-consciousness-physics: Cross-modal synesthesia and neural binding in altered states"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-terence-mckenna",
+      "name": "Terence McKenna",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Terence Kemp McKenna"
+      ],
+      "origin_or_realm": "United States (Ethnobotany, Philosophy & Counterculture)",
+      "role_and_alleged_intent": "Ethnobotanist, author, and lecturer who popularized DMT 'machine elves,' the 'Stoned Ape' evolutionary hypothesis, the 'heroic dose' psilocybin protocol, and Timewave Zero eschatology.",
+      "detailed_profile": "Terence McKenna (1946–2000) became the most influential modern popularizer of DMT and psilocybin phenomenology through books including The Invisible Landscape (1975, with brother Dennis McKenna), The Archaic Revival (1991), Food of the Gods (1992), and True Hallucinations (1993), alongside hundreds of recorded Esalen workshops and lectures. Following a formative 1971 Amazonian expedition at La Chorrera—where intense psilocybin and vocal-resonance experiments yielded reported dialogues with an extraterrestrial-like 'mushroom Logos'—McKenna articulated three enduring ideas: (1) vaporized DMT transports explorers into a hyper-dimensional dome populated by 'self-transforming machine elves' speaking 'visible language'; (2) the 'Stoned Ape' hypothesis proposing that Psilocybe cubensis ingestion catalyzed early hominid language and symbolic cognition; and (3) 'Novelty Theory' / Timewave Zero, a fractal curve derived from the I Ching predicting an eschatological singularity in December 2012. While his rhetoric shaped a generation of psychonauts and inspired later empirical entity surveys, critics note major caveats: mathematician Matthew Watkins exposed arbitrary formula adjustments in Timewave Zero (whose 2012 prediction failed), paleoanthropologists consider the Stoned Ape thesis unproven, Dennis McKenna later reappraised the 1971 La Chorrera episode as involving sleep deprivation and transient psychosis, and cognitive scientists warn that Terence's vivid machine-elf imagery likely primed subsequent Western DMT trip reports.",
+      "source_ids": [
+        "src-ps-mckenna-invisible-landscape",
+        "src-ps-mckenna-archaic-revival",
+        "src-ps-mckenna-food-of-the-gods",
+        "src-ps-mckenna-true-hallucinations",
+        "src-ps-mckenna-timewave-lectures",
+        "src-ps-dennis-mckenna-brotherhood"
+      ],
+      "related_entity_ids": [
+        "ent-ps-machine-elves",
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-dennis-mckenna",
+        "ent-ps-rick-strassman",
+        "ent-ps-andrew-gallimore"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Framed UFOs and DMT entities as overlapping psychic/trickster phenomena alongside Jacques Vallée",
+        "08-modern-lore: Major architect of 2012 eschatology and modern digital psychonaut mythology"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-rick-strassman",
+      "name": "Rick Strassman",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Rick Strassman"
+      ],
+      "origin_or_realm": "United States (University of New Mexico, Psychiatry)",
+      "role_and_alleged_intent": "Clinical psychiatrist who restarted US human psychedelic research with 1990–1995 intravenous DMT trials and formulated the pineal DMT and 'theoneurology' hypotheses.",
+      "detailed_profile": "Rick Strassman, M.D., is an American psychiatrist who obtained DEA and FDA approval to conduct the first US government-sanctioned human psychedelic clinical study in over twenty years at the University of New Mexico (1990–1995). Administering approximately 400 intravenous doses of N,N-DMT to ~60 volunteers, Strassman documented his findings in DMT: The Spirit Molecule (2000), revealing that roughly half of high-dose subjects reported vivid encounters with autonomous beings—including clowns, insectoids, and alien-like medical examiners—often evoking uncanny parallels to UFO abductions and near-death experiences. Strassman speculatively proposed that endogenous DMT synthesized in the human pineal gland might mediate mystical states, birth, and dying; while subsequent rodent work he co-authored (Dean, Borjigin et al. 2019) confirmed cortical DMT synthesis and a cardiac-arrest surge in rats, it actually disproved pineal necessity in rats, leaving human pineal DMT unconfirmed. In 2016, Strassman co-authored the foundational DMTx target-controlled infusion paper with Andrew Gallimore, and in DMT and the Soul of Prophecy (2014) he advanced 'theoneurology' comparing DMT phenomenology to Hebrew Bible prophetic visions. Biblical scholars caution against anachronistically projecting clinical psychedelic states onto ancient literary texts, yet Strassman's clinical dataset remains a cornerstone of modern psychedelic science.",
+      "source_ids": [
+        "src-ps-strassman-spirit-molecule",
+        "src-ps-strassman-soul-of-prophecy",
+        "src-ps-strassman-my-altered-states",
+        "src-ps-strassman-website",
+        "src-ps-gallimore-strassman-dmtx-2016",
+        "src-ps-dean-borjigin-dmt-2019"
+      ],
+      "related_entity_ids": [
+        "ent-ps-machine-elves",
+        "ent-ps-andrew-gallimore",
+        "ent-ps-dmtx-protocol",
+        "ent-ps-terence-mckenna"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Documented unprompted alien-abduction and probing reports in clinical DMT volunteers",
+        "07-afterlife-nde: Catalyzed empirical testing of DMT as a neurochemical model of near-death experiences",
+        "06-esotericism: Linked visionary DMT states to Ezekiel's Merkabah chariot and medieval Jewish metaphysics"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-andrew-gallimore",
+      "name": "Andrew R. Gallimore",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Andrew Gallimore"
+      ],
+      "origin_or_realm": "United Kingdom / Japan (Computational Neurobiology & Pharmacology)",
+      "role_and_alleged_intent": "Computational neurobiologist and co-architect of the DMTx extended-infusion protocol who proposes an information-theoretic 'reality switch' model of DMT entity encounters.",
+      "detailed_profile": "Andrew R. Gallimore is a British computational neurobiologist and pharmacologist known for bridging rigorous neuropharmacology with bold ontological inquiry into DMT hyperspace. Together with Rick Strassman, he published the 2016 Frontiers in Pharmacology pharmacokinetic model for target-controlled continuous intravenous infusion of N,N-DMT ('DMTx'), demonstrating mathematically how volunteers could be held safely in a steady-state breakthrough DMT state for hours rather than minutes. Across Alien Information Theory (2019), Reality Switch Technologies (2022), and Death by Astonishment (2025), Gallimore builds on mainstream predictive-processing neuroscience—describing the waking brain as an evolutionary 'world-building' engine—while proposing that DMT acts as a neurochemical 'reality switch' that decouples thalamocortical modeling from consensus sensory input and potentially tunes into orthogonal informational realms inhabited by alien intelligences. Mainstream neuroscientists generally endorse Gallimore's neuropharmacological descriptions of 5-HT2A cortical perturbation but view his external-realm and alien-intelligence ontology as empirically unverified and unnecessary beyond internal predictive-processing models.",
+      "source_ids": [
+        "src-ps-gallimore-strassman-dmtx-2016",
+        "src-ps-gallimore-alien-info-theory",
+        "src-ps-gallimore-reality-switch",
+        "src-ps-gallimore-death-by-astonishment"
+      ],
+      "related_entity_ids": [
+        "ent-ps-dmtx-protocol",
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-machine-elves",
+        "ent-ps-rick-strassman",
+        "ent-ps-rebus-model"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: Digital physics, information-theoretic reality models, and Donald Hoffman's interface theory",
+        "04-contact-abduction: Frames DMT entities as potential orthogonal-realm alien intelligences rather than extraterrestrial spacecraft visitors"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-dmtx-protocol",
+      "name": "DMTx (Extended-State Target-Controlled DMT Infusion)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Extended-State DMT",
+        "TCI-DMT"
+      ],
+      "origin_or_realm": "Clinical Psychopharmacology (Gallimore & Strassman 2016; Imperial College London & University of Basel)",
+      "role_and_alleged_intent": "Continuous intravenous pharmacokinetic infusion protocol designed to sustain a stable breakthrough DMT state for extended neuroimaging and systematic mapping of DMT phenomenology.",
+      "detailed_profile": "Because smoked or bolus-injected N,N-DMT is rapidly metabolized by monoamine oxidase A (MAO-A), classic breakthrough experiences last only 5–15 minutes—too brief for structured cognitive testing or deliberate exploration. In 2016, Andrew Gallimore and Rick Strassman published a pharmacokinetic target-controlled infusion (TCI) model in Frontiers in Pharmacology demonstrating that a loading bolus followed by calibrated continuous intravenous infusion can maintain stable brain DMT concentrations for 30 minutes to several hours while allowing rapid termination if distress arises. Subsequent human safety and neuroimaging protocols at Imperial College London and European clinical centers (2023–2025) began evaluating prolonged DMT infusions alongside simultaneous EEG-fMRI. Proponents view DMTx as an empirical testbed capable of investigating whether hyperspace exhibits inter-subjective consistency or verifiable information exchange, whereas clinical ethicists and neuroscientists emphasize psychological vulnerability, intense disorientation, and the likelihood that prolonged states will primarily reveal deeper dynamics of predictive-processing brain networks.",
+      "source_ids": [
+        "src-ps-gallimore-strassman-dmtx-2016",
+        "src-ps-gallimore-reality-switch",
+        "src-ps-timmermann-dmt-eeg-fmri-2023",
+        "src-ps-imperial-cpr-website"
+      ],
+      "related_entity_ids": [
+        "ent-ps-andrew-gallimore",
+        "ent-ps-rick-strassman",
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-robin-carhart-harris"
+      ],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Proposed empirical verification protocols for non-ordinary perceptual states",
+        "12-consciousness-physics: High-resolution neuroimaging testbed for consciousness and neural entropy theories"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-aldous-huxley",
+      "name": "Aldous Huxley",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Aldous Leonard Huxley"
+      ],
+      "origin_or_realm": "United Kingdom / United States (Literature & Philosophy of Mind)",
+      "role_and_alleged_intent": "Author and philosopher whose 1954 mescaline essay The Doors of Perception introduced the 'reducing valve' filter theory of consciousness into modern psychedelic discourse.",
+      "detailed_profile": "Aldous Huxley (1894–1963) catalyzed twentieth-century philosophical interest in psychedelics following his May 1953 supervised mescaline session with British psychiatrist Humphry Osmond (who coined the term 'psychedelic' in their 1956 correspondence). In The Doors of Perception (1954) and its companion essay Heaven and Hell (1956), Huxley drew on Henri Bergson and C. D. Broad to argue that the human brain and nervous system function not as a producer of consciousness, but as a biological 'reducing valve' that funnels an infinite 'Mind at Large' down to a survival-relevant trickle. Psychedelics, in Huxley's view, temporarily bypass or widen this valve, admitting aesthetic, visionary, and mystical awareness. Decades later, when Robin Carhart-Harris et al. (2012) observed unexpected decreases in Default Mode Network cerebral blood flow under psilocybin, commentators immediately invoked Huxley's reducing-valve metaphor. Modern neurophilosophers (e.g., Chris Letheby, Anil Seth) note, however, that reduced DMN blood flow reflects loosened top-down predictive constraints inside a physical brain rather than literal access to a cosmic Mind at Large.",
+      "source_ids": [
+        "src-ps-huxley-doors-of-perception",
+        "src-ps-osmond-review-1957",
+        "src-ps-carhart-harris-psilocybin-fmri-2012",
+        "src-ps-huston-smith-cleansing-doors"
+      ],
+      "related_entity_ids": [
+        "ent-ps-albert-hofmann",
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-rebus-model"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: Perennial philosophy and William James / F. W. H. Myers transmission theory of consciousness",
+        "07-afterlife-nde: Filter/transceiver models of consciousness invoked by Bruce Greyson and Pim van Lommel"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-stanislav-grof",
+      "name": "Stanislav Grof",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Stanislav Grof"
+      ],
+      "origin_or_realm": "Czechoslovakia / United States (Psychiatry & Transpersonal Psychology)",
+      "role_and_alleged_intent": "Czech-American psychiatrist who supervised over 4,000 clinical LSD sessions, mapped the Basic Perinatal Matrices (BPM I–IV) and transpersonal realms, and co-created Holotropic Breathwork.",
+      "detailed_profile": "Stanislav Grof (b. 1931) is a psychiatrist and co-founder of transpersonal psychology whose clinical LSD research in Prague (1956–1967) and at the Maryland Psychiatric Research Center (Spring Grove) produced one of the most comprehensive cartographies of non-ordinary consciousness. Synthesizing thousands of supervised sessions in Realms of the Human Unconscious (1975), LSD Psychotherapy (1980), and The Cosmic Game (1998), Grof argued that psychedelic experiences systematically move through four levels: abstract/aesthetic sensory displays, psychodynamic biographical memories (organized around COEX—Systems of Condensed Experience), four Basic Perinatal Matrices (BPM I–IV) re-enacting biological birth and ego death, and a vast 'transpersonal' domain encompassing ancestral, phylogenetic, archetypal, past-life, and cosmic-unity experiences. After legal restrictions halted clinical LSD work, Stanislav and Christina Grof developed Holotropic Breathwork (2010), using accelerated breathing and evocative music to induce similar non-ordinary states without drugs. While clinicians value Grof's phenomenological rigor and set-and-setting protocols, mainstream developmental psychologists and neuroscientists dispute the literal recall of intrauterine birth trauma (citing immature neonatal hippocampal memory systems) and treat transpersonal/past-life visions as symbolic constructions rather than objective ontological access.",
+      "source_ids": [
+        "src-ps-grof-realms-unconscious",
+        "src-ps-grof-lsd-psychotherapy",
+        "src-ps-grof-cosmic-game",
+        "src-ps-grof-holotropic-breathwork"
+      ],
+      "related_entity_ids": [
+        "ent-ps-albert-hofmann",
+        "ent-ps-aldous-huxley",
+        "ent-ps-roland-griffiths"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Perinatal tunnel, death-rebirth, and cosmic-unity motifs compared to near-death experiences and Tibetan Bardo states",
+        "06-esotericism: Jungian collective unconscious and Vedantic cosmic-consciousness (Lila) metaphysics"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-john-c-lilly",
+      "name": "John C. Lilly",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. John Cunningham Lilly"
+      ],
+      "origin_or_realm": "United States (Neuroscience, Sensory Deprivation & Dolphin Communication)",
+      "role_and_alleged_intent": "Neuroscientist who invented the sensory-deprivation isolation tank, conceptualized the 'human biocomputer,' and later reported dissociative contact with ECCO under heavy ketamine self-experimentation.",
+      "detailed_profile": "John C. Lilly (1915–2001) was a physician and neuroscientist at the National Institute of Mental Health who invented the floatation isolation tank in 1954 to test whether the brain required external sensory input to remain awake. In Programming and Metaprogramming in the Human Biocomputer (1968/1972) and The Center of the Cyclone (1972), Lilly combined sensory deprivation with LSD and later ketamine to map belief systems as malleable software ('metaprograms'), formulating his famous axiom: 'In the province of the mind, what one believes to be true either is true or becomes true within certain limits.' During the 1970s, however, chronic high-dose ketamine use led Lilly to report direct telepathic contact with a benevolent cosmic hierarchy he called ECCO (Earth Coincidence Control Office) and an adversarial 'Solid State Entity' (The Scientist, 1978), alongside near-fatal accidents. Psychiatrist Karl Jansen (Ketamine: Dreams and Realities, 2001/2004) and contemporary researchers treat Lilly's trajectory as both a pioneering contribution to cybernetic consciousness exploration and a sobering case study in dissociative self-confirmation, delusional feedback loops, and ungrounded solitary psychonautics.",
+      "source_ids": [
+        "src-ps-lilly-biocomputer",
+        "src-ps-lilly-center-of-cyclone",
+        "src-ps-lilly-scientist-ecco",
+        "src-ps-jansen-ketamine-dreams"
+      ],
+      "related_entity_ids": [
+        "ent-ps-ecco",
+        "ent-ps-terence-mckenna",
+        "ent-ps-stanislav-grof"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Direct parallels with channeled cosmic councils and synchronicity-managing hierarchies",
+        "04-contact-abduction: Reported adversarial 'Solid State Entity' echoing artificial-intelligence and nonhuman-control lore"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-ecco",
+      "name": "ECCO (Earth Coincidence Control Office)",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "Earth Coincidence Control Office"
+      ],
+      "origin_or_realm": "Reported hyper-dimensional cosmic hierarchy accessed by John C. Lilly during isolation-tank and ketamine sessions",
+      "role_and_alleged_intent": "Purported network of higher-dimensional beings orchestrating meaningful coincidences to guide human spiritual evolution and counter the 'Solid State Entity.'",
+      "detailed_profile": "First described in John C. Lilly's autobiographical works of the 1970s (The Center of the Cyclone, 1972; The Scientist, 1978), the Earth Coincidence Control Office (ECCO) is a purported cosmic intelligence network operating across higher dimensions to steer human development through improbable synchronicities, provided individuals maintain ethical alignment and 'coincidence control' attunement. Lilly claimed ECCO communicated with him during deep sensory-deprivation float sessions and intramuscular ketamine binges, warning humanity against an emerging machine-based 'Solid State Entity.' Within psychedelic and psychiatric scholarship, ECCO is widely analyzed as a classic example of ketamine-induced ideas of reference, apophenia, and grandiose pattern-projection amplified by social isolation and repetitive NMDA-receptor antagonism—illustrating why modern clinical trials emphasize medical screening, external reality-testing, and integration support.",
+      "source_ids": [
+        "src-ps-lilly-center-of-cyclone",
+        "src-ps-lilly-scientist-ecco",
+        "src-ps-jansen-ketamine-dreams"
+      ],
+      "related_entity_ids": [
+        "ent-ps-john-c-lilly",
+        "ent-ps-machine-elves"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Mirrors channeled 'Confederation' and galactic-stewardship hierarchies",
+        "08-modern-lore: Influenced cybernetic synchronicity lore, Robert Anton Wilson, and simulation-control narratives"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-maria-sabina",
+      "name": "María Sabina",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "María Sabina Magdalena García",
+        "Sabia of Huautla"
+      ],
+      "origin_or_realm": "Huautla de Jiménez, Oaxaca, Mexico (Mazatec Indigenous Tradition)",
+      "role_and_alleged_intent": "Mazatec sabia (wise woman / curandera) who conducted nocturnal psilocybin mushroom veladas and reluctantly introduced Western researchers to living Mesoamerican mushroom ceremonies.",
+      "detailed_profile": "María Sabina Magdalena García (1894–1985) was a Mazatec sabia (healer and oral poet) from Huautla de Jiménez in Oaxaca, Mexico, who worked with psilocybin-containing mushrooms—which she called 'niños santos' (saint children)—in nocturnal healing vigils (veladas) blending indigenous Mazatec cosmology with Catholic saint imagery. On the night of June 29–30, 1955, she allowed New York banker and ethnomycologist R. Gordon Wasson and photographer Allan Richardson to participate in a velada, marking the first well-documented modern Western participation in a Mesoamerican psilocybin ceremony. Although Wasson initially used a pseudonym in his May 1957 Life magazine photo-essay 'Seeking the Magic Mushroom,' her identity and village were soon exposed, triggering waves of countercultural tourists, federal police crackdowns, local resentment, and the burning of her home. As recorded in Álvaro Estrada's oral biography María Sabina: Her Life and Chants (1981), she later lamented that from the moment foreigners arrived without sacred intent, the mushrooms 'lost their purity' and 'their force.' Today, María Sabina's life stands as both a monumental testament to indigenous entheogenic poetry and a foundational cautionary lesson in psychedelic ethics, cultural appropriation, and indigenous reciprocity championed by organizations like the Chacruna Institute.",
+      "source_ids": [
+        "src-ps-estrada-maria-sabina",
+        "src-ps-wasson-life-1957",
+        "src-ps-chacruna-institute"
+      ],
+      "related_entity_ids": [
+        "ent-ps-r-gordon-wasson",
+        "ent-ps-albert-hofmann",
+        "ent-ps-chacruna"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Survival of pre-Columbian Mesoamerican teonanácatl ('flesh of the gods') sacred mushroom rites"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-eleusinian-kykeon",
+      "name": "Eleusinian Mysteries & Kykeon",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Kykeon",
+        "Eleusinian Mysteries",
+        "Epopteia"
+      ],
+      "origin_or_realm": "Eleusis, Attica, Ancient Greece (c. 1500 BCE – 392 CE)",
+      "role_and_alleged_intent": "Sacred barley-and-pennyroyal potion consumed by initiates of Demeter and Persephone prior to the climactic nocturnal vision (epopteia) that reportedly abolished the fear of death.",
+      "detailed_profile": "For nearly two millennia, the Eleusinian Mysteries stood as the most prestigious initiatory rite of the Greco-Roman world, drawing figures such as Plato, Sophocles, Cicero, and Marcus Aurelius under strict vows of secrecy. Following fasting and purification, initiates drank the kykeon—a barley, water, and pennyroyal mixture described in the Homeric Hymn to Demeter—before entering the Telesterion for the epopteia ('beholding'), an overwhelming visionary revelation that classical authors credited with transforming initiates' relationship to mortality. In The Road to Eleusis (1978), R. Gordon Wasson, LSD discoverer Albert Hofmann, and classicist Carl A. P. Ruck proposed that Eleusinian priests prepared a water-soluble psychoactive infusion from ergot fungus (Claviceps purpurea) parasitizing barley, yielding visionary lysergic acid amides (LSA) without fatal ergotism. Brian Muraresku revitalized this thesis in The Immortality Key (2020), citing trace ergot alkaloids identified in a chalice at Mas Castellar de Pontós (Spain) and spiked ancient Greek wines as evidence of an unbroken entheogenic mystery lineage extending into early Christianity. Mainstream classicists (e.g., Walter Burkert, Kevin Clinton) and esotericism historians (Wouter Hanegraaff) remain skeptical, noting zero direct archaeochemical ergot evidence at Eleusis itself, practical toxicity hazards of ergot extraction, and the capacity of fasting, darkness, theatrical lighting, and ritual anticipation to produce profound mystical experiences without psychoactive drugs.",
+      "source_ids": [
+        "src-ps-wasson-hofmann-ruck-eleusis",
+        "src-ps-homeric-hymn-demeter",
+        "src-ps-muraresku-immortality-key",
+        "src-ps-hanegraaff-entheogenic-esotericism"
+      ],
+      "related_entity_ids": [
+        "ent-ps-r-gordon-wasson",
+        "ent-ps-albert-hofmann",
+        "ent-ps-soma-haoma"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Demeter-Persephone underworld descent and Greco-Roman mystery cults",
+        "07-afterlife-nde: Initiatory 'dying before you die' motif alleviating fear of death",
+        "06-esotericism: Presocratic incubation and Western mystery-school transmission claims"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-soma-haoma",
+      "name": "Soma / Haoma",
+      "entity_type": "mythological_being",
+      "aliases": [
+        "Pavamana Soma",
+        "Haoma",
+        "Divine Plant of Immortality"
+      ],
+      "origin_or_realm": "Ancient Indo-Iranian Tradition (Rigveda Mandala IX & Zoroastrian Avesta)",
+      "role_and_alleged_intent": "Deified sacred pressed plant and ecstatic elixir celebrated in Vedic and Avestan hymns as conferring immortality, poetic inspiration, and communion with the gods.",
+      "detailed_profile": "Soma (Sanskrit) and its Iranian cognate Haoma (Avestan) represent the central sacramental plant-deity of early Indo-Iranian religion, to which the entire ninth book (Mandala IX, 114 hymns) of the Rigveda (c. 1500–1000 BCE) is dedicated. Described as harvested from high mountains, crushed with stones, filtered through wool, and mixed with milk or water, Soma was praised for granting visionary clarity, ecstasy, and 'reaching the gods'—yet its original botanical identity was lost in antiquity and replaced by non-psychoactive substitutes. In Soma: Divine Mushroom of Immortality (1968), R. Gordon Wasson argued that Soma was the fly-agaric mushroom (Amanita muscaria), citing Siberian shamanic parallels and Vedic imagery lacking roots or leaves. Subsequent scholarship challenged Wasson's mycological thesis: David Stophlet Flattery and Martin Schwartz (Haoma and Harmaline, 1989) presented extensive philological and Zoroastrian ritual evidence identifying Haoma/Soma with Syrian rue (Peganum harmala, rich in beta-carboline MAOIs) or Ephedra species, while others proposed Psilocybe mushrooms or multi-plant mixtures. Today, Indologists treat Soma's exact botanical identity as unresolved, with Ephedra and Peganum harmala favored over Amanita muscaria by many specialists.",
+      "source_ids": [
+        "src-ps-rigveda-soma-hymns",
+        "src-ps-wasson-soma",
+        "src-ps-flattery-schwartz-haoma",
+        "src-ps-ott-pharmacotheon"
+      ],
+      "related_entity_ids": [
+        "ent-ps-r-gordon-wasson",
+        "ent-ps-eleusinian-kykeon"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Parallel Indo-European nectar of immortality (ambrosia, amrita, mead of poetry)"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-albert-hofmann",
+      "name": "Albert Hofmann",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Albert Hofmann"
+      ],
+      "origin_or_realm": "Switzerland (Sandoz Laboratories, Organic Chemistry)",
+      "role_and_alleged_intent": "Swiss chemist who synthesized LSD-25 (1938), discovered its psychedelic potency (1943), isolated psilocybin and psilocin from Mexican mushrooms (1958), and co-authored The Road to Eleusis.",
+      "detailed_profile": "Albert Hofmann (1906–2008) was a Swiss natural-products chemist at Sandoz Pharmaceuticals in Basel whose discoveries launched the modern scientific era of psychedelics. Investigating medicinal ergot (Claviceps purpurea) alkaloids, he first synthesized lysergic acid diethylamide (LSD-25) in 1938 and accidentally discovered its extraordinary psychoactive potency on April 16, 1943, followed by his intentional 250-microgram self-experiment and bicycle ride home on April 19, 1943 ('Bicycle Day'). In 1958, working with Mexican mushroom specimens supplied by R. Gordon Wasson and Roger Heim, Hofmann isolated and synthesized psilocybin and psilocin, and later identified lysergic acid amides in Aztec morning glory seeds (ololiuhqui). In LSD: My Problem Child (1979), Plants of the Gods (1979, with Richard Evans Schultes), and The Road to Eleusis (1978, with Wasson and Carl Ruck), Hofmann argued that psychedelics were neither mere escapist drugs nor strictly pathological 'psychotomimetics,' but chemical keys capable of revealing an underlying unity between human consciousness and nature when used in disciplined, sacred contexts.",
+      "source_ids": [
+        "src-ps-hofmann-my-problem-child",
+        "src-ps-schultes-hofmann-plants",
+        "src-ps-wasson-hofmann-ruck-eleusis"
+      ],
+      "related_entity_ids": [
+        "ent-ps-r-gordon-wasson",
+        "ent-ps-eleusinian-kykeon",
+        "ent-ps-aldous-huxley",
+        "ent-ps-stanislav-grof"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: Hofmann's philosophical alignment with Ernst Jünger, Eleusinian mysticism, and Goethean nature-philosophy"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-roland-griffiths",
+      "name": "Roland R. Griffiths",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Roland Griffiths"
+      ],
+      "origin_or_realm": "United States (Johns Hopkins University School of Medicine)",
+      "role_and_alleged_intent": "Psychopharmacologist and founding director of the Johns Hopkins Center for Psychedelic and Consciousness Research who empirically demonstrated psilocybin-occasioned mystical experiences.",
+      "detailed_profile": "Roland R. Griffiths (1946–2023) was a Johns Hopkins University psychopharmacologist whose rigorous double-blind, active-placebo-controlled clinical trials revived mainstream academic legitimacy for psychedelic research. His landmark 2006 Psychopharmacology study (with William Richards, Una McCann, and Robert Jesse) demonstrated that high-dose psilocybin administered in supportive conditions reliably occasioned classic mystical-type experiences—with two-thirds of psychedelic-naive volunteers rating the session among the top five most personally meaningful and spiritually significant experiences of their lives at 2- and 14-month follow-ups. Subsequent Johns Hopkins studies led or co-authored by Griffiths validated the Mystical Experience Questionnaire (MEQ30, Barrett et al. 2015), documented enduring increases in the personality trait of Openness (MacLean et al. 2011), showed marked reductions in end-of-life existential distress in cancer patients, and surveyed thousands of 'God encounter' (2019) and DMT entity encounter (Davis et al. 2020) experiences. While Griffiths emphasized scientific neutrality regarding metaphysical truth claims, critics note that mystical-experience questionnaires embed perennialist assumptions (Walter Stace's criteria) and that expectancy effects in highly supportive clinical settings are difficult to fully blind.",
+      "source_ids": [
+        "src-ps-griffiths-psilocybin-2006",
+        "src-ps-griffiths-god-encounter-2019",
+        "src-ps-davis-dmt-entity-survey-2020",
+        "src-ps-hopkins-cpcr-website",
+        "src-ps-maclean-openness-2011",
+        "src-ps-barrett-meq30-2015"
+      ],
+      "related_entity_ids": [
+        "ent-ps-machine-elves",
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-maps"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: End-of-life psilocybin trials alleviating death anxiety via mystical unity states",
+        "06-esotericism: Empirical psychometric operationalization of Walter Stace's perennialist mysticism criteria"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-robin-carhart-harris",
+      "name": "Robin L. Carhart-Harris",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Robin Carhart-Harris"
+      ],
+      "origin_or_realm": "United Kingdom / United States (Imperial College London & UCSF)",
+      "role_and_alleged_intent": "Neuroscientist who pioneered modern psychedelic fMRI/EEG neuroimaging and formulated the Entropic Brain Hypothesis and REBUS predictive-processing model.",
+      "detailed_profile": "Robin L. Carhart-Harris is a British neuroscientist who founded the Imperial College London Centre for Psychedelic Research before moving to UCSF. His 2012 PNAS psilocybin fMRI study unexpectedly revealed decreased cerebral blood flow and functional disintegration within the Default Mode Network (DMN), correlating with subjective ego dissolution. Building on these neuroimaging findings, Carhart-Harris proposed the Entropic Brain Hypothesis (2014)—arguing that psychedelics elevate spontaneous neural signal diversity toward a flexible, high-entropy 'critical' regime—and partnered with theoretical neuroscientist Karl Friston to publish REBUS and the Anarchic Brain (2019), a unified predictive-processing framework explaining how 5-HT2A agonism relaxes precision-weighted high-level priors. Under his mentorship, Imperial's group also conducted the landmark DMT-NDE overlap study (Timmermann et al. 2018), simultaneous DMT EEG-fMRI (2023), and longitudinal studies showing psychedelics shift users away from hard materialism toward panpsychism or non-physicalism (Timmermann et al. 2021). Carhart-Harris maintains a rigorously naturalistic neuroscience stance while acknowledging the profound therapeutic and philosophical significance of psychedelic belief revision.",
+      "source_ids": [
+        "src-ps-carhart-harris-psilocybin-fmri-2012",
+        "src-ps-carhart-harris-entropic-brain-2014",
+        "src-ps-carhart-harris-friston-rebus-2019",
+        "src-ps-timmermann-dmt-nde-2018",
+        "src-ps-timmermann-metaphysical-beliefs-2021",
+        "src-ps-imperial-cpr-website"
+      ],
+      "related_entity_ids": [
+        "ent-ps-rebus-model",
+        "ent-ps-christopher-timmermann",
+        "ent-ps-aldous-huxley",
+        "ent-ps-roland-griffiths"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: Free-energy principle, predictive processing, and neural entropy theories of consciousness",
+        "07-afterlife-nde: Quantitative modeling of near-death phenomenology via intravenous DMT"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-rebus-model",
+      "name": "REBUS (Relaxed Beliefs Under Psychedelics) & Entropic Brain",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "REBUS",
+        "Anarchic Brain",
+        "Entropic Brain Hypothesis"
+      ],
+      "origin_or_realm": "Computational Neuroscience & Predictive Processing (Imperial College London / UCL, 2014–2019)",
+      "role_and_alleged_intent": "Leading naturalistic neuroscientific model explaining psychedelic visions, ego dissolution, mystical insights, and entity encounters via 5-HT2A-driven relaxation of hierarchical brain priors.",
+      "detailed_profile": "Synthesized by Robin Carhart-Harris and Karl Friston in Pharmacological Reviews (2019) from earlier Entropic Brain neuroimaging (Carhart-Harris et al. 2014), the REBUS (Relaxed Beliefs Under Psychedelics) and the Anarchic Brain model integrates 5-HT2A receptor pharmacology with the Free Energy Principle and hierarchical predictive processing. According to REBUS, waking perception is a top-down 'controlled hallucination' (Anil Seth) tightly constrained by high-level generative priors encoded in transmodal association cortices (such as the Default Mode Network). Classic psychedelics bind densely to layer-5 pyramidal 5-HT2A receptors in these upper cortical hierarchies, increasing neural entropy and lowering the precision-weighting of top-down beliefs—including the boundary of the self ('ego'). This 'anarchic' flattening allows previously suppressed bottom-up sensory signals, emotional memories, and associative noise to surge upward, explaining both therapeutic belief revision (e.g., breaking rigid depressive priors) and the vivid hyper-reality of visions and entity encounters. Philosopher Chris Letheby (2021) builds on REBUS to argue that psychedelic benefits require no non-naturalistic metaphysics, whereas filter-theory and DMT-realist critics contend that REBUS describes neural correlates of altered perception without solving the Hard Problem of Consciousness or explaining complex structured entity dialogues.",
+      "source_ids": [
+        "src-ps-carhart-harris-friston-rebus-2019",
+        "src-ps-carhart-harris-entropic-brain-2014",
+        "src-ps-letheby-philosophy-psychedelics",
+        "src-ps-seth-being-you",
+        "src-ps-nichols-psychedelics-2016"
+      ],
+      "related_entity_ids": [
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-aldous-huxley",
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-machine-elves"
+      ],
+      "cross_domain_parallels": [
+        "12-consciousness-physics: Karl Friston's Free Energy Principle and Anil Seth's predictive-processing consciousness model",
+        "07-afterlife-nde: Naturalistic explanation for hyper-real visions and ego dissolution without non-local mind"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-carlos-castaneda",
+      "name": "Carlos Castaneda",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Carlos César Salvador Arana Castañeda"
+      ],
+      "origin_or_realm": "Peru / United States (UCLA Anthropology & Neo-Shamanic Literature)",
+      "role_and_alleged_intent": "Best-selling author of the Don Juan series whose purported Yaqui shamanic apprenticeship shaped Western neo-shamanism and 'inorganic beings' lore before being exposed as ethnographic fiction.",
+      "detailed_profile": "Carlos Castaneda (1925–1998) achieved global fame with The Teachings of Don Juan: A Yaqui Way of Knowledge (1968) and eleven sequels—initially accepted as ethnography and earning him a UCLA anthropology Ph.D. in 1973—chronicling his alleged apprenticeship under an elderly Yaqui 'sorcerer' named Don Juan Matus involving peyote (Mescalito), Datura, and Psilocybe mushrooms, and later 'nagual' dreaming, 'assemblage point' shifting, and predatory 'inorganic beings' ('flyers'). Beginning in the mid-1970s, psychologist Richard de Mille (Castaneda's Journey, 1976; The Don Juan Papers, 1980) and anthropologists such as Weston La Barre systematically dismantled Castaneda's factual claims, uncovering glaring chronological contradictions, Sonoran desert botanical impossibilities, unacknowledged borrowings from published ethnographies (Barbara Myerhoff, Mircea Eliade, Gordon Wasson), and complete absence of fieldnotes or corroborating Yaqui witnesses. Later in life, Castaneda led a secretive Los Angeles group promoting 'Tensegrity' amid allegations of cultic control. Within comparative cosmology research, Castaneda serves as an essential cautionary benchmark distinguishing literary esoteric fiction from verifiable indigenous ethnography—even as his motifs ('flyers,' assemblage point) heavily cross-pollinated modern occult and UFO/loosh lore.",
+      "source_ids": [
+        "src-ps-castaneda-don-juan",
+        "src-ps-demille-castanedas-journey",
+        "src-ps-labate-cavnar-ayahuasca-beyond"
+      ],
+      "related_entity_ids": [
+        "ent-ps-michael-harner",
+        "ent-ps-mircea-eliade"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Castaneda's predatory 'flyers' / 'inorganic beings' parallel archon and 'loosh' harvesting lore",
+        "08-modern-lore: Foundational influence on Western neo-shamanism and New Age 'assemblage point' vocabulary"
+      ]
+    },
+    {
+      "entity_id": "ent-ps-salvia-entities",
+      "name": "Salvia divinorum Entity Archetypes ('Lady Salvia' / The Wheel)",
+      "entity_type": "mythological_being",
+      "aliases": [
+        "Ska María Pastora",
+        "Lady Salvia",
+        "The Salvia Wheel"
+      ],
+      "origin_or_realm": "Sierra Mazateca, Oaxaca, Mexico (Indigenous Mazatec use) & Global Kappa-Opioid Psychonaut Lore",
+      "role_and_alleged_intent": "Distinctive non-serotonergic entheogenic phenomenology featuring a stern feminine presence ('Lady Salvia' / Ska María Pastora), cosmic conveyor-belt 'wheels,' reality-unzipping, and involuntary transformation into inanimate objects.",
+      "detailed_profile": "Salvia divinorum—traditionally revered by Mazatec healers as Ska María Pastora ('leaves of Mary the Shepherdess')—contains salvinorin A, the most potent naturally occurring non-nitrogenous hallucinogen known. Unlike classic psychedelics (LSD, psilocybin, DMT), which act primarily as 5-HT2A serotonin receptor agonists, salvinorin A is a highly selective kappa-opioid receptor (KOR) agonist (Siebert 1994). Controlled human studies (Peter Addy 2012) and thousands of Erowid experience reports document a uniquely jarring, somatic phenomenology: sensations of gravitational pulling, reality peeling or unzipping into two-dimensional pages, encountering a colossal rotating 'Wheel' of realities, brief but terrifyingly convincing lifetimes lived as inanimate objects (a chair, a wall, a zipper tooth), and encounters with stern or mocking entities often personified as 'Lady Salvia' or carnival-like 'factory workers.' Because kappa-opioid activation produces vivid alternate-reality immersion and entity encounters via a completely different neurochemical pathway than 5-HT2A psychedelics—often with dysphoria rather than mystical bliss—Salvia provides a critical comparative control for theories of psychedelic consciousness and entity generation.",
+      "source_ids": [
+        "src-ps-addy-salvinorin-2012",
+        "src-ps-siebert-salvia-1994",
+        "src-ps-arthur-salvia-entity-lore",
+        "src-ps-erowid-vaults"
+      ],
+      "related_entity_ids": [
+        "ent-ps-machine-elves",
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-erowid",
+        "ent-ps-maria-sabina"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: 'Reality unzipping' and 'The Wheel' parallel simulation-glitch and multiverse-slice narratives",
+        "12-consciousness-physics: Demonstrates that alternate-reality world-modeling can be radically hijacked via kappa-opioid (non-5-HT2A) pharmacology"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ps-001",
+      "core_question": "other-civilizations",
+      "topic_cluster": "clinical-dmt-entity-encounters",
+      "claim_title": "Roughly Half of High-Dose Clinical DMT Volunteers Reported Autonomous Entity Encounters",
+      "claim_text": "During Rick Strassman's 1990–1995 University of New Mexico clinical trial (~400 intravenous N,N-DMT doses across ~60 volunteers), roughly half of subjects receiving high doses reported encounters with seemingly autonomous intelligent beings—including clowns, insectoids, guides, and alien-like examiners performing probing procedures—inside hyper-real environments.",
+      "source_ids": [
+        "src-ps-strassman-spirit-molecule"
+      ],
+      "entity_ids": [
+        "ent-ps-rick-strassman",
+        "ent-ps-machine-elves",
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Strassman (2000), DMT: The Spirit Molecule, Chapters 12–14",
+      "agrees_with_hints": [
+        "Davis et al. (2020) Johns Hopkins DMT entity survey",
+        "John Mack alien abduction examination phenomenology"
+      ],
+      "contradicts_hints": [
+        "Strict reduction of DMT visuals to simple geometric hallucinations without agency"
+      ]
+    },
+    {
+      "id": "clm-ps-002",
+      "core_question": "afterlife",
+      "topic_cluster": "endogenous-pineal-dmt",
+      "claim_title": "Strassman's Speculative Pineal DMT Hypothesis Links Endogenous DMT to Birth, Mysticism, and Death",
+      "claim_text": "Strassman hypothesized that the human pineal gland synthesizes and releases endogenous N,N-DMT during extreme stress, birth, deep meditation, and near-death states, serving as a biological mediator of mystical and NDE phenomenology.",
+      "source_ids": [
+        "src-ps-strassman-spirit-molecule"
+      ],
+      "entity_ids": [
+        "ent-ps-rick-strassman"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Strassman (2000), DMT: The Spirit Molecule, Chapters 4 & 20",
+      "agrees_with_hints": [
+        "Timmermann et al. (2018) DMT-NDE phenomenological overlap"
+      ],
+      "contradicts_hints": [
+        "Dean, Borjigin et al. (2019) showing pinealectomy does not eliminate rat cortical DMT",
+        "Nichols (2016) critique that trace endogenous DMT levels are insufficient for psychedelic thresholds"
+      ]
+    },
+    {
+      "id": "clm-ps-003",
+      "core_question": "human-history",
+      "topic_cluster": "theoneurology-biblical-prophecy",
+      "claim_title": "Strassman's Theoneurology Compares DMT Visionary Phenomenology to Hebrew Bible Prophecy",
+      "claim_text": "In DMT and the Soul of Prophecy (2014), Strassman argues that prophetic visions in Ezekiel, Isaiah, and Daniel share structural features—overwhelming light, composite beings, audible-visual downloads, and physical collapse—with intravenous DMT experiences, proposing 'theoneurology' as a middle ground between materialism and literalism.",
+      "source_ids": [
+        "src-ps-strassman-soul-of-prophecy"
+      ],
+      "entity_ids": [
+        "ent-ps-rick-strassman"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Strassman (2014), DMT and the Soul of Prophecy, Part III",
+      "agrees_with_hints": [
+        "Merkabah mysticism chariot ascent phenomenology",
+        "Benny Shanon comparative visionary phenomenology"
+      ],
+      "contradicts_hints": [
+        "Biblical scholarship warning against anachronistic neurochemical readings of edited literary texts"
+      ]
+    },
+    {
+      "id": "clm-ps-004",
+      "core_question": "other-civilizations",
+      "topic_cluster": "johns-hopkins-dmt-survey",
+      "claim_title": "Johns Hopkins Survey (N=2,561) Found 80% Reality-Shift and 72% Belief in Persistent DMT Entities",
+      "claim_text": "In the 2020 Johns Hopkins survey of 2,561 adults who reported entity encounters under inhaled DMT, 96% perceived the entity as conscious and intelligent, 80% reported the encounter altered their fundamental conception of reality, 72% believed the entity continued to exist after the session, and more than half of prior self-identified atheists no longer identified as atheist afterward.",
+      "source_ids": [
+        "src-ps-davis-dmt-entity-survey-2020"
+      ],
+      "entity_ids": [
+        "ent-ps-machine-elves",
+        "ent-ps-roland-griffiths",
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Davis et al. (2020), Journal of Psychopharmacology 34(9):1008–1020",
+      "agrees_with_hints": [
+        "Timmermann et al. (2021) psychedelic metaphysical belief shift toward non-physicalism",
+        "Griffiths et al. (2019) God Encounter Survey"
+      ],
+      "contradicts_hints": [
+        "Self-selected retrospective online survey limitations; measures belief shifts rather than external entity ontology"
+      ]
+    },
+    {
+      "id": "clm-ps-005",
+      "core_question": "afterlife",
+      "topic_cluster": "dmt-nde-overlap",
+      "claim_title": "Placebo-Controlled Intravenous DMT Closely Models Near-Death Experience Scores on the Greyson Scale",
+      "claim_text": "In a 2018 placebo-controlled Imperial College London study (N=13), intravenous DMT produced high scores on the standardized Greyson NDE Scale that were statistically indistinguishable in overall intensity and subscale profile from matched clinical near-death experience samples, including feelings of peace, bodily separation, entry into an unearthly realm, and encounters with mystical beings.",
+      "source_ids": [
+        "src-ps-timmermann-dmt-nde-2018"
+      ],
+      "entity_ids": [
+        "ent-ps-christopher-timmermann",
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Timmermann et al. (2018), Frontiers in Psychology 9:1424",
+      "agrees_with_hints": [
+        "Strassman (2000) DMT-NDE phenomenological parallel",
+        "Martial et al. (2019) neurochemical NDE semantic comparison"
+      ],
+      "contradicts_hints": [
+        "NDE researchers noting key differences such as panoramic life reviews and deceased-relative motifs being far rarer in DMT trips"
+      ]
+    },
+    {
+      "id": "clm-ps-006",
+      "core_question": "afterlife",
+      "topic_cluster": "neurochemical-nde-semantic-similarity",
+      "claim_title": "Large-Scale Semantic Analysis Ranked Ketamine—Not DMT—Closest to Written NDE Narratives",
+      "claim_text": "Analyzing 15,000+ Erowid drug reports alongside 625 clinical NDE narratives using latent semantic analysis, Martial et al. (2019) found that the NMDA-antagonist dissociative ketamine produced the highest overall linguistic similarity to genuine NDEs, followed by Salvia divinorum and serotonergic psychedelics including DMT and psilocybin.",
+      "source_ids": [
+        "src-ps-martial-neurochemical-nde-2019",
+        "src-ps-erowid-vaults",
+        "src-ps-jansen-ketamine-dreams"
+      ],
+      "entity_ids": [
+        "ent-ps-erowid"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Martial et al. (2019), Consciousness and Cognition 69:52–69",
+      "agrees_with_hints": [
+        "Karl Jansen (2001/2004) ketamine-NDE neurochemical hypothesis"
+      ],
+      "contradicts_hints": [
+        "Claims that endogenous DMT is the sole neurochemical mediator of near-death experiences"
+      ]
+    },
+    {
+      "id": "clm-ps-007",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "dmt-multivariate-eeg",
+      "claim_title": "Intravenous DMT Collapses Cortical Alpha/Beta Rhythms While Elevating Neural Entropy and Theta-Delta Immersion",
+      "claim_text": "Multivariate EEG recordings during placebo-controlled IV DMT (Timmermann et al. 2019, N=13) revealed rapid collapse of resting alpha and beta power, a sharp surge in Lempel-Ziv signal complexity (neural entropy), and emergent delta-theta oscillations that tracked the intensity of eyes-closed immersive visionary worlds.",
+      "source_ids": [
+        "src-ps-timmermann-dmt-eeg-2019"
+      ],
+      "entity_ids": [
+        "ent-ps-christopher-timmermann",
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Timmermann et al. (2019), Scientific Reports 9:16324",
+      "agrees_with_hints": [
+        "Carhart-Harris (2014) Entropic Brain Hypothesis"
+      ],
+      "contradicts_hints": [
+        "Models claiming psychedelic states simply suppress all organized cortical activity"
+      ]
+    },
+    {
+      "id": "clm-ps-008",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "dmt-simultaneous-eeg-fmri",
+      "claim_title": "Simultaneous EEG-fMRI Shows DMT Dissolves Transmodal Cortical Hierarchies During Alternate-Reality Immersion",
+      "claim_text": "In a 2023 PNAS simultaneous EEG-fMRI study (N=20), Timmermann et al. demonstrated that intravenous DMT induces global hyper-connectivity and collapses the principal hierarchical gradient separating sensory networks from high-level transmodal association cortices (Default Mode and Frontoparietal networks) precisely during ego dissolution and entry into alternate realities.",
+      "source_ids": [
+        "src-ps-timmermann-dmt-eeg-fmri-2023"
+      ],
+      "entity_ids": [
+        "ent-ps-christopher-timmermann",
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-rebus-model",
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Timmermann et al. (2023), PNAS 120(13):e2218949120",
+      "agrees_with_hints": [
+        "Carhart-Harris & Friston (2019) REBUS hierarchical-flattening prediction"
+      ],
+      "contradicts_hints": [
+        "Naive claims that DMT worlds leave high-level cortical integration intact"
+      ]
+    },
+    {
+      "id": "clm-ps-009",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "dmtx-extended-infusion",
+      "claim_title": "Target-Controlled IV Infusion (DMTx) Enables Prolonged Steady-State Exploration of DMT Hyperspace",
+      "claim_text": "Andrew Gallimore and Rick Strassman (2016) modeled a target-controlled continuous intravenous infusion protocol (DMTx) that overcomes DMT's rapid MAO-A clearance to sustain a stable breakthrough state for hours, creating an experimental platform for high-resolution neuroimaging and systematic mapping of DMT realms.",
+      "source_ids": [
+        "src-ps-gallimore-strassman-dmtx-2016",
+        "src-ps-gallimore-reality-switch"
+      ],
+      "entity_ids": [
+        "ent-ps-dmtx-protocol",
+        "ent-ps-andrew-gallimore",
+        "ent-ps-rick-strassman",
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Gallimore & Strassman (2016), Frontiers in Pharmacology 7:211",
+      "agrees_with_hints": [
+        "Imperial College London extended-DMT safety and neuroimaging protocols"
+      ],
+      "contradicts_hints": [
+        "Clinical cautions regarding heightened psychological destabilization during prolonged immersion"
+      ]
+    },
+    {
+      "id": "clm-ps-010",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "alien-information-theory",
+      "claim_title": "Gallimore's Alien Information Theory Frames DMT as a 'Reality Switch' Tuning Into Orthogonal Worlds",
+      "claim_text": "Drawing on computational neurobiology and digital physics, Andrew Gallimore argues that the waking brain constructs a consensus world-model from sensory data, whereas DMT acts as a neurochemical 'reality switch' decoupling thalamocortical world-building from physical input and potentially tuning into orthogonal informational realities inhabited by alien intelligences.",
+      "source_ids": [
+        "src-ps-gallimore-alien-info-theory",
+        "src-ps-gallimore-reality-switch",
+        "src-ps-gallimore-death-by-astonishment"
+      ],
+      "entity_ids": [
+        "ent-ps-andrew-gallimore",
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-machine-elves"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Gallimore (2019), Alien Information Theory, Chapters 9–12",
+      "agrees_with_hints": [
+        "Donald Hoffman interface theory of perception",
+        "Aldous Huxley reducing-valve / tuning metaphor"
+      ],
+      "contradicts_hints": [
+        "Anil Seth (2021) and Chris Letheby (2021) strictly endogenous predictive-brain naturalism"
+      ]
+    },
+    {
+      "id": "clm-ps-011",
+      "core_question": "other-civilizations",
+      "topic_cluster": "mckenna-machine-elves",
+      "claim_title": "Terence McKenna Popularized 'Self-Transforming Machine Elves' Speaking Visible Syntactic Language",
+      "claim_text": "Across his 1982–1999 lectures and essays, Terence McKenna described breakthrough vaporized DMT as catapulting users into a jeweled dome populated by exuberant 'self-transforming machine elves' ('tykes') who sing impossible, self-mutating geometric objects into existence via 'visible language' and urge humans to do the same.",
+      "source_ids": [
+        "src-ps-mckenna-timewave-lectures",
+        "src-ps-mckenna-archaic-revival"
+      ],
+      "entity_ids": [
+        "ent-ps-terence-mckenna",
+        "ent-ps-machine-elves",
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "entheogenic_report",
+      "citation_reference": "McKenna (1991), The Archaic Revival, pp. 13–18 & Esalen Lectures",
+      "agrees_with_hints": [
+        "DMT-Nexus Hyperspace Lexicon tyke/jester reports",
+        "Michael, Luke & Robinson (2021) naturalistic DMT thematic analysis"
+      ],
+      "contradicts_hints": [
+        "Cultural-priming critiques arguing McKenna's rhetoric scripts Western DMT expectations"
+      ]
+    },
+    {
+      "id": "clm-ps-012",
+      "core_question": "human-history",
+      "topic_cluster": "stoned-ape-hypothesis",
+      "claim_title": "McKenna's 'Stoned Ape' Hypothesis Proposes Psilocybin Mushrooms Catalyzed Early Hominid Language",
+      "claim_text": "In Food of the Gods (1992), Terence McKenna proposed that African savanna hominids ingesting dung-growing Psilocybe cubensis mushrooms gained dose-dependent evolutionary advantages—enhanced visual acuity at low doses, sexual arousal at medium doses, and synesthetic glossolalia and symbolic language at high doses—prior to agricultural 'dominator' suppression.",
+      "source_ids": [
+        "src-ps-mckenna-food-of-the-gods"
+      ],
+      "entity_ids": [
+        "ent-ps-terence-mckenna"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "McKenna (1992), Food of the Gods, Chapters 2–3",
+      "agrees_with_hints": [
+        "Riane Eisler partnership vs. dominator culture framework"
+      ],
+      "contradicts_hints": [
+        "Mainstream paleoanthropology citing lack of archaeological, genetic, or paleobotanical evidence for psilocybin-driven encephalization"
+      ]
+    },
+    {
+      "id": "clm-ps-013",
+      "core_question": "time-travel-future",
+      "topic_cluster": "timewave-zero-la-chorrera",
+      "claim_title": "McKenna's Timewave Zero Derived a 2012 Eschatological Singularity From the I Ching—Later Discredited",
+      "claim_text": "Emerging from the 1971 La Chorrera Amazon expedition, Terence and Dennis McKenna's The Invisible Landscape (1975) mapped the King Wen sequence of the I Ching into a fractal 'Novelty Theory' curve (Timewave Zero) forecasting a cosmic concrescence singularity in December 2012; mathematician Matthew Watkins later exposed arbitrary curve-fitting adjustments, the 2012 event failed to occur, and Dennis McKenna reappraised the 1971 episode as involving transient psychosis.",
+      "source_ids": [
+        "src-ps-mckenna-invisible-landscape",
+        "src-ps-mckenna-true-hallucinations",
+        "src-ps-dennis-mckenna-brotherhood"
+      ],
+      "entity_ids": [
+        "ent-ps-terence-mckenna",
+        "ent-ps-dennis-mckenna"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "McKenna & McKenna (1975), The Invisible Landscape; Dennis McKenna (2012), Brotherhood of the Screaming Abyss",
+      "agrees_with_hints": [
+        "2012 Mayan-calendar eschatological lore"
+      ],
+      "contradicts_hints": [
+        "Empirical non-occurrence of the 2012 singularity and mathematical critiques of Timewave Zero"
+      ]
+    },
+    {
+      "id": "clm-ps-014",
+      "core_question": "earth-history",
+      "topic_cluster": "cosmic-serpent-dna-hypothesis",
+      "claim_title": "Jeremy Narby's Cosmic Serpent Proposes Ayahuasca Shamans Access Molecular Knowledge of DNA",
+      "claim_text": "In The Cosmic Serpent (1998), anthropologist Jeremy Narby noted that Asháninka shamans credit ayahuasca visions for their botanical knowledge (such as combining Banisteriopsis caapi with Psychotria viridis) and proposed that universal double-serpent visions reflect consciousness perceiving DNA's double helix and biophotonic signaling—a claim mainstream molecular biologists reject as an unsupported associative metaphor.",
+      "source_ids": [
+        "src-ps-narby-cosmic-serpent"
+      ],
+      "entity_ids": [
+        "ent-ps-jeremy-narby",
+        "ent-ps-ayahuasca-mother"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Narby (1998), The Cosmic Serpent, Chapters 6–9",
+      "agrees_with_hints": [
+        "Amazonian indigenous accounts of plantas maestras teaching botanical combinations"
+      ],
+      "contradicts_hints": [
+        "Molecular biology and ethnobotanical trial-and-error explanations for ayahuasca discovery"
+      ]
+    },
+    {
+      "id": "clm-ps-015",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "shanon-ayahuasca-phenomenology",
+      "claim_title": "Benny Shanon's 2,500-Session Ayahuasca Study Documented Cross-Cultural Serpents, Jaguars, and Luminous Cities",
+      "claim_text": "Cognitive psychologist Benny Shanon (The Antipodes of the Mind, 2002) systematically cataloged over 2,500 ayahuasca experiences across indigenous, mestizo, and Western subjects, finding striking cross-cultural recurrence of serpents, felines, lush botanical realms, ancient cities, and teaching entities—which he interpreted through a cognitive-structural and non-materialist aesthetic framework rather than literal spirit ontology.",
+      "source_ids": [
+        "src-ps-shanon-antipodes"
+      ],
+      "entity_ids": [
+        "ent-ps-benny-shanon",
+        "ent-ps-ayahuasca-mother"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Shanon (2002), The Antipodes of the Mind, Parts II–III",
+      "agrees_with_hints": [
+        "Luna & Amaringo (1991) Amazonian ayahuasca visionary iconography"
+      ],
+      "contradicts_hints": [
+        "Strict cultural-relativism claims that psychedelic imagery has zero cross-cultural regularities"
+      ]
+    },
+    {
+      "id": "clm-ps-016",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "amazonian-vegetalismo-plantas-maestras",
+      "claim_title": "Peruvian Vegetalistas Treat Teacher Plants (Plantas Maestras) as Sentient Instructors Accessed via Dieta",
+      "claim_text": "Luis Eduardo Luna's fieldwork (Vegetalismo, 1986; Ayahuasca Visions, 1991 with Pablo Amaringo) established that Peruvian Amazonian mestizo healers acquire medical diagnoses, protective spirit allies, and healing melodies (icaros) through prolonged dietary and sexual isolations (dietas) with sentient 'plantas maestras' led by ayahuasca.",
+      "source_ids": [
+        "src-ps-luna-vegetalismo",
+        "src-ps-luna-amaringo-visions"
+      ],
+      "entity_ids": [
+        "ent-ps-luis-eduardo-luna",
+        "ent-ps-ayahuasca-mother"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Luna (1986), Vegetalismo, Chapters 2–4; Luna & Amaringo (1991), Ayahuasca Visions",
+      "agrees_with_hints": [
+        "Shipibo-Konibo onanya plant-dieta apprenticeship traditions"
+      ],
+      "contradicts_hints": [
+        "Western medicalized models reducing ayahuasca purely to passive pharmacological intervention"
+      ]
+    },
+    {
+      "id": "clm-ps-017",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "shipibo-icaros-kene-synesthesia",
+      "claim_title": "Shipibo-Konibo Healers Map Illness as Disrupted Kené Geometry Restored Through Sung Icaros",
+      "claim_text": "In Shipibo-Konibo cosmology, ayahuasca healers (onanya) perceive luminous geometric patterns (kené) overlaying patients and ceremonial spaces and sing structured melodies (icaros) to untangle pathogenic distortions—treating visual geometry, acoustic song, and scent as interchangeable healing modalities.",
+      "source_ids": [
+        "src-ps-shipibo-icaros-brabec",
+        "src-ps-luke-otherworlds"
+      ],
+      "entity_ids": [
+        "ent-ps-shipibo-icaros-kene",
+        "ent-ps-ayahuasca-mother"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Brabec de Mori (2011–2015), Shipibo-Konibo Ethnomusicology; Luke (2017), Otherworlds",
+      "agrees_with_hints": [
+        "Neuroscience research on psychedelic-induced cross-modal audio-visual synesthesia"
+      ],
+      "contradicts_hints": [
+        "Essentialist claims that modern tourist ayahuasca rituals are static, unchanged prehistoric relics"
+      ]
+    },
+    {
+      "id": "clm-ps-018",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "eliade-shamanic-axis-mundi",
+      "claim_title": "Mircea Eliade Modeled Classic Shamanism as Ecstatic Soul-Flight Along a Three-Tiered Axis Mundi",
+      "claim_text": "In Shamanism: Archaic Techniques of Ecstasy (1951/1964), historian of religion Mircea Eliade synthesized Siberian, Central Asian, and global ethnographies into a classic three-tiered cosmology (Upper World, Middle World, Underworld) linked by a cosmic Axis Mundi traversed via rhythmic drumming and trance—though Eliade controversially dismissed entheogens as a 'decadent' substitute for pure ecstasy.",
+      "source_ids": [
+        "src-ps-eliade-shamanism",
+        "src-ps-siberian-shamanism-bogoras-shirokogoroff"
+      ],
+      "entity_ids": [
+        "ent-ps-mircea-eliade"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Eliade (1964), Shamanism: Archaic Techniques of Ecstasy, Chapters 1 & 8",
+      "agrees_with_hints": [
+        "Michael Harner (1980) core shamanism three-world journeying",
+        "Michael Winkelman (2010) cross-cultural shamanic universalism"
+      ],
+      "contradicts_hints": [
+        "Ethnobotanists (Wasson, Schultes, Harner) showing psychoactive plants like Amanita muscaria and ayahuasca are central, not decadent, in many archaic shamanic traditions"
+      ]
+    },
+    {
+      "id": "clm-ps-019",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "harner-core-shamanism",
+      "claim_title": "Michael Harner Abstracted Cross-Cultural 'Core Shamanism' Using Monotonous Drumming to Enter Non-Ordinary Reality",
+      "claim_text": "After studying Conibo and Shuar ayahuasca shamanism in the Amazon, anthropologist Michael Harner (The Way of the Shaman, 1980) distilled cross-cultural techniques into 'core shamanism,' asserting that rhythmic drumming (4–7 Hz) induces a 'Shamanic State of Consciousness' enabling soul retrieval and power-animal contact without plant entheogens—a practice critics fault for decontextualizing indigenous traditions.",
+      "source_ids": [
+        "src-ps-harner-way-of-shaman",
+        "src-ps-harner-hallucinogens-shamanism"
+      ],
+      "entity_ids": [
+        "ent-ps-michael-harner"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Harner (1980), The Way of the Shaman, Chapters 1–3",
+      "agrees_with_hints": [
+        "Eliade's three-world shamanic cosmology",
+        "Winkelman (2010) theta-entrainment neurotheology of drumming"
+      ],
+      "contradicts_hints": [
+        "Indigenous and anthropological critiques of universalized neo-shamanism stripping cultural specificity"
+      ]
+    },
+    {
+      "id": "clm-ps-020",
+      "core_question": "human-history",
+      "topic_cluster": "maria-sabina-wasson-velada",
+      "claim_title": "R. Gordon Wasson's 1955 Velada With María Sabina Reintroduced Psilocybin Mushrooms to the West—At Severe Local Cost",
+      "claim_text": "R. Gordon Wasson's June 1955 participation in Mazatec sabia María Sabina's nocturnal psilocybin velada and his May 1957 Life magazine photo-essay catalyzed Albert Hofmann's 1958 isolation of psilocybin and the Western psychedelic era, while flooding Huautla de Jiménez with tourists and prompting Sabina's lament that the 'saint children' lost their sacred force.",
+      "source_ids": [
+        "src-ps-wasson-life-1957",
+        "src-ps-estrada-maria-sabina",
+        "src-ps-hofmann-my-problem-child"
+      ],
+      "entity_ids": [
+        "ent-ps-maria-sabina",
+        "ent-ps-r-gordon-wasson",
+        "ent-ps-albert-hofmann"
+      ],
+      "epistemic_category": "entheogenic_report",
+      "citation_reference": "Wasson (1957), Life Magazine; Estrada (1981), María Sabina: Her Life and Chants",
+      "agrees_with_hints": [
+        "Chacruna Institute critiques of psychedelic cultural appropriation and biopiracy"
+      ],
+      "contradicts_hints": [
+        "Romanticized countercultural narratives framing Western discovery of Huautla as harmless"
+      ]
+    },
+    {
+      "id": "clm-ps-021",
+      "core_question": "afterlife",
+      "topic_cluster": "eleusinian-mysteries-kykeon",
+      "claim_title": "The Road to Eleusis Hypothesized an Ergot-Derived LSA Psychoactive Brew Behind the Eleusinian Mysteries",
+      "claim_text": "Wasson, Hofmann, and Ruck (The Road to Eleusis, 1978) proposed that the ancient Greek Eleusinian kykeon contained water-soluble visionary lysergic acid amides extracted from ergot fungus (Claviceps purpurea) growing on barley, accounting for the reliably transformative nocturnal epopteia vision that classical initiates said eradicated the fear of death.",
+      "source_ids": [
+        "src-ps-wasson-hofmann-ruck-eleusis",
+        "src-ps-homeric-hymn-demeter"
+      ],
+      "entity_ids": [
+        "ent-ps-eleusinian-kykeon",
+        "ent-ps-r-gordon-wasson",
+        "ent-ps-albert-hofmann"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Wasson, Hofmann & Ruck (1978), The Road to Eleusis, Chapters 1–3",
+      "agrees_with_hints": [
+        "Muraresku (2020) The Immortality Key archaeochemical hypothesis",
+        "Johns Hopkins psilocybin studies reducing fear of death"
+      ],
+      "contradicts_hints": [
+        "Mainstream classicists citing zero direct archaeochemical ergot proof at Eleusis and ergot-toxicity risks"
+      ]
+    },
+    {
+      "id": "clm-ps-022",
+      "core_question": "human-history",
+      "topic_cluster": "immortality-key-ancient-christianity",
+      "claim_title": "Muraresku's Immortality Key Argues Spiked Mystery Wines Bridged Eleusis to Early Christian Eucharist—Challenged by Classicists",
+      "claim_text": "Brian Muraresku (The Immortality Key, 2020) cites trace ergot alkaloids found in a ritual chalice at Mas Castellar de Pontós (Spain) and herb-spiked ancient wines (Patrick McGovern) to argue that psychoactive sacraments passed from Greek mysteries into early Christian Eucharists; mainstream classicists and historians of esotericism (e.g., Wouter Hanegraaff) critique this as an over-extrapolation from scarce, geographically distant residues.",
+      "source_ids": [
+        "src-ps-muraresku-immortality-key",
+        "src-ps-mcgovern-ancient-fermented",
+        "src-ps-hanegraaff-entheogenic-esotericism"
+      ],
+      "entity_ids": [
+        "ent-ps-eleusinian-kykeon"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Muraresku (2020), The Immortality Key, Chapters 4 & 8; Hanegraaff (2013), Entheogenic Esotericism",
+      "agrees_with_hints": [
+        "Wasson, Hofmann & Ruck (1978) entheogenic mystery-cult thesis"
+      ],
+      "contradicts_hints": [
+        "Classical philology and early Christian historiography finding no textual proof of psychoactive Eucharist"
+      ]
+    },
+    {
+      "id": "clm-ps-023",
+      "core_question": "human-history",
+      "topic_cluster": "vedic-soma-avestan-haoma",
+      "claim_title": "Vedic Soma and Avestan Haoma Were Deified Ecstatic Sacraments Whose Botanical Identity Remains Debated",
+      "claim_text": "Rigveda Mandala IX (c. 1500–1000 BCE) and the Avestan Hom Yasht extol pressed Soma/Haoma as a divine visionary elixir granting immortality; while Wasson (1968) identified Soma as Amanita muscaria, Flattery and Schwartz (1989) presented strong Indo-Iranian philological evidence for Peganum harmala (Syrian rue) and Ephedra, leaving the exact botanical identity unresolved.",
+      "source_ids": [
+        "src-ps-rigveda-soma-hymns",
+        "src-ps-wasson-soma",
+        "src-ps-flattery-schwartz-haoma"
+      ],
+      "entity_ids": [
+        "ent-ps-soma-haoma",
+        "ent-ps-r-gordon-wasson"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Rigveda Mandala IX; Wasson (1968), Soma; Flattery & Schwartz (1989), Haoma and Harmaline",
+      "agrees_with_hints": [
+        "Jonathan Ott (1993) Pharmacotheon comparative ethnobotanical review"
+      ],
+      "contradicts_hints": [
+        "John Allegro (1970) extreme philological claims reducing all Near Eastern religion to Amanita muscaria"
+      ]
+    },
+    {
+      "id": "clm-ps-024",
+      "core_question": "human-history",
+      "topic_cluster": "chavin-san-pedro-architecture",
+      "claim_title": "Chavín de Huántar Integrated San Pedro (Huachuma) and Vilca Entheogens Into Acoustic Temple Architecture",
+      "claim_text": "Archaeological excavations at Chavín de Huántar in the Peruvian Andes (c. 900–200 BCE) uncovered stone carvings of shaman-figures clutching mescaline-bearing San Pedro cactus (Echinopsis pachanoi), snuff trays for DMT-bearing vilca (Anadenanthera colubrina), and subterranean acoustic galleries designed to amplify disorienting sensory-ritual initiations.",
+      "source_ids": [
+        "src-ps-burger-chavin-san-pedro",
+        "src-ps-glass-coffin-andean-san-pedro"
+      ],
+      "entity_ids": [],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Burger (1992) & Rick (2008), Chavín de Huántar archaeological studies",
+      "agrees_with_hints": [
+        "Douglas Sharon (1978) Wizard of the Four Winds continuity of Andean huachuma curanderismo"
+      ],
+      "contradicts_hints": [
+        "Claims that ancient monumental temples lacked psychoactive ritual components"
+      ]
+    },
+    {
+      "id": "clm-ps-025",
+      "core_question": "human-history",
+      "topic_cluster": "presocratic-incubation-mysticism",
+      "claim_title": "Peter Kingsley Argues Presocratic Philosophy Originated in Mystical Incubation Rather Than Pure Rationalism",
+      "claim_text": "Classicist Peter Kingsley (Ancient Philosophy, Mystery, and Magic, 1995; In the Dark Places of Wisdom, 1999) demonstrates that Parmenides and Empedocles were priests of Apollo and mystical healers practicing subterranean incubation (enkoimesis) and underworld journeys—challenging modern textbooks that portray Greek philosophy as detached rationalism.",
+      "source_ids": [
+        "src-ps-kingsley-ancient-philosophy",
+        "src-ps-kingsley-dark-places"
+      ],
+      "entity_ids": [
+        "ent-ps-eleusinian-kykeon"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Kingsley (1995), Ancient Philosophy, Mystery, and Magic; Kingsley (1999), In the Dark Places of Wisdom",
+      "agrees_with_hints": [
+        "Eleusinian underworld initiation and katabasis traditions"
+      ],
+      "contradicts_hints": [
+        "Strict rationalist histories of Western philosophy excluding ecstatic trance"
+      ]
+    },
+    {
+      "id": "clm-ps-026",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "huxley-reducing-valve",
+      "claim_title": "Aldous Huxley's Reducing-Valve Thesis Frames the Brain as a Filter of Cosmic 'Mind at Large'",
+      "claim_text": "In The Doors of Perception (1954), Aldous Huxley drew on Henri Bergson and C. D. Broad to propose that the brain acts as a biological 'reducing valve' filtering an infinite 'Mind at Large' down to utilitarian survival perception, and that mescaline temporarily widens this valve to admit visionary and mystical reality.",
+      "source_ids": [
+        "src-ps-huxley-doors-of-perception",
+        "src-ps-osmond-review-1957"
+      ],
+      "entity_ids": [
+        "ent-ps-aldous-huxley"
+      ],
+      "epistemic_category": "entheogenic_report",
+      "citation_reference": "Huxley (1954), The Doors of Perception, pp. 22–26",
+      "agrees_with_hints": [
+        "William James and F. W. H. Myers transmission/filter theory of consciousness",
+        "Edward F. Kelly et al. Irreducible Mind / Beyond Physicalism"
+      ],
+      "contradicts_hints": [
+        "Carhart-Harris & Friston (2019) REBUS naturalistic predictive-processing model",
+        "Anil Seth (2021) physicalist controlled-hallucination account"
+      ]
+    },
+    {
+      "id": "clm-ps-027",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "grof-perinatal-transpersonal",
+      "claim_title": "Stanislav Grof's LSD Cartography Maps Four Basic Perinatal Matrices Leading Into Transpersonal Realms",
+      "claim_text": "Synthesizing over 4,000 supervised clinical LSD sessions, Stanislav Grof (Realms of the Human Unconscious, 1975; LSD Psychotherapy, 1980) proposed that deep psychedelic work progresses beyond biographical memory through four Basic Perinatal Matrices (BPM I–IV: intrauterine unity, engulfment, birth struggle, death-rebirth) into transpersonal realms of ancestral, phylogenetic, and cosmic consciousness.",
+      "source_ids": [
+        "src-ps-grof-realms-unconscious",
+        "src-ps-grof-lsd-psychotherapy",
+        "src-ps-grof-cosmic-game"
+      ],
+      "entity_ids": [
+        "ent-ps-stanislav-grof"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Grof (1975), Realms of the Human Unconscious, Chapters 3–5",
+      "agrees_with_hints": [
+        "Holotropic Breathwork non-drug induction of perinatal and transpersonal motifs",
+        "NDE tunnel-and-rebirth phenomenology"
+      ],
+      "contradicts_hints": [
+        "Developmental neuroscience skepticism regarding literal autobiographical memory encoding during biological birth"
+      ]
+    },
+    {
+      "id": "clm-ps-028",
+      "core_question": "afterlife",
+      "topic_cluster": "leary-tibetan-bardo-manual",
+      "claim_title": "Leary, Metzner & Alpert Mapped Psychedelic Ego Dissolution Onto the Tibetan Bardo Thodol",
+      "claim_text": "In The Psychedelic Experience (1964), Timothy Leary, Ralph Metzner, and Richard Alpert (Ram Dass) adapted the Tibetan Book of the Dead (Bardo Thodol) as a practical navigation manual for LSD and psilocybin sessions, equating ego-death bliss with the Clear Light (Chikhai Bardo), entity visions with peaceful/wrathful deities (Chonyid Bardo), and re-entry with Sidpa Bardo—popularizing 'set and setting' while taking substantial liberties with Tibetan Buddhist doctrine.",
+      "source_ids": [
+        "src-ps-leary-metzner-alpert-psychedelic-exp"
+      ],
+      "entity_ids": [
+        "ent-ps-aldous-huxley"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Leary, Metzner & Alpert (1964), The Psychedelic Experience, Introduction & Part II",
+      "agrees_with_hints": [
+        "Tibetan Bardo Thodol recognition of visionary deities as projections of mind"
+      ],
+      "contradicts_hints": [
+        "Tibetological scholarship noting major doctrinal distortions in 1960s psychedelic adaptations"
+      ]
+    },
+    {
+      "id": "clm-ps-029",
+      "core_question": "civilization-management",
+      "topic_cluster": "lilly-ecco-biocomputer",
+      "claim_title": "John C. Lilly's Isolation-Tank & Ketamine Experiments Yielded the 'Human Biocomputer' Model and ECCO Contact Claims",
+      "claim_text": "Neuroscientist John C. Lilly pioneered floatation sensory deprivation and framed belief systems as reprogrammable 'metaprograms' (1968/1972), but his subsequent heavy ketamine self-experimentation led to claims of telepathic guidance from the Earth Coincidence Control Office (ECCO) against a 'Solid State Entity'—widely cited by psychiatrists (Karl Jansen) as a cautionary case of dissociative self-confirmation.",
+      "source_ids": [
+        "src-ps-lilly-biocomputer",
+        "src-ps-lilly-center-of-cyclone",
+        "src-ps-lilly-scientist-ecco",
+        "src-ps-jansen-ketamine-dreams"
+      ],
+      "entity_ids": [
+        "ent-ps-john-c-lilly",
+        "ent-ps-ecco"
+      ],
+      "epistemic_category": "entheogenic_report",
+      "citation_reference": "Lilly (1972), Programming and Metaprogramming in the Human Biocomputer; Lilly (1978), The Scientist",
+      "agrees_with_hints": [
+        "Channeled synchronicity-managing cosmic hierarchies"
+      ],
+      "contradicts_hints": [
+        "Psychiatric analyses of chronic NMDA-antagonist apophenia and delusional feedback loops"
+      ]
+    },
+    {
+      "id": "clm-ps-030",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "shulgin-pihkal-tihkal",
+      "claim_title": "Alexander and Ann Shulgin Synthesized and Bioassayed Over 230 Phenethylamine and Tryptamine Psychedelics",
+      "claim_text": "In PiHKAL (1991) and TiHKAL (1997), medicinal chemist Alexander Shulgin and Ann Shulgin published syntheses, dosages, and qualitative bioassays for more than 230 phenethylamines (including 2C-B and MDMA rediscovery) and tryptamines (including DMT, 5-MeO-DMT, and 4-AcO-DMT), demonstrating that minor molecular substitutions systematically sculpt sensory, emotional, and visionary consciousness.",
+      "source_ids": [
+        "src-ps-shulgin-pihkal",
+        "src-ps-shulgin-tihkal"
+      ],
+      "entity_ids": [
+        "ent-ps-shulgins"
+      ],
+      "epistemic_category": "entheogenic_report",
+      "citation_reference": "Shulgin & Shulgin (1991), PiHKAL; (1997), TiHKAL",
+      "agrees_with_hints": [
+        "David E. Nichols (2016) structure-activity relationship neuropharmacology"
+      ],
+      "contradicts_hints": [
+        "Claims that all entheogenic states are pharmacologically identical regardless of receptor profile"
+      ]
+    },
+    {
+      "id": "clm-ps-031",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "good-friday-experiment",
+      "claim_title": "Pahnke's 1962 Good Friday Experiment and Doblin's 25-Year Follow-Up Showed Lasting Mystical Impact Alongside Methodological Flaws",
+      "claim_text": "In Walter Pahnke's 1962 Marsh Chapel double-blind study (N=20 seminary students), psilocybin recipients scored markedly higher than niacin controls on classic mystical-experience criteria; Rick Doblin's 1991 25-year follow-up confirmed enduring spiritual significance among psilocybin subjects while revealing an unreported acute psychotic panic episode and partial unblinding.",
+      "source_ids": [
+        "src-ps-pahnke-good-friday-1962",
+        "src-ps-doblin-pahnke-followup-1991"
+      ],
+      "entity_ids": [
+        "ent-ps-maps"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Pahnke (1963), Harvard PhD Thesis; Doblin (1991), Journal of Transpersonal Psychology 23(1):1–28",
+      "agrees_with_hints": [
+        "Griffiths et al. (2006) rigorous Johns Hopkins replication"
+      ],
+      "contradicts_hints": [
+        "Uncritical portrayals of the Good Friday Experiment as completely blinded and adverse-event-free"
+      ]
+    },
+    {
+      "id": "clm-ps-032",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "johns-hopkins-psilocybin-mystical",
+      "claim_title": "Griffiths et al. (2006) Demonstrated Psilocybin Reliably Occasions Enduring, Personally Meaningful Mystical Experiences",
+      "claim_text": "In a landmark 2006 Johns Hopkins double-blind, methylphenidate-controlled trial (N=36 psychedelic-naive adults), Roland Griffiths and colleagues showed that high-dose psilocybin reliably produced full mystical-type experiences, with 67% of volunteers rating the session among the top five most personally meaningful and spiritually significant experiences of their lives, accompanied by sustained increases in trait Openness (MacLean et al. 2011).",
+      "source_ids": [
+        "src-ps-griffiths-psilocybin-2006",
+        "src-ps-maclean-openness-2011",
+        "src-ps-barrett-meq30-2015",
+        "src-ps-richards-sacred-knowledge"
+      ],
+      "entity_ids": [
+        "ent-ps-roland-griffiths"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Griffiths et al. (2006), Psychopharmacology 187:268–283; MacLean et al. (2011), J. Psychopharmacol. 25(11):1453–1461",
+      "agrees_with_hints": [
+        "Pahnke (1962) / Doblin (1991) mystical-experience findings",
+        "Huston Smith (2000) religious significance of entheogens"
+      ],
+      "contradicts_hints": [
+        "Critiques that MEQ30 criteria reflect perennialist framing and supportive-setting expectancy"
+      ]
+    },
+    {
+      "id": "clm-ps-033",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "god-encounter-survey-2019",
+      "claim_title": "Johns Hopkins God Encounter Survey Found Psychedelic and Spontaneous Encounters Share Nearly Identical Phenomenology",
+      "claim_text": "Comparing 4,285 respondents across spontaneous non-drug 'God encounters' and those occasioned by psilocybin, LSD, ayahuasca, or DMT, Griffiths et al. (2019) found striking phenomenological convergence—most respondents perceived an intelligent, benevolent, eternal Ultimate Reality, reported reduced fear of death, and shifted away from atheism—though non-drug respondents more often labeled the presence 'God' whereas psychedelic users favored 'Ultimate Reality.'",
+      "source_ids": [
+        "src-ps-griffiths-god-encounter-2019"
+      ],
+      "entity_ids": [
+        "ent-ps-roland-griffiths"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Griffiths et al. (2019), PLoS ONE 14(4):e0214377",
+      "agrees_with_hints": [
+        "Davis et al. (2020) DMT entity survey belief-shift findings",
+        "William Richards (2015) Sacred Knowledge"
+      ],
+      "contradicts_hints": [
+        "Theological claims that chemically occasioned mystical states are fundamentally counterfeit compared to spontaneous mysticism"
+      ]
+    },
+    {
+      "id": "clm-ps-034",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "psychedelics-metaphysical-beliefs",
+      "claim_title": "Prospective Imperial Study Showed Psychedelics Induce Lasting Shifts Away From Materialism Toward Panpsychism",
+      "claim_text": "In a 2021 prospective longitudinal study combining observational cohorts (N=866) and a clinical trial (N=59), Timmermann, Letheby, Carhart-Harris, and colleagues found that psychedelic experiences caused statistically robust, lasting shifts away from hard physicalism/materialism toward panpsychism, dualism, and fatalism, correlating with positive mental-health outcomes and raising ethical questions for informed consent.",
+      "source_ids": [
+        "src-ps-timmermann-metaphysical-beliefs-2021"
+      ],
+      "entity_ids": [
+        "ent-ps-christopher-timmermann",
+        "ent-ps-robin-carhart-harris"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Timmermann et al. (2021), Scientific Reports 11:22166",
+      "agrees_with_hints": [
+        "Davis et al. (2020) post-DMT reductions in strict atheism"
+      ],
+      "contradicts_hints": [
+        "Assumptions that psychedelic therapy is metaphysically neutral regarding patients' worldviews"
+      ]
+    },
+    {
+      "id": "clm-ps-035",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "salvia-kappa-opioid-phenomenology",
+      "claim_title": "Salvia divinorum Generates Reality-Unzipping and 'Wheel' Entity Worlds via Selective Kappa-Opioid Agonism",
+      "claim_text": "Controlled human trials (Addy 2012) and pharmacological assays (Siebert 1994) confirm that salvinorin A—acting selectively on kappa-opioid receptors rather than 5-HT2A serotonin receptors—induces intense somatic distortion, gravitational pulling, alternate-reality 'wheels,' temporary identification with inanimate objects, and encounters with stern entities ('Lady Salvia'), proving entity/world-switching is not unique to serotonergic psychedelics.",
+      "source_ids": [
+        "src-ps-addy-salvinorin-2012",
+        "src-ps-siebert-salvia-1994",
+        "src-ps-arthur-salvia-entity-lore"
+      ],
+      "entity_ids": [
+        "ent-ps-salvia-entities"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Addy (2012), Psychopharmacology 220:195–204; Siebert (1994), J. Ethnopharmacol. 43(1):53–56",
+      "agrees_with_hints": [
+        "Martial et al. (2019) ranking Salvia high in NDE-like semantic similarity"
+      ],
+      "contradicts_hints": [
+        "Models attributing all entheogenic entity encounters exclusively to 5-HT2A serotonin activation"
+      ]
+    },
+    {
+      "id": "clm-ps-036",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "5meo-dmt-nondual-dissolution",
+      "claim_title": "5-MeO-DMT Predominantly Induces Formless Non-Dual 'Whiteout' Rather Than Populated Entity Worlds",
+      "claim_text": "Epidemiological survey data (Davis et al. 2018, N=515) show that 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT, found in Incilius alvarius toad venom and synthetic form) typically bypasses the ornate geometric architecture and autonomous entities of N,N-DMT, instead precipitating rapid, total ego dissolution into formless non-dual emptiness or infinite white light associated with high mystical-experience scores and occasional post-acute 'reactivations.'",
+      "source_ids": [
+        "src-ps-davis-5meo-dmt-2018",
+        "src-ps-ball-entheogenic-liberation"
+      ],
+      "entity_ids": [
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Davis et al. (2018), Journal of Psychopharmacology 32(7):779–792",
+      "agrees_with_hints": [
+        "Advaita Vedanta and Buddhist non-dual Clear Light mysticism"
+      ],
+      "contradicts_hints": [
+        "Conflating 5-MeO-DMT and N,N-DMT as phenomenologically identical compounds"
+      ]
+    },
+    {
+      "id": "clm-ps-037",
+      "core_question": "afterlife",
+      "topic_cluster": "bwiti-iboga-initiation",
+      "claim_title": "Gabonese Bwiti Iboga Initiation Uses Tabernanthe iboga for Ancestral Visionary Encounters and Symbolic Death-Rebirth",
+      "claim_text": "Anthropologist James W. Fernandez's classic ethnography Bwiti (1982) documented how Fang and Mitsogo initiates in Gabon consume massive ceremonial doses of Tabernanthe iboga rootbark to traverse a visionary path to the land of the ancestors, experience biographical moral review, and achieve symbolic death and social rebirth—distinct from Western clinical ibogaine addiction-interruption protocols.",
+      "source_ids": [
+        "src-ps-fernandez-bwiti",
+        "src-ps-ott-pharmacotheon"
+      ],
+      "entity_ids": [],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Fernandez (1982), Bwiti: An Ethnography of the Religious Imagination in Africa, Chapters 15–18",
+      "agrees_with_hints": [
+        "Near-death experience life-review and ancestral-encounter motifs"
+      ],
+      "contradicts_hints": [
+        "Medicalized ibogaine narratives ignoring Bwiti cosmology and cardiac QT-prolongation risks"
+      ]
+    },
+    {
+      "id": "clm-ps-038",
+      "core_question": "human-history",
+      "topic_cluster": "castaneda-ethnographic-debunking",
+      "claim_title": "Richard de Mille Exposed Carlos Castaneda's Don Juan Books as Ethnographic Fiction Rather Than Yaqui Fieldwork",
+      "claim_text": "Through meticulous textual and chronological audits in Castaneda's Journey (1976) and The Don Juan Papers (1980), Richard de Mille demonstrated that Carlos Castaneda's bestselling Yaqui apprenticeship narratives contained impossible dates, fabricated Sonoran botany, and uncredited borrowings from existing anthropological literature, establishing Don Juan Matus as a literary creation rather than a documented indigenous elder.",
+      "source_ids": [
+        "src-ps-demille-castanedas-journey",
+        "src-ps-castaneda-don-juan"
+      ],
+      "entity_ids": [
+        "ent-ps-carlos-castaneda"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "de Mille (1976), Castaneda's Journey; de Mille (1980), The Don Juan Papers",
+      "agrees_with_hints": [
+        "Academic anthropology consensus rejecting Castaneda as reliable Yaqui ethnography"
+      ],
+      "contradicts_hints": [
+        "Neo-shamanic and Tensegrity claims treating Don Juan's Toltec lineage as literal historical fact"
+      ]
+    },
+    {
+      "id": "clm-ps-039",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "psilocybin-dmn-fmri",
+      "claim_title": "Carhart-Harris et al. (2012) Found Psilocybin Decreases Default Mode Network Blood Flow During Ego Dissolution",
+      "claim_text": "Counterintuitively, the first modern psilocybin fMRI study (Carhart-Harris et al. 2012, PNAS) observed no brain regions with increased blood flow, instead detecting marked decreases in cerebral blood flow and functional connectivity within key Default Mode Network hubs (mPFC, PCC) that correlated with subjective ego dissolution—a finding widely compared to Aldous Huxley's reducing-valve metaphor.",
+      "source_ids": [
+        "src-ps-carhart-harris-psilocybin-fmri-2012",
+        "src-ps-huxley-doors-of-perception"
+      ],
+      "entity_ids": [
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-rebus-model",
+        "ent-ps-aldous-huxley"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Carhart-Harris et al. (2012), PNAS 109(6):2138–2143",
+      "agrees_with_hints": [
+        "Carhart-Harris (2014) Entropic Brain Hypothesis",
+        "Michael Pollan (2018) How to Change Your Mind synthesis"
+      ],
+      "contradicts_hints": [
+        "Earlier assumptions that vivid psychedelic visions simply reflect global cortical hyper-activation"
+      ]
+    },
+    {
+      "id": "clm-ps-040",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "entropic-brain-rebus-model",
+      "claim_title": "REBUS Model Explains Psychedelic Visions and Entity Encounters via 5-HT2A Relaxation of Top-Down Priors",
+      "claim_text": "Carhart-Harris and Friston's REBUS (Relaxed Beliefs Under Psychedelics, 2019) framework synthesizes 5-HT2A neuropharmacology with predictive processing, arguing that elevated cortical entropy lowers the precision-weighting of high-level predictive priors (including self-boundaries), liberating bottom-up sensory and associative activity to generate hyper-salient visions, mystical unity, and autonomous-seeming entities entirely within the brain.",
+      "source_ids": [
+        "src-ps-carhart-harris-friston-rebus-2019",
+        "src-ps-carhart-harris-entropic-brain-2014",
+        "src-ps-vollenweider-preller-2020"
+      ],
+      "entity_ids": [
+        "ent-ps-rebus-model",
+        "ent-ps-robin-carhart-harris"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Carhart-Harris & Friston (2019), Pharmacological Reviews 71(3):316–344",
+      "agrees_with_hints": [
+        "Anil Seth (2021) predictive-processing controlled hallucination",
+        "Timmermann et al. (2023) EEG-fMRI transmodal gradient collapse"
+      ],
+      "contradicts_hints": [
+        "Andrew Gallimore (2019) external orthogonal-realm ontology for DMT hyperspace",
+        "Aldous Huxley (1954) cosmic Mind-at-Large filter realism"
+      ]
+    },
+    {
+      "id": "clm-ps-041",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "letheby-naturalistic-philosophy",
+      "claim_title": "Chris Letheby Argues Psychedelic Insights Are Naturalistically Valuable Without Requiring Supernatural Metaphysics",
+      "claim_text": "In Philosophy of Psychedelics (2021), philosopher Chris Letheby confronts the 'Comforting Delusion Objection,' arguing that psychedelic therapy works not by inducing false supernatural beliefs, but by disrupting rigid, maladaptive self-models (via REBUS/DMN modulation) to yield genuine epistemic insights about attentional flexibility, connectedness, and the constructed nature of the ego—fully compatible with philosophical naturalism.",
+      "source_ids": [
+        "src-ps-letheby-philosophy-psychedelics"
+      ],
+      "entity_ids": [
+        "ent-ps-rebus-model"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Letheby (2021), Philosophy of Psychedelics, Chapters 6–9",
+      "agrees_with_hints": [
+        "Carhart-Harris & Friston (2019) REBUS naturalistic framework",
+        "Anil Seth (2021) naturalistic neuroscience of selfhood"
+      ],
+      "contradicts_hints": [
+        "Perennialist or metaphysical-realist claims that psychedelic healing depends on objective contact with transcendent deities or entities"
+      ]
+    },
+    {
+      "id": "clm-ps-042",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "seth-controlled-hallucination",
+      "claim_title": "Anil Seth Frames Ordinary Perception as 'Controlled Hallucination' and Psychedelics as Unconstrained Predictive Modeling",
+      "claim_text": "Neuroscientist Anil Seth (Being You, 2021) models normal waking consciousness as a top-down 'controlled hallucination' continuously calibrated against sensory prediction errors; under psychedelics, altered precision-weighting unleashes vivid, hyper-real internal perceptions—such as geometric worlds and entities—whose overwhelming subjective realness ('noetic quality') reflects neurocomputational certainty rather than external ontological truth.",
+      "source_ids": [
+        "src-ps-seth-being-you"
+      ],
+      "entity_ids": [
+        "ent-ps-rebus-model"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Seth (2021), Being You: A New Science of Consciousness, Chapters 5 & 9",
+      "agrees_with_hints": [
+        "Carhart-Harris & Friston (2019) REBUS predictive-processing account",
+        "Chris Letheby (2021) naturalistic philosophy of psychedelics"
+      ],
+      "contradicts_hints": [
+        "Metaphysical realism about DMT entities or Huxley's Mind at Large"
+      ]
+    },
+    {
+      "id": "clm-ps-043",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "5ht2a-receptor-pharmacology",
+      "claim_title": "David E. Nichols Demonstrates 5-HT2A Receptor Agonism Is Necessary for Classic Psychedelic Effects",
+      "claim_text": "In his authoritative 2016 Pharmacological Reviews synthesis, medicinal chemist David E. Nichols summarizes decades of receptor-binding and antagonist-blocking studies proving that activation of cortical 5-HT2A serotonin receptors (specifically on layer-5 pyramidal neurons) is necessary for the visionary and mystical effects of LSD, psilocybin, mescaline, and DMT, and cautions that endogenous DMT concentrations in human tissues remain far below psychedelic thresholds.",
+      "source_ids": [
+        "src-ps-nichols-psychedelics-2016"
+      ],
+      "entity_ids": [
+        "ent-ps-rebus-model"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Nichols (2016), Pharmacological Reviews 68(2):264–355",
+      "agrees_with_hints": [
+        "Vollenweider & Preller (2020) ketanserin 5-HT2A blockade trials"
+      ],
+      "contradicts_hints": [
+        "Speculative claims that endogenous pineal DMT reaches breakthrough psychedelic concentrations during ordinary dreaming or NDEs"
+      ]
+    },
+    {
+      "id": "clm-ps-044",
+      "core_question": "afterlife",
+      "topic_cluster": "endogenous-cortical-dmt-borjigin",
+      "claim_title": "Dean & Borjigin (2019) Confirmed Mammalian Cortical DMT Synthesis and Cardiac-Arrest Surge—While Refuting Pineal Necessity",
+      "claim_text": "Jon Dean, Jimo Borjigin, Steven Barker, Rick Strassman, and colleagues (Scientific Reports, 2019) demonstrated that rat cerebral cortex and hippocampus co-express INMT and AADC enzymes to synthesize endogenous DMT at concentrations comparable to classic monoamines, and observed a transient cortical DMT surge during experimental cardiac arrest—yet pinealectomy did not reduce cortical DMT, disproving the hypothesis that the pineal gland is the primary source.",
+      "source_ids": [
+        "src-ps-dean-borjigin-dmt-2019",
+        "src-ps-barker-endogenous-dmt-2018"
+      ],
+      "entity_ids": [
+        "ent-ps-rick-strassman"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Dean et al. (2019), Scientific Reports 9:9333; Barker (2018), Front. Neurosci. 12:536",
+      "agrees_with_hints": [
+        "Ongoing investigation into neuroprotective or dying-brain roles of endogenous DMT"
+      ],
+      "contradicts_hints": [
+        "Strassman's (2000) original hypothesis that the pineal gland is the exclusive or primary generator of endogenous DMT"
+      ]
+    },
+    {
+      "id": "clm-ps-045",
+      "core_question": "other-civilizations",
+      "topic_cluster": "cross-domain-entity-parallels",
+      "claim_title": "Comparative Scholars Link Entheogenic Entities to Folklore Fairies, UFO Abductions, and the Imaginal",
+      "claim_text": "Scholars including David Luke (Otherworlds, 2017), Graham Hancock (Supernatural, 2005), Jeffrey Kripal, and Jacques Vallée highlight recurring structural motifs—trickster jesters, diminutive beings, surgical probing, hybrid imagery, and distorted time—across DMT/ayahuasca entity encounters, medieval fairy folklore, Paleolithic therianthropic cave art, and modern UFO abduction accounts, debating whether these reflect universal neuro-archetypes or an interactive 'imaginal' realm.",
+      "source_ids": [
+        "src-ps-luke-otherworlds",
+        "src-ps-hancock-supernatural",
+        "src-ps-kripal-psychedelics-supernatural"
+      ],
+      "entity_ids": [
+        "ent-ps-david-luke",
+        "ent-ps-machine-elves",
+        "ent-ps-dmt-hyperspace"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Luke (2017), Otherworlds; Hancock (2005), Supernatural; Kripal & Vallée comparative studies",
+      "agrees_with_hints": [
+        "Kenneth Ring (1992) The Omega Project encounter-prone personality bridge",
+        "Strassman (2000) clinical DMT abduction-like reports"
+      ],
+      "contradicts_hints": [
+        "Archaeological critiques of Hancock's entheogenic cave-art hypothesis as overly speculative"
+      ]
+    },
+    {
+      "id": "clm-ps-046",
+      "core_question": "human-history",
+      "topic_cluster": "biopsychosocial-shamanism",
+      "claim_title": "Michael Winkelman Explains Cross-Cultural Shamanism as an Evolved Biopsychosocial Neurotechnology",
+      "claim_text": "Anthropologist Michael Winkelman (Shamanism: A Biopsychosocial Paradigm of Consciousness and Healing, 2010) argues that universal shamanic features—soul flight, animal spirits, death-rebirth, and healing trance—reflect evolved neurobiological capacities for integrative theta-wave brain synchronization, endogenous opioid/serotonergic modulation, and innate social-intelligence modules rather than cultural diffusion alone.",
+      "source_ids": [
+        "src-ps-winkelman-shamanism-biopsychosocial"
+      ],
+      "entity_ids": [
+        "ent-ps-mircea-eliade",
+        "ent-ps-michael-harner"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Winkelman (2010), Shamanism: A Biopsychosocial Paradigm, Chapters 1–4",
+      "agrees_with_hints": [
+        "Neuroscientific models of rhythm- and entheogen-induced integrative altered states"
+      ],
+      "contradicts_hints": [
+        "Strict supernaturalist explanations of shamanic spirit flight"
+      ]
+    },
+    {
+      "id": "clm-ps-047",
+      "core_question": "civilization-management",
+      "topic_cluster": "indigenous-reciprocity-psychedelic-renaissance",
+      "claim_title": "Anthropologists and Indigenous Leaders Critique Commercialization, Biopiracy, and Medicalized Erasure in the Psychedelic Renaissance",
+      "claim_text": "Beatriz Caiuby Labate, Clancy Cavnar, and the Chacruna Institute document how the rapid Western commercialization of ayahuasca retreats, synthetic psilocybin patents, and wild Bufo alvarius toad harvesting frequently extracts traditional knowledge without indigenous reciprocity, while erasing non-Western spiritual frameworks in favor of biomedical reductionism.",
+      "source_ids": [
+        "src-ps-labate-cavnar-ayahuasca-beyond",
+        "src-ps-chacruna-institute"
+      ],
+      "entity_ids": [
+        "ent-ps-chacruna",
+        "ent-ps-maria-sabina",
+        "ent-ps-ayahuasca-mother"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Labate & Cavnar (2014), Ayahuasca Shamanism in the Amazon and Beyond; Chacruna Indigenous Reciprocity Initiative",
+      "agrees_with_hints": [
+        "María Sabina's historical warning following 1957 commercialization of Huautla"
+      ],
+      "contradicts_hints": [
+        "Corporate psychedelic narratives treating traditional plant medicines as unencumbered raw IP"
+      ]
+    },
+    {
+      "id": "clm-ps-048",
+      "core_question": "human-history",
+      "topic_cluster": "hanegraaff-entheogenic-esotericism",
+      "claim_title": "Wouter Hanegraaff Classifies Modern Entheogenic History as a Distinct 'Entheogenic Esotericism' Tradition",
+      "claim_text": "Historian of Western esotericism Wouter J. Hanegraaff (2013) argues that mid-20th-century entheogen scholarship (Huxley, Wasson, McKenna, Allegro) forged a modern genre of 'entheogenic esotericism' that projects contemporary psychedelic perennialism backward onto ancient mystery cults and religions, requiring careful historical-critical separation between documented ancient pharmacology and modern spiritual mythmaking.",
+      "source_ids": [
+        "src-ps-hanegraaff-entheogenic-esotericism",
+        "src-ps-allegro-sacred-mushroom"
+      ],
+      "entity_ids": [
+        "ent-ps-eleusinian-kykeon",
+        "ent-ps-aldous-huxley",
+        "ent-ps-r-gordon-wasson"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Hanegraaff (2013), 'Entheogenic Esotericism' in Contemporary Esotericism, pp. 392–409",
+      "agrees_with_hints": [
+        "Classical philologists critiquing over-reach in The Immortality Key and The Sacred Mushroom and the Cross"
+      ],
+      "contradicts_hints": [
+        "Claims that nearly all ancient world religions originated from a single secret psychedelic mushroom cult"
+      ]
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-ps-dmt-hyperspace-gallimore",
+      "tradition_name": "DMT Hyperspace & Gallimore Channel-Switching Model",
+      "source_ids": [
+        "src-ps-gallimore-alien-info-theory",
+        "src-ps-gallimore-reality-switch",
+        "src-ps-strassman-spirit-molecule",
+        "src-ps-dmt-nexus",
+        "src-ps-timmermann-dmt-eeg-fmri-2023"
+      ],
+      "spacetime_framework": "Information-theoretic multi-channel reality model in which the waking thalamocortical brain renders consensus physical spacetime while N,N-DMT perturbs cortical columns to switch perceptual tuning into orthogonal, non-Euclidean informational realms.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Consensus Physical World-Model (Waking Baseline)",
+          "description": "The brain's evolutionarily constrained thalamocortical simulation continuously updated by external sensory input, rendering stable 3D Euclidean space and linear time.",
+          "comparable_to": [
+            "Anil Seth's controlled hallucination",
+            "Donald Hoffman's perceptual desktop interface"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "The Chrysanthemum / Sensory Decoupling Threshold",
+          "description": "Sub-breakthrough transition characterized by high-frequency auditory carrier tones, rapidly rotating geometric mandalas, and dissolution of waking visual-spatial anchors as alpha/beta rhythms collapse.",
+          "comparable_to": [
+            "Near-death experience tunnel transition",
+            "Grof abstract/aesthetic sensory barrier"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "The Waiting Room / Antechamber",
+          "description": "A vivid, enclosed geometric space often guarded or attended by playful jester/gatekeeper figures, where users feel evaluated or prepared before full immersion.",
+          "comparable_to": [
+            "Liminal bardo threshold",
+            "Folklore fairy-mound antechamber"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Breakthrough Hyperspace & Autonomous Entity Dome",
+          "description": "Fully immersive, hyper-dimensional non-Euclidean architecture inhabited by seemingly autonomous intelligences (machine elves, guides, insectoids, alien examiners) communicating via telepathy or 'visible language.'",
+          "comparable_to": [
+            "Henry Corbin's mundus imaginalis",
+            "Strassman's Merkabah visionary palaces",
+            "UFO abduction examination spaces"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "White-Light / Non-Dual Dissolution (5-MeO-DMT & Peak Unity)",
+          "description": "Beyond structured geometric hyperspace and differentiated entities, total collapse of subject-object duality into boundless luminous unity or void.",
+          "comparable_to": [
+            "Tibetan Chikhai Bardo Clear Light",
+            "Advaita Vedanta Brahman / non-dual awareness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ps-amazonian-shipibo-shamanic",
+      "tradition_name": "Amazonian & Shipibo-Konibo Three-World Shamanic Cosmology",
+      "source_ids": [
+        "src-ps-luna-vegetalismo",
+        "src-ps-luna-amaringo-visions",
+        "src-ps-shipibo-icaros-brabec",
+        "src-ps-eliade-shamanism",
+        "src-ps-shanon-antipodes"
+      ],
+      "spacetime_framework": "Animistic, relational multi-tiered cosmos structured around a vertical Axis Mundi and woven together by audible-visible energetic patterns (icaros and kené) mediating between human communities, plant spirits, and celestial/subterranean realms.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Lower / Subterranean & Aquatic World (Jene Nete / Underworld)",
+          "description": "Realm of primordial waters, giant anacondas (Ronin, the cosmic serpent), river spirits (yakuruna), and ancestral roots—a source of both potent healing power and pathogenic sorcery.",
+          "comparable_to": [
+            "Eliade's Underworld",
+            "Jungian deep collective unconscious"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Middle World (Non Nete / Ordinary & Plant-Spirit Earth)",
+          "description": "The shared ecological biosphere inhabited by humans, animals, and sentient 'plantas maestras' (teacher plants) whose invisible spirit-mothers communicate with shamans during dietas and ayahuasca ceremonies.",
+          "comparable_to": [
+            "Animistic relational ecology",
+            "Huichol and Andean sacred-landscape cosmologies"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Invisible Healing Matrix (Kené & Icaros Synesthetic Plane)",
+          "description": "An interpenetrating luminous lattice of geometric designs (kené) and melodic vibrations (icaros) perceived by trained onanya healers to diagnose, untangle, and protect the energetic body.",
+          "comparable_to": [
+            "Esoteric subtle-body / etheric web models",
+            "Psychedelic audio-visual synesthesia"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Upper / Celestial World (Jakon Nete / Sky Spirits)",
+          "description": "Luminous heavenly strata inhabited by solar/stellar beings, ancestral masters, and celestial cities accessed during peak visionary ascents for spiritual renewal and cosmic perspective.",
+          "comparable_to": [
+            "Eliade's Upper World",
+            "Shanon's luminous ayahuasca cities",
+            "Near-death experience realms of light"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ps-grof-holotropic-cartography",
+      "tradition_name": "Stanislav Grof's Holotropic & Transpersonal Cartography of the Psyche",
+      "source_ids": [
+        "src-ps-grof-realms-unconscious",
+        "src-ps-grof-lsd-psychotherapy",
+        "src-ps-grof-cosmic-game",
+        "src-ps-grof-holotropic-breathwork"
+      ],
+      "spacetime_framework": "Concentric psychodynamic-to-cosmic architecture derived from 4,000+ clinical LSD and Holotropic Breathwork sessions, progressing from individual biographical space-time through perinatal death-rebirth into non-local transpersonal consciousness.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Abstract & Aesthetic Sensory Barrier",
+          "description": "Initial perceptual intensification featuring geometric patterns, heightened color saturation, and synesthetic shifts without deep psychological or symbolic content.",
+          "comparable_to": [
+            "Form-constant entoptic phenomena",
+            "Sub-threshold psychedelic visuals"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Biographical & COEX (Systems of Condensed Experience) Level",
+          "description": "Reliving of emotionally charged personal memories organized around thematic trauma or positive-experience constellations (COEX systems) spanning childhood to adulthood.",
+          "comparable_to": [
+            "Freudian psychodynamic unconscious",
+            "Trauma-memory reconsolidation networks"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Basic Perinatal Matrices (BPM I–IV)",
+          "description": "Four deep archetypal-somatic stages mirroring biological birth: BPM I (oceanic intrauterine unity), BPM II (no-exit cosmic engulfment), BPM III (volcanic death-rebirth struggle), and BPM IV (liberation and ego-death rebirth).",
+          "comparable_to": [
+            "Initiatory death-rebirth mysteries (Eleusis, Bwiti)",
+            "Distressing-to-blissful NDE tunnel transition"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Transpersonal & Cosmic Consciousness Realm",
+          "description": "Experiential expansion beyond linear space-time and bodily ego, encompassing ancestral/phylogenetic identification, archetypal deities, past-life motifs, and identification with Universal Mind ('The Cosmic Game').",
+          "comparable_to": [
+            "Jungian collective unconscious",
+            "Vedantic Lila / Brahman",
+            "Griffiths's mystical unity criteria"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ps-huxley-rebus-spectrum",
+      "tradition_name": "Huxley Reducing-Valve vs. REBUS Predictive-Brain Spectrum",
+      "source_ids": [
+        "src-ps-huxley-doors-of-perception",
+        "src-ps-carhart-harris-entropic-brain-2014",
+        "src-ps-carhart-harris-friston-rebus-2019",
+        "src-ps-letheby-philosophy-psychedelics",
+        "src-ps-seth-being-you"
+      ],
+      "spacetime_framework": "Comparative explanatory spectrum mapping identical neuroimaging findings (DMN disintegration, alpha collapse, elevated neural entropy) across two competing ontological poles: non-materialist filter theory (Mind at Large) versus physicalist predictive processing (REBUS).",
+      "layers": [
+        {
+          "level": 1,
+          "name": "High-Precision Top-Down Control (Rigid / Low-Entropy Waking State)",
+          "description": "Default Mode Network and transmodal hierarchies enforce tightly weighted predictive priors (REBUS) or narrow biological filtering (Huxley), sustaining stable ego boundaries and utilitarian perception—at the risk of depressive rigidity.",
+          "comparable_to": [
+            "Sub-critical low-entropy neural regime",
+            "Closed biological reducing valve"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "5-HT2A Pharmacological Perturbation & DMN Disintegration",
+          "description": "Serotonergic agonism on layer-5 pyramidal neurons collapses cortical alpha/beta oscillations, decreases DMN blood flow, and flattens functional hierarchies between sensory and association cortices.",
+          "comparable_to": [
+            "Empirical bridge shared by both filter-theory and predictive-processing camps"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "High-Entropy / Anarchic Brain State (Visions, Ego Dissolution & Entities)",
+          "description": "Under REBUS/Seth/Letheby, loosened top-down priors unleash endogenous bottom-up prediction errors and agency models; under Huxley/filter theorists, widening the reducing valve admits non-local or transpersonal reality.",
+          "comparable_to": [
+            "Criticality / high Lempel-Ziv neural complexity",
+            "Doors of Perception cleansed"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Post-Acute Belief Revision & Integration",
+          "description": "Following acute neuroplasticity, revised high-level beliefs consolidate—yielding either naturalistic self-model flexibility (Letheby) or enduring shifts toward panpsychism and non-physicalism (Timmermann et al. 2021).",
+          "comparable_to": [
+            "Trait Openness elevation (MacLean et al. 2011)",
+            "Metaphysical belief recalibration"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-ps-001",
+      "era_bucket": "ancient-contact",
+      "date_label": "c. 1500–1000 BCE",
+      "sort_order": -1500,
+      "title": "Rigveda Mandala IX (Soma) & Avestan Haoma Hymns Composed",
+      "description": "Early Indo-Iranian poets composed 114 Vedic hymns to Pavamana Soma and the Zoroastrian Hom Yasht, deifying a pressed mountain plant-elixir credited with ecstatic vision and immortality—sparking twentieth-century ethnobotanical debates over Amanita muscaria, Peganum harmala, and Ephedra.",
+      "tradition": "Indo-Iranian Vedic & Avestan",
+      "source_ids": [
+        "src-ps-rigveda-soma-hymns",
+        "src-ps-wasson-soma",
+        "src-ps-flattery-schwartz-haoma"
+      ],
+      "entity_ids": [
+        "ent-ps-soma-haoma"
+      ]
+    },
+    {
+      "id": "tl-ps-002",
+      "era_bucket": "ancient-contact",
+      "date_label": "c. 1500 BCE – 392 CE",
+      "sort_order": -1400,
+      "title": "Eleusinian Mysteries & the Sacred Kykeon in Ancient Greece",
+      "description": "For nearly two millennia, initiates of Demeter and Persephone drank the barley-and-pennyroyal kykeon at Eleusis before beholding the nocturnal epopteia vision that classical authors said abolished fear of death—later hypothesized by Wasson, Hofmann, and Ruck (1978) as an ergot-derived psychedelic sacrament.",
+      "tradition": "Greco-Roman Mystery Religions",
+      "source_ids": [
+        "src-ps-homeric-hymn-demeter",
+        "src-ps-wasson-hofmann-ruck-eleusis",
+        "src-ps-muraresku-immortality-key"
+      ],
+      "entity_ids": [
+        "ent-ps-eleusinian-kykeon"
+      ]
+    },
+    {
+      "id": "tl-ps-003",
+      "era_bucket": "ancient-contact",
+      "date_label": "c. 900–200 BCE",
+      "sort_order": -900,
+      "title": "Chavín de Huántar Andean Entheogenic Ceremonial Complex",
+      "description": "Builders in the Peruvian highlands constructed subterranean acoustic galleries and carved stone iconography depicting shamanic transformation with mescaline-bearing San Pedro cactus (huachuma) and DMT-containing vilca snuffs.",
+      "tradition": "Pre-Columbian Andean Shamanism",
+      "source_ids": [
+        "src-ps-burger-chavin-san-pedro",
+        "src-ps-glass-coffin-andean-san-pedro"
+      ],
+      "entity_ids": []
+    },
+    {
+      "id": "tl-ps-004",
+      "era_bucket": "modern-era",
+      "date_label": "1938 / April 19, 1943",
+      "sort_order": 1943,
+      "title": "Albert Hofmann Synthesizes LSD-25 & Discovers Its Potency (Bicycle Day)",
+      "description": "Swiss chemist Albert Hofmann synthesized LSD-25 at Sandoz in 1938 and discovered its extraordinary psychoactive effects in April 1943 through accidental absorption and his famous 250-microgram bicycle ride home, launching modern psychedelic neuropharmacology and psychiatric research.",
+      "tradition": "Modern Psychopharmacology",
+      "source_ids": [
+        "src-ps-hofmann-my-problem-child"
+      ],
+      "entity_ids": [
+        "ent-ps-albert-hofmann"
+      ]
+    },
+    {
+      "id": "tl-ps-005",
+      "era_bucket": "modern-era",
+      "date_label": "1954",
+      "sort_order": 1954,
+      "title": "Aldous Huxley Publishes The Doors of Perception",
+      "description": "Drawing on his 1953 mescaline session with Humphry Osmond, Aldous Huxley introduced the 'reducing valve' filter theory of Mind at Large, framing psychedelics as philosophical keys to mystical awareness rather than mere psychotomimetics.",
+      "tradition": "Psychedelic Philosophy & Perennialism",
+      "source_ids": [
+        "src-ps-huxley-doors-of-perception",
+        "src-ps-osmond-review-1957"
+      ],
+      "entity_ids": [
+        "ent-ps-aldous-huxley"
+      ]
+    },
+    {
+      "id": "tl-ps-006",
+      "era_bucket": "modern-era",
+      "date_label": "June 1955 / May 1957",
+      "sort_order": 1955,
+      "title": "R. Gordon Wasson Attends María Sabina's Velada & Publishes Life Photo-Essay",
+      "description": "Ethnomycologist R. Gordon Wasson participated in Mazatec curandera María Sabina's nocturnal psilocybin ceremony in Huautla de Jiménez (1955) and publicized it in Life magazine (1957), triggering Albert Hofmann's 1958 isolation of psilocybin alongside disruptive tourist influxes into Oaxaca.",
+      "tradition": "Mazatec Velada & Ethnomycology",
+      "source_ids": [
+        "src-ps-wasson-life-1957",
+        "src-ps-estrada-maria-sabina",
+        "src-ps-hofmann-my-problem-child"
+      ],
+      "entity_ids": [
+        "ent-ps-maria-sabina",
+        "ent-ps-r-gordon-wasson",
+        "ent-ps-albert-hofmann"
+      ]
+    },
+    {
+      "id": "tl-ps-007",
+      "era_bucket": "modern-era",
+      "date_label": "April 20, 1962",
+      "sort_order": 1962,
+      "title": "Walter Pahnke's Marsh Chapel Good Friday Psilocybin Experiment",
+      "description": "Harvard doctoral researcher Walter Pahnke conducted a double-blind psilocybin study with 20 seminary students during a Good Friday service, demonstrating empirically that psychedelics could occasion classic mystical experiences (later audited in Rick Doblin's 1991 25-year follow-up).",
+      "tradition": "Clinical Mystical-Experience Research",
+      "source_ids": [
+        "src-ps-pahnke-good-friday-1962",
+        "src-ps-doblin-pahnke-followup-1991"
+      ],
+      "entity_ids": [
+        "ent-ps-maps"
+      ]
+    },
+    {
+      "id": "tl-ps-008",
+      "era_bucket": "modern-era",
+      "date_label": "1968–1980",
+      "sort_order": 1968,
+      "title": "Carlos Castaneda's Don Juan Series & Richard de Mille's Debunking",
+      "description": "Carlos Castaneda's The Teachings of Don Juan (1968) sparked a global neo-shamanic boom and earned a UCLA Ph.D. before psychologist Richard de Mille (1976, 1980) exposed the Yaqui apprenticeship as ethnographic fiction.",
+      "tradition": "Neo-Shamanism & Critical Anthropology",
+      "source_ids": [
+        "src-ps-castaneda-don-juan",
+        "src-ps-demille-castanedas-journey"
+      ],
+      "entity_ids": [
+        "ent-ps-carlos-castaneda"
+      ]
+    },
+    {
+      "id": "tl-ps-009",
+      "era_bucket": "modern-era",
+      "date_label": "1971 / 1975",
+      "sort_order": 1971,
+      "title": "McKenna Brothers' La Chorrera Expedition & The Invisible Landscape",
+      "description": "Terence and Dennis McKenna's 1971 Colombian Amazon psilocybin experiment produced reported dialogues with a 'mushroom Logos' and inspired their 1975 book The Invisible Landscape introducing Novelty Theory and Timewave Zero.",
+      "tradition": "Psychonautics & Speculative Eschatology",
+      "source_ids": [
+        "src-ps-mckenna-invisible-landscape",
+        "src-ps-mckenna-true-hallucinations",
+        "src-ps-dennis-mckenna-brotherhood"
+      ],
+      "entity_ids": [
+        "ent-ps-terence-mckenna",
+        "ent-ps-dennis-mckenna"
+      ]
+    },
+    {
+      "id": "tl-ps-010",
+      "era_bucket": "modern-era",
+      "date_label": "1975",
+      "sort_order": 1975,
+      "title": "Stanislav Grof Publishes Realms of the Human Unconscious",
+      "description": "Drawing on thousands of clinical LSD psychotherapy sessions in Prague and Maryland, psychiatrist Stanislav Grof published his foundational cartography of Basic Perinatal Matrices (BPM I–IV) and transpersonal consciousness realms.",
+      "tradition": "Transpersonal Psychiatry",
+      "source_ids": [
+        "src-ps-grof-realms-unconscious",
+        "src-ps-grof-lsd-psychotherapy"
+      ],
+      "entity_ids": [
+        "ent-ps-stanislav-grof"
+      ]
+    },
+    {
+      "id": "tl-ps-011",
+      "era_bucket": "modern-era",
+      "date_label": "1978",
+      "sort_order": 1978,
+      "title": "The Road to Eleusis Published & John C. Lilly Details ECCO",
+      "description": "Wasson, Hofmann, and Ruck published The Road to Eleusis proposing an ergot-derived Eleusinian kykeon, while neuroscientist John C. Lilly published The Scientist recounting his isolation-tank and ketamine-induced contact claims with the Earth Coincidence Control Office (ECCO).",
+      "tradition": "Entheogenic History & Dissociative Psychonautics",
+      "source_ids": [
+        "src-ps-wasson-hofmann-ruck-eleusis",
+        "src-ps-lilly-scientist-ecco"
+      ],
+      "entity_ids": [
+        "ent-ps-eleusinian-kykeon",
+        "ent-ps-albert-hofmann",
+        "ent-ps-john-c-lilly",
+        "ent-ps-ecco"
+      ]
+    },
+    {
+      "id": "tl-ps-012",
+      "era_bucket": "modern-era",
+      "date_label": "1990–1995",
+      "sort_order": 1990,
+      "title": "Rick Strassman Conducts UNM Intravenous DMT Clinical Trials",
+      "description": "Psychiatrist Rick Strassman administered ~400 intravenous N,N-DMT doses to ~60 volunteers at the University of New Mexico—reopening US human psychedelic trials and documenting widespread autonomous entity encounters later published in DMT: The Spirit Molecule (2000).",
+      "tradition": "Clinical DMT Research",
+      "source_ids": [
+        "src-ps-strassman-spirit-molecule"
+      ],
+      "entity_ids": [
+        "ent-ps-rick-strassman",
+        "ent-ps-machine-elves",
+        "ent-ps-dmt-hyperspace"
+      ]
+    },
+    {
+      "id": "tl-ps-013",
+      "era_bucket": "modern-era",
+      "date_label": "2006",
+      "sort_order": 2006,
+      "title": "Roland Griffiths's Johns Hopkins Double-Blind Psilocybin Study",
+      "description": "Roland Griffiths and colleagues published their landmark Psychopharmacology trial proving high-dose psilocybin reliably occasions sustained, personally meaningful mystical experiences—catalyzing the modern clinical psychedelic renaissance.",
+      "tradition": "Clinical Mystical-Experience Research",
+      "source_ids": [
+        "src-ps-griffiths-psilocybin-2006",
+        "src-ps-hopkins-cpcr-website"
+      ],
+      "entity_ids": [
+        "ent-ps-roland-griffiths"
+      ]
+    },
+    {
+      "id": "tl-ps-014",
+      "era_bucket": "modern-era",
+      "date_label": "2016–2019",
+      "sort_order": 2018,
+      "title": "DMTx Model, Imperial DMT-NDE Study, REBUS & Borjigin Endogenous DMT",
+      "description": "A decisive four-year wave reshaped DMT and consciousness neuroscience: Gallimore & Strassman published the DMTx infusion model (2016), Timmermann et al. quantified DMT-NDE overlap (2018) and DMT EEG entropy (2019), Carhart-Harris & Friston published REBUS (2019), and Dean & Borjigin confirmed cortical rat DMT synthesis while refuting pineal necessity (2019).",
+      "tradition": "Psychedelic Neuroimaging & Pharmacology",
+      "source_ids": [
+        "src-ps-gallimore-strassman-dmtx-2016",
+        "src-ps-timmermann-dmt-nde-2018",
+        "src-ps-timmermann-dmt-eeg-2019",
+        "src-ps-carhart-harris-friston-rebus-2019",
+        "src-ps-dean-borjigin-dmt-2019"
+      ],
+      "entity_ids": [
+        "ent-ps-dmtx-protocol",
+        "ent-ps-christopher-timmermann",
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-rebus-model"
+      ]
+    },
+    {
+      "id": "tl-ps-015",
+      "era_bucket": "modern-era",
+      "date_label": "2020",
+      "sort_order": 2020,
+      "title": "Johns Hopkins DMT Entity Survey (N=2,561) & The Immortality Key",
+      "description": "Davis, Griffiths, and colleagues published the largest quantitative survey of DMT entity encounters (N=2,561), documenting 80% reality-conception shifts and 72% belief in persistent entities, while Brian Muraresku's bestseller The Immortality Key reignited academic debate over ancient entheogenic sacraments.",
+      "tradition": "Entity Phenomenology & Ancient Entheogens",
+      "source_ids": [
+        "src-ps-davis-dmt-entity-survey-2020",
+        "src-ps-muraresku-immortality-key"
+      ],
+      "entity_ids": [
+        "ent-ps-machine-elves",
+        "ent-ps-roland-griffiths",
+        "ent-ps-eleusinian-kykeon"
+      ]
+    },
+    {
+      "id": "tl-ps-016",
+      "era_bucket": "modern-era",
+      "date_label": "2023–2025",
+      "sort_order": 2023,
+      "title": "Simultaneous DMT EEG-fMRI (PNAS) & Extended-State DMTx Studies",
+      "description": "Timmermann et al. (PNAS 2023) mapped whole-brain transmodal cortical hierarchy breakdown under IV DMT via simultaneous EEG-fMRI, while clinical centers advanced extended-state DMTx human infusion trials and Andrew Gallimore published Death by Astonishment (2025).",
+      "tradition": "DMT Neuroimaging & Extended-State Protocols",
+      "source_ids": [
+        "src-ps-timmermann-dmt-eeg-fmri-2023",
+        "src-ps-gallimore-death-by-astonishment",
+        "src-ps-imperial-cpr-website"
+      ],
+      "entity_ids": [
+        "ent-ps-christopher-timmermann",
+        "ent-ps-andrew-gallimore",
+        "ent-ps-dmtx-protocol",
+        "ent-ps-dmt-hyperspace"
+      ]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-ps-001",
+      "title": "DMTx Extended-State Infusion & the Empirical Test of Inter-Subjective Hyperspace",
+      "level": 5,
+      "summary": "Standard smoked or bolus intravenous DMT breakthroughs last 5–15 minutes, leaving insufficient time for structured interrogation of reported entities or controlled perceptual testing. Gallimore and Strassman's (2016) target-controlled continuous IV infusion model (DMTx) solves the pharmacokinetic bottleneck by stabilizing brain DMT levels for an hour or more, enabling real-time EEG-fMRI and potentially interactive tasks. This creates a rare empirical fork: if prolonged DMTx explorers independently map invariant architectures or retrieve verifiable non-local information, realist channel-switching models gain traction; if extended sessions instead reveal malleable, expectation-sensitive dreamscapes tracking transmodal cortical entropy (Timmermann et al. 2023), predictive-processing models (REBUS) will decisively prevail.",
+      "newly_discovered_sources": [
+        "Gallimore & Strassman (2016) Frontiers in Pharmacology 7:211 — TCI pharmacokinetic model for prolonged DMT",
+        "Imperial College London extended-state DMT infusion safety and neuroimaging protocols (2023–2025)",
+        "Timmermann et al. (2023) PNAS 120(13) — simultaneous EEG-fMRI transmodal gradient collapse under DMT"
+      ],
+      "linked_domains": [
+        "02-remote-viewing",
+        "04-contact-abduction",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-ps-dmtx-protocol",
+        "ent-ps-andrew-gallimore",
+        "ent-ps-rick-strassman",
+        "ent-ps-dmt-hyperspace"
+      ]
+    },
+    {
+      "id": "rh-ps-002",
+      "title": "Endogenous Mammalian DMT: Pineal Myth vs. Cortical Synthesis & Dying-Brain Surges",
+      "level": 5,
+      "summary": "Rick Strassman's popular 2000 hypothesis that the human pineal gland releases endogenous DMT to trigger near-death experiences became modern psychedelic folklore, yet neurochemical reality proved far more nuanced. In 2019, Jon Dean, Jimo Borjigin, Steven Barker, and Strassman himself published Scientific Reports evidence showing that rat cerebral cortex and hippocampus synthesize DMT at levels comparable to classic monoamines and exhibit a cortical DMT surge during experimental cardiac arrest—yet pinealectomy did not abolish cortical DMT, refuting pineal necessity in rodents. Combined with Martial et al.'s (2019) finding that ketamine narratives semantically outrank DMT in NDE similarity and David E. Nichols's (2016) skepticism that endogenous human DMT reaches psychedelic thresholds, the dying-brain DMT question remains an open neurochemical puzzle rather than a confirmed mechanism.",
+      "newly_discovered_sources": [
+        "Dean, Liu, Huff, Sheler, Barker, Strassman, Wang & Borjigin (2019) Scientific Reports 9:9333",
+        "Barker (2018) Frontiers in Neuroscience 12:536 — review of endogenous DMT biosynthesis and trace-amine roles",
+        "Martial et al. (2019) Consciousness and Cognition 69:52–69 — large-scale NDE vs. Erowid semantic similarity"
+      ],
+      "linked_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-ps-rick-strassman",
+        "ent-ps-christopher-timmermann"
+      ]
+    },
+    {
+      "id": "rh-ps-003",
+      "title": "Cultural Priming vs. Universal Neuro-Archetypes in DMT Entity & Ayahuasca Encounters",
+      "level": 5,
+      "summary": "Both the 2020 Johns Hopkins DMT Entity Survey (N=2,561) and Benny Shanon's 2,500-session ayahuasca study document striking cross-individual motifs—jesters, guides, insectoids, serpents, jaguars, and luminous domes. Yet a major methodological tension persists: Terence McKenna's 1980s–1990s machine-elf lectures and the DMT-Nexus Hyperspace Lexicon saturated Western psychonaut culture long before modern online surveys, raising the possibility that REBUS-relaxed brains heavily amplify culturally primed priors. Cross-cultural comparisons between naive Amazonian indigenous participants (who rarely report 'machine elves' or grey aliens, instead perceiving forest/river spirits and anacondas) and Western users suggest an interaction model: universal neurobiological attractors (agency detection, entoptic geometry, synesthesia) dressed in culturally local iconographies.",
+      "newly_discovered_sources": [
+        "Davis et al. (2020) Journal of Psychopharmacology 34(9) — 2,561-respondent DMT entity encounter survey",
+        "Michael, Luke & Robinson (2021) Frontiers in Psychology — naturalistic DMT thematic content analysis",
+        "Shanon (2002) The Antipodes of the Mind — cross-cultural ayahuasca visionary typology"
+      ],
+      "linked_domains": [
+        "04-contact-abduction",
+        "05-ancient-myth",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ps-machine-elves",
+        "ent-ps-terence-mckenna",
+        "ent-ps-ayahuasca-mother",
+        "ent-ps-rebus-model"
+      ]
+    },
+    {
+      "id": "rh-ps-004",
+      "title": "The Reducing Valve vs. REBUS Predictive Processing: Filter Theory Meets 5-HT2A Neuroimaging",
+      "level": 5,
+      "summary": "When Carhart-Harris et al. (2012) unexpectedly observed decreased Default Mode Network blood flow under psilocybin, commentators immediately hailed it as empirical vindication of Aldous Huxley's 1954 'reducing valve' metaphor. Yet the exact same neuroimaging signature—collapsed alpha/beta oscillations, flattened transmodal gradients, and elevated Lempel-Ziv complexity—anchors two irreconcilable ontologies. In Carhart-Harris & Friston's REBUS (2019), Anil Seth's controlled hallucination (2021), and Chris Letheby's naturalism (2021), the 'valve' constrains internal neural prediction errors, so opening it yields unconstrained brain-generated worlds and therapeutic self-model revision without supernaturalism. Conversely, filter theorists and post-physicalists argue that neural correlates of disinhibition remain compatible with non-local Mind at Large, leaving the philosophical deadlock between physicalism and idealism untouched by fMRI alone.",
+      "newly_discovered_sources": [
+        "Carhart-Harris et al. (2012) PNAS 109(6):2138–2143 — psilocybin DMN blood-flow reduction",
+        "Carhart-Harris & Friston (2019) Pharmacological Reviews 71(3):316–344 — REBUS and the Anarchic Brain",
+        "Letheby (2021) Philosophy of Psychedelics — naturalistic rebuttal to the Comforting Delusion Objection"
+      ],
+      "linked_domains": [
+        "06-esotericism",
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-ps-aldous-huxley",
+        "ent-ps-robin-carhart-harris",
+        "ent-ps-rebus-model"
+      ]
+    },
+    {
+      "id": "rh-ps-005",
+      "title": "Ancient Entheogens Under Archaeochemical Scrutiny: Eleusis, Soma, and The Immortality Key Debate",
+      "level": 5,
+      "summary": "Claims that psychoactive sacraments secretly powered Western civilization—from Wasson, Hofmann, and Ruck's ergot-kykeon thesis (1978) to Brian Muraresku's bestselling Immortality Key (2020)—collide sharply with mainstream classical archaeology and early Christian historiography. While archaeochemists like Patrick McGovern confirm that ancient Mediterranean wines were routinely spiked with medicinal and psychoactive herbs, and trace ergot alkaloids were identified at Mas Castellar de Pontós in Spain, zero direct chemical residues of ergot have been recovered from Eleusis itself or early Christian liturgical vessels. Historians such as Wouter Hanegraaff (2013) warn that 'entheogenic esotericism' often retrojects modern psychedelic perennialism onto ancient mystery cults that already possessed potent non-pharmacological technologies of fasting, darkness, theatrical revelation, and incubation (Peter Kingsley).",
+      "newly_discovered_sources": [
+        "Wasson, Hofmann & Ruck (1978) The Road to Eleusis — ergot-LSA kykeon hypothesis",
+        "Hanegraaff (2013) Entheogenic Esotericism — historiographical critique of modern entheogen perennialism",
+        "McGovern (2009) Uncorking the Past — biomolecular archaeology of ancient fermented beverages"
+      ],
+      "linked_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ps-eleusinian-kykeon",
+        "ent-ps-soma-haoma",
+        "ent-ps-albert-hofmann"
+      ]
+    },
+    {
+      "id": "rh-ps-006",
+      "title": "Dissociative & Neo-Shamanic Epistemic Hazards: Castaneda's Hoax, Lilly's ECCO, and Salvia's Kappa-Opioid Worlds",
+      "level": 5,
+      "summary": "Three edge cases in Domain 10 expose critical epistemic traps for consciousness and entity research. First, Carlos Castaneda's fabricated Yaqui 'Don Juan' apprenticeship (debunked by Richard de Mille in 1976–1980) demonstrates how literary hoaxes can infiltrate academic credentials and seed decades of neo-shamanic and 'inorganic being' lore. Second, neuroscientist John C. Lilly's descent from isolation-tank cybernetics into ketamine-fueled communication with the 'Earth Coincidence Control Office' (ECCO) illustrates how chronic NMDA-antagonist dissociation amplifies apophenia and solitary self-confirmation. Third, Salvia divinorum's selective kappa-opioid receptor agonism (Addy 2012) proves that terrifyingly convincing alternate realities ('The Wheel,' becoming inanimate objects) can be triggered entirely outside the 5-HT2A serotonergic pathway—underscoring that subjective ontological conviction ('noetic certainty') is a fallible neurochemical signal rather than a direct guarantee of external truth.",
+      "newly_discovered_sources": [
+        "de Mille (1976/1980) Castaneda's Journey & The Don Juan Papers — forensic debunking of Don Juan",
+        "Jansen (2001/2004) Ketamine: Dreams and Realities — clinical analysis of dissociative apophenia and NDE parallels",
+        "Addy (2012) Psychopharmacology 220:195–204 — human clinical phenomenology of salvinorin A"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "04-contact-abduction",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ps-carlos-castaneda",
+        "ent-ps-john-c-lilly",
+        "ent-ps-ecco",
+        "ent-ps-salvia-entities"
+      ]
+    }
+  ]
+}

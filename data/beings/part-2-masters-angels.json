@@ -1,0 +1,1463 @@
+{
+  "section": "ascended_masters_angels",
+  "entries": [
+    {
+      "id": "bg-ma-sanat-kumara",
+      "name": "Sanat Kumara",
+      "aliases": [
+        "Lord of the World",
+        "Ancient of Days (Theosophical)",
+        "Planetary Logos of Earth"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Hindu Puranas / Theosophy (Blavatsky, Leadbeater, Alice Bailey) / Shamballa",
+      "associated_channels_or_texts": [
+        "Helena Blavatsky",
+        "Alice Bailey",
+        "Puranas"
+      ],
+      "role_and_domain": "In the Puranas the Kumaras are mind-born sons of Brahma. Theosophical writers present Sanat Kumara as the head of the Spiritual Hierarchy who is said to reside at Shamballa and to oversee Earth's evolution.",
+      "alleged_alignment": "Spiritual Hierarchy / Planetary Logos",
+      "caveats": "Theosophical figure built on Puranic names; the Theosophical role is a 19th-20th century elaboration with no Puranic equivalent.",
+      "source_ids": [
+        "src-es-blavatsky-secret-doctrine",
+        "src-es-bailey-treatise-cosmic-fire",
+        "src-am-srimad-bhagavatam"
+      ],
+      "entity_id": "ent-es-sanat-kumara"
+    },
+    {
+      "id": "bg-ma-saint-germain",
+      "name": "Saint Germain",
+      "aliases": [
+        "Master R.",
+        "Count of St. Germain",
+        "Ascended Master Saint Germain",
+        "Master of the Violet Flame"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Theosophy / I AM Activity / Summit Lighthouse",
+      "associated_channels_or_texts": [
+        "Guy Ballard",
+        "Elizabeth Clare Prophet",
+        "Tobias & Adamus (Geoffrey Hoppe)"
+      ],
+      "role_and_domain": "Named for the 18th-century courtier Comte de Saint-Germain. Later movements portray him as an ascended master who governs the Seventh Ray and teaches the violet flame, and as a patron of freedom.",
+      "alleged_alignment": "Spiritual Hierarchy / Seventh Ray (Violet Flame)",
+      "caveats": "The historical Count's identity and later esoteric claims (e.g., immortality) are not documented; the I AM Activity's claims were contested in court and by critics.",
+      "source_ids": [
+        "src-es-ballard-unveiled-mysteries",
+        "src-es-prophet-summit-lighthouse"
+      ],
+      "entity_id": "ent-es-saint-germain"
+    },
+    {
+      "id": "bg-ma-el-morya",
+      "name": "El Morya",
+      "aliases": [
+        "Master M.",
+        "Master Morya",
+        "Mahatma Morya",
+        "Chohan of the First Ray"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Theosophy (Blavatsky, Sinnett) / Agni Yoga / Summit Lighthouse",
+      "associated_channels_or_texts": [
+        "Helena Blavatsky",
+        "A.P. Sinnett",
+        "Helena Roerich"
+      ],
+      "role_and_domain": "Presented in the Mahatma Letters as a Rajput-born adept who mentored Blavatsky and Sinnett. Later teachings assign him to the First Ray of will and power.",
+      "alleged_alignment": "Spiritual Hierarchy / First Ray",
+      "caveats": "Theosophical/esoteric attribution; the Masters' existence and communications are matters of faith and are disputed by historians (see Johnson; critics of Blavatsky).",
+      "source_ids": [
+        "src-es-mahatma-letters-sinnett",
+        "src-es-johnson-masters-revealed",
+        "src-es-roerich-agni-yoga-series"
+      ],
+      "entity_id": "ent-es-el-morya"
+    },
+    {
+      "id": "bg-ma-kuthumi",
+      "name": "Kuthumi (Koot Hoomi)",
+      "aliases": [
+        "Koot Hoomi Lal Singh",
+        "Master K.H.",
+        "Chohan of the Second Ray"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Theosophy / Summit Lighthouse",
+      "associated_channels_or_texts": [
+        "Helena Blavatsky",
+        "A.P. Sinnett",
+        "Alice Bailey"
+      ],
+      "role_and_domain": "Alleged author of many Mahatma Letters to Sinnett and A.O. Hume, described as a Kashmiri adept with Tibetan ties. Later movements link him to wisdom teaching and the Second Ray.",
+      "alleged_alignment": "Spiritual Hierarchy / Second Ray",
+      "caveats": "The 1884-85 Hodgson/SPR report judged some letters to be fabricated by Blavatsky; Theosophists dispute this.",
+      "source_ids": [
+        "src-es-mahatma-letters-sinnett",
+        "src-es-johnson-masters-revealed",
+        "src-es-sinnett-occult-world"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-djwhal-khul",
+      "name": "Djwhal Khul",
+      "aliases": [
+        "The Tibetan",
+        "D.K.",
+        "Master D.K."
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Theosophy / Alice Bailey (Arcane School)",
+      "associated_channels_or_texts": [
+        "Alice Bailey"
+      ],
+      "role_and_domain": "Credited by Alice Bailey as the telepathic source of over a dozen books from 1919 to 1949. Described as a Tibetan master of the Second Ray who teaches the Seven Rays and initiation.",
+      "alleged_alignment": "Spiritual Hierarchy / Seven Rays teaching",
+      "caveats": "Known only through Bailey's reports; first mentioned in Blavatsky-era writings, and his identity is unverified.",
+      "source_ids": [
+        "src-es-bailey-treatise-cosmic-fire",
+        "src-es-bailey-initiation-human-solar",
+        "src-es-bailey-esoteric-psychology"
+      ],
+      "entity_id": "ent-es-djwhal-khul"
+    },
+    {
+      "id": "bg-ma-maitreya",
+      "name": "Maitreya",
+      "aliases": [
+        "World Teacher",
+        "Lord Maitreya",
+        "Metteyya",
+        "Future Buddha"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Buddhism / Theosophy / Share International",
+      "associated_channels_or_texts": [
+        "Charles Leadbeater",
+        "Annie Besant",
+        "Alice Bailey",
+        "Benjamin Creme"
+      ],
+      "role_and_domain": "In Buddhist texts Maitreya is the future Buddha who will appear when the Dharma is forgotten. Theosophy recast him as the World Teacher, and Creme later announced his imminent public emergence.",
+      "alleged_alignment": "Buddhist future Buddha / Spiritual Hierarchy Head of Hierarchy",
+      "caveats": "Buddhist and Theosophical figures differ; Creme's predicted public appearance did not occur.",
+      "source_ids": [
+        "src-es-bailey-initiation-human-solar",
+        "src-es-creme-reappearance-christ",
+        "src-am-exp-lotus-sutra"
+      ],
+      "entity_id": "ent-es-maitreya"
+    },
+    {
+      "id": "bg-ma-sananda",
+      "name": "Sananda",
+      "aliases": [
+        "Sananda Kumara",
+        "Esoteric name of Jesus"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Ashtar Command / Summit Lighthouse-era channeling / New Age",
+      "associated_channels_or_texts": [
+        "Sister Thedra",
+        "Ashtar Command channelers"
+      ],
+      "role_and_domain": "A name used in some channeled New Age traditions for the ascended Jesus. He is said to work with the Ashtar Command and the Hierarchy.",
+      "alleged_alignment": "New Age / Space-Brotherhood",
+      "caveats": "Name appears in 20th-century contactee circles; not found in historical Christian sources. Ties to Sanat Kumara are speculative.",
+      "source_ids": [
+        "src-ca-harvey-ufo-religions",
+        "src-es-creme-reappearance-christ"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-lady-nada",
+      "name": "Lady Nada",
+      "aliases": [
+        "Lady Master Nada",
+        "Chohan of the Sixth Ray (alleged)"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Summit Lighthouse / Ascended Master Teachings",
+      "associated_channels_or_texts": [
+        "Elizabeth Clare Prophet",
+        "Mark Prophet"
+      ],
+      "role_and_domain": "Presented as a female ascended master associated with divine love and service. Also described as a twin flame-style helper to Jesus in some accounts.",
+      "alleged_alignment": "Ascended Master Teachings / Sixth Ray",
+      "caveats": "Specific to Summit Lighthouse; not in older Theosophical writings.",
+      "source_ids": [
+        "src-es-prophet-summit-lighthouse"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-serapis-bey",
+      "name": "Serapis Bey",
+      "aliases": [
+        "Serapis",
+        "Chohan of the Fourth Ray",
+        "Ascension Temple master"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Theosophy (Brotherhood of Luxor) / Summit Lighthouse",
+      "associated_channels_or_texts": [
+        "H.P. Blavatsky (Luxor reference)",
+        "Elizabeth Clare Prophet"
+      ],
+      "role_and_domain": "Described as an Egyptian-linked master overseeing the Fourth Ray and a Luxor ascension temple. The name was adapted from the Greco-Egyptian god Serapis.",
+      "alleged_alignment": "Spiritual Hierarchy / Fourth Ray",
+      "caveats": "The Hermetic Brotherhood of Luxor was a 19th-century occult order; the master's historicity is unestablished.",
+      "source_ids": [
+        "src-es-prophet-summit-lighthouse",
+        "src-es-blavatsky-secret-doctrine"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-hilarion",
+      "name": "Hilarion",
+      "aliases": [
+        "Master Hilarion",
+        "Chohan of the Fifth Ray"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Theosophy / Summit Lighthouse",
+      "associated_channels_or_texts": [
+        "Mabel Collins",
+        "Helena Roerich"
+      ],
+      "role_and_domain": "Described as a Cretan master of healing and science and the Fifth Ray. Name is linked to Hilarion of Gaza in Christian tradition.",
+      "alleged_alignment": "Spiritual Hierarchy / Fifth Ray",
+      "caveats": "Esoteric accounts are not tied to documented history; first named in Theosophical contexts.",
+      "source_ids": [
+        "src-es-prophet-summit-lighthouse",
+        "src-es-bailey-initiation-human-solar"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-paul-the-venetian",
+      "name": "Paul the Venetian",
+      "aliases": [
+        "Paolo Veronese (identified in some accounts)",
+        "Chohan of the Third Ray"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Summit Lighthouse / Theosophy",
+      "associated_channels_or_texts": [
+        "Elizabeth Clare Prophet"
+      ],
+      "role_and_domain": "Said to be the former Renaissance painter Paolo Veronese now serving as Third Ray chohan of love and beauty.",
+      "alleged_alignment": "Ascended Master Teachings / Third Ray",
+      "caveats": "Identity with the painter is asserted in movement teachings only.",
+      "source_ids": [
+        "src-es-prophet-summit-lighthouse"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-master-jesus",
+      "name": "Master Jesus",
+      "aliases": [
+        "Jesus the Christ",
+        "Jeshua",
+        "Jesus Sananda (variant)"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Christianity / Theosophy / Aquarian Gospel / Channeled traditions",
+      "associated_channels_or_texts": [
+        "Levi Dowling",
+        "Alice Bailey",
+        "Urantia Book",
+        "Jan Kribbe"
+      ],
+      "role_and_domain": "Esoteric traditions treat Jesus as a master of the Hierarchy, and various channeled books attribute teachings to him. The Aquarian Gospel and Urantia Book give extended accounts.",
+      "alleged_alignment": "Christian / Spiritual Hierarchy (Sixth Ray)",
+      "caveats": "Contexts differ greatly between orthodox Christology and esoteric reinterpretations; channeled texts are not historically attested.",
+      "source_ids": [
+        "src-ch-aquarian-gospel",
+        "src-ch-urantia-book",
+        "src-ch-exp-kribbe-jeshua-channelings",
+        "src-es-bailey-initiation-human-solar"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-gautama-buddha",
+      "name": "Gautama Buddha",
+      "aliases": [
+        "Siddhartha Gautama",
+        "Shakyamuni",
+        "Lord Gautama (Theosophy)"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Buddhism / Theosophy",
+      "associated_channels_or_texts": [
+        "Theosophical writers (Sinnett)",
+        "Pali Canon"
+      ],
+      "role_and_domain": "The historical founder of Buddhism (c. 5th-4th century BCE). Theosophy positions him within the Hierarchy as a high initiate who gave up Nirvana's rest.",
+      "alleged_alignment": "Buddhist teacher / Spiritual Hierarchy",
+      "caveats": "Theosophical doctrines (e.g., Hierarchy role) differ from classical Buddhism.",
+      "source_ids": [
+        "src-es-sinnett-esoteric-buddhism",
+        "src-am-exp-lotus-sutra",
+        "src-es-bailey-initiation-human-solar"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-mahavatar-babaji",
+      "name": "Mahavatar Babaji",
+      "aliases": [
+        "Babaji Nagaraj",
+        "Deathless Avatar"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Kriya Yoga lineage",
+      "associated_channels_or_texts": [
+        "Lahiri Mahasaya",
+        "Paramahansa Yogananda"
+      ],
+      "role_and_domain": "Described in Yogananda's autobiography as an undying Himalayan yogi who revived Kriya Yoga and initiated Lahiri Mahasaya in 1861.",
+      "alleged_alignment": "Kriya Yoga lineage guru",
+      "caveats": "No independent historical record; reports come from disciples.",
+      "source_ids": [
+        "src-es-exp-yogananda-autobiography"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-melchizedek",
+      "name": "Melchizedek",
+      "aliases": [
+        "Machiventa Melchizedek",
+        "Heavenly Melchizedek",
+        "Priest-King of Salem"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Hebrew Bible / Dead Sea Scrolls (11Q13) / Urantia Book / New Age",
+      "associated_channels_or_texts": [
+        "Genesis 14",
+        "Psalm 110",
+        "Hebrews",
+        "Urantia Book"
+      ],
+      "role_and_domain": "A priest-king in Genesis. In 11Q13 a heavenly Melchizedek performs eschatological judgment, and the Urantia Book describes a Melchizedek Sons order.",
+      "alleged_alignment": "Biblical priest-king / Heavenly Judge",
+      "caveats": "Different traditions give separate profiles; later Melchizedek orders are modern constructs.",
+      "source_ids": [
+        "src-am-r3-hebrew-bible-satan-helel",
+        "src-am-dead-sea-scrolls-vermes",
+        "src-ch-urantia-book"
+      ],
+      "entity_id": "ent-am-exp-melchizedek-11q13"
+    },
+    {
+      "id": "bg-ma-thoth-hermes-trismegistus",
+      "name": "Thoth / Hermes Trismegistus",
+      "aliases": [
+        "Djehuty",
+        "Hermes Thrice-Great",
+        "Atlantean Thoth"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Egyptian / Hellenistic Hermeticism / Theosophy",
+      "associated_channels_or_texts": [
+        "Corpus Hermeticum",
+        "Emerald Tablet",
+        "Kybalion",
+        "Doreal"
+      ],
+      "role_and_domain": "Thoth is the Egyptian god of writing and wisdom; Hellenistic authors fused him with Hermes as author of Hermetic texts. Modern esoterica reimagine him as an Atlantean sage-king.",
+      "alleged_alignment": "Hermetic / Egyptian god of wisdom",
+      "caveats": "Corpus Hermeticum dates to c. 100-300 CE, not ancient Egypt; Doreal's Emerald Tablets are 20th-century.",
+      "source_ids": [
+        "src-am-corpus-hermeticum-copenhaver",
+        "src-am-emerald-tablet",
+        "src-es-kybalion",
+        "src-am-doreal-emerald-tablets",
+        "src-am-exp-book-of-thoth-jasnow"
+      ],
+      "entity_id": "ent-am-hermes-thoth"
+    },
+    {
+      "id": "bg-ma-christian-rosenkreutz",
+      "name": "Christian Rosenkreutz",
+      "aliases": [
+        "C.R.C.",
+        "Father C.R."
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Rosicrucianism (Fama Fraternitatis) / Steiner / AMORC",
+      "associated_channels_or_texts": [
+        "Johann Valentin Andreae",
+        "Rudolf Steiner",
+        "Max Heindel"
+      ],
+      "role_and_domain": "The legendary founder of the Rosicrucian order in 17th-century manifestos. Steiner and Heindel describe him as an ongoing spiritual guide.",
+      "alleged_alignment": "Rosicrucian tradition",
+      "caveats": "Considered fictional by most scholars; Andreae wrote The Chymical Wedding as possible allegory.",
+      "source_ids": [
+        "src-es-chymical-wedding",
+        "src-es-yates-rosicrucian-enlightenment",
+        "src-es-amorc-official-website"
+      ],
+      "entity_id": "ent-es-christian-rosenkreutz"
+    },
+    {
+      "id": "bg-ma-padmasambhava",
+      "name": "Padmasambhava",
+      "aliases": [
+        "Guru Rinpoche",
+        "Lotus-Born"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Tibetan Buddhism (Nyingma)",
+      "associated_channels_or_texts": [
+        "Terma tradition",
+        "Bardo Thodol"
+      ],
+      "role_and_domain": "Credited with introducing Vajrayana to Tibet in the 8th century and with concealing treasure teachings (terma), including the Bardo Thodol.",
+      "alleged_alignment": "Tibetan Buddhist Tantric master",
+      "caveats": "Historical details are heavily legendary; the earliest accounts postdate him by centuries.",
+      "source_ids": [
+        "src-am-exp-tibetan-book-of-dead",
+        "src-es-roerich-shambhala"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-laozi",
+      "name": "Laozi",
+      "aliases": [
+        "Lao Tzu",
+        "Taishang Laojun"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Taoism",
+      "associated_channels_or_texts": [
+        "Dao De Jing"
+      ],
+      "role_and_domain": "Traditionally the author of the Dao De Jing and deified in Taoism as Taishang Laojun. Esoteric lists occasionally place him among the world teachers.",
+      "alleged_alignment": "Taoist sage and deity",
+      "caveats": "Historicity is debated, and the text may be composite.",
+      "source_ids": [
+        "src-am-dao-de-jing"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-krishna",
+      "name": "Krishna",
+      "aliases": [
+        "Vasudeva",
+        "Govinda",
+        "Eighth Avatar of Vishnu"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Hinduism (Mahabharata, Bhagavata Purana)",
+      "associated_channels_or_texts": [
+        "Bhagavad Gita",
+        "Srimad Bhagavatam"
+      ],
+      "role_and_domain": "A major deity in Hinduism, revered as an avatar of Vishnu, and charioteer of Arjuna in the Gita. Theosophical lists name him among the world teachers.",
+      "alleged_alignment": "Vaishnava deity / world teacher",
+      "caveats": "Religious figure; mythic and possible historical roots are debated.",
+      "source_ids": [
+        "src-am-bhagavad-gita",
+        "src-am-srimad-bhagavatam",
+        "src-am-mahabharata-ganguli"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-avalokiteshvara-kwan-yin",
+      "name": "Avalokiteshvara / Kwan Yin",
+      "aliases": [
+        "Guanyin",
+        "Kannon",
+        "Chenrezig"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Mahayana Buddhism / Ascended Master teachings",
+      "associated_channels_or_texts": [
+        "Lotus Sutra",
+        "Summit Lighthouse"
+      ],
+      "role_and_domain": "Bodhisattva of compassion who hears the cries of the world, depicted as male in India and Tibet and female in East Asia. Ascended master groups describe Kuan Yin as a hierarchy member.",
+      "alleged_alignment": "Bodhisattva of compassion",
+      "caveats": "Gender and forms vary by culture; the Lotus Sutra chapter is the main scriptural basis.",
+      "source_ids": [
+        "src-am-exp-lotus-sutra",
+        "src-es-prophet-summit-lighthouse"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-archangel-michael",
+      "name": "Archangel Michael",
+      "aliases": [
+        "Mikha'el",
+        "Mikail",
+        "Saint Michael"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Judaism / Christianity / Islam",
+      "associated_channels_or_texts": [
+        "Daniel",
+        "Revelation 12",
+        "1 Enoch",
+        "Quran 2:98"
+      ],
+      "role_and_domain": "Leader of the heavenly host in Daniel and Revelation, and a protector in 1 Enoch. Appears as Mika'il in Islam, and as a channeled 'Michael' entity in modern New Age works.",
+      "alleged_alignment": "Celestial warrior-prince",
+      "caveats": "Different entities named Michael exist across traditions (Michael-teachings channeling is distinct).",
+      "source_ids": [
+        "src-am-1-enoch",
+        "src-am-r3-nt-revelation-luke",
+        "src-am-r3-quran-iblis-angels",
+        "src-ch-earth-to-tao"
+      ],
+      "entity_id": "ent-ch-michael-entity"
+    },
+    {
+      "id": "bg-ma-gabriel",
+      "name": "Archangel Gabriel",
+      "aliases": [
+        "Jibril",
+        "Jibra'il"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Judaism / Christianity / Islam",
+      "associated_channels_or_texts": [
+        "Daniel",
+        "Luke",
+        "Quran"
+      ],
+      "role_and_domain": "Messenger angel who explains visions to Daniel, announces Jesus' birth in Luke, and in Islam conveys the Quran to Muhammad.",
+      "alleged_alignment": "Divine messenger",
+      "caveats": "Roles differ among traditions.",
+      "source_ids": [
+        "src-am-r3-nt-revelation-luke",
+        "src-am-r3-quran-iblis-angels",
+        "src-am-1-enoch"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-raphael",
+      "name": "Archangel Raphael",
+      "aliases": [
+        "Rafa'el"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Book of Tobit / 1 Enoch",
+      "associated_channels_or_texts": [
+        "Tobit",
+        "1 Enoch"
+      ],
+      "role_and_domain": "Healing angel who guides Tobias in Tobit, and in 1 Enoch is charged with binding Azazel and healing the earth.",
+      "alleged_alignment": "Healer",
+      "caveats": "Tobit is deuterocanonical and not in Protestant or Jewish canons.",
+      "source_ids": [
+        "src-am-1-enoch",
+        "src-am-r3-reed-fallen-angels"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-uriel",
+      "name": "Archangel Uriel",
+      "aliases": [
+        "Auriel",
+        "Suriel"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "1 Enoch / 2 Esdras",
+      "associated_channels_or_texts": [
+        "1 Enoch",
+        "2 Esdras",
+        "Milton"
+      ],
+      "role_and_domain": "Guide of Enoch through the heavens and warns Noah of the Flood. Milton calls him the regent of the sun.",
+      "alleged_alignment": "Angel of light/wisdom",
+      "caveats": "Not canonical in most traditions.",
+      "source_ids": [
+        "src-am-1-enoch",
+        "src-am-r3-milton-paradise-lost"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-metatron",
+      "name": "Metatron",
+      "aliases": [
+        "Enoch-Metatron",
+        "Lesser YHWH",
+        "Prince of the Presence"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Merkabah / 3 Enoch / Kabbalah",
+      "associated_channels_or_texts": [
+        "3 Enoch",
+        "Hekhalot literature",
+        "Zohar"
+      ],
+      "role_and_domain": "In 3 Enoch, the patriarch Enoch is transformed into the angel Metatron, a heavenly scribe. Modern channels cite him in Keys of Enoch-style teachings.",
+      "alleged_alignment": "Celestial scribe / Throne-attendant",
+      "caveats": "Early rabbinic sources disagree about him; the Keys of Enoch is a 20th-century channeled text.",
+      "source_ids": [
+        "src-am-3-enoch",
+        "src-am-exp-hekhalot-rabbati",
+        "src-am-zohar",
+        "src-ch-keys-of-enoch"
+      ],
+      "entity_id": "ent-ch-enoch-metatron"
+    },
+    {
+      "id": "bg-ma-sandalphon",
+      "name": "Sandalphon",
+      "aliases": [
+        "Sandalfon"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Talmudic / Kabbalistic",
+      "associated_channels_or_texts": [
+        "Midrash",
+        "Zohar"
+      ],
+      "role_and_domain": "Described in later Jewish mystical texts as a tall angel, sometimes the transformed prophet Elijah, who weaves prayers into crowns.",
+      "alleged_alignment": "Angel of prayer",
+      "caveats": "Midrashic traditions; not in biblical canon.",
+      "source_ids": [
+        "src-am-zohar",
+        "src-am-exp-hekhalot-rabbati"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-raziel",
+      "name": "Raziel",
+      "aliases": [
+        "Ratziel",
+        "Angel of Mysteries"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Jewish mysticism",
+      "associated_channels_or_texts": [
+        "Sefer Raziel HaMalakh",
+        "Zohar"
+      ],
+      "role_and_domain": "Angel of divine secrets who is said to have given Adam a book of knowledge in medieval tradition.",
+      "alleged_alignment": "Keeper of secrets",
+      "caveats": "Sefer Raziel is a medieval compilation; attribution is traditional.",
+      "source_ids": [
+        "src-am-zohar",
+        "src-am-sefer-yetzirah"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-jophiel",
+      "name": "Jophiel",
+      "aliases": [
+        "Iofiel",
+        "Yofiel"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Kabbalah / Modern angelology",
+      "associated_channels_or_texts": [
+        "Summit Lighthouse (Archangel Jophiel and Christine)"
+      ],
+      "role_and_domain": "Archangel of wisdom and beauty in Kabbalistic lists, and a 'Second Ray' archangel in modern ascended-master systems.",
+      "alleged_alignment": "Wisdom angel",
+      "caveats": "Absent from the biblical canon.",
+      "source_ids": [
+        "src-es-prophet-summit-lighthouse",
+        "src-am-zohar"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-zadkiel",
+      "name": "Zadkiel",
+      "aliases": [
+        "Tzadkiel",
+        "Sachiel"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Kabbalah / Modern angelology",
+      "associated_channels_or_texts": [
+        "Occult angelologies"
+      ],
+      "role_and_domain": "Angel of mercy and justice in later Jewish mystical lists, associated with Jupiter, and with the violet flame in ascended-master writings.",
+      "alleged_alignment": "Angel of mercy",
+      "caveats": "Late occult attestations.",
+      "source_ids": [
+        "src-es-prophet-summit-lighthouse",
+        "src-es-crowley-777"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-seraphim",
+      "name": "Seraphim",
+      "aliases": [
+        "Seraph",
+        "Burning Ones"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Isaiah 6 / Pseudo-Dionysius",
+      "associated_channels_or_texts": [
+        "Isaiah",
+        "Celestial Hierarchy"
+      ],
+      "role_and_domain": "Six-winged beings who praise God in Isaiah's vision. Pseudo-Dionysius ranks them in the highest choir.",
+      "alleged_alignment": "Highest choir",
+      "caveats": "Dionysian ranking is a 5th-6th-century Christian synthesis.",
+      "source_ids": [
+        "src-am-r3-pseudo-dionysius-celestial-hierarchy",
+        "src-am-r3-hebrew-bible-satan-helel"
+      ],
+      "entity_id": "ent-am-r3-nine-choirs-angels"
+    },
+    {
+      "id": "bg-ma-cherubim",
+      "name": "Cherubim",
+      "aliases": [
+        "Kerubim"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Hebrew Bible / Pseudo-Dionysius",
+      "associated_channels_or_texts": [
+        "Ezekiel",
+        "Genesis",
+        "Celestial Hierarchy"
+      ],
+      "role_and_domain": "Composite winged guardians of Eden and the Ark in the Hebrew Bible. Pseudo-Dionysius places them in the second rank.",
+      "alleged_alignment": "Guardians of the sacred",
+      "caveats": "Ancient Near Eastern iconography differs from medieval cherub images.",
+      "source_ids": [
+        "src-am-r3-pseudo-dionysius-celestial-hierarchy",
+        "src-am-r3-hebrew-bible-satan-helel"
+      ],
+      "entity_id": "ent-am-r3-nine-choirs-angels"
+    },
+    {
+      "id": "bg-ma-ophanim-thrones",
+      "name": "Ophanim / Thrones",
+      "aliases": [
+        "Galgalim",
+        "Wheels"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Ezekiel / Merkabah / Pseudo-Dionysius",
+      "associated_channels_or_texts": [
+        "Ezekiel 1",
+        "1 Enoch",
+        "Hekhalot"
+      ],
+      "role_and_domain": "Wheel-like beings full of eyes in Ezekiel's vision, later identified with the Thrones, the third choir.",
+      "alleged_alignment": "Throne-bearers",
+      "caveats": "Identification with Thrones is later.",
+      "source_ids": [
+        "src-am-r3-pseudo-dionysius-celestial-hierarchy",
+        "src-am-1-enoch",
+        "src-am-exp-hekhalot-rabbati"
+      ],
+      "entity_id": "ent-am-r3-nine-choirs-angels"
+    },
+    {
+      "id": "bg-ma-malaikah",
+      "name": "Malā'ikah",
+      "aliases": [
+        "Angels in Islam",
+        "Malak"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Islam (Quran, Hadith)",
+      "associated_channels_or_texts": [
+        "Quran",
+        "Hadith"
+      ],
+      "role_and_domain": "Created from light, angels obey God in Islamic belief and include Jibril, Mika'il, Israfil and Azrael. Kiraman Katibin record deeds.",
+      "alleged_alignment": "Divine servants",
+      "caveats": "Named angels beyond the Quran come from hadith.",
+      "source_ids": [
+        "src-am-r3-quran-iblis-angels"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-guardian-angel-hga",
+      "name": "Guardian Angels / Holy Guardian Angel",
+      "aliases": [
+        "Holy Guardian Angel",
+        "Genius",
+        "Higher Self (modern)"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "Christianity / Abramelin / Thelema",
+      "associated_channels_or_texts": [
+        "Abramelin the Mage",
+        "Aleister Crowley"
+      ],
+      "role_and_domain": "Christian tradition holds that each person has a guardian angel. The Abramelin text and Crowley taught a rite to achieve Knowledge and Conversation with the HGA.",
+      "alleged_alignment": "Personal protector / higher self",
+      "caveats": "Crowley's understanding diverged from the Christian concept.",
+      "source_ids": [
+        "src-es-crowley-magick-theory-practice",
+        "src-es-crowley-book-of-the-law",
+        "src-es-exp-carroll-liber-null"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-dee-enochian-angels",
+      "name": "Enochian Angels",
+      "aliases": [
+        "Enochian spirits",
+        "Aethyrs' governors"
+      ],
+      "category": "angel",
+      "tradition_or_origin": "John Dee / Edward Kelley",
+      "associated_channels_or_texts": [
+        "John Dee",
+        "Edward Kelley"
+      ],
+      "role_and_domain": "Angelic communications said to be received by Dee and Kelley in the 1580s in an Enochian language, later used in Golden Dawn ritual.",
+      "alleged_alignment": "Angelic communicants",
+      "caveats": "Kelley's scrying is questioned by scholars; connection to 1 Enoch is only nominal.",
+      "source_ids": [
+        "src-es-mathers-kabbalah-unveiled"
+      ],
+      "entity_id": "ent-es-exp-john-dee"
+    },
+    {
+      "id": "bg-ma-ha-satan",
+      "name": "Ha-Satan",
+      "aliases": [
+        "The Adversary",
+        "The Accuser"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Hebrew Bible (Job, Zechariah)",
+      "associated_channels_or_texts": [
+        "Job 1-2",
+        "Zechariah 3"
+      ],
+      "role_and_domain": "A member of God's court who tests and accuses humans in Job and Zechariah. Scholars distinguish this role from the later Christian Satan.",
+      "alleged_alignment": "Divine prosecutor",
+      "caveats": "Title not proper name in these texts.",
+      "source_ids": [
+        "src-am-r3-hebrew-bible-satan-helel",
+        "src-am-r3-pagels-origin-of-satan",
+        "src-am-r3-kelly-satan-biography"
+      ],
+      "entity_id": "ent-am-r3-ha-satan"
+    },
+    {
+      "id": "bg-ma-lucifer-helel",
+      "name": "Lucifer / Helel ben Shahar",
+      "aliases": [
+        "Morning Star",
+        "Day Star"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Isaiah 14 / Vulgate / Milton",
+      "associated_channels_or_texts": [
+        "Isaiah 14:12",
+        "Paradise Lost"
+      ],
+      "role_and_domain": "Isaiah 14 taunts a Babylonian king as Helel; Jerome rendered it Lucifer, and later Christian tradition read it as Satan's fall. Milton popularized the story.",
+      "alleged_alignment": "Fallen angel (traditional)",
+      "caveats": "Original context is a taunt against a human king.",
+      "source_ids": [
+        "src-am-r3-jerome-latin-vulgate-isaiah",
+        "src-am-r3-milton-paradise-lost",
+        "src-am-r3-hebrew-bible-satan-helel"
+      ],
+      "entity_id": "ent-am-r3-lucifer-helel"
+    },
+    {
+      "id": "bg-ma-semyaza",
+      "name": "Semyaza",
+      "aliases": [
+        "Shemihazah",
+        "Samyaza"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "1 Enoch / Book of Giants",
+      "associated_channels_or_texts": [
+        "1 Enoch 6-11"
+      ],
+      "role_and_domain": "Leader of the 200 Watchers who descended and took human wives in 1 Enoch, fathering giants.",
+      "alleged_alignment": "Watcher chief",
+      "caveats": "Different Enochic versions give different leaders.",
+      "source_ids": [
+        "src-am-1-enoch",
+        "src-am-book-of-giants",
+        "src-am-r3-reed-fallen-angels"
+      ],
+      "entity_id": "ent-am-r3-azazel-semyaza"
+    },
+    {
+      "id": "bg-ma-azazel",
+      "name": "Azazel",
+      "aliases": [
+        "Asael"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "1 Enoch / Leviticus 16",
+      "associated_channels_or_texts": [
+        "1 Enoch 8-10",
+        "Leviticus 16"
+      ],
+      "role_and_domain": "Watcher who taught weapons and cosmetics in 1 Enoch and is bound in the desert; Leviticus names Azazel in the scapegoat ritual.",
+      "alleged_alignment": "Watcher / desert spirit",
+      "caveats": "Relationship between Levitical and Enochic Azazel is debated.",
+      "source_ids": [
+        "src-am-1-enoch",
+        "src-am-r3-reed-fallen-angels",
+        "src-am-r3-hebrew-bible-satan-helel"
+      ],
+      "entity_id": "ent-am-r3-azazel-semyaza"
+    },
+    {
+      "id": "bg-ma-mastema",
+      "name": "Mastema",
+      "aliases": [
+        "Prince Mastema"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Book of Jubilees",
+      "associated_channels_or_texts": [
+        "Jubilees 10, 17, 48"
+      ],
+      "role_and_domain": "Chief of evil spirits in Jubilees who is allowed a share of demons to test humanity under God's permission.",
+      "alleged_alignment": "Prince of spirits",
+      "caveats": "Related to Satan figure; text is Second Temple.",
+      "source_ids": [
+        "src-am-book-of-jubilees",
+        "src-am-r3-pagels-origin-of-satan"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-belial",
+      "name": "Belial",
+      "aliases": [
+        "Beliar"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Dead Sea Scrolls / New Testament",
+      "associated_channels_or_texts": [
+        "War Scroll",
+        "Community Rule",
+        "2 Corinthians 6:15"
+      ],
+      "role_and_domain": "The Qumran texts name Belial as leader of the Sons of Darkness, opposing Michael or Melchizedek.",
+      "alleged_alignment": "Chief adversary",
+      "caveats": "Term originally meant worthlessness in Hebrew Bible.",
+      "source_ids": [
+        "src-am-r3-war-scroll-1qm",
+        "src-am-dead-sea-scrolls-vermes",
+        "src-am-dss-digital-library"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-iblis-shaytan",
+      "name": "Iblis / Shaytan",
+      "aliases": [
+        "Iblis",
+        "Shayṭān"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Islam (Quran)",
+      "associated_channels_or_texts": [
+        "Quran 2:34, 7:11-18, 18:50"
+      ],
+      "role_and_domain": "The Quran says Iblis refused to bow to Adam, and describes him as a jinn who tempts people.",
+      "alleged_alignment": "Tempter",
+      "caveats": "Debates exist about whether Iblis was an angel or a jinn.",
+      "source_ids": [
+        "src-am-r3-quran-iblis-angels",
+        "src-ca-guiley-djinn-connection"
+      ],
+      "entity_id": "ent-am-r3-iblis-shaytan"
+    },
+    {
+      "id": "bg-ma-angra-mainyu-ahriman",
+      "name": "Angra Mainyu / Ahriman",
+      "aliases": [
+        "Ahriman",
+        "Destructive Spirit"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Zoroastrianism / Anthroposophy",
+      "associated_channels_or_texts": [
+        "Gathas",
+        "Bundahishn",
+        "Rudolf Steiner"
+      ],
+      "role_and_domain": "The Zoroastrian opposite to Spenta Mainyu. Steiner reinterpreted Ahriman as a force of materialism opposing Lucifer's excess.",
+      "alleged_alignment": "Dualist adversary",
+      "caveats": "Steiner's schema differs from Zoroastrian sources.",
+      "source_ids": [
+        "src-am-exp-zoroastrian-gathas",
+        "src-am-zoroastrian-bundahishn",
+        "src-am-r3-boyce-zoroastrians",
+        "src-es-steiner-theosophy"
+      ],
+      "entity_id": "ent-am-r3-angra-mainyu"
+    },
+    {
+      "id": "bg-ma-yaldabaoth",
+      "name": "Yaldabaoth",
+      "aliases": [
+        "Demiurge",
+        "Samael",
+        "Saklas"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Gnostic (Sethian)",
+      "associated_channels_or_texts": [
+        "Apocryphon of John",
+        "Hypostasis of the Archons"
+      ],
+      "role_and_domain": "Lion-faced ignorant creator who fashions the material world in Sethian texts.",
+      "alleged_alignment": "Gnostic demiurge",
+      "caveats": "Interpretations vary and some Gnostic sources deny Yaldabaoth's moral evil as such.",
+      "source_ids": [
+        "src-am-apocryphon-of-john",
+        "src-am-hypostasis-archons",
+        "src-am-gnosis-nhl"
+      ],
+      "entity_id": "ent-am-yaldabaoth"
+    },
+    {
+      "id": "bg-ma-archons",
+      "name": "Archons",
+      "aliases": [
+        "Rulers",
+        "Authorities",
+        "Aeons' wardens"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Gnostic / modern conspiracy-spirituality",
+      "associated_channels_or_texts": [
+        "Hypostasis of the Archons",
+        "John Lash"
+      ],
+      "role_and_domain": "Planetary rulers who bar the soul in Gnostic texts. Modern authors recast them as parasitic entities.",
+      "alleged_alignment": "Cosmic rulers",
+      "caveats": "Modern Archon interpretations go beyond ancient texts.",
+      "source_ids": [
+        "src-am-hypostasis-archons",
+        "src-am-pagels-gnostic-gospels",
+        "src-ml-john-lash-not-in-his-image",
+        "src-am-deconick-gnostic-new-age"
+      ],
+      "entity_id": "ent-am-archons"
+    },
+    {
+      "id": "bg-ma-mara",
+      "name": "Mara",
+      "aliases": [
+        "Namuci",
+        "Papiyan"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Buddhism",
+      "associated_channels_or_texts": [
+        "Pali Canon",
+        "Lotus Sutra"
+      ],
+      "role_and_domain": "The tempter who attempted to prevent the Buddha's awakening and personifies death and delusion.",
+      "alleged_alignment": "Tempter",
+      "caveats": "Scholars compare him with Satan, but they are not equivalent.",
+      "source_ids": [
+        "src-am-r3-boyd-satan-and-mara",
+        "src-am-abhidharmakosha"
+      ],
+      "entity_id": "ent-am-r3-mara"
+    },
+    {
+      "id": "bg-ma-asuras",
+      "name": "Asuras",
+      "aliases": [
+        "Danavas",
+        "Daityas"
+      ],
+      "category": "fallen_angel_or_adversary",
+      "tradition_or_origin": "Vedic / Puranic",
+      "associated_channels_or_texts": [
+        "Rigveda",
+        "Puranas"
+      ],
+      "role_and_domain": "Early Vedic asura meant lord and was applied to gods; later texts cast them as rivals of the devas.",
+      "alleged_alignment": "Rivals of devas",
+      "caveats": "Semantic shift over time.",
+      "source_ids": [
+        "src-am-r3-hale-asura-vedic",
+        "src-am-rigveda",
+        "src-am-vishnu-purana"
+      ],
+      "entity_id": "ent-am-r3-devas-asuras"
+    },
+    {
+      "id": "bg-ma-enki-ea",
+      "name": "Enki (Ea)",
+      "aliases": [
+        "Ea",
+        "Nudimmud"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Sumerian / Akkadian",
+      "associated_channels_or_texts": [
+        "Atrahasis",
+        "Enki myths",
+        "Zecharia Sitchin"
+      ],
+      "role_and_domain": "God of fresh water and wisdom who creates humans and warns of the flood. Sitchin recast him as an extraterrestrial.",
+      "alleged_alignment": "Culture-bringer",
+      "caveats": "Sitchin's reading is rejected by Assyriologists.",
+      "source_ids": [
+        "src-am-etcsl",
+        "src-am-atrahasis-dalley",
+        "src-am-sitchin-12th-planet",
+        "src-am-heiser-sitchiniswrong"
+      ],
+      "entity_id": "ent-am-enki"
+    },
+    {
+      "id": "bg-ma-enlil",
+      "name": "Enlil",
+      "aliases": [
+        "Ellil",
+        "Lord Wind"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Sumerian / Akkadian",
+      "associated_channels_or_texts": [
+        "Atrahasis",
+        "Enuma Elish"
+      ],
+      "role_and_domain": "Chief air god who sends the flood in Atrahasis and holds the Tablet of Destinies.",
+      "alleged_alignment": "Sovereign god",
+      "caveats": "Sitchin portrays him as adversary of Enki, which is modern.",
+      "source_ids": [
+        "src-am-atrahasis-dalley",
+        "src-am-etcsl",
+        "src-am-sitchin-12th-planet"
+      ],
+      "entity_id": "ent-am-anunnaki"
+    },
+    {
+      "id": "bg-ma-anu",
+      "name": "Anu",
+      "aliases": [
+        "An",
+        "Anum"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Sumerian / Akkadian",
+      "associated_channels_or_texts": [
+        "Enuma Elish",
+        "ETCSL"
+      ],
+      "role_and_domain": "Sky god and head of the pantheon, father of the gods.",
+      "alleged_alignment": "Sky father",
+      "caveats": "Became remote in later Mesopotamian myth.",
+      "source_ids": [
+        "src-am-etcsl",
+        "src-am-enuma-elish"
+      ],
+      "entity_id": "ent-am-anunnaki"
+    },
+    {
+      "id": "bg-ma-inanna-ishtar",
+      "name": "Inanna",
+      "aliases": [
+        "Ishtar",
+        "Queen of Heaven"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Sumerian / Akkadian",
+      "associated_channels_or_texts": [
+        "Descent of Inanna"
+      ],
+      "role_and_domain": "Goddess of love and war who journeys to the underworld in a famous Sumerian poem.",
+      "alleged_alignment": "Goddess",
+      "caveats": "Syncretized with Ishtar.",
+      "source_ids": [
+        "src-am-inanna-descent",
+        "src-am-etcsl"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-marduk",
+      "name": "Marduk",
+      "aliases": [
+        "Bel"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Babylonian",
+      "associated_channels_or_texts": [
+        "Enuma Elish"
+      ],
+      "role_and_domain": "Patron god of Babylon who defeats Tiamat in Enuma Elish and creates the cosmos.",
+      "alleged_alignment": "King of gods",
+      "caveats": "Sitchin equates Marduk with Nibiru-era claims; unsupported.",
+      "source_ids": [
+        "src-am-enuma-elish",
+        "src-am-sitchin-12th-planet"
+      ],
+      "entity_id": "ent-am-marduk"
+    },
+    {
+      "id": "bg-ma-oannes-apkallu",
+      "name": "Oannes / Apkallu",
+      "aliases": [
+        "Seven Sages",
+        "Abgal"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Mesopotamian / Berossus",
+      "associated_channels_or_texts": [
+        "Berossus",
+        "Adapa myth"
+      ],
+      "role_and_domain": "Berossus describes the fish-man Oannes who taught civilization; the apkallu were sages in Mesopotamian myth.",
+      "alleged_alignment": "Culture-bringers",
+      "caveats": "Berossus is preserved only in fragments.",
+      "source_ids": [
+        "src-am-exp-berossus-babyloniaca",
+        "src-am-adapa-myth"
+      ],
+      "entity_id": "ent-am-exp-oannes-apkallu"
+    },
+    {
+      "id": "bg-ma-viracocha",
+      "name": "Viracocha",
+      "aliases": [
+        "Wiracocha",
+        "Kon Ticsi"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Andean / Inca",
+      "associated_channels_or_texts": [
+        "Betanzos"
+      ],
+      "role_and_domain": "Creator in Inca accounts who created humans and traveled the land teaching.",
+      "alleged_alignment": "Creator",
+      "caveats": "Colonial Spanish records filter these myths.",
+      "source_ids": [
+        "src-am-betanzos-incas"
+      ],
+      "entity_id": "ent-am-viracocha"
+    },
+    {
+      "id": "bg-ma-quetzalcoatl-kukulkan",
+      "name": "Quetzalcoatl / Kukulkan",
+      "aliases": [
+        "Feathered Serpent"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Aztec / Maya",
+      "associated_channels_or_texts": [
+        "Popol Vuh",
+        "Chilam Balam"
+      ],
+      "role_and_domain": "Feathered serpent deity linked to wind, learning and creation, equated with Kukulkan in the Yucatan.",
+      "alleged_alignment": "Culture-hero deity",
+      "caveats": "Stories of Quetzalcoatl as bearded foreigner are post-contact.",
+      "source_ids": [
+        "src-am-popol-vuh",
+        "src-am-chilam-balam-chumayel"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-nommo",
+      "name": "Nommo",
+      "aliases": [
+        "Nummo"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Dogon (Mali)",
+      "associated_channels_or_texts": [
+        "Marcel Griaule"
+      ],
+      "role_and_domain": "Amphibious ancestral spirits in Dogon cosmology recorded by Griaule and Ravenscroft/Temple's Sirius claims.",
+      "alleged_alignment": "Ancestral spirits",
+      "caveats": "Van Beek's fieldwork challenged Griaule's data.",
+      "source_ids": [
+        "src-am-griaule-pale-fox",
+        "src-am-van-beek-dogon-critique"
+      ],
+      "entity_id": "ent-am-nommo"
+    },
+    {
+      "id": "bg-ma-kachinas",
+      "name": "Kachinas",
+      "aliases": [
+        "Katsina"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Hopi / Pueblo",
+      "associated_channels_or_texts": [
+        "Frank Waters"
+      ],
+      "role_and_domain": "Spirit beings who visit Hopi villages in ceremony; some UFO authors equate them with ancient astronauts.",
+      "alleged_alignment": "Spirit messengers",
+      "caveats": "Hopi elders caution against outsider interpretations.",
+      "source_ids": [
+        "src-am-waters-book-of-hopi"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-ahura-mazda",
+      "name": "Ahura Mazda",
+      "aliases": [
+        "Ohrmazd"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Zoroastrianism",
+      "associated_channels_or_texts": [
+        "Gathas"
+      ],
+      "role_and_domain": "Wise Lord and creator of Zoroastrianism opposed by Angra Mainyu.",
+      "alleged_alignment": "Supreme deity",
+      "caveats": "Gathic and later Zoroastrian theology differ.",
+      "source_ids": [
+        "src-am-exp-zoroastrian-gathas",
+        "src-am-zoroastrian-avesta"
+      ],
+      "entity_id": "ent-am-ahura-mazda"
+    },
+    {
+      "id": "bg-ma-sophia",
+      "name": "Sophia",
+      "aliases": [
+        "Pistis Sophia",
+        "Holy Wisdom"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Gnostic / Christian / Sophia Code",
+      "associated_channels_or_texts": [
+        "Pistis Sophia",
+        "Apocryphon of John",
+        "Sophia Code"
+      ],
+      "role_and_domain": "Divine Wisdom whose fall produces the demiurge in Gnostic myth. Modern channelers portray her as a living goddess.",
+      "alleged_alignment": "Divine wisdom",
+      "caveats": "Modern works adapt ancient figure freely.",
+      "source_ids": [
+        "src-am-pistis-sophia",
+        "src-am-apocryphon-of-john",
+        "src-ch-sophia-code"
+      ],
+      "entity_id": "ent-am-sophia"
+    },
+    {
+      "id": "bg-ma-brahman-shiva-vishnu",
+      "name": "Brahman / Shiva / Vishnu",
+      "aliases": [
+        "Trimurti"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Hindu",
+      "associated_channels_or_texts": [
+        "Upanishads",
+        "Puranas"
+      ],
+      "role_and_domain": "Brahman is the ultimate reality; Shiva and Vishnu are major deities in Puranic theology.",
+      "alleged_alignment": "Hindu supreme principles",
+      "caveats": "Sects differ on supremacy.",
+      "source_ids": [
+        "src-am-upanishads-sbe",
+        "src-am-vishnu-purana",
+        "src-am-exp-shiva-samhita"
+      ],
+      "entity_id": "ent-am-brahman-atman"
+    },
+    {
+      "id": "bg-ma-odin",
+      "name": "Odin",
+      "aliases": [
+        "Woden",
+        "Allfather"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Norse",
+      "associated_channels_or_texts": [
+        "Poetic Edda",
+        "Prose Edda"
+      ],
+      "role_and_domain": "Norse god of wisdom, war and poetry who hangs on Yggdrasil for runes.",
+      "alleged_alignment": "Allfather",
+      "caveats": "Eddas were written in Christian Iceland.",
+      "source_ids": [
+        "src-am-poetic-edda",
+        "src-am-prose-edda"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-osiris-isis-horus",
+      "name": "Osiris / Isis / Horus",
+      "aliases": [
+        "Asar",
+        "Aset",
+        "Heru"
+      ],
+      "category": "mythic_deity_or_archetype",
+      "tradition_or_origin": "Egyptian",
+      "associated_channels_or_texts": [
+        "Pyramid Texts",
+        "Plutarch"
+      ],
+      "role_and_domain": "Triad of death, resurrection and kingship in Egyptian religion, featuring in funerary texts.",
+      "alleged_alignment": "Divine family",
+      "caveats": "Plutarch's Greek retelling differs.",
+      "source_ids": [
+        "src-am-pyramid-texts-mercer",
+        "src-am-book-of-the-dead",
+        "src-am-coffin-texts-faulkner"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ma-ashtar",
+      "name": "Ashtar",
+      "aliases": [
+        "Ashtar Command",
+        "Commander Ashtar"
+      ],
+      "category": "ascended_master",
+      "tradition_or_origin": "Contactee channeling (George Van Tassel, 1952)",
+      "associated_channels_or_texts": [
+        "George Van Tassel",
+        "Sister Thedra"
+      ],
+      "role_and_domain": "Channelled as a galactic commander leading a fleet in contactee movements.",
+      "alleged_alignment": "Space-brotherhood",
+      "caveats": "Originated in 1950s contactee circles.",
+      "source_ids": [
+        "src-ca-harvey-ufo-religions",
+        "src-ca-angelucci-secret"
+      ],
+      "entity_id": null
+    }
+  ]
+}

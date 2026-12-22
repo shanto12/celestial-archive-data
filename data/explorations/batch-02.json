@@ -1,0 +1,531 @@
+{
+  "batch_id": "batch-02",
+  "category": "Ancient Earth, Solar System & Lost Civilizations",
+  "topics": [
+    {
+      "id": "exp-07-maldek-mars-refugees",
+      "number": 7,
+      "slug": "maldek-mars-refugees",
+      "category": "Ancient Earth, Solar System & Lost Civilizations",
+      "question": "Did refugees from destroyed planets (Maldek, Mars) seed Earth's humanity?",
+      "short_title": "Maldek & Mars Refugees",
+      "why_it_emerged": "Channeled (Ra), remote-viewing (CIA Mars 1984, Farsight) and Sitchin-style ancient-astronaut sources independently describe a lost planet or a dying Mars whose inhabitants relocated to Earth. The convergence of unrelated genres on 'planetary catastrophe plus migration' makes it a natural cross-domain question.",
+      "corpus_consensus": "No consensus. Channeled and RV sources agree that a planetary catastrophe in the solar system fed souls or populations to Earth. They disagree on mechanism (soul-group incarnation vs physical migration vs engineered hybridization) and on the planet's identity. Planetary science supports neither Maldek nor a habitable ancient Mars civilization.",
+      "who_said_what": [
+        {
+          "voice": "Ra (Law of One)",
+          "domain_id": "01-channeling",
+          "take": "Describes Maldek as a planet whose inhabitants destroyed it in war; many of its entities incarnated on Earth, and Mars-origin beings also came to Earth.",
+          "source_id": "src-ch-ra-material-book-3"
+        },
+        {
+          "voice": "CIA remote viewers (Mars 1984)",
+          "domain_id": "02-remote-viewing",
+          "take": "A declassified session targets Mars about one million years ago and describes surviving beings in a dying environment; the transcript is an unvalidated RV product.",
+          "source_id": "src-rv-cia-mars-1984"
+        },
+        {
+          "voice": "Farsight Institute",
+          "domain_id": "02-remote-viewing",
+          "take": "Presents Mars and Earth-history projects built on group remote viewing and says it found past civilizations and migrations.",
+          "source_id": "src-rv-farsight-institute-site"
+        },
+        {
+          "voice": "Ingo Swann",
+          "domain_id": "02-remote-viewing",
+          "take": "Argued that solar-system targets can be perceived, and that ET and intraterrestrial presence is a repressed topic.",
+          "source_id": "src-rv-swann-penetration"
+        },
+        {
+          "voice": "Zecharia Sitchin",
+          "domain_id": "05-ancient-myth",
+          "take": "Proposes Tiamat as a destroyed planet and Nibiru as the Anunnaki's world, based on his reading of Sumerian texts.",
+          "source_id": "src-am-sitchin-12th-planet"
+        },
+        {
+          "voice": "Michael Heiser",
+          "domain_id": "05-ancient-myth",
+          "take": "Argues Sitchin mistranslates Sumerian and Akkadian and that the Tiamat/Nibiru framework is not in the texts.",
+          "source_id": "src-am-heiser-sitchiniswrong"
+        },
+        {
+          "voice": "ESA Mars Express / HiRISE",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Orbital surveys explain 'monument' features as natural geology and find no artificial structures.",
+          "source_id": "src-ma-esa-mars-express-phobos"
+        }
+      ],
+      "key_agreements": [
+        "Several unrelated sources describe a destroyed or dying world feeding Earth's population.",
+        "Moral lessons (war, misuse of technology) are central to the channeled versions."
+      ],
+      "key_contradictions": [
+        "Ra says Maldek's population was soul-incarnated; Sitchin gives physical astronaut colonizers.",
+        "Sitchin treats Tiamat as destroyed by collision and as the asteroid belt's source; Ra treats Maldek as self-destroyed.",
+        "Orbital data and Sumerian philology contradict the textual and RV claims."
+      ],
+      "external_context": "The asteroid belt is not a destroyed planet: its total mass is under 1/1000 of Earth's. Early Mars may have been wet but there is no evidence of a technological civilization. The Maldek name comes from the Bode-law-era Titius-Bode 'missing planet' idea, which is now considered coincidence.",
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-ra",
+        "ent-rv-mars-cydonia-1mbc",
+        "ent-ma-cydonia-mars",
+        "ent-am-zecharia-sitchin",
+        "ent-am-nibiru",
+        "ent-rv-farsight-institute",
+        "ent-rv-ingo-swann",
+        "ent-ma-phobos-monolith"
+      ],
+      "cited_source_ids": [
+        "src-am-heiser-sitchiniswrong",
+        "src-am-sitchin-12th-planet",
+        "src-ch-ra-material-book-3",
+        "src-ma-esa-mars-express-phobos",
+        "src-rv-cia-mars-1984",
+        "src-rv-farsight-institute-site",
+        "src-rv-swann-penetration"
+      ]
+    },
+    {
+      "id": "exp-08-artificial-hollow-moon",
+      "number": 8,
+      "slug": "artificial-hollow-moon",
+      "category": "Ancient Earth, Solar System & Lost Civilizations",
+      "question": "Is the Moon artificial or hollow, and do lunar anomalies prove it?",
+      "short_title": "The Artificial / Hollow Moon",
+      "why_it_emerged": "Apollo-era seismometers recorded the Moon 'ringing' for long periods after impacts, and Soviet scientists Vasin and Shcherbakov proposed in 1970 that the Moon is an artifact. Ingo Swann's remote-viewing of the Moon and Icke's Saturn-Moon Matrix extended the idea.",
+      "corpus_consensus": "Weak convergence on 'the Moon is strange' across subcultures, none on 'artificial'. Mainstream lunar science explains the long ringing by the dry, fractured, low-attenuation lunar crust, and attributes Moon-formation to a giant impact.",
+      "who_said_what": [
+        {
+          "voice": "Vasin & Shcherbakov",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Argued the Moon's low density, crater depth limits and ringing suggest a hollow shell with a made interior.",
+          "source_id": "src-ma-vasin-shcherbakov-hollow-moon"
+        },
+        {
+          "voice": "Knight & Butler",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Popular book arguing that lunar properties are best explained by an engineered Moon.",
+          "source_id": "src-ma-knight-butler-who-built-moon"
+        },
+        {
+          "voice": "Don Leonard",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Claims NASA photographs show artificial structures on the Moon.",
+          "source_id": "src-ma-leonard-somebody-else-moon"
+        },
+        {
+          "voice": "Ingo Swann",
+          "domain_id": "02-remote-viewing",
+          "take": "Reported viewing structures and activity on the Moon and wrote that official silence about it reflected suppression.",
+          "source_id": "src-rv-swann-penetration"
+        },
+        {
+          "voice": "Apollo seismic data analysis",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Passive seismic data show prolonged reverberation consistent with scattering in a dry, fractured regolith, not a hollow shell.",
+          "source_id": "src-ma-apollo-seismic-bell"
+        },
+        {
+          "voice": "Crotts (Columbia)",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Peer-reviewed analysis of transient lunar phenomena as outgassing, with a historical record spanning centuries.",
+          "source_id": "src-ma-crotts-tlp-2008"
+        },
+        {
+          "voice": "David Icke",
+          "domain_id": "08-modern-lore",
+          "take": "Casts the Moon as a broadcast/control node in a Saturn-Moon Matrix.",
+          "source_id": "src-ml-david-icke-platform"
+        }
+      ],
+      "key_agreements": [
+        "The Moon's seismic ringing and transient phenomena are real observations.",
+        "Official silence is the common frame in non-mainstream sources."
+      ],
+      "key_contradictions": [
+        "Hollow-Moon proponents read ringing as proof of a shell; seismologists read it as scattering.",
+        "Swann treats the Moon as a base; Icke treats it as a control device.",
+        "LTP are real but are best explained by outgassing, not engineering."
+      ],
+      "external_context": "Moon mean density is about 3.34 g/cm3, consistent with a solid rock body; moment-of-inertia and gravity data from GRAIL indicate a differentiated core. NASA's 1960s Technical Report R-277 catalogued ~570 LTP reports from observers.",
+      "linked_domains": [
+        "02-remote-viewing",
+        "08-modern-lore",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-hollow-moon",
+        "ent-ma-lunar-transient-phenomena",
+        "ent-ml-saturn-moon-matrix",
+        "ent-rv-ingo-swann",
+        "ent-ma-black-knight",
+        "ent-ml-david-icke"
+      ],
+      "cited_source_ids": [
+        "src-ma-apollo-seismic-bell",
+        "src-ma-crotts-tlp-2008",
+        "src-ma-knight-butler-who-built-moon",
+        "src-ma-leonard-somebody-else-moon",
+        "src-ma-vasin-shcherbakov-hollow-moon",
+        "src-ml-david-icke-platform",
+        "src-rv-swann-penetration"
+      ]
+    },
+    {
+      "id": "exp-09-great-pyramid-function",
+      "number": 9,
+      "slug": "great-pyramid-function",
+      "category": "Ancient Earth, Solar System & Lost Civilizations",
+      "question": "Was the Great Pyramid a healing chamber, power plant, initiatory temple, or tomb?",
+      "short_title": "What Was the Great Pyramid For?",
+      "why_it_emerged": "The Great Pyramid is the most studied monument on Earth, yet each tradition reads it differently: Egyptology as Khufu's tomb, channeling as initiatory and healing, Cayce as a Hall of Records site, engineering critics as a power plant. The 2017 ScanPyramids discovery of a void reopened the debate.",
+      "corpus_consensus": "No consensus. Egyptology holds tomb-and-cult complex with extensive construction evidence. The others agree only that the structure encodes advanced knowledge; they disagree on function.",
+      "who_said_what": [
+        {
+          "voice": "Ra (Law of One)",
+          "domain_id": "01-channeling",
+          "take": "Describes the Great Pyramid as an initiatory and healing structure, built long ago, and says the 'Egyptian' later use was a distortion.",
+          "source_id": "src-ch-ra-material-book-1"
+        },
+        {
+          "voice": "Edgar Cayce",
+          "domain_id": "06-esotericism",
+          "take": "Readings place a Hall of Records beneath the Sphinx area and tie the pyramid to Atlantean heritage.",
+          "source_id": "src-es-cayce-are-readings-archive"
+        },
+        {
+          "voice": "Christopher Dunn",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Argues the pyramid was a harmonic power plant, citing precision machining and chamber design.",
+          "source_id": "src-ma-dunn-lost-technologies"
+        },
+        {
+          "voice": "Farsight Institute",
+          "domain_id": "02-remote-viewing",
+          "take": "Ran a Great Pyramid project of group remote viewing that it reports as showing function and builders; unvalidated.",
+          "source_id": "src-rv-farsight-great-pyramid"
+        },
+        {
+          "voice": "Hawass & Lehner",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Excavated workers' towns and tombs, documenting how Khufu's pyramid complex was built and staffed.",
+          "source_id": "src-ma-hawass-lehner-giza"
+        },
+        {
+          "voice": "ScanPyramids",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Muon imaging found a large void above the Grand Gallery with no function established.",
+          "source_id": "src-ma-scanpyramids-2017-nature"
+        },
+        {
+          "voice": "Smith",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Engineering study of construction methods supports ramp-and-labor building by Egyptians.",
+          "source_id": "src-ma-smith-how-great-pyramid-built"
+        }
+      ],
+      "key_agreements": [
+        "The pyramid shows deep geometric and engineering skill.",
+        "The ScanPyramids void is genuine and unexplained in function."
+      ],
+      "key_contradictions": [
+        "Dunn's machine reading finds no residue, no pipes or machinery in the chambers; Egyptologists find none.",
+        "Cayce's Hall of Records has not been found by drilling or geophysics at Giza.",
+        "Ra's 'initiation' and Egyptology's 'tomb' conflict on purpose; Egyptology cites workers' camps and Merer's papyrus."
+      ],
+      "external_context": "The 2017 Nature paper reports a void of at least 30 m above the Grand Gallery; the 2023 follow-up characterizes a north-face corridor. The Diary of Merer (Wadi al-Jarf papyri) documents limestone transport to Giza.",
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-es-edgar-cayce",
+        "ent-ma-christopher-dunn",
+        "ent-am-great-sphinx",
+        "ent-ch-ra",
+        "ent-am-atlantis",
+        "ent-rv-farsight-institute"
+      ],
+      "cited_source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-es-cayce-are-readings-archive",
+        "src-ma-dunn-lost-technologies",
+        "src-ma-hawass-lehner-giza",
+        "src-ma-scanpyramids-2017-nature",
+        "src-ma-smith-how-great-pyramid-built",
+        "src-rv-farsight-great-pyramid"
+      ]
+    },
+    {
+      "id": "exp-10-antarctica-ice-lore",
+      "number": 10,
+      "slug": "antarctica-ice-lore",
+      "category": "Ancient Earth, Solar System & Lost Civilizations",
+      "question": "Does Antarctica hide ancient maps, a lost civilization, or secret military activity?",
+      "short_title": "Antarctica & Frozen Civilization Lore",
+      "why_it_emerged": "The Piri Reis map, Hapgood's earth-crust-displacement idea, Operation Highjump and a fabricated 'Byrd diary' blended into a lore of ice-covered civilizations and Nazi bases. Archives now allow separating documentary fact from legend.",
+      "corpus_consensus": "Documented: Piri Reis map exists, Highjump happened (1946-47). Not supported: ice-free Antarctica mapping, Byrd's 'hollow earth' diary, a Neuschwabenland base. Mainstream scholarship favors South America/Caribbean cartography.",
+      "who_said_what": [
+        {
+          "voice": "Charles Hapgood",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Argued that Piri Reis and other maps preserve pre-glacial coastlines and an advanced earlier culture.",
+          "source_id": "src-ma-hapgood-ancient-sea-kings"
+        },
+        {
+          "voice": "McIntosh",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Scholarly treatment of the Piri Reis map as a Renaissance compilation of Columbus-era and older sources.",
+          "source_id": "src-ma-mcintosh-piri-reis-2000"
+        },
+        {
+          "voice": "Piri Reis map record",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "The 1513 map fragment itself, held at Topkapi, which shows South American coast with an extension southward.",
+          "source_id": "src-ma-piri-reis-map-1513"
+        },
+        {
+          "voice": "Graham Hancock",
+          "domain_id": "05-ancient-myth",
+          "take": "Uses Hapgood and Piri Reis as supporting evidence for a lost Ice Age civilization.",
+          "source_id": "src-am-hancock-fingerprints"
+        },
+        {
+          "voice": "Byrd Polar Archive",
+          "domain_id": "05-ancient-myth",
+          "take": "The archival review shows Byrd's real diaries do not include the hollow-earth 'secret diary' and treats the latter as a hoax.",
+          "source_id": "src-am-byrd-diary-debunk"
+        },
+        {
+          "voice": "Firestone et al.",
+          "domain_id": "05-ancient-myth",
+          "take": "Proposed Younger Dryas impact as a trigger for a cultural collapse, a context often linked to lost-civilization lore.",
+          "source_id": "src-am-firestone-ydih-2007"
+        },
+        {
+          "voice": "Bibliotheca Pleyades",
+          "domain_id": "08-modern-lore",
+          "take": "Hosts large collections of Antarctic base and hollow-earth documents of mixed reliability.",
+          "source_id": "src-ml-bibliotecapleyades"
+        }
+      ],
+      "key_agreements": [
+        "Antarctica's ice age history is a real scientific question.",
+        "Piri Reis and Highjump are real historical subjects."
+      ],
+      "key_contradictions": [
+        "Hapgood reads the lower map as Antarctica; critics see a distorted South American coast.",
+        "The Byrd 'diary' lore claims a hollow Earth; the archive denies it.",
+        "Antarctic ice is millions of years old, conflicting with an ice-free recent civilization."
+      ],
+      "external_context": "Antarctica has been glaciated for ~34 million years. Highjump (1946-47) was a US Navy training and mapping expedition; there is no evidence of conflict with a hidden base.",
+      "linked_domains": [
+        "05-ancient-myth",
+        "08-modern-lore",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-piri-reis-map",
+        "ent-am-graham-hancock",
+        "ent-am-atlantis",
+        "ent-am-agartha",
+        "ent-am-ydih",
+        "ent-am-precession"
+      ],
+      "cited_source_ids": [
+        "src-am-byrd-diary-debunk",
+        "src-am-firestone-ydih-2007",
+        "src-am-hancock-fingerprints",
+        "src-ma-hapgood-ancient-sea-kings",
+        "src-ma-mcintosh-piri-reis-2000",
+        "src-ma-piri-reis-map-1513",
+        "src-ml-bibliotecapleyades"
+      ]
+    },
+    {
+      "id": "exp-11-inner-earth-agartha",
+      "number": 11,
+      "slug": "inner-earth-agartha",
+      "category": "Ancient Earth, Solar System & Lost Civilizations",
+      "question": "Do subterranean civilizations exist: Agartha, Shambhala, or cryptoterrestrials?",
+      "short_title": "Inner Earth & Subterranean Civilizations",
+      "why_it_emerged": "Tibetan Kalachakra Shambhala, Saint-Yves's Agartha, Ossendowski's 'King of the World' and modern RV on underground bases (Pat Price) and Lacerta-type contact stories share a motif: hidden intelligent people beneath or beyond the visible world. The 2024 paper on the Cryptoterrestrial Hypothesis gave it academic framing.",
+      "corpus_consensus": "No consensus. Mystical sources treat Shambhala as spiritual or hidden-valley realm; occult sources treat Agartha as a physical Asian network; modern lore recasts it as subterranean ETs. Lomas et al. present the cryptoterrestrial idea as a hypothesis, not a finding.",
+      "who_said_what": [
+        {
+          "voice": "Kalachakra Tantra",
+          "domain_id": "05-ancient-myth",
+          "take": "Describes Shambhala as a hidden kingdom whose rulers preserve the teaching, interpreted both literally and as inner state.",
+          "source_id": "src-am-kalachakra-tantra"
+        },
+        {
+          "voice": "Ossendowski",
+          "domain_id": "05-ancient-myth",
+          "take": "Travel narrative reports Mongol tales of an underground kingdom ruled by the King of the World.",
+          "source_id": "src-am-ossendowski-beasts"
+        },
+        {
+          "voice": "Saint-Yves d'Alveydre",
+          "domain_id": "05-ancient-myth",
+          "take": "Mission de l'Inde describes Agartha as a synarchic hidden government.",
+          "source_id": "src-am-st-yves-mission-inde"
+        },
+        {
+          "voice": "Pat Price",
+          "domain_id": "02-remote-viewing",
+          "take": "Remote-viewing dossier of underground bases with claims of deep facilities; unvalidated.",
+          "source_id": "src-rv-price-four-bases-project-8200"
+        },
+        {
+          "voice": "Lacerta Files",
+          "domain_id": "08-modern-lore",
+          "take": "Interview text claiming contact with Lacerta, a reptilian-linked ET, with no independent corroboration.",
+          "source_id": "src-ml-lacerta-files-1999-2000"
+        },
+        {
+          "voice": "Lomas, Case & Masters",
+          "domain_id": "04-contact-abduction",
+          "take": "The 2024 Cryptoterrestrial paper proposes that a hidden non-human terrestrial species could explain UAP, as a hypothesis.",
+          "source_id": "src-ca-lomas-cryptoterrestrial-2024"
+        },
+        {
+          "voice": "Derinkuyu records",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Documented multi-level underground city in Cappadocia, evidence of real subterranean refuge.",
+          "source_id": "src-ma-derinkuyu-bixio"
+        }
+      ],
+      "key_agreements": [
+        "Underground refuge cities are historically real.",
+        "Hidden-realm myths recur across cultures."
+      ],
+      "key_contradictions": [
+        "Shambhala is variously inner state, Himalayan valley or hidden network.",
+        "Hollow-earth geography is falsified by seismology; cryptoterrestrials posit caverns or ocean sites instead.",
+        "Price's bases and Lacerta claims lack verification."
+      ],
+      "external_context": "Seismic waves show Earth has a solid inner core and liquid outer core; a hollow interior is ruled out. Derinkuyu supported ~20,000 people.",
+      "linked_domains": [
+        "02-remote-viewing",
+        "04-contact-abduction",
+        "05-ancient-myth",
+        "08-modern-lore",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-am-agartha",
+        "ent-am-shambhala",
+        "ent-ml-lacerta",
+        "ent-rv-pat-price",
+        "ent-am-derinkuyu",
+        "ent-ml-breakaway-civilization"
+      ],
+      "cited_source_ids": [
+        "src-am-kalachakra-tantra",
+        "src-am-ossendowski-beasts",
+        "src-am-st-yves-mission-inde",
+        "src-ca-lomas-cryptoterrestrial-2024",
+        "src-ma-derinkuyu-bixio",
+        "src-ml-lacerta-files-1999-2000",
+        "src-rv-price-four-bases-project-8200"
+      ]
+    },
+    {
+      "id": "exp-12-acoustic-levitation-resonance",
+      "number": 12,
+      "slug": "acoustic-levitation-resonance",
+      "category": "Ancient Earth, Solar System & Lost Civilizations",
+      "question": "Did ancient builders use sound, resonance or levitation in megalithic sites?",
+      "short_title": "Acoustic Levitation & Megalithic Resonance",
+      "why_it_emerged": "Resonant chambers at Giza and Malta, Barabar caves' echo, and 'levitation by sound' stories (Tibetan monks, Coral Castle) suggest to some that sound was a lost technology. Infrasound research gives a measurable edge.",
+      "corpus_consensus": "Resonance in ancient chambers is documented and likely intentional in places; sound levitation of megaliths has no physical evidence. Acoustic studies support human perceptual effects, not lifting.",
+      "who_said_what": [
+        {
+          "voice": "Christopher Dunn",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Reads King's Chamber design as a resonator for a harmonic machine.",
+          "source_id": "src-ma-dunn-lost-technologies"
+        },
+        {
+          "voice": "Barabar laser-scan claims",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Reports of precise polish and acoustic response of the Barabar caves.",
+          "source_id": "src-ma-barabar-laser-scan-claims"
+        },
+        {
+          "voice": "Tandy",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Linked 19 Hz infrasound to unease and apparitions, showing sound can modulate experience.",
+          "source_id": "src-my-tandy-infrasound-1998"
+        },
+        {
+          "voice": "Ra (Law of One)",
+          "domain_id": "01-channeling",
+          "take": "Frames Great Pyramid chambers as sites of initiation using specific energies.",
+          "source_id": "src-ch-ra-material-book-1"
+        },
+        {
+          "voice": "Ingo Swann",
+          "domain_id": "02-remote-viewing",
+          "take": "Wrote about resonance and consciousness-based effects as psychic phenomena.",
+          "source_id": "src-rv-swann-penetration"
+        },
+        {
+          "voice": "Haramein",
+          "domain_id": "12-consciousness-physics",
+          "take": "Proposes resonance-based physics unification, which proponents extend to ancient design.",
+          "source_id": "src-es-haramein-schwarzschild-proton"
+        },
+        {
+          "voice": "Stocks",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Experimental archaeology showing Egyptian stoneworking with copper and abrasives.",
+          "source_id": "src-ma-stocks-stoneworking"
+        }
+      ],
+      "key_agreements": [
+        "Some ancient chambers have strong resonance.",
+        "Sound alters human experience."
+      ],
+      "key_contradictions": [
+        "Dunn claims machinery; Egyptology finds none.",
+        "Levitation stories lack records, replication or load tests.",
+        "Intent vs byproduct of stone-room acoustics is unresolved."
+      ],
+      "external_context": "Acoustic levitation works in labs only for tiny light objects in standing-wave fields. Studies at Newgrange and Hypogeum measured resonance near 110 Hz, though intent is debated.",
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "11-megaliths-anomalies",
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-christopher-dunn",
+        "ent-ma-barabar-caves",
+        "ent-my-infrasound-haunting",
+        "ent-ma-baalbek-trilithon",
+        "ent-ma-stonehenge-newgrange"
+      ],
+      "cited_source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-es-haramein-schwarzschild-proton",
+        "src-ma-barabar-laser-scan-claims",
+        "src-ma-dunn-lost-technologies",
+        "src-ma-stocks-stoneworking",
+        "src-my-tandy-infrasound-1998",
+        "src-rv-swann-penetration"
+      ]
+    }
+  ]
+}

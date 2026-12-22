@@ -1,0 +1,1810 @@
+{
+  "domain_id": "02-remote-viewing",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-rv-stargate-project",
+      "name": "Star Gate Project",
+      "entity_type": "organization",
+      "aliases": [
+        "Stargate Project",
+        "SCANATE",
+        "Gondola Wish",
+        "Grill Flame",
+        "Center Lane",
+        "Sun Streak"
+      ],
+      "origin_or_realm": "United States (Fort Meade, Maryland; CIA/DIA/U.S. Army INSCOM)",
+      "role_and_alleged_intent": "Cold War U.S. government intelligence program investigating remote viewing and psychoenergetics for potential foreign intelligence collection.",
+      "detailed_profile": "Star Gate was the final cryptonym (adopted circa 1991 under the Defense Intelligence Agency) for a 23-year U.S. government effort spanning 1972–1995 that evaluated extrasensory perception and remote viewing as intelligence-collection tools. Its organizational lineage transitioned from CIA-funded research at Stanford Research Institute (SRI) through Army INSCOM units Gondola Wish (1977–1979), Grill Flame (1978–1983), and Center Lane (1983–1985), to DIA's Sun Streak (1985–1991) and Star Gate. In 1995, following a congressionally mandated transfer back to the CIA and an external evaluation by the American Institutes for Research (AIR), the program was formally terminated after reviewers judged it had not provided reliable, actionable intelligence. Declassified records—over 89,000 pages in the CIA CREST/STARGATE archive—contain a mix of rigorous laboratory reports, administrative memos, unverified operational transcripts, and translated foreign papers, so inclusion in the archive does not signify agency endorsement of every claim.",
+      "source_ids": [
+        "src-rv-cia-foia-reading-room",
+        "src-rv-dia-sun-streak-overview",
+        "src-rv-gondola-wish-history",
+        "src-rv-air-evaluation-1995",
+        "src-rv-schnabel-remote-viewers",
+        "src-rv-jacobsen-phenomena"
+      ],
+      "related_entity_ids": [
+        "ent-rv-sri-international",
+        "ent-rv-saic",
+        "ent-rv-air",
+        "ent-rv-joseph-mcmoneagle",
+        "ent-rv-skip-atwater",
+        "ent-rv-edwin-may"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Cold War declassified intelligence collection and compartmentalization",
+        "08-modern-lore: online rediscovery and mythologizing of CREST FOIA PDFs"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-sri-international",
+      "name": "SRI International (Stanford Research Institute)",
+      "entity_type": "organization",
+      "aliases": [
+        "SRI",
+        "Stanford Research Institute",
+        "SRI Electronics and Bioengineering Laboratory"
+      ],
+      "origin_or_realm": "Menlo Park, California, United States",
+      "role_and_alleged_intent": "Primary contract laboratory conducting foundational experimental remote viewing research and developing Coordinate Remote Viewing (CRV) training protocols (1972–1989).",
+      "detailed_profile": "Beginning in 1972, physicists Harold E. Puthoff and Russell Targ established a CIA- and later DoD-funded psychoenergetics research unit at Stanford Research Institute (later renamed SRI International). The laboratory pioneered controlled outbounder protocols, Faraday-cage shielding trials, and blind target judging, publishing controversial landmark papers in Nature (1974) and Proceedings of the IEEE (1976). Working closely with gifted subjects such as Ingo Swann, Pat Price, and Hella Hammid, SRI developed Coordinate Remote Viewing (CRV) in an attempt to standardize and teach nonlocal perception to military personnel. While proponents regard SRI's database as establishing a replicable statistical anomaly, skeptics such as David Marks, Richard Kammann, and Ray Hyman identified cueing leakage, transcript editing concerns, and inadequate randomization in the earliest experiments.",
+      "source_ids": [
+        "src-rv-targ-puthoff-nature-1974",
+        "src-rv-puthoff-targ-ieee-1976",
+        "src-rv-targ-puthoff-mind-reach",
+        "src-rv-crv-three-year-1983",
+        "src-rv-may-marwaha-stargate-archives"
+      ],
+      "related_entity_ids": [
+        "ent-rv-stargate-project",
+        "ent-rv-hal-puthoff",
+        "ent-rv-russell-targ",
+        "ent-rv-ingo-swann",
+        "ent-rv-pat-price",
+        "ent-rv-saic"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: institutionalization of mental-channel disciplines into secular technical manuals"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-saic",
+      "name": "Science Applications International Corporation (SAIC)",
+      "entity_type": "organization",
+      "aliases": [
+        "SAIC",
+        "Cognitive Sciences Laboratory"
+      ],
+      "origin_or_realm": "Palo Alto / Menlo Park, California, United States",
+      "role_and_alleged_intent": "Defense contractor that hosted the final phase of U.S. government-sponsored remote viewing research (1991–1995) under Edwin C. May.",
+      "detailed_profile": "Following the transfer of the SRI psychoenergetics team around 1990–1991, Science Applications International Corporation (SAIC) housed the Cognitive Sciences Laboratory directed by nuclear physicist Edwin C. May. SAIC executed a series of ten process-oriented laboratory experiments designed to address methodological critiques leveled against earlier SRI work, using tighter blinding, target-pool controls, and formal statistical metrics termed 'anomalous cognition.' In the 1995 AIR evaluation, statistician Jessica Utts cited SAIC's positive results as evidence of a small-to-medium, statistically significant effect size, whereas skeptic Ray Hyman highlighted the absence of independent inter-laboratory replication and potential protocol vulnerabilities (such as in SAIC Experiment One, later re-evaluated by Richard Wiseman and Julie Milton).",
+      "source_ids": [
+        "src-rv-air-evaluation-1995",
+        "src-rv-utts-assessment-1995",
+        "src-rv-hyman-evaluation-1995",
+        "src-rv-wiseman-milton-rv-critique",
+        "src-rv-may-marwaha-stargate-archives"
+      ],
+      "related_entity_ids": [
+        "ent-rv-edwin-may",
+        "ent-rv-sri-international",
+        "ent-rv-stargate-project",
+        "ent-rv-air",
+        "ent-rv-jessica-utts",
+        "ent-rv-ray-hyman"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: defense-contractor research nodes studying anomalous phenomena"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-air",
+      "name": "American Institutes for Research (AIR)",
+      "entity_type": "organization",
+      "aliases": [
+        "AIR"
+      ],
+      "origin_or_realm": "Washington, D.C., United States",
+      "role_and_alleged_intent": "Independent research organization commissioned by the CIA in 1995 to assess the scientific validity and operational intelligence utility of the Star Gate program.",
+      "detailed_profile": "At the direction of the U.S. Congress, the CIA contracted the American Institutes for Research (AIR) in 1995 to conduct an independent retrospective review of the 23-year government remote viewing program. Authored by Michael D. Mumford, Andrew M. Rose, and David A. Goslin—and incorporating separate formal assessments by Jessica Utts and Ray Hyman—the resulting report (CIA-RDP96-00791R000200180006-4) concluded that while laboratory data contained statistically unusual deviations, remote viewing had not produced accurate, actionable intelligence of operational value. The AIR report explicitly triggered the program's shutdown and declassification. Former program leaders Edwin May and Joseph McMoneagle later criticized AIR for reviewing a limited and unrepresentative subset of operational tasks and interviewing skeptically disposed program managers.",
+      "source_ids": [
+        "src-rv-air-evaluation-1995",
+        "src-rv-utts-assessment-1995",
+        "src-rv-hyman-evaluation-1995",
+        "src-rv-may-marwaha-stargate-archives"
+      ],
+      "related_entity_ids": [
+        "ent-rv-stargate-project",
+        "ent-rv-saic",
+        "ent-rv-jessica-utts",
+        "ent-rv-ray-hyman",
+        "ent-rv-edwin-may"
+      ],
+      "cross_domain_parallels": []
+    },
+    {
+      "entity_id": "ent-rv-ingo-swann",
+      "name": "Ingo Swann",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Ingo Douglas Swann"
+      ],
+      "origin_or_realm": "United States (1933–2013); New York City and SRI International",
+      "role_and_alleged_intent": "Artist, author, psychic research subject, and co-creator of Coordinate/Controlled Remote Viewing (CRV).",
+      "detailed_profile": "Ingo Swann was a pivotal figure in transforming informal psychical testing into structured remote viewing protocols at SRI International beginning in 1972. Co-author of the CRV Stages I–VI framework alongside Harold Puthoff, Swann proposed that innate extrasensory perception operates via a subtle 'signal line' frequently obscured by conscious guessing, which he termed Analytical Overlay (AOL). He became widely known in remote viewing lore for his April 27, 1973 'Jupiter Probe' session—during which he sketched a planetary ring system later confirmed by Voyager 1 in 1979—and for his 1998 memoir Penetration, alleging a 1975 off-the-books recruitment by an operative dubbed 'Mr. Axelrod' to view structures and humanoid figures on the far side of the Moon. While admirers credit Swann with pioneering systematic mental perception training, critics emphasize that his Jupiter transcript contained major inaccuracies alongside hits and that his Penetration narrative remains entirely uncorroborated by declassified records.",
+      "source_ids": [
+        "src-rv-crv-manual-1985",
+        "src-rv-crv-three-year-1983",
+        "src-rv-swann-jupiter-1973",
+        "src-rv-swann-penetration",
+        "src-rv-swann-biomindsuperpowers",
+        "src-rv-swann-everybodys-guide",
+        "src-rv-swann-real-story-ms"
+      ],
+      "related_entity_ids": [
+        "ent-rv-crv",
+        "ent-rv-sri-international",
+        "ent-rv-hal-puthoff",
+        "ent-rv-russell-targ",
+        "ent-rv-pat-price"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Analytical Overlay (AOL) parallels L/L Research's 'instrument distortion'",
+        "03-ufo-crashes: lunar far-side bases and black-budget recruitment lore",
+        "08-modern-lore: Axelrod narrative echoes Secret Space Program folklore"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-pat-price",
+      "name": "Pat Price",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Harold Patrick Price",
+        "Former Burbank Police Commissioner"
+      ],
+      "origin_or_realm": "United States (1918–1975); Burbank, California and SRI International",
+      "role_and_alleged_intent": "Early SRI remote viewer famed for Cold War site sketches and unverified claims of four subterranean extraterrestrial bases.",
+      "detailed_profile": "Pat Price, a former police commissioner of Burbank, California, became one of the most celebrated early remote viewers at SRI International between 1973 and his sudden death in July 1975. Price participated in the 1974 Nature experiments and produced detailed architectural drawings for intelligence targets such as the alleged Soviet facility at Semipalatinsk, which some sponsors found strikingly evocative. In remote viewing lore, Price is equally famous for leaving notes and sketches describing four subterranean non-human bases inside Mount Hayes (Alaska), Mount Perdido (Pyrenees), Mount Inyangani (Zimbabwe), and Mount Ziel (Australia)—claims later revisited in the informal follow-up 'Project 8200.' Skeptics, including Marks and Kammann, attributed his Nature-era successes to transcript cueing and over-generous post-hoc matching, while no physical evidence has ever corroborated his subterranean base allegations.",
+      "source_ids": [
+        "src-rv-targ-puthoff-nature-1974",
+        "src-rv-puthoff-targ-ieee-1976",
+        "src-rv-targ-puthoff-mind-reach",
+        "src-rv-price-four-bases-project-8200",
+        "src-rv-schnabel-remote-viewers",
+        "src-rv-marks-kammann-psychic"
+      ],
+      "related_entity_ids": [
+        "ent-rv-mount-hayes",
+        "ent-rv-sri-international",
+        "ent-rv-hal-puthoff",
+        "ent-rv-russell-targ",
+        "ent-rv-ingo-swann"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: subterranean alien base narratives (parallels Dulce/Mount Hayes lore)",
+        "08-modern-lore: attribution drift conflating Price's bases with Swann's Jupiter session"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-russell-targ",
+      "name": "Russell Targ",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "United States (b. 1934); SRI International",
+      "role_and_alleged_intent": "Laser physicist and co-founder of the SRI remote viewing research program; leading proponent of nonlocal consciousness.",
+      "detailed_profile": "Russell Targ is an American laser physicist who co-founded SRI International's remote viewing program with Harold E. Puthoff in 1972 and remained until 1982. He co-authored the controversial 1974 Nature and 1976 Proceedings of the IEEE papers, as well as Mind-Reach (1977), The Mind Race (1984, featuring early associative remote viewing silver-futures trials), Limitless Mind (2004), and The Reality of ESP (2012). In later writings, Targ framed nonlocal awareness through contemplative parallels such as Advaita Vedanta and Buddhist Dzogchen, asserting that silencing mental noise enables access to information unbounded by space and time. Mainstream physicists and psychologists do not accept his claim that laboratory remote viewing constitutes definitive proof of ESP, citing replication failures and methodological critiques of early SRI protocols.",
+      "source_ids": [
+        "src-rv-targ-puthoff-nature-1974",
+        "src-rv-puthoff-targ-ieee-1976",
+        "src-rv-targ-puthoff-mind-reach",
+        "src-rv-targ-harary-mind-race",
+        "src-rv-targ-katra-miracles",
+        "src-rv-targ-limitless-mind",
+        "src-rv-targ-reality-of-esp",
+        "src-rv-third-eye-spies-doc"
+      ],
+      "related_entity_ids": [
+        "ent-rv-sri-international",
+        "ent-rv-hal-puthoff",
+        "ent-rv-ingo-swann",
+        "ent-rv-pat-price"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: nonlocal consciousness compared with Advaita Vedanta and Dzogchen",
+        "07-afterlife-nde: nonlocal mind hypotheses"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-hal-puthoff",
+      "name": "Harold E. Puthoff",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Hal Puthoff"
+      ],
+      "origin_or_realm": "United States (b. 1936); SRI International and EarthTech International",
+      "role_and_alleged_intent": "Physicist and founding director of SRI's remote viewing program (1972–1985); later active in UAP and zero-point energy circles.",
+      "detailed_profile": "Harold E. Puthoff earned his Ph.D. in electrical engineering from Stanford University before initiating and directing the U.S. government-sponsored remote viewing program at SRI International from 1972 until 1985. Alongside Russell Targ and Ingo Swann, Puthoff supervised early trials with Uri Geller, Pat Price, and Hella Hammid, and co-authored the 1981–1983 CRV technology-transfer reports for Army INSCOM. Puthoff subsequently became a bridge figure connecting Cold War psi research with modern UAP investigations through his involvement with defense-contractor research initiatives. Skeptics have criticized both his early SRI protocol oversight and his later theoretical speculations on zero-point fields and psi mechanisms as lacking consensus empirical support.",
+      "source_ids": [
+        "src-rv-targ-puthoff-nature-1974",
+        "src-rv-puthoff-targ-ieee-1976",
+        "src-rv-crv-three-year-1983",
+        "src-rv-targ-puthoff-mind-reach",
+        "src-rv-jacobsen-phenomena"
+      ],
+      "related_entity_ids": [
+        "ent-rv-sri-international",
+        "ent-rv-russell-targ",
+        "ent-rv-ingo-swann",
+        "ent-rv-pat-price",
+        "ent-rv-edwin-may"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: direct institutional overlap between SRI psi research and later UAP defense-contractor programs"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-edwin-may",
+      "name": "Edwin C. May",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Ed May"
+      ],
+      "origin_or_realm": "United States (b. 1940); SRI International, SAIC, and Laboratories for Fundamental Research",
+      "role_and_alleged_intent": "Nuclear physicist and final scientific director (1985–1995) of the U.S. government-sponsored Star Gate research program.",
+      "detailed_profile": "Edwin C. May assumed leadership of the SRI psychoenergetics research team in 1985 and subsequently directed the Cognitive Sciences Laboratory at SAIC until Star Gate's termination in 1995. May introduced tighter experimental controls, formal terminology such as 'anomalous cognition' (AC) and 'anomalous perturbation,' and the theoretical concept of Decision Augmentation Theory (DAT), which proposes that apparent psychokinesis effects may actually reflect subtle precognitive timing selection rather than physical force. Alongside Sonali Bhatt Marwaha, he edited the multi-volume Star Gate Archives (2018) compiling 1972–1995 technical reports. May has consistently rejected esoteric interpretations—including extraterrestrial or prison-planet remote viewing claims—while maintaining that laboratory AC demonstrates a genuine, albeit modest, physical-informational anomaly.",
+      "source_ids": [
+        "src-rv-may-marwaha-stargate-archives",
+        "src-rv-may-esp-wars",
+        "src-rv-air-evaluation-1995",
+        "src-rv-wiseman-milton-rv-critique"
+      ],
+      "related_entity_ids": [
+        "ent-rv-saic",
+        "ent-rv-sri-international",
+        "ent-rv-stargate-project",
+        "ent-rv-air",
+        "ent-rv-jessica-utts",
+        "ent-rv-ray-hyman"
+      ],
+      "cross_domain_parallels": []
+    },
+    {
+      "entity_id": "ent-rv-joseph-mcmoneagle",
+      "name": "Joseph W. McMoneagle",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Remote Viewer #001",
+        "Joe McMoneagle"
+      ],
+      "origin_or_realm": "United States (b. 1946); Fort Meade Army RV Unit and The Monroe Institute",
+      "role_and_alleged_intent": "Pioneer U.S. Army remote viewer credited with the May 22, 1984 Mars Exploration session and operational Cold War viewings.",
+      "detailed_profile": "Joseph W. McMoneagle, a retired U.S. Army Chief Warrant Officer, was designated Remote Viewer #001 upon joining the Fort Meade psychoenergetics unit in 1978, receiving training in Extended Remote Viewing (ERV) at The Monroe Institute. He remained a central operational and laboratory subject for SRI and SAIC, performing hundreds of sessions and authoring Mind Trek (1993), The Ultimate Time Machine (1998), Remote Viewing Secrets (2000), and The Stargate Chronicles (2002). McMoneagle is widely identified as the viewer ('SUB') in the declassified May 22, 1984 CIA transcript 'Mars Exploration' (CIA-RDP96-00788R001900760001-9), describing ancient pyramids, dust storms, and giant shadow figures on Mars circa 1 million B.C. While proponents highlight his Legion of Merit citation and select Cold War hits, skeptics emphasize that his future-timeline predictions in The Ultimate Time Machine had a mixed-to-poor track record and that planetary science finds no evidence of ancient Martian civilization.",
+      "source_ids": [
+        "src-rv-mcmoneagle-mind-trek",
+        "src-rv-mcmoneagle-time-machine",
+        "src-rv-mcmoneagle-rv-secrets",
+        "src-rv-mcmoneagle-stargate-chronicles",
+        "src-rv-cia-mars-1984",
+        "src-rv-schnabel-remote-viewers"
+      ],
+      "related_entity_ids": [
+        "ent-rv-stargate-project",
+        "ent-rv-mars-cydonia-1mbc",
+        "ent-rv-monroe-institute",
+        "ent-rv-robert-monroe",
+        "ent-rv-skip-atwater"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Mars catastrophe narratives echo channeled planetary histories",
+        "05-ancient-myth: ancient megaliths and sky-watcher motifs"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-courtney-brown",
+      "name": "Courtney Brown",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Courtney Brown"
+      ],
+      "origin_or_realm": "United States (b. 1952); Emory University and The Farsight Institute",
+      "role_and_alleged_intent": "Political scientist and founder of The Farsight Institute who applies 'Scientific Remote Viewing' (SRV) to extraterrestrial, ancient-history, and prison-planet topics.",
+      "detailed_profile": "Courtney Brown is a tenured political science professor at Emory University who founded The Farsight Institute in 1995 after training in military-style remote viewing. Through books such as Cosmic Voyage (1996), Cosmic Explorers (1999), and Remote Viewing: The Science and Theory of Nonphysical Perception (2005), Brown promoted civilian 'Scientific Remote Viewing' (SRV) aimed at investigating non-conventional targets including Mars, Atlantis, the Great Pyramid of Giza, extraterrestrial civilizations, and purported post-mortem 'Death Traps.' Mainstream Star Gate alumni, parapsychologists, and scientific skeptics sharply separate their work from Brown's: his projects lack independent double-blind replication, external judging, and verifiable ground truth, and his later 'IS-BE' and prison-planet terminology heavily reflects pre-existing online and esoteric lore.",
+      "source_ids": [
+        "src-rv-brown-cosmic-voyage",
+        "src-rv-brown-cosmic-explorers",
+        "src-rv-brown-rv-textbook",
+        "src-rv-farsight-institute-site",
+        "src-rv-farsight-death-traps"
+      ],
+      "related_entity_ids": [
+        "ent-rv-farsight-institute",
+        "ent-rv-death-traps-isbe",
+        "ent-rv-mars-cydonia-1mbc",
+        "ent-rv-irva"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: convergence with r/EscapingPrisonPlanet and Alien Interview (2008) IS-BE terminology",
+        "05-ancient-myth: Gnostic Archon / demiurge soul-recycling motifs"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-farsight-institute",
+      "name": "The Farsight Institute",
+      "entity_type": "organization",
+      "aliases": [
+        "Farsight",
+        "FarsightPrime"
+      ],
+      "origin_or_realm": "Atlanta, Georgia, United States",
+      "role_and_alleged_intent": "Civilian remote viewing organization producing public video projects on extraterrestrials, ancient Earth mysteries, Galactic Federation politics, and post-mortem soul traps.",
+      "detailed_profile": "Established by Courtney Brown in 1995 (and maintaining an active web/streaming portal since 1997), The Farsight Institute trains civilian viewers in Scientific Remote Viewing (SRV) and releases high-production documentary projects covering unverifiable historical, cosmic, and metaphysical targets. Notable releases include projects on the Great Pyramid of Giza (2014), Atlantis (2016 revised), ancient Mars, Galactic Federation interactions (including an alleged ET contact figure termed 'Harvey'), and the 'Death Traps' (Prison Planet) series claiming Earth operates as a memory-wipe recycling trap for Immortal Spiritual Beings ('IS-BEs'). Because none of these nonphysical or deep-past targets possess independent empirical verification—and reviewers have noted strong risk of target leakage, expectation bias, and memetic borrowing—academic researchers and traditional operational RV organizations like IRVA treat Farsight's outputs as speculative lore rather than validated scientific data.",
+      "source_ids": [
+        "src-rv-farsight-institute-site",
+        "src-rv-farsight-death-traps",
+        "src-rv-farsight-great-pyramid",
+        "src-rv-farsight-atlantis",
+        "src-rv-brown-cosmic-voyage"
+      ],
+      "related_entity_ids": [
+        "ent-rv-courtney-brown",
+        "ent-rv-death-traps-isbe",
+        "ent-rv-mars-cydonia-1mbc",
+        "ent-rv-loosh",
+        "ent-rv-irva"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: major amplifier of Prison Planet / IS-BE narratives online",
+        "01-channeling: Galactic Federation and Great Pyramid non-tomb themes"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-robert-monroe",
+      "name": "Robert A. Monroe",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Bob Monroe"
+      ],
+      "origin_or_realm": "United States (1915–1995); Faber, Virginia (The Monroe Institute)",
+      "role_and_alleged_intent": "Radio broadcasting executive turned out-of-body explorer, inventor of Hemi-Sync, and cartographer of Focus Levels and the 'Loosh' allegory.",
+      "detailed_profile": "Robert A. Monroe was an American radio executive who began reporting spontaneous out-of-body experiences (OBEs) in 1958 and documented them in a widely read trilogy: Journeys Out of the Body (1971), Far Journeys (1985), and Ultimate Journey (1994). Seeking systematic, repeatable methods to induce altered states, he developed binaural-beat audio engineering known as Hemi-Sync and founded The Monroe Institute in Virginia, which later trained several U.S. Army remote viewers including Joseph McMoneagle. Monroe introduced an elaborate nonphysical geography—Focus Levels 10 through 34/35 ('The Gathering'), Belief System Territories (Focus 24–26), the afterlife Reception Center/Park (Focus 27), and the 'I-There' oversoul cluster—as well as the 1985 'loosh' rote narrative in Far Journeys Chapter 12. While Monroe framed his books as personal experiential exploration and cautioned against literal dogma (even portraying 'love' as the highest-grade energy in his loosh story), later internet communities reinterpreted his metaphor into bleak prison-planet harvesting cosmology.",
+      "source_ids": [
+        "src-rv-monroe-journeys-oob",
+        "src-rv-monroe-far-journeys",
+        "src-rv-monroe-ultimate-journey",
+        "src-rv-monroe-institute-site",
+        "src-rv-mcknight-cosmic-journeys"
+      ],
+      "related_entity_ids": [
+        "ent-rv-monroe-institute",
+        "ent-rv-hemi-sync",
+        "ent-rv-focus-levels",
+        "ent-rv-loosh",
+        "ent-rv-thomas-campbell",
+        "ent-rv-joseph-mcmoneagle"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: 'loosh' parallels Gurdjieff's 1915 'food for the moon' allegory",
+        "07-afterlife-nde: Focus 27 Park parallels NDE reception realms and Tibetan bardo",
+        "08-modern-lore: online re-reading of Far Journeys Ch. 12 as soul-farming dogma"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-monroe-institute",
+      "name": "The Monroe Institute",
+      "entity_type": "organization",
+      "aliases": [
+        "TMI",
+        "Monroe Institute of Applied Sciences"
+      ],
+      "origin_or_realm": "Faber, Virginia, United States",
+      "role_and_alleged_intent": "Nonprofit consciousness-exploration center teaching Gateway Voyage and Hemi-Sync audio programs; site evaluated in the 1983 U.S. Army Gateway Process report.",
+      "detailed_profile": "Originating in Robert Monroe's research group in the early 1970s, The Monroe Institute (TMI) operates residential and audio-guided programs aimed at exploring altered states of consciousness, deep meditation, and alleged out-of-body perception via Hemi-Sync binaural beats. During the early 1980s, U.S. Army INSCOM officers—including Lt. Col. Wayne M. McDonnell and Fort Meade remote viewers—attended TMI's Gateway Voyage, leading directly to McDonnell's June 9, 1983 assessment (CIA-RDP96-00788R001700210016-5). In April 2021, TMI's archives in Faber, Virginia solved an 18-year internet mystery by supplying the missing Page 25 of McDonnell's report to Vice journalist Thobey Campion. Neuroscientists note that while binaural beats can induce modest relaxation or subjective focus shifts, strong claims regarding hemispheric synchronization enabling literal astral travel remain unverified.",
+      "source_ids": [
+        "src-rv-monroe-institute-site",
+        "src-rv-cia-gateway-1983",
+        "src-rv-gateway-page-25-recovery",
+        "src-rv-mcmoneagle-mind-trek",
+        "src-rv-atwater-captain-of-my-ship"
+      ],
+      "related_entity_ids": [
+        "ent-rv-robert-monroe",
+        "ent-rv-hemi-sync",
+        "ent-rv-focus-levels",
+        "ent-rv-thomas-campbell",
+        "ent-rv-skip-atwater"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: McDonnell's synthesis relies directly on Itzhak Bentov's esoteric torus model"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-thomas-campbell",
+      "name": "Thomas W. Campbell",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Tom Campbell"
+      ],
+      "origin_or_realm": "United States (b. 1944); former Monroe Institute collaborator and physicist",
+      "role_and_alleged_intent": "Physicist and author of My Big TOE (2003), proposing the Larger Consciousness System (LCS) as an informational virtual reality.",
+      "detailed_profile": "Thomas W. Campbell is a nuclear physicist who collaborated with Robert Monroe and Dennis Mennerich in the early 1970s to help design audio protocols and investigate out-of-body phenomena at The Monroe Institute. In 2003, he self-published the three-volume treatise My Big TOE (Theory of Everything), synthesizing decades of subjective consciousness exploration with information-theoretic physics. Campbell argues that fundamental reality is not material spacetime but a nonphysical, evolving 'Larger Consciousness System' (LCS) that runs physical reality as a probabilistic Virtual Reality simulation. Individual souls ('Individuated Units of Consciousness') inhabit avatars to lower system entropy by choosing love and cooperation over fear. While philosophically resonant with analytic idealism and digital-physics debates, My Big TOE is regarded by mainstream physicists as speculative metaphysics rather than an empirically established physical theory.",
+      "source_ids": [
+        "src-rv-campbell-my-big-toe",
+        "src-rv-monroe-far-journeys"
+      ],
+      "related_entity_ids": [
+        "ent-rv-robert-monroe",
+        "ent-rv-monroe-institute",
+        "ent-rv-focus-levels"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: compared with Nick Bostrom's simulation hypothesis and Bernardo Kastrup's analytic idealism",
+        "07-afterlife-nde: entropy-reduction evolution parallels 'Earth as School' reincarnation frameworks"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-hemi-sync",
+      "name": "Hemi-Sync / Gateway Process",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Hemispheric Synchronization",
+        "Gateway Experience",
+        "Frequency-Following Response"
+      ],
+      "origin_or_realm": "The Monroe Institute / U.S. Army INSCOM 1983 Assessment",
+      "role_and_alleged_intent": "Binaural-beat audio technique and speculative holographic-consciousness protocol claimed to entrain brainwaves and enable nonlocal perception.",
+      "detailed_profile": "Hemi-Sync (short for Hemispheric Synchronization) is Robert Monroe's trademarked audio method delivering slightly differing sound frequencies to each ear so the brain perceives a low-frequency binaural beat—a phenomenon called the frequency-following response (FFR). In his June 9, 1983 U.S. Army INSCOM report 'Analysis and Assessment of Gateway Process' (CIA-RDP96-00788R001700210016-5), Lt. Col. Wayne M. McDonnell attempted to explain Gateway's alleged out-of-body and time-space effects by combining Hemi-Sync with Itzhak Bentov's biomedical aorta-oscillation torus model and Karl Pribram/David Bohm holographic metaphors. When declassified in 2003, missing Page 25 fueled viral speculation until TMI recovered it in April 2021, revealing ordinary prose on left-brain analytical limits and holistic consciousness. Contemporary neuroscience confirms mild subjective relaxation effects from binaural beats in some trials, but does not substantiate McDonnell's cosmological claims of Planck-level clicking-out or astral bilocation.",
+      "source_ids": [
+        "src-rv-cia-gateway-1983",
+        "src-rv-gateway-page-25-recovery",
+        "src-rv-bentov-stalking-pendulum",
+        "src-rv-monroe-institute-site"
+      ],
+      "related_entity_ids": [
+        "ent-rv-robert-monroe",
+        "ent-rv-monroe-institute",
+        "ent-rv-focus-levels"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: direct citation of Itzhak Bentov's Stalking the Wild Pendulum (1977) torus diagram",
+        "08-modern-lore: viral TikTok/Reddit resurgence of the 1983 Gateway PDF and p.25 lore"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-focus-levels",
+      "name": "Monroe Focus Levels",
+      "entity_type": "realm_or_density",
+      "aliases": [
+        "Focus 10",
+        "Focus 12",
+        "Focus 15",
+        "Focus 21",
+        "Focus 27",
+        "Focus 34/35",
+        "The Gathering",
+        "Belief System Territories"
+      ],
+      "origin_or_realm": "Nonphysical experiential states mapped by Robert Monroe and The Monroe Institute",
+      "role_and_alleged_intent": "Hierarchical cartography of altered states of consciousness, alleged post-mortem realms, and trans-terrestrial observation zones.",
+      "detailed_profile": "The Monroe Focus Levels are numbered experiential landmarks used in Monroe Institute audio exercises and Robert Monroe's trilogy (1971–1994) to categorize progressive shifts away from physical waking awareness (Focus 1). Lower tiers include Focus 10 ('mind awake, body asleep'), Focus 12 (expanded awareness), Focus 15 ('no-time' state), and Focus 21 (edge of physical time-space). Higher post-mortem zones encompass Focus 22–23 (confused or stuck newly deceased awareness), Focus 24–26 (Belief System Territories shaped by collective religious dogma), and Focus 27 ('The Park' or Reception Center for recuperation and orientation). Beyond the human afterlife lie Focus 34/35 ('The Gathering,' where non-human observers allegedly monitor major Earth transitions) and Focus 42 (the 'I-There' oversoul cluster). These levels represent subjective phenomenological maps rather than empirically measurable physical dimensions.",
+      "source_ids": [
+        "src-rv-monroe-far-journeys",
+        "src-rv-monroe-ultimate-journey",
+        "src-rv-mcknight-cosmic-journeys",
+        "src-rv-monroe-institute-site"
+      ],
+      "related_entity_ids": [
+        "ent-rv-robert-monroe",
+        "ent-rv-monroe-institute",
+        "ent-rv-hemi-sync",
+        "ent-rv-loosh"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Focus 27 Reception Center parallels NDE landscapes and Tibetan bardo transition zones",
+        "01-channeling: Focus 34/35 observers echo 'Confederation' planetary-monitoring tropes"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-loosh",
+      "name": "Loosh",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Loosh Rote",
+        "Loosh Energy"
+      ],
+      "origin_or_realm": "Introduced in Robert Monroe's Far Journeys (1985), Chapter 12",
+      "role_and_alleged_intent": "Allegorical energetic byproduct generated by sentient emotional experience—ranging from conflict and suffering to high-grade love—in Monroe's nonphysical narrative.",
+      "detailed_profile": "Coined by Robert A. Monroe in Chapter 12 of Far Journeys (1985), 'loosh' originated in a visionary 'rote' (information packet) depicting Earth as a cosmic garden tended by 'Someone Somewhere' to produce a rare, distilled energy generated by living organisms facing struggle and emotional intensity. Crucially, Monroe framed the rote explicitly as questionable hearsay—not literal scripture—and emphasized within the narrative that human 'love' was discovered to yield the purest, highest-grade loosh, transforming the system from crude predation toward conscious cultivation. Nevertheless, subsequent decades saw the concept detached from its nuanced context and fused with Gurdjieff's 1915 'food for the moon' metaphor, Gnostic Archon mythology, and Farsight's Death Traps RV series. In contemporary online forums such as r/EscapingPrisonPlanet, loosh is frequently treated as a literal emotional-harvesting mechanism operated by malevolent non-human entities.",
+      "source_ids": [
+        "src-rv-monroe-far-journeys",
+        "src-rv-farsight-death-traps"
+      ],
+      "related_entity_ids": [
+        "ent-rv-robert-monroe",
+        "ent-rv-death-traps-isbe",
+        "ent-rv-farsight-institute"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: G.I. Gurdjieff's 'Food for the Moon' (1915 lecture / Ouspensky)",
+        "05-ancient-myth: Sethian Gnostic Archons and Demiurge energy narratives",
+        "08-modern-lore: r/EscapingPrisonPlanet dystopian harvesting reading"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-crv",
+      "name": "Coordinate / Controlled Remote Viewing (CRV)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "CRV",
+        "CRV Stages I-VI",
+        "Signal Line",
+        "Analytical Overlay (AOL)"
+      ],
+      "origin_or_realm": "SRI International (1981–1985); Ingo Swann and Harold E. Puthoff",
+      "role_and_alleged_intent": "Six-stage blind protocol designed to access distant target data via a subtle 'signal line' while systematically flagging and suppressing conscious guessing (AOL).",
+      "detailed_profile": "Coordinate Remote Viewing (CRV)—later renamed Controlled Remote Viewing after leaving SRI—was codified between 1981 and 1985 by Ingo Swann and Harold E. Puthoff as a structured, trainable method for military intelligence personnel. Organized into six formal stages (I: ideograms and major gestalts; II: sensory impressions; III: dimensional sketches; IV: emotional/aesthetic/intangible matrices; V: interrogation of memory/data; VI: 3D clay/physical modeling), the protocol uses blind numerical target coordinates rather than descriptive cues. Its central heuristic concept is separating raw, low-level impressions from Analytical Overlay (AOL)—the viewer's tendency to prematurely label, interpret, or invent narrative coherence. Critics observe that CRV terminology represents internal SRI heuristic modeling rather than validated cognitive neuroscience, and that independent double-blind replications outside SRI/SAIC remain contested.",
+      "source_ids": [
+        "src-rv-crv-manual-1985",
+        "src-rv-crv-three-year-1983",
+        "src-rv-center-lane-sri-transfer",
+        "src-rv-smith-reading-enemys-mind",
+        "src-rv-buchanan-seventh-sense"
+      ],
+      "related_entity_ids": [
+        "ent-rv-ingo-swann",
+        "ent-rv-hal-puthoff",
+        "ent-rv-sri-international",
+        "ent-rv-stargate-project"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: AOL parallels L/L Research's 'instrument distortion' failure mode"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-death-traps-isbe",
+      "name": "Death Traps / Prison Planet Hypothesis",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Prison Planet",
+        "Soul Trap",
+        "IS-BE Amnesia Trap"
+      ],
+      "origin_or_realm": "Farsight Institute RV project (2020s) & contemporary online lore",
+      "role_and_alleged_intent": "Unverified remote-viewing and esoteric claim alleging Earth functions as a planetary quarantine using post-mortem 'light' traps to stun, memory-wipe, and reincarnate IS-BEs.",
+      "detailed_profile": "Popularized in remote viewing circles by The Farsight Institute's 'Death Traps' project (2020s), the Prison Planet hypothesis asserts that human beings are Immortal Spiritual Beings ('IS-BEs') trapped on Earth inside an engineered reincarnation loop. Farsight viewers—using unverified blind-session claims without external empirical checks—described post-mortem technologies associated with the near-death 'tunnel of light' that allegedly stun departing consciousnesses, erase memories, and return them to physical bodies. Researchers tracing memetic genealogy highlight that the term 'IS-BE' originates in mid-20th-century Scientology terminology and entered modern UFO lore via Lawrence R. Spencer's fiction-disclaimed 2008 book Alien Interview before appearing in Farsight documentaries. Traditional Star Gate researchers, mainstream NDE scholars, and secular skeptics reject these claims as uncorroborated speculative mythology lacking independent verification.",
+      "source_ids": [
+        "src-rv-farsight-death-traps",
+        "src-rv-farsight-institute-site",
+        "src-rv-monroe-far-journeys"
+      ],
+      "related_entity_ids": [
+        "ent-rv-farsight-institute",
+        "ent-rv-courtney-brown",
+        "ent-rv-loosh"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: direct IS-BE lineage from Scientology to Alien Interview (2008) to r/EscapingPrisonPlanet",
+        "05-ancient-myth: Sethian Gnostic Archon soul-trap motifs",
+        "07-afterlife-nde: directly inverts positive 'Earth as School' NDE/LBL frameworks"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-mount-hayes",
+      "name": "Mount Hayes",
+      "entity_type": "location",
+      "aliases": [
+        "Mount Hayes Subterranean Base",
+        "Project 8200 Target"
+      ],
+      "origin_or_realm": "Eastern Alaska Range, Alaska, United States (13,832 ft)",
+      "role_and_alleged_intent": "Remote mountain peak alleged by Pat Price (1973) and later Project 8200 lore to conceal a deep subterranean non-human intelligence base.",
+      "detailed_profile": "Mount Hayes is the highest peak in the eastern Alaska Range and one of the four remote mountains listed in Pat Price's 1973 notes as allegedly concealing underground extraterrestrial facilities (alongside Mount Perdido, Mount Inyangani, and Mount Ziel). Price attributed Earth-monitoring, weather-influence, and social-infiltration roles to occupants inside the peak and passed his dossier to SRI's Harold Puthoff. During the 1980s, an informal follow-up initiative dubbed 'Project 8200' reportedly tasked military remote viewers—associated in accounts with Skip Atwater, Paul H. Smith, and others—to scan the locations blind, fueling recurring lore of subterranean machinery and unusual energy fields. No geological survey, satellite imagery, or declassified military intelligence document verifies any artificial installation inside Mount Hayes.",
+      "source_ids": [
+        "src-rv-price-four-bases-project-8200",
+        "src-rv-marrs-psi-spies",
+        "src-rv-schnabel-remote-viewers"
+      ],
+      "related_entity_ids": [
+        "ent-rv-pat-price",
+        "ent-rv-skip-atwater",
+        "ent-rv-paul-h-smith",
+        "ent-rv-hal-puthoff"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: parallels alleged subterranean bases (Dulce, underground UAP hangars)",
+        "08-modern-lore: frequently cited in modern UFO/Alaska Triangle folklore"
+      ]
+    },
+    {
+      "entity_id": "ent-rv-mars-cydonia-1mbc",
+      "name": "Ancient Mars (1 Million B.C. Target)",
+      "entity_type": "location",
+      "aliases": [
+        "Mars Exploration May 22, 1984",
+        "CIA-RDP96-00788R001900760001-9",
+        "Cydonia Mars Target"
+      ],
+      "origin_or_realm": "Planet Mars (target time: ~1,000,000 B.C.)",
+      "role_and_alleged_intent": "Declassified Star Gate remote viewing session target describing megalithic pyramids, environmental collapse, and tall humanoid figures seeking escape.",
+      "detailed_profile": "On May 22, 1984, a remote viewing session documented in declassified CIA record CIA-RDP96-00788R001900760001-9 ('Mars Exploration') tasked a subject—widely identified as Joseph W. McMoneagle—with viewing a sealed card specifying 'The planet Mars / Time of interest approximately 1 million years B.C.' Guided by a monitor reading Martian geographic coordinates (including 40.89°N, 9.55°W), the viewer described megalithic pyramid-like structures in depressed valleys, severe dust storms, a dying atmosphere, and very tall, thin humanoid 'shadow' figures waiting inside shelters or dispatching scouts to find a viable habitat. Although the transcript is an authentic CIA FOIA record, it documents an experimental session rather than confirmed history: decades of NASA orbital imaging, landers, and rovers show zero evidence of artificial monuments or an atmosphere-capable civilization on Mars one million years ago.",
+      "source_ids": [
+        "src-rv-cia-mars-1984",
+        "src-rv-mcmoneagle-mind-trek",
+        "src-rv-brown-cosmic-voyage",
+        "src-rv-cia-foia-reading-room"
+      ],
+      "related_entity_ids": [
+        "ent-rv-joseph-mcmoneagle",
+        "ent-rv-stargate-project",
+        "ent-rv-courtney-brown",
+        "ent-rv-farsight-institute"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: echoes channeled narratives of Mars/Maldek catastrophes and ancient refugees",
+        "05-ancient-myth: parallels pyramid-building sky-god motifs"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-rv-001",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "gateway-holographic-absolute",
+      "claim_title": "McDonnell frames reality as universal hologram emerging from Absolute",
+      "claim_text": "In the 1983 U.S. Army Gateway Process report, Lt. Col. Wayne M. McDonnell proposed that physical spacetime is a vast energy hologram generated by interacting energy fields suspended within a boundless, timeless source termed 'the Absolute.' Drawing on Itzhak Bentov's esoteric torus cosmology and Karl Pribram's holonomic brain analogies, McDonnell speculated that human consciousness is a miniature holographic projection capable of perceiving the whole. Mainstream physicists note this model relies on qualitative metaphor rather than testable quantum-gravity equations.",
+      "source_ids": ["src-rv-cia-gateway-1983", "src-rv-bentov-stalking-pendulum"],
+      "entity_ids": ["ent-rv-hemi-sync", "ent-rv-monroe-institute"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00788R001700210016-5 (June 9, 1983), Sections 'The Energy Grid' & 'The Absolute in Perspective'",
+      "agrees_with_hints": ["Itzhak Bentov Stalking the Wild Pendulum", "Michael Talbot Holographic Universe"],
+      "contradicts_hints": ["Standard physicalist cosmology / ΛCDM materialism"]
+    },
+    {
+      "id": "clm-rv-002",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "larger-consciousness-system",
+      "claim_title": "Campbell proposes digital Larger Consciousness System as fundamental",
+      "claim_text": "In My Big TOE (2003), physicist Thomas W. Campbell argued that reality does not originate from blind matter and energy but from an evolving, finite, nonphysical information processor called the Larger Consciousness System (LCS). Under this framework, our physical universe operates as a computed, probabilistic virtual reality rendered to facilitate consciousness evolution. Critics emphasize that while coherent with idealist philosophy, the hypothesis lacks empirical falsification protocols distinguishing it from conventional quantum physics.",
+      "source_ids": ["src-rv-campbell-my-big-toe"],
+      "entity_ids": ["ent-rv-thomas-campbell", "ent-rv-monroe-institute"],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Campbell, My Big TOE (2003), Books 1–2 (Awakening & Discovery)",
+      "agrees_with_hints": ["Bernardo Kastrup analytic idealism", "Nick Bostrom simulation hypothesis"],
+      "contradicts_hints": ["Reductive materialist ontology"]
+    },
+    {
+      "id": "clm-rv-003",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "conscious-cosmos-farsight",
+      "claim_title": "Farsight and Monroe depict primordial consciousness projecting physical worlds",
+      "claim_text": "Robert Monroe's later trilogy accounts and Courtney Brown's Farsight writings both describe nonphysical, immortal awareness as ontologically prior to biological bodies and material planets. Monroe depicted 'Someone Somewhere' engineering physical systems for evolutionary experience, whereas Farsight treats 'IS-BEs' as timeless spiritual agents temporarily operating physical 'wrappers.' Both frameworks rest entirely on subjective OBE/RV narratives without independent scientific corroboration.",
+      "source_ids": ["src-rv-monroe-far-journeys", "src-rv-farsight-death-traps"],
+      "entity_ids": ["ent-rv-robert-monroe", "ent-rv-courtney-brown", "ent-rv-farsight-institute", "ent-rv-death-traps-isbe"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Monroe, Far Journeys (1985), Ch. 12; Farsight Institute, Death Traps project overview",
+      "agrees_with_hints": ["Law of One Logos concept", "Vedantic Brahman/Maya parallels"],
+      "contradicts_hints": ["Emergentist neuroscience holding consciousness arises solely from brain activity"]
+    },
+    {
+      "id": "clm-rv-004",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "sri-nature-1974",
+      "claim_title": "SRI Nature paper reports sensory-shielded information transfer",
+      "claim_text": "In October 1974, Russell Targ and Harold Puthoff published a Nature paper reporting laboratory trials with Pat Price and Uri Geller claiming statistically significant information transmission under sensory-shielded and electrically shielded conditions. Proponents heralded the paper as a breakthrough introducing psi research into a premier scientific journal. However, critics noted that publication in Nature included an unusual editorial note flagging methodological concerns.",
+      "source_ids": ["src-rv-targ-puthoff-nature-1974"],
+      "entity_ids": ["ent-rv-sri-international", "ent-rv-russell-targ", "ent-rv-hal-puthoff", "ent-rv-pat-price"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Targ & Puthoff, Nature 251 (1974), pp. 602–607 (doi:10.1038/251602a0)",
+      "agrees_with_hints": ["Puthoff & Targ IEEE 1976"],
+      "contradicts_hints": ["Marks & Kammann 1980 cueing critique"]
+    },
+    {
+      "id": "clm-rv-005",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "sri-nature-1974",
+      "claim_title": "Marks and Kammann identify cueing leakage in early SRI transcripts",
+      "claim_text": "Psychologists David Marks and Richard Kammann re-examined SRI's early Pat Price remote viewing transcripts and reported finding embedded cues—such as references to prior target locations and sequential trial dates—available to supposedly blind judges. They argued that removing these cues eliminated statistically significant matching. Targ and Puthoff disputed Marks and Kammann's conclusion, reporting re-judged subsets that still scored above chance, leaving the episode a hallmark dispute over experimental blinding.",
+      "source_ids": ["src-rv-marks-kammann-psychic", "src-rv-randi-flim-flam"],
+      "entity_ids": ["ent-rv-sri-international", "ent-rv-pat-price", "ent-rv-russell-targ", "ent-rv-hal-puthoff"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Marks & Kammann, The Psychology of the Psychic (1980 / 2nd ed. 2000)",
+      "agrees_with_hints": ["Ray Hyman 1989 Elusive Quarry", "AIR 1995 evaluation"],
+      "contradicts_hints": ["Targ & Puthoff Mind-Reach 1977 claims of airtight blinding"]
+    },
+    {
+      "id": "clm-rv-006",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "sri-ieee-1976",
+      "claim_title": "IEEE 1976 study claims kilometer-scale and Faraday-shielded viewing",
+      "claim_text": "Harold Puthoff and Russell Targ reported 51 remote viewing trials in Proceedings of the IEEE (1976), claiming accurate perceptual transfer over kilometer distances, unaffected by Faraday-cage electromagnetic shielding, and including early precognitive trials. They suggested remote viewing operates via an unrecognized nonlocal channel insensitive to standard electromagnetic attenuation. Skeptical reviewers countered that the paper appeared in an engineering journal rather than experimental psychology and remained vulnerable to editing and judging biases.",
+      "source_ids": ["src-rv-puthoff-targ-ieee-1976", "src-rv-tart-puthoff-targ-mind-large"],
+      "entity_ids": ["ent-rv-sri-international", "ent-rv-hal-puthoff", "ent-rv-russell-targ"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Puthoff & Targ, Proceedings of the IEEE 64(3) (1976), pp. 329–354",
+      "agrees_with_hints": ["Targ 2012 Reality of ESP"],
+      "contradicts_hints": ["Hyman 1995 lack-of-replication critique"]
+    },
+    {
+      "id": "clm-rv-007",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "crv-protocol",
+      "claim_title": "CRV Stages I-VI attempt to suppress Analytical Overlay",
+      "claim_text": "SRI's declassified 1985 CRV manual outlines six progressive stages—ideograms, sensory gestalts, dimensional sketching, emotional/aesthetic matrices, interrogation, and 3D modeling—intended to train ordinary viewers beyond 'gifted' psychics. Central to the protocol is labeling and discarding Analytical Overlay (AOL), defined as premature conscious guessing that corrupts the subtle 'signal line.' Skeptics note that CRV terminology reflects heuristic practice rather than validated cognitive neuroscience, and trainee evaluations relied largely on subjective mentorship.",
+      "source_ids": ["src-rv-crv-manual-1985", "src-rv-crv-three-year-1983", "src-rv-center-lane-sri-transfer"],
+      "entity_ids": ["ent-rv-crv", "ent-rv-ingo-swann", "ent-rv-sri-international", "ent-rv-hal-puthoff"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00788R001000400001-7 (1985), CRV Stages I–VI and Beyond",
+      "agrees_with_hints": ["L/L Research instrument-distortion concept", "Paul H. Smith 2005"],
+      "contradicts_hints": ["Cognitive-psychology critiques treating AOL as post-hoc rationalization"]
+    },
+    {
+      "id": "clm-rv-008",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "utts-hyman-1995",
+      "claim_title": "Jessica Utts finds consistent statistical effect sizes in SAIC data",
+      "claim_text": "In her 1995 AIR assessment reviewing ten SAIC laboratory studies directed by Edwin May alongside earlier SRI and ganzfeld meta-analyses, UC Davis statistician Jessica Utts concluded that psychic functioning ('anomalous cognition') had been statistically demonstrated. She reported small-to-medium effect sizes roughly in the 0.34–0.38 range for experienced viewers and cumulative p-values reaching extreme improbability (on the order of 10^-11 across combined databases). Utts recommended redirecting funding from existence-proof trials to understanding underlying mechanisms.",
+      "source_ids": ["src-rv-utts-assessment-1995", "src-rv-air-evaluation-1995"],
+      "entity_ids": ["ent-rv-jessica-utts", "ent-rv-saic", "ent-rv-edwin-may", "ent-rv-air"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Utts (1995), 'An Assessment of the Evidence for Psychic Functioning' (AIR / JSE 1996)",
+      "agrees_with_hints": ["Etzel Cardeña 2018 American Psychologist review", "Dean Radin 1997"],
+      "contradicts_hints": ["Ray Hyman 1995 AIR rebuttal"]
+    },
+    {
+      "id": "clm-rv-009",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "utts-hyman-1995",
+      "claim_title": "Ray Hyman disputes Utts citing weak replication and judge artifacts",
+      "claim_text": "In his paired 1995 AIR review, University of Oregon psychologist Ray Hyman agreed that SAIC's later experiments showed statistically intriguing anomalies without obvious gross flaws, yet rejected Utts's conclusion that psychic functioning was proven. Hyman cited the absence of independent inter-laboratory replications, the reliance on a single primary judge across key SAIC experiments, potential subtle target-pool dependencies, and the historic tendency of parapsychological anomalies to vanish under tighter replication. Subsequent re-evaluation of SAIC Experiment One by Wiseman and Milton (1998) underscored vulnerability to subtle methodological loopholes.",
+      "source_ids": ["src-rv-hyman-evaluation-1995", "src-rv-wiseman-milton-rv-critique", "src-rv-hyman-elusive-quarry"],
+      "entity_ids": ["ent-rv-ray-hyman", "ent-rv-richard-wiseman", "ent-rv-saic", "ent-rv-air", "ent-rv-jessica-utts"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Hyman (1995), 'Evaluation of a Program on Anomalous Mental Phenomena' (AIR / JSE 1996)",
+      "agrees_with_hints": ["AIR 1995 summary report", "Ritchie, Wiseman & French 2012"],
+      "contradicts_hints": ["Jessica Utts 1995 assessment", "Edwin May SAIC defense"]
+    },
+    {
+      "id": "clm-rv-010",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "gateway-hemi-sync",
+      "claim_title": "Gateway report links Hemi-Sync binaural beats to hemispheric entrainment",
+      "claim_text": "Lt. Col. Wayne M. McDonnell's June 9, 1983 INSCOM report described The Monroe Institute's Hemi-Sync audio method as inducing a frequency-following response (FFR) via slightly different tones presented to each ear, theoretically synchronizing left and right brain hemispheres into coherent meditative waveforms. McDonnell further speculated that coherent low-frequency oscillation near 7–7.5 Hz could entrain with Earth's ionospheric cavity resonance to alter human perception of spacetime. Modern neuroscientists recognize mild relaxation or attentional shifts from binaural beats, but reject claims of Planck-level spatial bilocation.",
+      "source_ids": ["src-rv-cia-gateway-1983", "src-rv-monroe-institute-site"],
+      "entity_ids": ["ent-rv-hemi-sync", "ent-rv-monroe-institute", "ent-rv-robert-monroe"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00788R001700210016-5 (June 9, 1983), Sections 'Hemi-Sync' & 'Frequency Following Response'",
+      "agrees_with_hints": ["Itzhak Bentov biomedical oscillation hypothesis"],
+      "contradicts_hints": ["Mainstream neurophysiology regarding binaural-beat efficacy"]
+    },
+    {
+      "id": "clm-rv-011",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "gateway-page-25",
+      "claim_title": "Recovered Gateway Page 25 addresses left-brain limits, not secrets",
+      "claim_text": "When the CIA declassified the 1983 Gateway Process report in 2003, Page 25 was absent—breaking off mid-sentence on Page 24 without a redaction stamp and fueling nearly two decades of online speculation about suppressed revelations. In April 2021, The Monroe Institute located the missing sheet in its Faber, Virginia archives and provided it to Vice journalist Thobey Campion. Rather than classified secrets, Page 25 continued McDonnell's philosophical argument that analytical left-brain processing resists holistic intuition, requiring balanced integration with right-hemisphere awareness to grasp nonphysical states.",
+      "source_ids": ["src-rv-gateway-page-25-recovery", "src-rv-cia-gateway-1983"],
+      "entity_ids": ["ent-rv-monroe-institute", "ent-rv-hemi-sync"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "Gateway Process Report p. 25 (recovered April 8, 2021, TMI Archives / Vice)",
+      "agrees_with_hints": ["Archival mundane-explanation analyses of FOIA gaps"],
+      "contradicts_hints": ["Pre-2021 conspiracy claims alleging covert censorship of astral-weapons data"]
+    },
+    {
+      "id": "clm-rv-012",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "monroe-focus-levels",
+      "claim_title": "Monroe Focus Levels map progressive states from body-asleep to no-time",
+      "claim_text": "Robert Monroe and The Monroe Institute organize nonphysical exploration into progressive experiential states termed Focus Levels: Focus 10 ('mind awake, body asleep'), Focus 12 (expanded awareness beyond physical senses), Focus 15 (perception outside linear time, or 'no-time'), and Focus 21 (the boundary bridge between physical time-space and nonphysical dimensions). Subsequent explorers such as Rosalind McKnight and William Buhlman reported comparable subjective transitions during audio-assisted sessions. No objective neuroimaging biomarker has independently confirmed that Focus Levels represent distinct nonphysical realms.",
+      "source_ids": ["src-rv-monroe-far-journeys", "src-rv-mcknight-cosmic-journeys", "src-rv-buhlman-adventures-beyond", "src-rv-monroe-institute-site"],
+      "entity_ids": ["ent-rv-focus-levels", "ent-rv-robert-monroe", "ent-rv-monroe-institute", "ent-rv-hemi-sync"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Monroe, Far Journeys (1985); McKnight, Cosmic Journeys (1999)",
+      "agrees_with_hints": ["Classical contemplative jhana and astral-plane maps"],
+      "contradicts_hints": ["Physicalist models interpreting OBEs as temporoparietal junction artifacts"]
+    },
+    {
+      "id": "clm-rv-013",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "pear-lab-reg",
+      "claim_title": "PEAR Lab reports tiny yet cumulative REG intention deviations",
+      "claim_text": "Between 1979 and 2007, Princeton's Engineering Anomalies Research (PEAR) Lab—directed by engineering dean Robert G. Jahn and Brenda Dunne—collected millions of trials testing whether human intention could shift microelectronic Random Event Generators (REGs). PEAR reported extremely small average effect sizes (parts per ten thousand) that nonetheless accumulated significant odds against chance across massive sample sizes, alongside remote-perception ('precognitive remote perception') datasets. Skeptics attributed the findings to subtle equipment drift, optional stopping, and lack of successful independent replication in multi-lab consortium trials.",
+      "source_ids": ["src-rv-pear-margins-of-reality", "src-rv-pear-icrl-archive"],
+      "entity_ids": ["ent-rv-pear-lab"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Jahn & Dunne, Margins of Reality (1987); PEAR Archive (1979–2007)",
+      "agrees_with_hints": ["Dean Radin 1997 micro-PK meta-analyses", "Global Consciousness Project"],
+      "contradicts_hints": ["Failed independent 2000 consortium replication of PEAR REG effects"]
+    },
+    {
+      "id": "clm-rv-014",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "global-consciousness-project",
+      "claim_title": "Global Consciousness Project monitors REG coherence during world events",
+      "claim_text": "Founded in 1998 by former PEAR researcher Roger Nelson, the Global Consciousness Project (GCP) operates a worldwide network of continuous hardware random number generators ('eggs') to test whether synchronized global attention during major events (such as 9/11 or mass celebrations) creates measurable statistical deviations. Nelson's Connected (2019) reported a cumulative multi-sigma anomaly across roughly 500 formal events. Critics contend that flexible event-window definitions, post-hoc hypotheses, and unblinded selection bias can account for the reported z-scores.",
+      "source_ids": ["src-rv-gcp-noosphere-site", "src-rv-nelson-connected-2019"],
+      "entity_ids": ["ent-rv-gcp", "ent-rv-pear-lab"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Nelson, Connected: The Emergence of Global Consciousness (2019); GCP Portal",
+      "agrees_with_hints": ["Teilhard de Chardin noosphere hypothesis", "PEAR REG findings"],
+      "contradicts_hints": ["Skeptical statistical critiques citing post-hoc window selection"]
+    },
+    {
+      "id": "clm-rv-015",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "morphic-resonance",
+      "claim_title": "Sheldrake proposes morphic resonance and draws Nature editorial rebuke",
+      "claim_text": "Biologist Rupert Sheldrake proposed in A New Science of Life (1981) that self-organizing systems—from crystals to biological species and human behavior—share collective memory via nonphysical 'morphic fields,' implying that physical laws behave more like evolving habits. In September 1981, Nature editor Sir John Maddox published the famous editorial 'A book for burning?' dismissing morphic resonance as pseudoscience lacking empirical basis. Mainstream biology and chemistry continue to reject morphic resonance due to the absence of reproducible supporting evidence.",
+      "source_ids": ["src-rv-sheldrake-new-science", "src-rv-sheldrake-science-set-free", "src-rv-sheldrake-site"],
+      "entity_ids": ["ent-rv-rupert-sheldrake"],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Sheldrake, A New Science of Life (1981); Nature editorial (Sept. 1981)",
+      "agrees_with_hints": ["Akashic / collective memory field philosophies"],
+      "contradicts_hints": ["Modern evolutionary genetics, condensed-matter physics, Maddox 1981"]
+    },
+    {
+      "id": "clm-rv-016",
+      "core_question": "earth-history",
+      "topic_cluster": "mars-1mbc-session",
+      "claim_title": "May 1984 CIA transcript describes dying Martian atmosphere 1M B.C.",
+      "claim_text": "In the declassified May 22, 1984 'Mars Exploration' session (CIA-RDP96-00788R001900760001-9), the viewer—widely identified as Joseph McMoneagle—described a geologically turbulent world undergoing extreme environmental collapse, severe dust storms, and atmospheric deterioration around one million years B.C. Modern planetary geology indicates Mars lost its thick atmosphere and surface liquid water roughly 3 to 4 billion years ago, making a habitable atmosphere circa 1 million B.C. incompatible with current spacecraft evidence.",
+      "source_ids": ["src-rv-cia-mars-1984", "src-rv-mcmoneagle-mind-trek"],
+      "entity_ids": ["ent-rv-mars-cydonia-1mbc", "ent-rv-joseph-mcmoneagle", "ent-rv-stargate-project"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00788R001900760001-9 (May 22, 1984), pp. 1–9",
+      "agrees_with_hints": ["Channeled narratives of ancient Martian cataclysm (Law of One / Farsight)"],
+      "contradicts_hints": ["NASA orbital, lander, and geological chronology of Mars"]
+    },
+    {
+      "id": "clm-rv-017",
+      "core_question": "earth-history",
+      "topic_cluster": "farsight-atlantis",
+      "claim_title": "Farsight Atlantis project depicts advanced pre-cataclysmic island civilization",
+      "claim_text": "The Farsight Institute's revised 2016 'Atlantis: The True Story' remote viewing project claimed its blind viewers perceived an advanced maritime civilization destroyed by sudden geophysical and technological catastrophe, blending Plato's account with extraterrestrial involvement. No independent archaeological, geological, or oceanographic evidence confirms an advanced Atlantean civilization, and Farsight's project lacks independent external verification or blind statistical scoring against objective ground truth.",
+      "source_ids": ["src-rv-farsight-atlantis", "src-rv-farsight-institute-site"],
+      "entity_ids": ["ent-rv-farsight-institute", "ent-rv-courtney-brown"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Farsight Institute, Atlantis: The True Story (Revised, 2016)",
+      "agrees_with_hints": ["Edgar Cayce Atlantis readings", "Plato Timaeus/Critias myth"],
+      "contradicts_hints": ["Mainstream plate tectonics, archaeology, lack of independent verification"]
+    },
+    {
+      "id": "clm-rv-018",
+      "core_question": "earth-history",
+      "topic_cluster": "psychic-archaeology",
+      "claim_title": "Stephan Schwartz applies remote viewing to submerged archaeological targets",
+      "claim_text": "In The Secret Vaults of Time (1978) and The Alexandria Project (1983), researcher Stephan A. Schwartz documented 'psychic archaeology' fieldwork combining consensus remote viewing impressions with marine excavation around Alexandria, Egypt, claiming viewers located submerged artifacts and Ptolemaic structures ahead of divers. Mainstream archaeologists generally remain skeptical, arguing that rich historical harbor zones yield frequent finds regardless of psychic input and noting the difficulty of rigorous blind control in field excavations.",
+      "source_ids": ["src-rv-schwartz-secret-vaults", "src-rv-schwartz-alexandria-project", "src-rv-schwartz-opening-infinite"],
+      "entity_ids": ["ent-rv-irva"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Schwartz, The Alexandria Project (1983); Secret Vaults of Time (1978)",
+      "agrees_with_hints": ["Historical intuitive-dowsing archaeological anecdotes"],
+      "contradicts_hints": ["Standard archaeological methodology requiring controlled falsification"]
+    },
+    {
+      "id": "clm-rv-019",
+      "core_question": "earth-history",
+      "topic_cluster": "farsight-great-pyramid",
+      "claim_title": "Farsight Great Pyramid project alleges non-tomb energy engineering",
+      "claim_text": "In its 2014 Great Pyramid of Giza project, The Farsight Institute claimed viewers independently described massive industrial-scale stone construction involving non-conventional energy technologies and functional, non-funerary engineering rather than a royal tomb. As with other Farsight releases on deep-past targets, the sessions lack independent verification, peer-reviewed evaluation, or physical corroboration, diverging sharply from mainstream Egyptological consensus dating Giza construction to Fourth Dynasty pharaoh Khufu (~2560 BCE).",
+      "source_ids": ["src-rv-farsight-great-pyramid", "src-rv-farsight-institute-site"],
+      "entity_ids": ["ent-rv-farsight-institute", "ent-rv-courtney-brown"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Farsight Institute, The Great Pyramid of Giza Project (2014)",
+      "agrees_with_hints": ["Law of One Giza sessions", "Edgar Cayce Great Pyramid readings"],
+      "contradicts_hints": ["Mainstream Egyptology (Wadi al-Jarf papyri, Fourth Dynasty quarry evidence)"]
+    },
+    {
+      "id": "clm-rv-020",
+      "core_question": "human-history",
+      "topic_cluster": "mars-humanoid-refugees",
+      "claim_title": "Mars 1984 session hints at scouts sent seeking a habitable world",
+      "claim_text": "During the final segment of the May 22, 1984 Mars transcript, the viewer perceived tall entities sheltering beneath monolithic structures and awaiting the return of scouts dispatched to locate 'a new place to live' after environmental failure. Within esoteric and channeling communities, this passage is frequently linked to claims that ancient Martian refugees relocated to Earth—though the declassified transcript itself makes no explicit claim naming Earth and offers zero empirical historical evidence.",
+      "source_ids": ["src-rv-cia-mars-1984", "src-rv-mcmoneagle-mind-trek"],
+      "entity_ids": ["ent-rv-mars-cydonia-1mbc", "ent-rv-joseph-mcmoneagle"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00788R001900760001-9 (May 22, 1984), concluding pages",
+      "agrees_with_hints": ["Law of One Session 9 Martian transfer narrative", "Courtney Brown Cosmic Voyage"],
+      "contradicts_hints": ["Paleoanthropology and human evolutionary genetics tracing Homo sapiens to Africa"]
+    },
+    {
+      "id": "clm-rv-021",
+      "core_question": "human-history",
+      "topic_cluster": "mcmoneagle-historical-rv",
+      "claim_title": "McMoneagle applies RV to historical enigmas alongside operational memoirs",
+      "claim_text": "In The Ultimate Time Machine (1998) and The Stargate Chronicles (2002), Joseph McMoneagle argued that because remote viewing appears unconstrained by linear time in experimental trials, viewers can inspect historical eras as well as contemporary intelligence sites. However, unlike verifiable contemporary targets (such as coordinates photographed by satellites), historical RV impressions generally lack falsifiable archival tests, making it impossible to separate accurate anomalous perception from cultural knowledge or Analytical Overlay.",
+      "source_ids": ["src-rv-mcmoneagle-time-machine", "src-rv-mcmoneagle-stargate-chronicles"],
+      "entity_ids": ["ent-rv-joseph-mcmoneagle", "ent-rv-stargate-project"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "McMoneagle, The Ultimate Time Machine (1998), historical targeting chapters",
+      "agrees_with_hints": ["Stephan Schwartz retrocognitive psychic archaeology"],
+      "contradicts_hints": ["AIR 1995 insistence on verifiable blind feedback"]
+    },
+    {
+      "id": "clm-rv-022",
+      "core_question": "human-history",
+      "topic_cluster": "farsight-ancient-manipulation",
+      "claim_title": "Farsight historical projects portray external ET intervention in human antiquity",
+      "claim_text": "Across Courtney Brown's Cosmic Voyage (1996) and subsequent Farsight video projects, remote viewers claimed to observe advanced extraterrestrial factions shaping early human civilization, monumental architecture, and religious mythologies. Critics emphasize that Farsight's public video format does not employ independent third-party target custodians or peer-reviewed statistical matching, leaving the claims vulnerable to subtle cueing and cultural confirmation bias drawn from popular ancient-astronaut literature.",
+      "source_ids": ["src-rv-brown-cosmic-voyage", "src-rv-brown-cosmic-explorers", "src-rv-farsight-great-pyramid"],
+      "entity_ids": ["ent-rv-courtney-brown", "ent-rv-farsight-institute"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Brown, Cosmic Voyage (1996); Farsight Institute portal archives",
+      "agrees_with_hints": ["Ancient astronaut revisionism", "Channeled creator-god narratives"],
+      "contradicts_hints": ["Academic archaeology and absence of independent blind verification"]
+    },
+    {
+      "id": "clm-rv-023",
+      "core_question": "human-history",
+      "topic_cluster": "rv-operational-anecdotes",
+      "claim_title": "Fort Meade viewers claim historical Cold War intelligence successes",
+      "claim_text": "Memoirs by Joseph McMoneagle, Paul H. Smith, Lyn Buchanan, Mel Riley, and Skip Atwater recount notable Cold War intelligence taskings—including locating kidnapped NATO general James Dozier, describing Soviet Typhoon-class submarines, and tracking downed aircraft. While some intelligence customers praised specific sessions, AIR's 1995 evaluation concluded that operational hits were sporadic, accompanied by substantial inaccurate noise, and rarely produced standalone actionable intelligence without corroborating conventional sources.",
+      "source_ids": ["src-rv-smith-reading-enemys-mind", "src-rv-buchanan-seventh-sense", "src-rv-atwater-captain-of-my-ship", "src-rv-air-evaluation-1995"],
+      "entity_ids": ["ent-rv-stargate-project", "ent-rv-joseph-mcmoneagle", "ent-rv-paul-h-smith", "ent-rv-lyn-buchanan", "ent-rv-mel-riley", "ent-rv-skip-atwater", "ent-rv-air"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Smith, Reading the Enemy's Mind (2005); AIR Report (1995), operational assessment",
+      "agrees_with_hints": ["Schnabel 1997 Remote Viewers interviews"],
+      "contradicts_hints": ["AIR 1995 conclusion of insufficient operational utility"]
+    },
+    {
+      "id": "clm-rv-024",
+      "core_question": "other-civilizations",
+      "topic_cluster": "swann-jupiter-1973",
+      "claim_title": "Ingo Swann sketches Jupiter ring system six years before Voyager 1",
+      "claim_text": "On April 27, 1973—months before Pioneer 10 reached Jupiter and six years before Voyager 1 photographed the planet's faint ring system in 1979—Ingo Swann conducted an experimental 'Jupiter Probe' viewing describing a band of crystals/rings, hydrogen winds, and colored cloud bands. Proponents treat the ring mention as remote viewing's premier pre-confirmation hit. Skeptics point out that Swann's transcript also contained severe misses (such as describing a solid terrain, mountains, and liquid surfaces) and note occasional online drift misattributing the session to Pat Price.",
+      "source_ids": ["src-rv-swann-jupiter-1973", "src-rv-swann-real-story-ms"],
+      "entity_ids": ["ent-rv-ingo-swann", "ent-rv-sri-international", "ent-rv-pat-price"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Swann, April 27, 1973 'Jupiter Probe' session transcript (with Harold Sherman)",
+      "agrees_with_hints": ["Voyager 1 (1979) confirmation of Jupiter's faint dust rings"],
+      "contradicts_hints": ["Gas-giant physics contradicting solid mountain descriptions in the same session"]
+    },
+    {
+      "id": "clm-rv-025",
+      "core_question": "other-civilizations",
+      "topic_cluster": "swann-penetration-moon",
+      "claim_title": "Swann's Penetration alleges 1975 Moon far-side structures and telepathic entities",
+      "claim_text": "In his self-published 1998 memoir Penetration, Ingo Swann alleged that a covert intelligence handler called 'Mr. Axelrod' recruited him in early 1975 to remote-view coordinates on the far side of Earth's Moon. Swann claimed he observed domes, towers, green pyramids, road-like structures, mining equipment, and humanoid entities who telepathically detected his observation, frightening his handlers. Because no declassified record, corroborating witness, or lunar-reconnaissance imagery supports the narrative, historians treat Penetration as unverified insider lore.",
+      "source_ids": ["src-rv-swann-penetration"],
+      "entity_ids": ["ent-rv-ingo-swann"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Swann, Penetration: The Question of Extraterrestrial and Human Telepathy (1998)",
+      "agrees_with_hints": ["Secret Space Program lunar-base folklore"],
+      "contradicts_hints": ["NASA Lunar Reconnaissance Orbiter high-resolution far-side mapping"]
+    },
+    {
+      "id": "clm-rv-026",
+      "core_question": "other-civilizations",
+      "topic_cluster": "pat-price-four-bases",
+      "claim_title": "Pat Price dossier names four subterranean non-human mountain bases",
+      "claim_text": "In 1973, Pat Price delivered notes and sketches to Hal Puthoff alleging four subterranean extraterrestrial bases concealed inside Mount Hayes (Alaska), Mount Perdido (Pyrenees), Mount Inyangani (Zimbabwe), and Mount Ziel (Australia), purportedly housing monitoring gear and weather/infiltration operations. An informal 1980s follow-up named 'Project 8200,' associated with Skip Atwater and military viewers, reportedly scanned those sites again with suggestive anecdotal impressions. No physical, seismic, or declassified military evidence confirms any subterranean facilities at these four peaks.",
+      "source_ids": ["src-rv-price-four-bases-project-8200", "src-rv-marrs-psi-spies"],
+      "entity_ids": ["ent-rv-pat-price", "ent-rv-mount-hayes", "ent-rv-hal-puthoff", "ent-rv-skip-atwater", "ent-rv-paul-h-smith"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Pat Price 1973 Four Bases Dossier / Project 8200 accounts",
+      "agrees_with_hints": ["Dulce / subterranean UAP base lore in Domain 03"],
+      "contradicts_hints": ["Geological and satellite surveys; absence of physical corroboration"]
+    },
+    {
+      "id": "clm-rv-027",
+      "core_question": "other-civilizations",
+      "topic_cluster": "mars-1mbc-session",
+      "claim_title": "May 1984 Mars transcript describes tall shadow figures inside monoliths",
+      "claim_text": "During the CIA's May 22, 1984 Mars Exploration session, the viewer reported observing 'very large people'—thin, tall, shadowy humanoid figures wearing close-fitting garments—waiting inside massive megalithic obelisks, pyramids, and carved canyon walls as storms swept outside. Proponents of ancient-civilization hypotheses interpret the transcript alongside anomalous Cydonia surface imagery. Planetary scientists emphasize that higher-resolution Mars Reconnaissance Orbiter photographs resolved Cydonia's 'Face' and 'pyramids' as ordinary eroded mesas.",
+      "source_ids": ["src-rv-cia-mars-1984", "src-rv-mcmoneagle-mind-trek"],
+      "entity_ids": ["ent-rv-mars-cydonia-1mbc", "ent-rv-joseph-mcmoneagle"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00788R001900760001-9 (May 22, 1984), coordinate sequence 40.89°N, 9.55°W",
+      "agrees_with_hints": ["Richard Hoagland / Cydonia artificiality claims", "Farsight Mars projects"],
+      "contradicts_hints": ["NASA MGS/MRO high-resolution imagery showing natural geological landforms"]
+    },
+    {
+      "id": "clm-rv-028",
+      "core_question": "other-civilizations",
+      "topic_cluster": "farsight-galactic-federation",
+      "claim_title": "Farsight projects claim active Galactic Federation and ET politics on Earth",
+      "claim_text": "Recent projects and briefings from The Farsight Institute describe rival extraterrestrial alliances—including a 'Galactic Federation of Worlds' and adversarial reptilian or controlling factions—intervening behind human geopolitics, alongside recurring communications attributed to an ET figure named 'Harvey.' These narratives lack any independent verification, third-party physical evidence, or double-blind validation, and closely mirror terminology circulating in modern channeling and exopolitics media.",
+      "source_ids": ["src-rv-farsight-institute-site", "src-rv-brown-cosmic-explorers", "src-rv-farsight-death-traps"],
+      "entity_ids": ["ent-rv-farsight-institute", "ent-rv-courtney-brown"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Farsight Institute public ET/Galactic Federation briefings & Cosmic Explorers (1999)",
+      "agrees_with_hints": ["Domain 01 Galactic Federation channeling", "Domain 08 exopolitics podcasts"],
+      "contradicts_hints": ["Operational RV verification standards; lack of independent corroboration"]
+    },
+    {
+      "id": "clm-rv-029",
+      "core_question": "other-civilizations",
+      "topic_cluster": "monroe-the-gathering",
+      "claim_title": "Monroe Focus 34/35 depicts non-human observers gathered around Earth",
+      "claim_text": "In Far Journeys (1985), Robert Monroe described traveling to Focus 34/35—termed 'The Gathering'—where vast assemblies of diverse non-human, extraterrestrial, and nonphysical intelligences purportedly congregate to witness upcoming planetary transformations on Earth. Monroe presented these observations as subjective out-of-body encounters involving symbolic translation rather than verifiable astronomical facts. Thematic parallels appear in channeled 'Confederation' literature depicting cosmic councils observing Earth's evolutionary transition.",
+      "source_ids": ["src-rv-monroe-far-journeys", "src-rv-mcknight-cosmic-journeys"],
+      "entity_ids": ["ent-rv-focus-levels", "ent-rv-robert-monroe", "ent-rv-monroe-institute"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Monroe, Far Journeys (1985), Focus 34/35 'The Gathering'",
+      "agrees_with_hints": ["Law of One Confederation guardians", "Dolores Cannon Earth-transition observers"],
+      "contradicts_hints": ["Empirical absence of verified non-human communication"]
+    },
+    {
+      "id": "clm-rv-030",
+      "core_question": "afterlife",
+      "topic_cluster": "monroe-belief-system-territories",
+      "claim_title": "Focus 24-26 Belief System Territories trap souls inside collective dogma",
+      "claim_text": "Within Robert Monroe's afterlife cartography, Focus 24–26 comprise the 'Belief System Territories'—thought-responsive nonphysical environments automatically generated and sustained by shared human religions, ideologies, and expectations. According to Monroe, newly deceased individuals who cling tightly to rigid doctrines congregate within matching heavens, hells, or waiting zones until curiosity or guidance helps them move on. This phenomenological claim mirrors certain Tibetan bardo teachings describing post-mortem projections of mind.",
+      "source_ids": ["src-rv-monroe-far-journeys", "src-rv-monroe-ultimate-journey"],
+      "entity_ids": ["ent-rv-focus-levels", "ent-rv-robert-monroe"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Monroe, Far Journeys (1985) & Ultimate Journey (1994), Focus 24–26",
+      "agrees_with_hints": ["Tibetan Book of the Dead mind-projected bardos", "Swedenborgian spiritual societies"],
+      "contradicts_hints": ["Literal exclusivist religious cosmologies; physicalist death models"]
+    },
+    {
+      "id": "clm-rv-031",
+      "core_question": "afterlife",
+      "topic_cluster": "monroe-focus-27",
+      "claim_title": "Focus 27 serves as afterlife Reception Center and planning park",
+      "claim_text": "Focus 27—dubbed 'The Park' or Reception Center in Monroe's Ultimate Journey (1994) and Rosalind McKnight's Cosmic Journeys (1999)—is depicted as a collaborative, human-created nonphysical staging area at the edge of human thought systems. Departed consciousnesses allegedly rest, receive psychological healing, review past lifetimes, and consult guides regarding future incarnations or onward transition. Researchers note close structural resemblance to near-death experience (NDE) gardens, reception halls, and life-review motifs documented in Domain 07.",
+      "source_ids": ["src-rv-monroe-ultimate-journey", "src-rv-mcknight-cosmic-journeys", "src-rv-monroe-institute-site"],
+      "entity_ids": ["ent-rv-focus-levels", "ent-rv-robert-monroe", "ent-rv-monroe-institute"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Monroe, Ultimate Journey (1994), Focus 27 chapters",
+      "agrees_with_hints": ["Michael Newton Life Between Lives reception realms", "NDE heavenly park reports"],
+      "contradicts_hints": ["Farsight Death Traps portraying the afterlife transition purely as a hostile ambush"]
+    },
+    {
+      "id": "clm-rv-032",
+      "core_question": "afterlife",
+      "topic_cluster": "monroe-i-there",
+      "claim_title": "Monroe describes an I-There oversoul cluster integrating multiple lifetimes",
+      "claim_text": "In Ultimate Journey (1994), Robert Monroe introduced the 'I-There' (associated with higher levels such as Focus 42): a collective oversoul cluster composed of dozens or thousands of individual human-lifetime personalities projecting simultaneously or sequentially into physical time. Monroe portrayed physical death not as ego extinction but as a retrieval and reintegration into this larger identity matrix, allowing access to accumulated experience across lives. Comparable concepts appear in Seth's 'entity' and Law of One 'higher self' teachings.",
+      "source_ids": ["src-rv-monroe-ultimate-journey"],
+      "entity_ids": ["ent-rv-robert-monroe", "ent-rv-focus-levels"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Monroe, Ultimate Journey (1994), 'I-There' retrieval narrative",
+      "agrees_with_hints": ["Jane Roberts / Seth 'entity' gestalt", "Michael Newton soul-group model"],
+      "contradicts_hints": ["Single-lifetime materialist mortality views"]
+    },
+    {
+      "id": "clm-rv-033",
+      "core_question": "afterlife",
+      "topic_cluster": "farsight-death-traps",
+      "claim_title": "Farsight Death Traps RV alleges memory-wipe recycling of IS-BEs",
+      "claim_text": "The Farsight Institute's 'Death Traps' remote viewing project claimed that upon biological death, human Immortal Spiritual Beings ('IS-BEs') encounter engineered light-tunnel traps that stun consciousness, erase memory, and force involuntary reincarnation onto Earth. These sensational claims completely lack independent verification, external blind controls, or corroboration from conventional NDE surveys—and directly reuse the term 'IS-BE' originating in Scientology and Lawrence R. Spencer's fiction-disclaimed 2008 book Alien Interview.",
+      "source_ids": ["src-rv-farsight-death-traps", "src-rv-farsight-institute-site"],
+      "entity_ids": ["ent-rv-farsight-institute", "ent-rv-courtney-brown", "ent-rv-death-traps-isbe"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Farsight Institute, The Death Traps (Prison Planet) RV Project (2020s)",
+      "agrees_with_hints": ["r/EscapingPrisonPlanet", "Alien Interview (2008)", "Gnostic Archon recycling myths"],
+      "contradicts_hints": ["Monroe Focus 27 benign reception", "L/L Research & Newton 'Earth as School' models", "lack of independent verification"]
+    },
+    {
+      "id": "clm-rv-034",
+      "core_question": "afterlife",
+      "topic_cluster": "campbell-avatar-reincarnation",
+      "claim_title": "Campbell models reincarnation as iterative virtual-reality avatar cycles",
+      "claim_text": "In My Big TOE (2003), Thomas Campbell framed physical death as logging out of an avatar inside the Larger Consciousness System's virtual reality, returning an Individuated Unit of Consciousness (IUOC) to the broader information system with its updated quality-of-consciousness data. Reincarnation proceeds as repeated training incarnations intended to reduce personal and systemic entropy rather than punitive trapping. This contrasts directly with Farsight's forced-amnesia trap theory while paralleling educational reincarnation models.",
+      "source_ids": ["src-rv-campbell-my-big-toe"],
+      "entity_ids": ["ent-rv-thomas-campbell"],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Campbell, My Big TOE (2003), Book 3 (Inner Workings)",
+      "agrees_with_hints": ["Earth-as-School NDE/LBL frameworks"],
+      "contradicts_hints": ["Farsight Death Traps involuntary recycling claim"]
+    },
+    {
+      "id": "clm-rv-035",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "loosh-allegory-vs-dogma",
+      "claim_title": "Monroe's Loosh rote elevates love as highest-grade energy byproduct",
+      "claim_text": "In Chapter 12 of Far Journeys (1985), Robert Monroe recounted a visionary 'loosh' rote framed explicitly as unverified hearsay rather than literal dogma. Although initially describing conflict and predation as crude energy production, the rote concludes that sentient human 'love' generates the rarest, highest-purity grade of loosh—shifting the cosmic design away from suffering toward conscious love and awareness. Later internet communities frequently omit this pivotal nuance, reading Chapter 12 purely as dystopian emotional farming.",
+      "source_ids": ["src-rv-monroe-far-journeys"],
+      "entity_ids": ["ent-rv-loosh", "ent-rv-robert-monroe"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Monroe, Far Journeys (1985), Ch. 12 ('Loosh Rote')",
+      "agrees_with_hints": ["Gurdjieff 1915 'food for the moon' allegory (thematic parallel)"],
+      "contradicts_hints": ["Dystopian literal harvesting dogma on r/EscapingPrisonPlanet"]
+    },
+    {
+      "id": "clm-rv-036",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "campbell-entropy-reduction",
+      "claim_title": "Campbell defines life's purpose as lowering consciousness entropy via love",
+      "claim_text": "Thomas Campbell's My Big TOE posits that the core ethical purpose of human existence within the Larger Consciousness System is entropy reduction—evolving free-will awareness away from fear, ego, and fragmentation toward cooperation, humility, and love. Because consciousness is modeled as a thermodynamic-informational system, compassionate choices literally increase internal order and coherence. Critics view the metaphor as inspiring moral philosophy rather than a rigorously derived law of physics.",
+      "source_ids": ["src-rv-campbell-my-big-toe"],
+      "entity_ids": ["ent-rv-thomas-campbell"],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Campbell, My Big TOE (2003), entropy-reduction thesis",
+      "agrees_with_hints": ["Law of One Service-to-Others polarity", "virtue ethics & nondual traditions"],
+      "contradicts_hints": ["Nihilistic materialism and prison-planet despair narratives"]
+    },
+    {
+      "id": "clm-rv-037",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "targ-nonlocal-mindfulness",
+      "claim_title": "Targ links remote viewing practice to contemplative nonlocal awareness",
+      "claim_text": "In Miracles of Mind (1998) and Limitless Mind (2004), Russell Targ argued that practicing remote viewing trains individuals to quiet analytical chatter and directly recognize an interconnected, nonlocal dimension of mind—drawing explicit parallels with Buddhist Dzogchen and Advaita Vedanta. Targ claimed this experiential shift supports compassion and distance-healing potential, though critics note that medical consensus does not validate distant mental healing claims.",
+      "source_ids": ["src-rv-targ-katra-miracles", "src-rv-targ-limitless-mind"],
+      "entity_ids": ["ent-rv-russell-targ"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Targ & Katra, Miracles of Mind (1998); Targ, Limitless Mind (2004)",
+      "agrees_with_hints": ["Domain 06 contemplative nonduality", "Dean Radin Real Magic"],
+      "contradicts_hints": ["Biomedical skepticism toward distant healing"]
+    },
+    {
+      "id": "clm-rv-038",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "swann-biomind-potential",
+      "claim_title": "Swann claims socialization suppresses innate human biomind ESP senses",
+      "claim_text": "Ingo Swann contended in Everybody's Guide to Natural ESP (1991) and his Biomind Superpowers archive that extrasensory perception is not a rare supernatural gift but a dormant biological capacity suppressed by cultural conditioning and overly narrow educational norms. Unlocking these perceptual channels, he argued, represents a next step in human self-development and autonomy. Skeptics argue that widespread training claims have failed to produce reliably reproducible, high-accuracy public demonstrations.",
+      "source_ids": ["src-rv-swann-everybodys-guide", "src-rv-swann-biomindsuperpowers"],
+      "entity_ids": ["ent-rv-ingo-swann", "ent-rv-crv"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Swann, Everybody's Guide to Natural ESP (1991, rev. from 1987)",
+      "agrees_with_hints": ["Charles Tart Learning to Use ESP (1976)"],
+      "contradicts_hints": ["Mainstream cognitive psychology finding no latent ESP organ"]
+    },
+    {
+      "id": "clm-rv-039",
+      "core_question": "civilization-management",
+      "topic_cluster": "cold-war-psi-gap",
+      "claim_title": "1972 DIA USSR report catalyzes U.S. fear of a Cold War 'psi gap'",
+      "claim_text": "Declassified DIA/Army Medical Intelligence report ST-CS-01-169-72 ('Controlled Offensive Behavior – USSR,' 1972) surveyed open-source Soviet literature on parapsychology, telepathic hypnosis, and psychotronics, warning that Moscow might pursue behavior-modification or intelligence advantages. Intelligence historians identify this Cold War threat perception—later compared directly with Soviet archives in May et al.'s ESP Wars (2014)—as a major catalyst motivating CIA and Pentagon funding of SRI remote viewing. Critics note the report relied on unverified secondary Soviet claims that may have overstated actual capabilities.",
+      "source_ids": ["src-rv-dia-controlled-offensive-ussr", "src-rv-may-esp-wars", "src-rv-jacobsen-phenomena"],
+      "entity_ids": ["ent-rv-stargate-project", "ent-rv-sri-international", "ent-rv-edwin-may"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "DIA ST-CS-01-169-72 (July 1972), Controlled Offensive Behavior – USSR",
+      "agrees_with_hints": ["Targ & Harary 1984 The Mind Race"],
+      "contradicts_hints": ["Post-Cold War skepticism viewing the 'psi gap' as mirror-imaging inflation"]
+    },
+    {
+      "id": "clm-rv-040",
+      "core_question": "civilization-management",
+      "topic_cluster": "program-cryptonym-lineage",
+      "claim_title": "U.S. psychic intelligence cycled through five cryptonyms from 1977 to 1995",
+      "claim_text": "Declassified DIA briefing slides and INSCOM records trace an unbroken institutional lineage of military remote viewing units: Army INSCOM's Gondola Wish (1977–1979), Grill Flame (1978–1983), and Center Lane (1983–1985), followed by DIA's Sun Streak (1985–1991) and Star Gate (1991–1995). Shifts in cryptonyms reflected bureaucratic restructuring, security sensitivity, and debates over funding renewal between congressional oversight committees, DoD sponsors, and skeptical intelligence consumers.",
+      "source_ids": ["src-rv-dia-sun-streak-overview", "src-rv-sun-streak-annual-1986", "src-rv-gondola-wish-history", "src-rv-center-lane-sri-transfer"],
+      "entity_ids": ["ent-rv-stargate-project", "ent-rv-skip-atwater", "ent-rv-sri-international"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00789R002100240001-2 (c. 1990), Sun Streak overview slides",
+      "agrees_with_hints": ["Schnabel 1997 Remote Viewers", "Smith 2005 Reading the Enemy's Mind"],
+      "contradicts_hints": ["Satirical conflation of unrelated First Earth Battalion projects (Ronson 2004)"]
+    },
+    {
+      "id": "clm-rv-041",
+      "core_question": "civilization-management",
+      "topic_cluster": "air-1995-termination",
+      "claim_title": "1995 AIR report concludes remote viewing lacked actionable intelligence utility",
+      "claim_text": "Evaluating the 23-year program for Congress and the CIA, the American Institutes for Research (1995) concluded that remote viewing had never yielded unambiguous, standalone, actionable intelligence and recommended termination. Following this report, Star Gate closed and moved toward declassification. Program insiders including Edwin May and Joseph McMoneagle argued AIR examined an unrepresentative sample of operational tasks and ignored successful blind intelligence contributions.",
+      "source_ids": ["src-rv-air-evaluation-1995", "src-rv-may-marwaha-stargate-archives", "src-rv-mcmoneagle-stargate-chronicles"],
+      "entity_ids": ["ent-rv-air", "ent-rv-stargate-project", "ent-rv-edwin-may", "ent-rv-joseph-mcmoneagle"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00791R000200180006-4 (Sept. 1995), AIR Executive Summary",
+      "agrees_with_hints": ["Ray Hyman 1995 evaluation"],
+      "contradicts_hints": ["McMoneagle & May claims of overlooked operational successes"]
+    },
+    {
+      "id": "clm-rv-042",
+      "core_question": "civilization-management",
+      "topic_cluster": "crest-archive-provenance",
+      "claim_title": "CIA CREST archive mixes rigorous reports with unendorsed foreign translations",
+      "claim_text": "A key evidentiary caveat of the CIA FOIA STARGATE/CREST collection is its heterogeneous provenance: alongside internal memos and SRI/SAIC lab studies, it archives translated foreign papers—such as the 1988–1990 Chinese Aerospace Medicine Engineering Institute study claiming Zhang Baosheng passed objects through sealed glass barriers (CIA-RDP96-00792R000300390001-2). Analysts stress that Zhang was subsequently accused of sleight-of-hand tricks by Chinese skeptics, and archiving a document reflects intelligence monitoring rather than CIA endorsement.",
+      "source_ids": ["src-rv-cia-foia-reading-room", "src-rv-cia-spatial-barriers-pk"],
+      "entity_ids": ["ent-rv-stargate-project"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00792R000300390001-2 (1988–1990 translation)",
+      "agrees_with_hints": ["Skeptical media-literacy critiques of viral 'CIA confirms' headlines"],
+      "contradicts_hints": ["Online interpretations treating CREST PDFs as agency-validated facts"]
+    },
+    {
+      "id": "clm-rv-043",
+      "core_question": "civilization-management",
+      "topic_cluster": "operational-vs-esoteric-rv",
+      "claim_title": "Modern RV splits between operational IRVA practitioners and esoteric groups",
+      "claim_text": "Following Star Gate's declassification, remote viewing fractured into competing cultures: professionalized, feedback-focused networks represented by the International Remote Viewing Association (IRVA), Daz Smith's RemoteViewed archive, Eight Martinis, and instructors like Lyn Buchanan and Paul H. Smith emphasize blind targeting and verifiable ground truth, whereas esoteric media organizations led by The Farsight Institute prioritize dramatic extraterrestrial, ancient-history, and prison-planet targets that defy external verification.",
+      "source_ids": ["src-rv-irva-site", "src-rv-eight-martinis", "src-rv-remoteviewed-archive", "src-rv-farsight-institute-site", "src-rv-crviewer-buchanan", "src-rv-rviewer-rvis"],
+      "entity_ids": ["ent-rv-irva", "ent-rv-farsight-institute", "ent-rv-lyn-buchanan", "ent-rv-paul-h-smith", "ent-rv-courtney-brown"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "IRVA mission guidelines vs. Farsight Institute public project catalog",
+      "agrees_with_hints": ["Edwin May critiques of unverified esoteric RV targets"],
+      "contradicts_hints": ["Farsight claims that unverifiable ET/soul-trap targets constitute rigorous science"]
+    },
+    {
+      "id": "clm-rv-044",
+      "core_question": "civilization-management",
+      "topic_cluster": "military-esoteric-lore",
+      "claim_title": "Popular accounts blur Fort Meade RV with First Earth Battalion concepts",
+      "claim_text": "Jon Ronson's The Men Who Stare at Goats (2004) popularized the quirky intersection of U.S. Army New Age concepts—specifically Jim Channon's First Earth Battalion manual—with the Fort Meade remote viewing unit and later psychological-operations units. Former Star Gate viewers such as Paul H. Smith and Joseph McMoneagle argued that Ronson's satirical framing conflated unrelated programs and overstated continuity between 1970s remote viewing research and post-9/11 interrogation techniques.",
+      "source_ids": ["src-rv-ronson-goats", "src-rv-smith-reading-enemys-mind", "src-rv-marrs-psi-spies"],
+      "entity_ids": ["ent-rv-stargate-project", "ent-rv-paul-h-smith", "ent-rv-joseph-mcmoneagle"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Ronson, The Men Who Stare at Goats (2004) vs. Smith (2005) rebuttal",
+      "agrees_with_hints": ["Documentary critiques of journalistic compression"],
+      "contradicts_hints": ["Sensational depictions equating Star Gate directly with 'psychic warfare' psyops"]
+    },
+    {
+      "id": "clm-rv-045",
+      "core_question": "time-travel-future",
+      "topic_cluster": "precognitive-rv-mcmoneagle",
+      "claim_title": "McMoneagle frames future viewing as probabilistic branching timelines",
+      "claim_text": "In The Ultimate Time Machine (1998), Joseph McMoneagle proposed that precognitive remote viewing does not perceive a single fixed destiny, but instead samples probabilistic futures that shift as human choices intervene. His book offered concrete predictions for the early 21st century across geopolitics, technology, and climate. Independent observers noted that many specific millennial forecasts failed to materialize while others were phrased broadly enough for retroactive reinterpretation.",
+      "source_ids": ["src-rv-mcmoneagle-time-machine"],
+      "entity_ids": ["ent-rv-joseph-mcmoneagle"],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "McMoneagle, The Ultimate Time Machine (1998), 21st-century forecast chapters",
+      "agrees_with_hints": ["Channeled probable-future timeline caveats"],
+      "contradicts_hints": ["Deterministic prophecy claims; poor empirical score of specific predictions"]
+    },
+    {
+      "id": "clm-rv-046",
+      "core_question": "time-travel-future",
+      "topic_cluster": "bem-2011-precognition",
+      "claim_title": "Daryl Bem 2011 JPSP paper reports nine positive precognition experiments",
+      "claim_text": "Cornell social psychologist Daryl Bem triggered a major methodological firestorm in 2011 by publishing 'Feeling the Future' in the flagship Journal of Personality and Social Psychology (JPSP). Across nine experiments involving over 1,000 participants testing retroactive habituation, priming, and recall facilitation, eight yielded statistically significant effects with a mean effect size around d = 0.22. Parapsychologists heralded the study as mainstream vindication, while critics viewed it as exposing systemic flexibility and publication bias in standard psychology methods.",
+      "source_ids": ["src-rv-bem-feeling-future-2011", "src-rv-wargo-time-loops"],
+      "entity_ids": ["ent-rv-dean-radin"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Bem, JPSP 100(3) (2011), pp. 407–425",
+      "agrees_with_hints": ["Cardeña 2018 meta-analytic review of precognition"],
+      "contradicts_hints": ["Ritchie, Wiseman & French 2012 PLoS ONE failed replications"]
+    },
+    {
+      "id": "clm-rv-047",
+      "core_question": "time-travel-future",
+      "topic_cluster": "bem-2011-precognition",
+      "claim_title": "Pre-registered 2012 replications fail to reproduce Bem's recall effect",
+      "claim_text": "In March 2012, Stuart Ritchie, Richard Wiseman, and Christopher French published 'Failing the Future' in PLoS ONE, documenting three independent, pre-registered exact replications of Bem's retroactive facilitation of recall experiment (combined n = 150). All three failed to yield significant effects (combined p = .83, one-tailed). This landmark exchange became a catalyst for psychology's broader pre-registration movement and replication-crisis reforms against researcher degrees of freedom and p-hacking.",
+      "source_ids": ["src-rv-ritchie-wiseman-french-2012"],
+      "entity_ids": ["ent-rv-richard-wiseman"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Ritchie, Wiseman & French, PLoS ONE 7(3): e33423 (2012)",
+      "agrees_with_hints": ["Ray Hyman methodological critiques of fragile psi effects"],
+      "contradicts_hints": ["Daryl Bem 2011 JPSP claim of replicable retroactive memory effects"]
+    },
+    {
+      "id": "clm-rv-048",
+      "core_question": "time-travel-future",
+      "topic_cluster": "associative-rv-forecasting",
+      "claim_title": "ARV attempts binary forecasting but faces displacement and audit gaps",
+      "claim_text": "Associative Remote Viewing (ARV)—popularized since Targ and Harary's 1984 silver-futures trials and practiced by groups such as the Applied Precognition Project (APP) and Future Forecasting Group (FFG)—links future binary market or sports outcomes to distinct photograph targets viewed in advance. While practitioners claim above-chance winning streaks, researchers identify 'displacement' (viewers describing the unchosen feedback image) and a lack of long-term, externally audited, risk-adjusted financial track records as unresolved obstacles.",
+      "source_ids": ["src-rv-targ-harary-mind-race", "src-rv-applied-precog-site", "src-rv-ffg-site", "src-rv-intuitivespecialists-williams"],
+      "entity_ids": ["ent-rv-russell-targ", "ent-rv-irva"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Targ & Harary, The Mind Race (1984); APP & FFG methodological documentation",
+      "agrees_with_hints": ["Puthoff & Targ 1976 precognitive RV trials"],
+      "contradicts_hints": ["Efficient-market skepticism; absence of independently audited hedge-fund returns"]
+    },
+    {
+      "id": "clm-rv-049",
+      "core_question": "time-travel-future",
+      "topic_cluster": "gateway-time-space-entry",
+      "claim_title": "McDonnell speculates oscillating consciousness can bend into time-space",
+      "claim_text": "In the 1983 Gateway Process report, Wayne McDonnell hypothesized that when bodily micro-motions, heart-aorta standing waves, and Hemi-Sync brainwaves lock coherently and approach an abstract Planck-distance oscillation threshold, consciousness 'clicks out' of ordinary spacetime into a non-local 'time-space' dimension capable of perceiving past and future holograms. Mainstream physicists clarify that macroscopic neural oscillations operate tens of orders of magnitude below quantum Planck energies, rendering the physical mechanism purely analogical.",
+      "source_ids": ["src-rv-cia-gateway-1983", "src-rv-bentov-stalking-pendulum"],
+      "entity_ids": ["ent-rv-hemi-sync", "ent-rv-monroe-institute"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA-RDP96-00788R001700210016-5 (1983), 'Click-Out' & 'Time-Space Dimension'",
+      "agrees_with_hints": ["Dewey Larson reciprocal time-space references cited in esoteric lore"],
+      "contradicts_hints": ["Standard quantum-field energy scales and neuroscience"]
+    },
+    {
+      "id": "clm-rv-050",
+      "core_question": "time-travel-future",
+      "topic_cluster": "radin-cardena-meta-analyses",
+      "claim_title": "Radin and Cardeña cite meta-analytic psi significance against skeptics",
+      "claim_text": "Researcher Dean Radin (IONS; The Conscious Universe, 1997; Entangled Minds, 2006) and Lund University psychologist Etzel Cardeña (American Psychologist, 2018) argue that cumulative meta-analyses across presentiment, precognition, ganzfeld telepathy, and remote viewing yield small but consistently positive statistical anomalies difficult to dismiss as pure chance. Mainstream skeptics counter that meta-analysis cannot cure underlying publication bias, questionable research practices, or absence of a reproducible, pre-registered mechanism.",
+      "source_ids": ["src-rv-radin-conscious-universe", "src-rv-radin-entangled-minds", "src-rv-radin-real-magic", "src-rv-cardena-am-psych-2018", "src-rv-cardena-handbook-2015", "src-rv-ions-site"],
+      "entity_ids": ["ent-rv-dean-radin", "ent-rv-jessica-utts", "ent-rv-ray-hyman"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Cardeña, American Psychologist 73(5) (2018), pp. 663–677; Radin (1997, 2006)",
+      "agrees_with_hints": ["Jessica Utts 1995 statistical conclusion", "SSE peer-reviewed discourse"],
+      "contradicts_hints": ["Reber & Alcock critiques; Hyman 1995; Ritchie/Wiseman/French 2012"]
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-rv-monroe-focus-levels",
+      "tradition_name": "Monroe Focus Levels & Non-Physical Geography",
+      "source_ids": [
+        "src-rv-monroe-journeys-oob",
+        "src-rv-monroe-far-journeys",
+        "src-rv-monroe-ultimate-journey",
+        "src-rv-mcknight-cosmic-journeys",
+        "src-rv-monroe-institute-site"
+      ],
+      "spacetime_framework": "Nested experiential frequency bands extending from ordinary waking physical reality (C1) across thought-responsive afterlife zones into trans-terrestrial gathering realms and oversoul clusters.",
+      "layers": [
+        {
+          "level": "Focus 1 (C1)",
+          "name": "Physical Waking Consciousness",
+          "description": "Ordinary sensory-bound waking reality embedded in linear physical space-time.",
+          "comparable_to": ["3rd Density (Law of One)", "Material world (Physicalism)"]
+        },
+        {
+          "level": "Focus 10",
+          "name": "Mind Awake, Body Asleep",
+          "description": "Deep physiological relaxation where conscious awareness remains alert independent of sensory muscle input.",
+          "comparable_to": ["Yoga nidra", "Hypnagogic threshold"]
+        },
+        {
+          "level": "Focus 12",
+          "name": "Expanded Awareness",
+          "description": "State of broadened subjective perception beyond immediate bodily boundaries, often used for problem-solving and intuitive inquiry.",
+          "comparable_to": ["Access concentration", "Early remote-viewing baseline"]
+        },
+        {
+          "level": "Focus 15",
+          "name": "State of No-Time",
+          "description": "Experiential perception outside linear chronological sequence, described as enabling access to past and probable future impressions.",
+          "comparable_to": ["Time-space (Law of One)", "Mystical timelessness"]
+        },
+        {
+          "level": "Focus 21",
+          "name": "Bridge to Other Energy Systems",
+          "description": "Boundary zone separating physical Earth time-space from nonphysical afterlife and extraterrestrial awareness bands.",
+          "comparable_to": ["Astral threshold", "Bardo entry"]
+        },
+        {
+          "level": "Focus 24–26",
+          "name": "Belief System Territories",
+          "description": "Consensus thought-responsive zones built and inhabited by departed souls sharing rigid religious, cultural, or ideological dogmas.",
+          "comparable_to": ["Tibetan bardo projections", "Swedenborgian lower heavens"]
+        },
+        {
+          "level": "Focus 27",
+          "name": "The Park / Reception Center",
+          "description": "Collaborative human-maintained afterlife center for healing, rest, life review, orientation, and education prior to onward transitions.",
+          "comparable_to": ["Michael Newton LBL orientation zones", "NDE heavenly gardens"]
+        },
+        {
+          "level": "Focus 34/35",
+          "name": "The Gathering",
+          "description": "Vast trans-terrestrial focal zone where diverse non-human and cosmic observers allegedly convene to witness major Earth transitions.",
+          "comparable_to": ["Confederation planetary councils (Law of One)", "Galactic observers"]
+        },
+        {
+          "level": "Focus 42",
+          "name": "The I-There Cluster",
+          "description": "Oversoul identity matrix aggregating multiple human lifetimes and experiential memory probes into a larger unified gestalt.",
+          "comparable_to": ["Seth 'Entity' gestalt", "Higher Self / Oversoul"]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-rv-gateway-holographic",
+      "tradition_name": "McDonnell 1983 Gateway Holographic / Cosmic Egg Model",
+      "source_ids": [
+        "src-rv-cia-gateway-1983",
+        "src-rv-gateway-page-25-recovery",
+        "src-rv-bentov-stalking-pendulum"
+      ],
+      "spacetime_framework": "Toroidal 'Cosmic Egg' universal energy hologram emerging from a timeless Absolute, navigated via frequency-following hemispheric coherence and speculative Planck-scale oscillation.",
+      "layers": [
+        {
+          "level": "1",
+          "name": "Physical Matter & Biological Transducer",
+          "description": "Human body whose heart-aorta standing wave (~7 Hz micro-motion, cited from Bentov) acts as an oscillating resonator coupled to Earth's ionosphere.",
+          "comparable_to": ["Subtle-body bio-oscillator", "Kundalini biomedical analog"]
+        },
+        {
+          "level": "2",
+          "name": "Hemi-Sync & Brainwave Coherence",
+          "description": "Binaural beats align left and right hemispheric EEG waveforms into unified low-frequency coherence, quieting analytical left-brain interference (highlighted on recovered Page 25).",
+          "comparable_to": ["Samadhi concentration", "CRV AOL suppression"]
+        },
+        {
+          "level": "3",
+          "name": "Energy Grid & Universal Hologram",
+          "description": "Physical reality interpreted (after Bohm/Pribram) as an interference pattern projected across interacting energy matrices where every fragment encodes the whole.",
+          "comparable_to": ["David Bohm implicate order", "Michael Talbot Holographic Universe"]
+        },
+        {
+          "level": "4",
+          "name": "Time-Space Dimension ('Click-Out')",
+          "description": "Speculative nonlocal realm entered when coherent consciousness oscillates past the Planck threshold, allowing apparent bilocation and access to past/future holographic records.",
+          "comparable_to": ["Akashic record", "Monroe Focus 15–21"]
+        },
+        {
+          "level": "5",
+          "name": "The Absolute & Cosmic Egg Torus",
+          "description": "Boundless, timeless ocean of energy in stasis cycling outward and back through white/black-hole-like poles in a vast toroidal Cosmic Egg.",
+          "comparable_to": ["Itzhak Bentov torus universe", "Advaita Brahman / Tao"]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-rv-campbell-lcs",
+      "tradition_name": "Thomas Campbell's Larger Consciousness System (My Big TOE)",
+      "source_ids": [
+        "src-rv-campbell-my-big-toe"
+      ],
+      "spacetime_framework": "Nonphysical, finite digital information system executing probabilistic virtual realities to lower consciousness entropy across iterative avatar lifetimes.",
+      "layers": [
+        {
+          "level": "1",
+          "name": "Physical Matter Reality (PMR)",
+          "description": "Computed, rule-based probabilistic Virtual Reality simulation rendered strictly to conscious observers rather than existing as independent solid matter.",
+          "comparable_to": ["Nick Bostrom simulation hypothesis", "Donald Hoffman interface desktop"]
+        },
+        {
+          "level": "2",
+          "name": "Free Will Awareness Unit (FWAU)",
+          "description": "Active avatar-level point of decision-making embedded within PMR, making moral choices between fear (high entropy) and love (low entropy).",
+          "comparable_to": ["Incarnate ego / mind-body-spirit complex"]
+        },
+        {
+          "level": "3",
+          "name": "Individuated Unit of Consciousness (IUOC)",
+          "description": "Enduring nonphysical sub-system persisting across multiple avatar incarnations and retaining cumulative entropy-reduction progress.",
+          "comparable_to": ["Higher Self / soul", "Monroe I-There fragment"]
+        },
+        {
+          "level": "4",
+          "name": "Nonphysical Matter Reality (NPMR)",
+          "description": "Alternative virtual reality frames accessible via OBE, lucid dreaming, meditation, or remote viewing outside PMR's strict physical ruleset.",
+          "comparable_to": ["Monroe Focus 12–27", "Astral / bardo realms"]
+        },
+        {
+          "level": "5",
+          "name": "Larger Consciousness System (LCS)",
+          "description": "Fundamental evolving informational source from which all virtual realities, probabilistic databases, and individuated consciousness units emerge.",
+          "comparable_to": ["Bernardo Kastrup Mind-at-Large", "Plotinus The One"]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-rv-crv-signal-line",
+      "tradition_name": "CRV Stages I–VI & Signal-Line / AOL Architecture",
+      "source_ids": [
+        "src-rv-crv-manual-1985",
+        "src-rv-crv-three-year-1983",
+        "src-rv-smith-reading-enemys-mind",
+        "src-rv-buchanan-seventh-sense"
+      ],
+      "spacetime_framework": "Operational cognitive-protocol hierarchy designed to extract blind target data from an hypothesized nonlocal 'signal line' while segregating analytical noise.",
+      "layers": [
+        {
+          "level": "Stage I",
+          "name": "Ideogram & Major Gestalts",
+          "description": "Rapid pen-stroke reflex triggered by blind coordinates, decoded into primary structural categories (land, water, structure, energy, motion).",
+          "comparable_to": ["Subconscious motor cueing", "First-impression intuition"]
+        },
+        {
+          "level": "Stage II",
+          "name": "Sensory Impressions",
+          "description": "Collection of low-level raw sensory descriptors (textures, temperatures, sounds, tastes, colors, smells) without naming objects.",
+          "comparable_to": ["Phenomenological reduction"]
+        },
+        {
+          "level": "Stage III",
+          "name": "Dimensional Sketching",
+          "description": "Freehand spatial layouts capturing relative distances, vectors, slopes, and site geography from raw gestalts.",
+          "comparable_to": ["Cognitive mapping"]
+        },
+        {
+          "level": "Stage IV",
+          "name": "Emotional, Aesthetic & Intangible Matrix",
+          "description": "Structured multi-column table tracking emotions, intangible concepts, target purposes, and explicit AOL/Break flags.",
+          "comparable_to": ["L/L Research distortion filtering"]
+        },
+        {
+          "level": "Stage V",
+          "name": "Data Interrogation",
+          "description": "Controlled questioning of previously recorded matrix terms to coax additional latent detail from unconscious memory.",
+          "comparable_to": ["Free-association probing"]
+        },
+        {
+          "level": "Stage VI",
+          "name": "3D Physical Modeling & Timelines",
+          "description": "Construction of tactile clay or physical models and sequential site-timeline layouts to resolve complex architectural or event targets.",
+          "comparable_to": ["Externalized spatial reasoning"]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-rv-001",
+      "era_bucket": "lost-earth-epochs",
+      "date_label": "c. 1,000,000 B.C. (alleged RV target)",
+      "sort_order": -1000000,
+      "title": "Alleged Ancient Mars Civilization Epoch (CIA Mars Session Target)",
+      "description": "Target epoch specified on the sealed card in the May 22, 1984 CIA remote viewing transcript (CIA-RDP96-00788R001900760001-9), describing megalithic pyramids, dust storms, a dying atmosphere, and tall humanoid figures. Planetary science dates Mars's thick atmosphere and habitable surface billions of years earlier.",
+      "tradition": "CIA Star Gate / Esoteric RV",
+      "source_ids": ["src-rv-cia-mars-1984"],
+      "entity_ids": ["ent-rv-mars-cydonia-1mbc", "ent-rv-joseph-mcmoneagle"]
+    },
+    {
+      "id": "tl-rv-002",
+      "era_bucket": "lost-earth-epochs",
+      "date_label": "c. 10,500 B.C. (alleged RV targets)",
+      "sort_order": -10500,
+      "title": "Alleged Atlantis & Pre-Dynastic Giza Targets in Civilian RV",
+      "description": "Farsight Institute public remote viewing projects (2014 Great Pyramid; 2016 revised Atlantis) allege advanced pre-cataclysmic engineering and non-tomb pyramid technologies prior to Dynastic Egypt. Neither project possesses independent empirical verification, and mainstream archaeology places Giza construction circa 2560 BCE.",
+      "tradition": "Farsight Institute / Scientific Remote Viewing",
+      "source_ids": ["src-rv-farsight-atlantis", "src-rv-farsight-great-pyramid"],
+      "entity_ids": ["ent-rv-farsight-institute", "ent-rv-courtney-brown"]
+    },
+    {
+      "id": "tl-rv-003",
+      "era_bucket": "modern-era",
+      "date_label": "1971",
+      "sort_order": 1971,
+      "title": "Robert Monroe Publishes Journeys Out of the Body",
+      "description": "Radio executive Robert A. Monroe published his foundational first-person account of spontaneous out-of-body experiences occurring since 1958, establishing the conceptual framework and outreach network that evolved into The Monroe Institute and Hemi-Sync audio technology.",
+      "tradition": "Monroe Institute / OBE Exploration",
+      "source_ids": ["src-rv-monroe-journeys-oob", "src-rv-monroe-institute-site"],
+      "entity_ids": ["ent-rv-robert-monroe", "ent-rv-monroe-institute"]
+    },
+    {
+      "id": "tl-rv-004",
+      "era_bucket": "modern-era",
+      "date_label": "1972",
+      "sort_order": 1972,
+      "title": "DIA USSR Psi Assessment & Launch of SRI Remote Viewing Research",
+      "description": "Following the July 1972 DIA report Controlled Offensive Behavior – USSR (ST-CS-01-169-72) warning of Soviet psychotronics research, physicists Russell Targ and Harold Puthoff initiated CIA-funded remote viewing investigations at Stanford Research Institute with Ingo Swann.",
+      "tradition": "U.S. Government / SRI International",
+      "source_ids": ["src-rv-dia-controlled-offensive-ussr", "src-rv-cia-foia-reading-room", "src-rv-may-marwaha-stargate-archives"],
+      "entity_ids": ["ent-rv-sri-international", "ent-rv-stargate-project", "ent-rv-russell-targ", "ent-rv-hal-puthoff", "ent-rv-ingo-swann"]
+    },
+    {
+      "id": "tl-rv-005",
+      "era_bucket": "modern-era",
+      "date_label": "April 1973",
+      "sort_order": 1973,
+      "title": "Ingo Swann's Jupiter Probe Session & Pat Price's Four Bases Dossier",
+      "description": "On April 27, 1973, Ingo Swann remote-viewed Jupiter and sketched planetary rings six years before Voyager 1 photographed them (alongside inaccurate solid-surface impressions). The same year, Pat Price compiled notes alleging four subterranean non-human bases inside Mount Hayes, Mount Perdido, Mount Inyangani, and Mount Ziel.",
+      "tradition": "SRI Early Remote Viewing",
+      "source_ids": ["src-rv-swann-jupiter-1973", "src-rv-price-four-bases-project-8200"],
+      "entity_ids": ["ent-rv-ingo-swann", "ent-rv-pat-price", "ent-rv-mount-hayes"]
+    },
+    {
+      "id": "tl-rv-006",
+      "era_bucket": "modern-era",
+      "date_label": "October 1974",
+      "sort_order": 1974,
+      "title": "Targ & Puthoff Publish Landmark Nature Paper",
+      "description": "Nature published 'Information Transmission Under Conditions of Sensory Shielding' (Vol. 251, pp. 602–607) detailing SRI experiments with Pat Price and Uri Geller. The paper ignited decades of methodological debate after Marks and Kammann identified cueing leakage in early transcripts.",
+      "tradition": "Empirical Parapsychology / Skeptical Debate",
+      "source_ids": ["src-rv-targ-puthoff-nature-1974", "src-rv-marks-kammann-psychic"],
+      "entity_ids": ["ent-rv-sri-international", "ent-rv-russell-targ", "ent-rv-hal-puthoff", "ent-rv-pat-price"]
+    },
+    {
+      "id": "tl-rv-007",
+      "era_bucket": "modern-era",
+      "date_label": "1975 (published 1998)",
+      "sort_order": 1975,
+      "title": "Alleged 'Mr. Axelrod' Lunar Far-Side Session",
+      "description": "In his 1998 book Penetration, Ingo Swann alleged he was recruited in early 1975 by a covert operative named 'Mr. Axelrod' to remote-view domes, pyramids, and mining entities on the far side of the Moon. No declassified record or lunar imaging corroborates the story.",
+      "tradition": "Esoteric RV Lore / Unverified Memoir",
+      "source_ids": ["src-rv-swann-penetration"],
+      "entity_ids": ["ent-rv-ingo-swann"]
+    },
+    {
+      "id": "tl-rv-008",
+      "era_bucket": "modern-era",
+      "date_label": "1979",
+      "sort_order": 1979,
+      "title": "Founding of Princeton PEAR Lab & Voyager 1 Jupiter Ring Discovery",
+      "description": "Robert Jahn and Brenda Dunne founded the Princeton Engineering Anomalies Research (PEAR) Lab to collect multi-decade Random Event Generator (REG) and remote-perception data. The same year, NASA's Voyager 1 probe confirmed Jupiter's faint ring system, retroactively boosting interest in Swann's 1973 sketch.",
+      "tradition": "Empirical Parapsychology / Space Exploration",
+      "source_ids": ["src-rv-pear-margins-of-reality", "src-rv-pear-icrl-archive", "src-rv-swann-jupiter-1973"],
+      "entity_ids": ["ent-rv-pear-lab", "ent-rv-ingo-swann"]
+    },
+    {
+      "id": "tl-rv-009",
+      "era_bucket": "modern-era",
+      "date_label": "June 9, 1983",
+      "sort_order": 1983,
+      "title": "U.S. Army INSCOM Gateway Process Report Completed",
+      "description": "Lt. Col. Wayne M. McDonnell submitted 'Analysis and Assessment of Gateway Process' (CIA-RDP96-00788R001700210016-5), synthesizing Hemi-Sync binaural beats, Itzhak Bentov's biomedical torus model, and holographic universe analogies to assess The Monroe Institute's program. The report was declassified in 2003.",
+      "tradition": "U.S. Army INSCOM / Monroe Institute",
+      "source_ids": ["src-rv-cia-gateway-1983", "src-rv-bentov-stalking-pendulum"],
+      "entity_ids": ["ent-rv-hemi-sync", "ent-rv-monroe-institute", "ent-rv-robert-monroe"]
+    },
+    {
+      "id": "tl-rv-010",
+      "era_bucket": "modern-era",
+      "date_label": "May 22, 1984",
+      "sort_order": 1984,
+      "title": "CIA 'Mars Exploration' Remote Viewing Session Recorded",
+      "description": "A viewer widely identified as Joseph W. McMoneagle participated in an experimental session targeting Mars circa 1 million B.C., guided via latitude/longitude coordinates. Declassified in the CREST archive, the nine-page transcript became one of the most widely shared documents in the CIA reading room.",
+      "tradition": "CIA/INSCOM Remote Viewing",
+      "source_ids": ["src-rv-cia-mars-1984", "src-rv-mcmoneagle-mind-trek"],
+      "entity_ids": ["ent-rv-mars-cydonia-1mbc", "ent-rv-joseph-mcmoneagle", "ent-rv-stargate-project"]
+    },
+    {
+      "id": "tl-rv-011",
+      "era_bucket": "modern-era",
+      "date_label": "1985",
+      "sort_order": 1985,
+      "title": "Monroe Publishes Far Journeys & SRI Codifies CRV Stages I–VI",
+      "description": "In 1985, Robert Monroe released Far Journeys—introducing Focus 24–26, Focus 34/35 ('The Gathering'), and Chapter 12's 'loosh' rote—while SRI International completed its working manual Coordinate Remote Viewing Stages I–VI and Beyond (CIA-RDP96-00788R001000400001-7).",
+      "tradition": "Monroe Institute / SRI CRV",
+      "source_ids": ["src-rv-monroe-far-journeys", "src-rv-crv-manual-1985"],
+      "entity_ids": ["ent-rv-robert-monroe", "ent-rv-loosh", "ent-rv-focus-levels", "ent-rv-crv", "ent-rv-ingo-swann"]
+    },
+    {
+      "id": "tl-rv-012",
+      "era_bucket": "modern-era",
+      "date_label": "1995",
+      "sort_order": 1995,
+      "title": "AIR Evaluation, Utts–Hyman Debate & Star Gate Termination",
+      "description": "Following congressional transfer of Star Gate to the CIA, AIR released its evaluation (CIA-RDP96-00791R000200180006-4) featuring opposing analyses by Jessica Utts and Ray Hyman. Concluding remote viewing lacked actionable intelligence utility, the CIA shut down the 23-year program and began declassifying archives.",
+      "tradition": "CIA / AIR / Empirical Evaluation",
+      "source_ids": ["src-rv-air-evaluation-1995", "src-rv-utts-assessment-1995", "src-rv-hyman-evaluation-1995"],
+      "entity_ids": ["ent-rv-air", "ent-rv-stargate-project", "ent-rv-saic", "ent-rv-jessica-utts", "ent-rv-ray-hyman", "ent-rv-edwin-may"]
+    },
+    {
+      "id": "tl-rv-013",
+      "era_bucket": "modern-era",
+      "date_label": "1998",
+      "sort_order": 1998,
+      "title": "Global Consciousness Project Launches & McMoneagle Time Machine Published",
+      "description": "Former PEAR researcher Roger Nelson established the Global Consciousness Project's international RNG network to monitor potential coherence anomalies during global events. The same year, Joseph McMoneagle published The Ultimate Time Machine, exploring precognitive remote viewing and 21st-century forecasts.",
+      "tradition": "Empirical Parapsychology / Precognitive RV",
+      "source_ids": ["src-rv-gcp-noosphere-site", "src-rv-nelson-connected-2019", "src-rv-mcmoneagle-time-machine"],
+      "entity_ids": ["ent-rv-gcp", "ent-rv-pear-lab", "ent-rv-joseph-mcmoneagle"]
+    },
+    {
+      "id": "tl-rv-014",
+      "era_bucket": "modern-era",
+      "date_label": "2011–2012",
+      "sort_order": 2011,
+      "title": "Daryl Bem JPSP Precognition Paper & Failed Pre-Registered Replications",
+      "description": "Daryl Bem's 2011 JPSP paper reported statistically significant retroactive cognition across nine experiments (mean d ≈ 0.22). In 2012, Ritchie, Wiseman, and French published three failed pre-registered exact replications in PLoS ONE, accelerating psychology's replication-crisis reforms.",
+      "tradition": "Empirical Parapsychology / Skeptical Replication",
+      "source_ids": ["src-rv-bem-feeling-future-2011", "src-rv-ritchie-wiseman-french-2012"],
+      "entity_ids": ["ent-rv-richard-wiseman"]
+    },
+    {
+      "id": "tl-rv-015",
+      "era_bucket": "modern-era",
+      "date_label": "April 8, 2021",
+      "sort_order": 2021,
+      "title": "Recovery of Missing Page 25 of the 1983 Gateway Report",
+      "description": "Eighteen years after the CIA released the 1983 Gateway Process PDF without Page 25, The Monroe Institute located the original page in its Faber, Virginia archives and shared it with Vice reporter Thobey Campion. Its text addressed left-brain analytical limits and holistic consciousness integration rather than covert secrets.",
+      "tradition": "Declassified Archives / Media Investigation",
+      "source_ids": ["src-rv-gateway-page-25-recovery", "src-rv-cia-gateway-1983"],
+      "entity_ids": ["ent-rv-monroe-institute", "ent-rv-hemi-sync"]
+    },
+    {
+      "id": "tl-rv-016",
+      "era_bucket": "future-horizon",
+      "date_label": "21st Century (McMoneagle & FFG probabilistic horizon)",
+      "sort_order": 2050,
+      "title": "Probabilistic Future-Viewing Horizons & Ongoing ARV Forecasting",
+      "description": "Contemporary forecasting collectives (APP, FFG) and McMoneagle's probabilistic future model treat upcoming decades as branching probability spaces accessible via precognitive remote viewing. Skeptics point out that specific long-range RV predictions historically suffer poor hit rates and lack externally audited financial or scientific track records.",
+      "tradition": "Precognitive RV / ARV Communities",
+      "source_ids": ["src-rv-mcmoneagle-time-machine", "src-rv-applied-precog-site", "src-rv-ffg-site"],
+      "entity_ids": ["ent-rv-joseph-mcmoneagle", "ent-rv-irva"]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-rv-001",
+      "title": "Genealogy of 'Loosh': Gurdjieff's 'Food for the Moon' → Monroe (1985) → Farsight Death Traps & Prison-Planet Lore",
+      "level": 5,
+      "summary": "Tracing Robert Monroe's 1985 'loosh' rote (Far Journeys, Ch. 12) reveals a striking memetic transformation across four domains. While thematically echoing G.I. Gurdjieff's 1915 metaphor of humanity serving as 'food for the moon,' Monroe explicitly flagged his rote as unverified hearsay and concluded that love—not suffering—represents the purest, highest-grade loosh. In the 2000s–2020s, the term merged with Sethian Gnostic Archon mythology and Lawrence R. Spencer's fiction-disclaimed 2008 book Alien Interview (introducing Scientology-derived 'IS-BE' terminology) inside Farsight's unverified 'Death Traps' RV project. Online forums such as r/EscapingPrisonPlanet subsequently hardened an ambiguous allegorical text into literal dystopian soul-harvesting dogma.",
+      "newly_discovered_sources": [
+        "G.I. Gurdjieff / P.D. Ouspensky, In Search of the Miraculous (1915 lectures, pub. 1949)",
+        "Apocryphon of John (Nag Hammadi Codex II, Sethian Gnostic text)",
+        "Lawrence R. Spencer, Alien Interview (2008, fiction-disclaimed)"
+      ],
+      "linked_domains": [
+        "02-remote-viewing",
+        "05-ancient-myth",
+        "06-esotericism",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-rv-loosh",
+        "ent-rv-robert-monroe",
+        "ent-rv-farsight-institute",
+        "ent-rv-death-traps-isbe"
+      ]
+    },
+    {
+      "id": "rh-rv-002",
+      "title": "Missing Page 25 & Bentov's Torus Model: Case Study in Declassified Mythology",
+      "level": 5,
+      "summary": "The 1983 U.S. Army Gateway Process report (CIA-RDP96-00788R001700210016-5) bridges esoteric cosmology and government bureaucracy via direct citation of Itzhak Bentov's Stalking the Wild Pendulum (1977) biomedical aorta-oscillation and Cosmic Egg torus diagrams. When the CIA released the PDF in 2003 missing Page 25, online communities projected elaborate astral-weapon and censorship theories into the gap for 18 years. The Monroe Institute's April 2021 recovery of Page 25 demonstrated how ordinary archival omissions generate self-reinforcing mythology: the missing sheet simply continued McDonnell's prose on analytical left-brain limits and holistic consciousness.",
+      "newly_discovered_sources": [
+        "Thobey Campion, 'Found: Page 25 of the CIA's Gateway Report on Astral Projection,' Vice (April 8, 2021)",
+        "Itzhak Bentov, Stalking the Wild Pendulum (1977), torus oscillation diagrams"
+      ],
+      "linked_domains": [
+        "02-remote-viewing",
+        "06-esotericism",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-rv-hemi-sync",
+        "ent-rv-monroe-institute",
+        "ent-rv-robert-monroe"
+      ]
+    },
+    {
+      "id": "rh-rv-003",
+      "title": "Analytical Overlay (AOL) vs. Channeled 'Instrument Distortion': Cognitive Noise Models",
+      "level": 5,
+      "summary": "Both military Coordinate Remote Viewing (CRV) and disciplined channeling collectives independently formulated formal error-management models to isolate raw anomalous impressions from conscious confabulation. Ingo Swann's SRI manual introduced 'Analytical Overlay' (AOL) and explicit stage-table break columns to quarantine premature guessing, closely paralleling L/L Research's concept of 'instrument distortion' and 'tuning' challenges described in channeling handbooks. Comparative cognitive analysis illuminates a shared boundary problem: distinguishing genuine anomalous perception from unconscious expectation bias, cultural scripts, and post-hoc narrative elaboration.",
+      "newly_discovered_sources": [
+        "L/L Research, A Channeling Handbook (cross-domain reference from 01-channeling)",
+        "Paul H. Smith, Reading the Enemy's Mind (2005), AOL breakout taxonomy"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-rv-crv",
+        "ent-rv-ingo-swann",
+        "ent-rv-paul-h-smith"
+      ]
+    },
+    {
+      "id": "rh-rv-004",
+      "title": "The Utts–Hyman Statistical Divide & Psychology's Pre-Registration Replication Crisis",
+      "level": 5,
+      "summary": "Comparing the 1995 AIR evaluation (Jessica Utts vs. Ray Hyman) with the 2011–2012 Daryl Bem JPSP controversy highlights how anomalous-cognition debates directly reshaped mainstream experimental methodology. Both Utts (reviewing SAIC's 10 studies, d ≈ 0.34–0.38) and Bem (nine experiments, d ≈ 0.22) showed that standard null-hypothesis significance testing alone cannot settle extraordinary claims when independent inter-laboratory replication fails (as in Ritchie, Wiseman, and French's 2012 PLoS ONE pre-registered null results). Consequently, parapsychology became an unlikely crucible accelerating pre-registration, open-data standards, and skeptical meta-analytic auditing across psychology.",
+      "newly_discovered_sources": [
+        "Etzel Cardeña, 'The Experimental Evidence for Parapsychological Phenomena,' American Psychologist (2018)",
+        "Simmons, Nelson & Simonsohn, 'False-Positive Psychology,' Psychological Science (2011)"
+      ],
+      "linked_domains": [
+        "02-remote-viewing"
+      ],
+      "linked_entity_ids": [
+        "ent-rv-jessica-utts",
+        "ent-rv-ray-hyman",
+        "ent-rv-richard-wiseman",
+        "ent-rv-saic",
+        "ent-rv-air"
+      ]
+    },
+    {
+      "id": "rh-rv-005",
+      "title": "Ancient Mars (1M B.C.) & Lunar 'Axelrod' Sessions: Cross-Domain Convergence vs. Cultural Contagion",
+      "level": 5,
+      "summary": "The declassified May 22, 1984 Mars transcript (CIA-RDP96-00788R001900760001-9) and Ingo Swann's unverified 1998 Penetration memoir ('Mr. Axelrod' lunar far-side bases) serve as prime test cases comparing cross-tradition convergence against shared pop-cultural borrowing. The Mars transcript's motifs—megalithic pyramids, dying atmosphere, tall shadow figures seeking escape—echo channeled Martian catastrophe narratives (such as Law of One Session 9) and later Farsight projects. Meanwhile, Swann's 1973 Jupiter ring mention is frequently drifted online onto Pat Price, illustrating how oral transmission blurs provenance across government archives, UFO lore, and Secret Space Program myths.",
+      "newly_discovered_sources": [
+        "NASA Mars Reconnaissance Orbiter HiRISE imagery of Cydonia Mensae",
+        "NASA Lunar Reconnaissance Orbiter far-side archive"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "03-ufo-crashes",
+        "05-ancient-myth",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-rv-mars-cydonia-1mbc",
+        "ent-rv-joseph-mcmoneagle",
+        "ent-rv-ingo-swann",
+        "ent-rv-pat-price",
+        "ent-rv-courtney-brown"
+      ]
+    },
+    {
+      "id": "rh-rv-006",
+      "title": "Operational vs. Esoteric Schism in Modern Remote Viewing & IS-BE Memetic Lineage",
+      "level": 5,
+      "summary": "Post-1995 civilian remote viewing exhibits a pronounced epistemic schism between verification-oriented operational practitioners and spectacle-driven esoteric media. Organizations such as IRVA, RemoteViewed.com, and former Fort Meade trainers emphasize blind protocol integrity, verifiable ground truth, and acknowledging hit/miss rates—distancing themselves from Farsight Institute targets involving unverifiable Galactic Federation politics, Atlantis, and Death Traps. Tracking how Scientology's 'IS-BE' vocabulary migrated through Alien Interview (2008) into supposedly blind Farsight documentaries illustrates how target-selection culture and online media ecosystems create strong risk of memetic contamination.",
+      "newly_discovered_sources": [
+        "IRVA Ethical Guidelines & Standards for Remote Viewing",
+        "Daz Smith, RemoteViewed.com historical provenance audits (Jupiter/Price & Project 8200)"
+      ],
+      "linked_domains": [
+        "02-remote-viewing",
+        "03-ufo-crashes",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-rv-irva",
+        "ent-rv-farsight-institute",
+        "ent-rv-courtney-brown",
+        "ent-rv-death-traps-isbe",
+        "ent-rv-edwin-may"
+      ]
+    }
+  ]
+}

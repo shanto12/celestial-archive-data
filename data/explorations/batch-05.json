@@ -1,0 +1,443 @@
+{
+  "batch_id": "batch-05",
+  "category": "Hidden Practices, Biology & Non-Human Earth Minds",
+  "topics": [
+    {
+      "id": "exp-24-kundalini-spiritual-emergency",
+      "number": 24,
+      "slug": "exp-24-kundalini-spiritual-emergency",
+      "category": "Hidden Practices, Biology & Non-Human Earth Minds",
+      "question": "Is kundalini awakening a genuine evolutionary energy and subtle-body process, or a psychiatric crisis that mystical language relabels?",
+      "short_title": "Kundalini, Subtle Bodies & Spiritual Emergencies",
+      "why_it_emerged": "Mystical traditions (Tantra, Taoist inner alchemy), 20th-century healers and psychedelic-era psychotherapists all independently describe the same pattern: heat, rising energy, visions, and sometimes breakdown. The corpus keeps returning to the question of how to tell transcendence from psychosis.",
+      "corpus_consensus": "The corpus broadly treats kundalini as a real, recurrent experiential syndrome that follows a recognisable pattern across Hindu, Taoist and modern Western reports. Sources agree it can be destabilising and that context, preparation and support matter. They differ on whether it is a literal energy, a metaphor for neurophysiology, or a pathology.",
+      "who_said_what": [
+        {
+          "voice": "Gopi Krishna",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Describes his own 1937 awakening as a biological, evolutionary energy that rewires the brain, and warns it nearly destroyed him without guidance.",
+          "source_id": "src-my-gopi-krishna-kundalini"
+        },
+        {
+          "voice": "Arthur Avalon (Woodroffe)",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Presents the classical Tantric account of kundalini coiled at the base and rising through the six cakras to union.",
+          "source_id": "src-my-woodroffe-serpent-power"
+        },
+        {
+          "voice": "Richard Wilhelm / C. G. Jung",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Taoist 'circulation of the light' is a parallel inner-alchemical practice; Jung reads it psychologically as individuation, with cautions for Western practitioners.",
+          "source_id": "src-my-wilhelm-jung-golden-flower"
+        },
+        {
+          "voice": "Stanislav Grof",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Holotropic breathwork can trigger kundalini-like states; he frames crises as 'spiritual emergencies' to be supported, not suppressed.",
+          "source_id": "src-ps-grof-holotropic-breathwork"
+        },
+        {
+          "voice": "Barbara Brennan",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Treats chakras and the human energy field as perceivable layers; kundalini surges are blockages or openings to be worked with by healers.",
+          "source_id": "src-my-brennan-hands-of-light"
+        },
+        {
+          "voice": "Bruce Greyson",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Finds near-death experiencers frequently show symptoms matching a 'physio-kundalini syndrome', linking NDE aftereffects to kundalini.",
+          "source_id": "src-my-greyson-physio-kundalini-1993"
+        },
+        {
+          "voice": "Evelyn Underhill",
+          "domain_id": "06-esotericism",
+          "take": "Western mystical tradition records comparable purgative crises of ecstasy and darkness, suggesting the pattern is not uniquely Eastern.",
+          "source_id": "src-es-r4-underhill-mysticism"
+        }
+      ],
+      "key_agreements": [
+        "Kundalini-like symptoms recur across cultures and eras with similar sequences.",
+        "Preparation, teacher and support strongly shape outcomes.",
+        "Psychosis and awakening can look alike and need careful differential assessment."
+      ],
+      "key_contradictions": [
+        "Literal subtle-body energy (Avalon, Brennan) vs psychological symbol (Jung) vs neurophysiology (Greyson, Sannella).",
+        "Grof and Sannella normalise crises; conventional psychiatry may see only pathology.",
+        "Gopi Krishna sees it as a species-wide evolutionary mechanism; traditions treat it as a rare, taught path."
+      ],
+      "external_context": "No instrument has detected cakras or nadis. The DSM added 'religious or spiritual problem' as a non-disorder category, partly influenced by the spiritual emergence movement. Meditation-adverse-effects research (e.g. Lindahl and Britton) documents kundalini-like distress in practitioners.",
+      "linked_domains": [
+        "06-esotericism",
+        "10-psychedelics-shamanism",
+        "13-mysticism-astral-energy"
+      ],
+      "linked_entity_ids": [
+        "ent-my-gopi-krishna",
+        "ent-my-kundalini-shakti",
+        "ent-my-chakra-nadi-system",
+        "ent-ps-stanislav-grof",
+        "ent-nd-bruce-greyson",
+        "ent-ca-exp-carl-jung"
+      ],
+      "cited_source_ids": [
+        "src-es-r4-underhill-mysticism",
+        "src-my-brennan-hands-of-light",
+        "src-my-gopi-krishna-kundalini",
+        "src-my-greyson-physio-kundalini-1993",
+        "src-my-wilhelm-jung-golden-flower",
+        "src-my-woodroffe-serpent-power",
+        "src-ps-grof-holotropic-breathwork"
+      ]
+    },
+    {
+      "id": "exp-25-dmt-vs-nde-phenomenology",
+      "number": 25,
+      "slug": "exp-25-dmt-vs-nde-phenomenology",
+      "category": "Hidden Practices, Biology & Non-Human Earth Minds",
+      "question": "Why do DMT experiences and near-death experiences converge so strongly, and where do they diverge?",
+      "short_title": "DMT vs. Near-Death Experiences",
+      "why_it_emerged": "Strassman's 'spirit molecule' hypothesis and reports of tunnels, light and entities in both states led researchers to compare them directly, notably via a 2018 questionnaire study.",
+      "corpus_consensus": "The corpus agrees on striking phenomenological overlap (light, entities, ego dissolution, sense of realness). It splits on what that implies: a shared brain mechanism that produces NDE-like states, or a shared access route to a non-ordinary reality.",
+      "who_said_what": [
+        {
+          "voice": "Christopher Timmermann et al.",
+          "domain_id": "07-afterlife-nde",
+          "take": "Compared DMT experiences with NDE reports using the Greyson scale; DMT scores were significantly similar, more than other psychedelics.",
+          "source_id": "src-nd-timmermann-dmt-nde-2018"
+        },
+        {
+          "voice": "Rick Strassman",
+          "domain_id": "07-afterlife-nde",
+          "take": "Proposes endogenous DMT may be released at birth, death and mystical states; volunteers reported contact with entities.",
+          "source_id": "src-nd-strassman-dmt-2000"
+        },
+        {
+          "voice": "Andrew Gallimore",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Treats DMT space as a model of how the brain builds reality, and takes seriously the possibility of an interactive realm.",
+          "source_id": "src-ps-gallimore-death-by-astonishment"
+        },
+        {
+          "voice": "Bruce Greyson",
+          "domain_id": "07-afterlife-nde",
+          "take": "His scale defines NDE features and is the metric used to compare DMT to NDEs.",
+          "source_id": "src-nd-greyson-scale-1983"
+        },
+        {
+          "voice": "David Luke",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Places DMT and NDE within exceptional human experiences, arguing against reducing them to hallucination.",
+          "source_id": "src-ps-luke-otherworlds"
+        },
+        {
+          "voice": "Martial et al.",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Large-scale comparison of NDEs with drug states finds ketamine and DMT-like profiles closest, but not identical.",
+          "source_id": "src-ps-martial-neurochemical-nde-2019"
+        },
+        {
+          "voice": "Kenneth Ring",
+          "domain_id": "04-contact-abduction",
+          "take": "Links NDEs to UFO encounters and a shared imaginal-realm sensitivity, framing both as transformative encounters.",
+          "source_id": "src-ca-exp-ring-omega-project-1992"
+        }
+      ],
+      "key_agreements": [
+        "DMT and NDEs share core features: light, entities, sense of hyper-reality, ego loss.",
+        "The mapping is partial, not total.",
+        "Neither state proves the other is real."
+      ],
+      "key_contradictions": [
+        "Reductionists (Timmermann, Martial) read similarity as brain mechanism; Strassman, Luke, Gallimore leave open an external reality.",
+        "DMT lacks the life-review and returning-to-body structure of many NDEs.",
+        "Whether endogenous DMT reaches active levels is unproven (Barker 2018 shows presence, not function)."
+      ],
+      "external_context": "Timmermann et al. 2018 (Frontiers in Psychology) used 13 participants. NDEs occur without any drug, often under cardiac arrest, so the DMT parallel is correlational. Ketamine and other models also score highly.",
+      "linked_domains": [
+        "04-contact-abduction",
+        "07-afterlife-nde",
+        "10-psychedelics-shamanism"
+      ],
+      "linked_entity_ids": [
+        "ent-ps-rick-strassman",
+        "ent-ps-andrew-gallimore",
+        "ent-ps-christopher-timmermann",
+        "ent-nd-bruce-greyson",
+        "ent-ps-david-luke",
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-machine-elves",
+        "ent-nd-greyson-scale"
+      ],
+      "cited_source_ids": [
+        "src-ca-exp-ring-omega-project-1992",
+        "src-nd-greyson-scale-1983",
+        "src-nd-strassman-dmt-2000",
+        "src-nd-timmermann-dmt-nde-2018",
+        "src-ps-gallimore-death-by-astonishment",
+        "src-ps-luke-otherworlds",
+        "src-ps-martial-neurochemical-nde-2019"
+      ]
+    },
+    {
+      "id": "exp-26-spontaneous-remission-mindbody",
+      "number": 26,
+      "slug": "exp-26-spontaneous-remission-mindbody",
+      "category": "Hidden Practices, Biology & Non-Human Earth Minds",
+      "question": "How much of healing is mind-driven: placebo, spontaneous remission, intention, or something nonlocal?",
+      "short_title": "Spontaneous Remission, Placebo & Mind-Over-Matter Healing",
+      "why_it_emerged": "Reports of unexplained recoveries, Cayce's diagnostic trances, PEAR's intention experiments and Dispenza's testimonies all claim that mind affects body, while clinical medicine documents placebo and rare remission.",
+      "corpus_consensus": "The corpus agrees that belief, expectation and intention measurably affect health outcomes in some contexts. It disagrees on whether effects are purely psychobiological or involve direct mind-matter interaction. Claims of curing serious disease by mind alone are the weakest evidenced.",
+      "who_said_what": [
+        {
+          "voice": "Edgar Cayce (A.R.E. archive)",
+          "domain_id": "06-esotericism",
+          "take": "Trance readings gave diagnoses and remedies for thousands; supporters cite case files, critics note poor controls.",
+          "source_id": "src-es-cayce-are-readings-archive"
+        },
+        {
+          "voice": "Jahn & Dunne (PEAR)",
+          "domain_id": "02-remote-viewing",
+          "take": "Report small but persistent intention effects on random devices, suggesting consciousness couples weakly to physical systems.",
+          "source_id": "src-rv-pear-margins-of-reality"
+        },
+        {
+          "voice": "Dean Radin",
+          "domain_id": "02-remote-viewing",
+          "take": "Argues meta-analyses support presentiment and mental influence, which could underlie distant healing.",
+          "source_id": "src-rv-radin-entangled-minds"
+        },
+        {
+          "voice": "Joe Dispenza",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Collects self-reported healings after meditation; evidence is anecdotal and largely uncontrolled.",
+          "source_id": "src-my-dispenza-becoming-supernatural"
+        },
+        {
+          "voice": "ISSSEEM / Subtle Energies journal",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Publishes energy-medicine studies of biofield and intention, often small and mixed in quality.",
+          "source_id": "src-my-issseem-subtle-energies"
+        },
+        {
+          "voice": "Rubik",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Reviews biofield science and notes challenges in measurement and in separating placebo effects.",
+          "source_id": "src-my-rubik-biofield-2015"
+        },
+        {
+          "voice": "Rupert Sheldrake",
+          "domain_id": "02-remote-viewing",
+          "take": "Argues medicine's placebo and expectation effects show mind-body causation that materialism underplays.",
+          "source_id": "src-rv-sheldrake-science-set-free"
+        }
+      ],
+      "key_agreements": [
+        "Expectation and meaning measurably change symptoms such as pain and nausea.",
+        "Rare spontaneous remissions are documented but poorly understood.",
+        "Rigorous controls are the key weakness in most mind-over-matter healing claims."
+      ],
+      "key_contradictions": [
+        "PEAR and Radin claim direct mind-matter effects; mainstream placebo science sees only brain-body pathways.",
+        "Cayce and Dispenza rely on case narratives; clinical research uses blinded trials.",
+        "Effect sizes in PEAR replications were small and contested."
+      ],
+      "external_context": "Placebo effects are real for subjective outcomes (pain, mood) but weak for objective disease progression (Hróbjartsson and Gøtzsche reviews). Spontaneous remission of cancer is very rare, and the Institute of Noetic Sciences maintains a database of cases. PEAR closed in 2007 after replication difficulties.",
+      "linked_domains": [
+        "02-remote-viewing",
+        "06-esotericism",
+        "13-mysticism-astral-energy"
+      ],
+      "linked_entity_ids": [
+        "ent-es-edgar-cayce",
+        "ent-rv-pear-lab",
+        "ent-rv-dean-radin",
+        "ent-rv-rupert-sheldrake",
+        "ent-my-chakra-nadi-system"
+      ],
+      "cited_source_ids": [
+        "src-es-cayce-are-readings-archive",
+        "src-my-dispenza-becoming-supernatural",
+        "src-my-issseem-subtle-energies",
+        "src-my-rubik-biofield-2015",
+        "src-rv-pear-margins-of-reality",
+        "src-rv-radin-entangled-minds",
+        "src-rv-sheldrake-science-set-free"
+      ]
+    },
+    {
+      "id": "exp-27-alchemy-consciousness-tech",
+      "number": 27,
+      "slug": "exp-27-alchemy-consciousness-tech",
+      "category": "Hidden Practices, Biology & Non-Human Earth Minds",
+      "question": "Was alchemy failed metallurgy, or a coded technology for transforming consciousness?",
+      "short_title": "Alchemy, Ormus & the Philosopher's Stone",
+      "why_it_emerged": "Jung revived alchemy as psychology, Fulcanelli framed it as lost sacred science, and modern 'ormus' and monoatomic-gold claims pushed it into supplement culture, so the question is what alchemists actually meant.",
+      "corpus_consensus": "The corpus leans toward alchemy as operating on two levels: material experiments and inner transformation. It agrees the symbolism is real and persistent, but disagrees on whether any literal transmutation was achieved. Ormus claims have the least historical grounding.",
+      "who_said_what": [
+        {
+          "voice": "Carl Jung",
+          "domain_id": "06-esotericism",
+          "take": "Reads alchemical imagery as projections of the psyche's individuation process.",
+          "source_id": "src-es-exp-jung-psychology-alchemy"
+        },
+        {
+          "voice": "Fulcanelli",
+          "domain_id": "06-esotericism",
+          "take": "Claims Gothic cathedrals encode a hermetic alchemical program for those who can read it.",
+          "source_id": "src-es-fulcanelli-mystery-of-cathedrals"
+        },
+        {
+          "voice": "Paracelsus",
+          "domain_id": "06-esotericism",
+          "take": "Redirects alchemy toward medicine (iatrochemistry) while keeping a cosmological frame.",
+          "source_id": "src-es-exp-paracelsus-selected-writings"
+        },
+        {
+          "voice": "Hermetic tradition",
+          "domain_id": "05-ancient-myth",
+          "take": "The Hermetica provides the philosophical roots: 'as above, so below' and spiritual rebirth through knowledge.",
+          "source_id": "src-am-corpus-hermeticum-copenhaver"
+        },
+        {
+          "voice": "The Kybalion",
+          "domain_id": "06-esotericism",
+          "take": "Popularises a seven-principle Hermetic system that modern alchemy-as-inner-work draws upon, though its antiquity is disputed.",
+          "source_id": "src-es-kybalion"
+        },
+        {
+          "voice": "Clark Heinrich",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Proposes alchemical and religious symbolism concealed visionary mushroom use, a speculative claim.",
+          "source_id": "src-ps-clark-heinrich-strange-fruit"
+        },
+        {
+          "voice": "Kryon (channeled)",
+          "domain_id": "01-channeling",
+          "take": "Channeled text recasts alchemy as spiritual-energy transformation of the body.",
+          "source_id": "src-ch-kryon-early-books"
+        }
+      ],
+      "key_agreements": [
+        "Alchemical texts use layered symbolism meant for transformation of the operator.",
+        "Practical laboratory work was real and led to chemistry.",
+        "Jungian reading explains the symbolic persistence."
+      ],
+      "key_contradictions": [
+        "Jung and Fulcanelli: psychological vs literal and esoteric.",
+        "Historians (Principe, Newman) show alchemists did seek literal metals, undermining a purely spiritual reading.",
+        "Ormus and monoatomic gold have no verified historical or chemical support."
+      ],
+      "external_context": "Historians such as Lawrence Principe and William Newman show that early modern alchemy ('chymistry') was serious laboratory science. The 'spiritual alchemy' reading mostly emerged in the 19th century and was amplified by Jung. 'Ormus' derives from David Hudson's 1980s claims about monoatomic elements, which are not supported by chemistry.",
+      "linked_domains": [
+        "01-channeling",
+        "05-ancient-myth",
+        "06-esotericism",
+        "10-psychedelics-shamanism"
+      ],
+      "linked_entity_ids": [
+        "ent-ca-exp-carl-jung",
+        "ent-es-exp-paracelsus",
+        "ent-es-saint-germain",
+        "ent-es-law-of-correspondences",
+        "ent-es-hermetic-order-golden-dawn"
+      ],
+      "cited_source_ids": [
+        "src-am-corpus-hermeticum-copenhaver",
+        "src-ch-kryon-early-books",
+        "src-es-exp-jung-psychology-alchemy",
+        "src-es-exp-paracelsus-selected-writings",
+        "src-es-fulcanelli-mystery-of-cathedrals",
+        "src-es-kybalion",
+        "src-ps-clark-heinrich-strange-fruit"
+      ]
+    },
+    {
+      "id": "exp-28-nonhuman-earth-minds",
+      "number": 28,
+      "slug": "exp-28-nonhuman-earth-minds",
+      "category": "Hidden Practices, Biology & Non-Human Earth Minds",
+      "question": "Are there non-human minds already on Earth that we fail to recognise: plants, cetaceans, cephalopods, even cells?",
+      "short_title": "Plant Intelligence, Cetacean Minds & Non-Human Consciousness",
+      "why_it_emerged": "Searches for extraterrestrial contact tend to overlook the possibility that intelligence is already widespread. Lilly's dolphin work, shamanic plant teachers, and Levin's basal cognition research suggest minds are more distributed than assumed.",
+      "corpus_consensus": "The corpus agrees that cognition is broader than the brain-centred human model and that Western science historically underestimated animal and plant sensitivity. It splits on whether this is graded biology, plant 'teachers' communicating, or fundamental mind in nature.",
+      "who_said_what": [
+        {
+          "voice": "John C. Lilly",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Describes his dolphin and ketamine-era work, believing cetaceans have a large, complex mind and possibly language.",
+          "source_id": "src-ps-lilly-center-of-cyclone"
+        },
+        {
+          "voice": "Jeremy Narby",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Suggests shamans' plant-derived visions yielded biological knowledge, linking DNA imagery to serpent symbolism.",
+          "source_id": "src-ps-narby-cosmic-serpent"
+        },
+        {
+          "voice": "Michael Levin",
+          "domain_id": "12-consciousness-physics",
+          "take": "Proposes cognition exists at all scales, including cells and tissues, defined by each system's cognitive light cone.",
+          "source_id": "src-cp-levin-tame-2022"
+        },
+        {
+          "voice": "Michael Levin",
+          "domain_id": "12-consciousness-physics",
+          "take": "Extends this to patterns that may ingress into physical systems from a non-physical space.",
+          "source_id": "src-cp-levin-ingressing-minds-2025"
+        },
+        {
+          "voice": "Rupert Sheldrake",
+          "domain_id": "02-remote-viewing",
+          "take": "Morphic resonance proposes that species share a collective memory field.",
+          "source_id": "src-rv-sheldrake-new-science"
+        },
+        {
+          "voice": "Michael Winkelman",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Interprets shamanic communication with spirits and animals as an evolved biopsychosocial capacity.",
+          "source_id": "src-ps-winkelman-shamanism-biopsychosocial"
+        },
+        {
+          "voice": "Schultes & Hofmann",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Documents plants that traditional peoples treat as teachers and persons.",
+          "source_id": "src-ps-schultes-hofmann-plants"
+        }
+      ],
+      "key_agreements": [
+        "Cognition and sentience extend beyond humans and the brain.",
+        "Indigenous knowledge systems treat plants and animals as persons.",
+        "Behavioral and cellular evidence for basal cognition is increasing."
+      ],
+      "key_contradictions": [
+        "Lilly's claims of dolphin language were not supported by later studies.",
+        "Narby's DNA-serpent link is metaphorical and disputed by biologists.",
+        "Plant 'intelligence' is debated: critics argue for behaviour without consciousness (Taiz et al. 2019).",
+        "Levin's cognition is functional; whether it entails experience is unresolved."
+      ],
+      "external_context": "Octopus intelligence is well documented (Godfrey-Smith), as is cetacean social learning and culture. The 2012 Cambridge Declaration on Consciousness recognised many non-human animals as conscious. Evidence for plant consciousness remains contested, although plants show learning-like responses (Gagliano 2014).",
+      "linked_domains": [
+        "02-remote-viewing",
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-ps-john-c-lilly",
+        "ent-ps-jeremy-narby",
+        "ent-cp-michael-levin",
+        "ent-rv-rupert-sheldrake",
+        "ent-ps-ayahuasca-mother",
+        "ent-ps-dennis-mckenna"
+      ],
+      "cited_source_ids": [
+        "src-cp-levin-ingressing-minds-2025",
+        "src-cp-levin-tame-2022",
+        "src-ps-lilly-center-of-cyclone",
+        "src-ps-narby-cosmic-serpent",
+        "src-ps-schultes-hofmann-plants",
+        "src-ps-winkelman-shamanism-biopsychosocial",
+        "src-rv-sheldrake-new-science"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1390 @@
+{
+  "domain_id": "07-afterlife-nde",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-nd-raymond-moody",
+      "name": "Raymond A. Moody Jr.",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Raymond Moody"],
+      "origin_or_realm": "United States (Medicine & Philosophy)",
+      "role_and_alleged_intent": "Psychiatrist and philosopher who coined the term 'near-death experience' and popularized comparative phenomenology of dying reports.",
+      "detailed_profile": "Raymond A. Moody Jr. holds a Ph.D. in philosophy and an M.D. in psychiatry and introduced the modern concept of the near-death experience (NDE) in his 1975 bestseller Life After Life. Synthesizing approximately 150 retrospective accounts from people revived after clinical crises—heavily catalyzed by psychiatrist George Ritchie's oral account of a 1943 army-hospital event—Moody constructed a composite profile of roughly 15 recurring motifs, including ineffability, feelings of peace, out-of-body perception, moving through a dark tunnel, encountering a loving Being of Light, and a panoramic life review. In Reflections on Life After Life (1977), he added rarer elements such as visions of knowledge and cities of light while drawing historical comparisons to Plato's Myth of Er, Emanuel Swedenborg, and the Tibetan Bardo Thodol. Supporters credit Moody with opening a taboo-free clinical space for patients to discuss distressing or anomalous recovery memories. Critics emphasize that his foundational sample was retrospective, self-selected, lacked formal medical record verification or control groups, and may have culturally scripted subsequent public reports after the book became a global bestseller.",
+      "source_ids": ["src-nd-moody-life-after-life", "src-nd-ritchie-return-from-tomorrow"],
+      "related_entity_ids": ["ent-nd-bruce-greyson", "ent-nd-kenneth-ring", "ent-nd-iands", "ent-nd-bardo-realm"],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Plato's Myth of Er (c. 375 BCE) afterlife ascent and return",
+        "06-esotericism: Emanuel Swedenborg's Heaven and Hell (1758) life-review and ruling-love motifs"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-bruce-greyson",
+      "name": "Bruce Greyson",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "United States (University of Virginia School of Medicine)",
+      "role_and_alleged_intent": "Academic psychiatrist, co-founder of IANDS, and developer of the standardized Greyson NDE Scale.",
+      "detailed_profile": "Bruce Greyson is Professor Emeritus of Psychiatry and Neurobehavioral Sciences at the University of Virginia, where he worked alongside Ian Stevenson and Jim Tucker at the Division of Perceptual Studies (DOPS). In 1983, he published the 16-item, 32-point Greyson NDE Scale in The Journal of Nervous and Mental Disease, organizing reported features into cognitive, affective, paranormal, and transcendental subscales with a standard research threshold of 7 or higher. Across more than four decades of clinical interviews, journal editorship, and co-editorship of The Handbook of Near-Death Experiences (2009), Greyson has cataloged reported veridical perceptions, long-term psychological aftereffects, and distressing NDEs (co-authoring foundational taxonomy work with Nancy Evans Bush in 1992). In his 2021 synthesis After, he evaluates competing brain-based theories and argues that structured mental clarity during severely compromised cerebral states fits a 'filter' or transmission model of consciousness better than strict neural production. Skeptical reviewers counter that the scale measures subjective self-reports rather than external ontology and contend that Greyson underweights emerging neurophysiological accounts of dying-brain activity.",
+      "source_ids": ["src-nd-greyson-scale-1983", "src-nd-greyson-after", "src-nd-holden-handbook-nde", "src-nd-kelly-irreducible-mind"],
+      "related_entity_ids": ["ent-nd-raymond-moody", "ent-nd-uva-dops", "ent-nd-iands", "ent-nd-nancy-evans-bush", "ent-nd-pim-van-lommel"],
+      "cross_domain_parallels": [
+        "06-esotericism: F. W. H. Myers and William James transmission/filter theory of mind"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-pim-van-lommel",
+      "name": "Pim van Lommel",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "Netherlands (Cardiology)",
+      "role_and_alleged_intent": "Dutch cardiologist who led the landmark 2001 Lancet prospective cardiac arrest study and advocates the non-local consciousness model.",
+      "detailed_profile": "Pim van Lommel is a retired Dutch cardiologist who gained international prominence as lead author of a 2001 prospective study in The Lancet following 344 consecutive cardiac arrest survivors across 10 Dutch hospitals. In that study, 62 patients (18%) reported some form of NDE—41 describing a core or deep experience—and incidence did not correlate statistically with duration of cardiac arrest, resuscitation medication, or measured oxygen levels, while longitudinal interviews at 2 and 8 years documented persistent reductions in death anxiety and shifts in social values. Van Lommel later expanded his interpretation in Consciousness Beyond Life (2007 Dutch / 2010 English) and his 2021 second-prize BICS essay, proposing that the brain acts as an interface or transceiver for 'non-local consciousness' rather than its sole generator. Neuroscientists and physicists widely dispute van Lommel's appeal to quantum non-locality analogies for macroscale mind-brain function and note that prospective cardiac arrest designs cannot definitively timestamp when an NDE occurred relative to isoelectric EEG intervals versus induction, CPR reperfusion, or post-resuscitation memory consolidation.",
+      "source_ids": ["src-nd-van-lommel-lancet-2001", "src-nd-van-lommel-consciousness-beyond-life", "src-nd-bics-van-lommel-2021"],
+      "related_entity_ids": ["ent-nd-bruce-greyson", "ent-nd-sam-parnia", "ent-nd-bics", "ent-nd-christopher-french"],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Non-local consciousness transceiver models invoked in remote viewing literature",
+        "08-modern-lore: Parallels with Bernardo Kastrup's analytic idealism and modern post-physicalism"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-sam-parnia",
+      "name": "Sam Parnia",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "United Kingdom / United States (Critical Care & Resuscitation Medicine)",
+      "role_and_alleged_intent": "Critical care physician directing the AWARE and AWARE II multi-center cardiac arrest awareness studies.",
+      "detailed_profile": "Sam Parnia is a British-trained critical care physician and resuscitation researcher specializing in the boundary between reversible cardiac arrest ('clinical death') and irreversible biological brain death. He led the multi-center AWARE study (Resuscitation, 2014), evaluating 2,060 cardiac arrest events across 15 hospitals in the US, UK, and Austria; among 140 interviewed survivors, 9% met NDE criteria and 2% reported explicit visual or auditory awareness, including one detailed recall of resuscitation events during an estimated three-minute period without heartbeat, though zero patients identified hidden visual ceiling targets. In AWARE II (Resuscitation, 2023), covering 567 in-hospital cardiac arrests across 25 sites, 53 patients survived (9.3%), 28 completed detailed interviews, and 6 (21.4%, sometimes cited as ~21.2%) reported transcendent 'Recalled Experiences of Death' (RED), while continuous EEG captured transient spikes of gamma, beta, alpha, delta, and theta activity up to an hour into CPR. In Erasing Death (2013) and Lucid Dying (2024), Parnia frames these observations via a 'disinhibition' hypothesis in which dying-brain braking systems drop away, revealing structured moral life reviews. Mainstream critics note the small interviewed sample, zero hits on randomized hidden visual targets, and argue the observed EEG bursts remain compatible with disordered hypoxic dying-brain activity.",
+      "source_ids": ["src-nd-parnia-erasing-death", "src-nd-parnia-aware-2014", "src-nd-parnia-aware-ii-2023", "src-nd-parnia-lucid-dying"],
+      "related_entity_ids": ["ent-nd-pim-van-lommel", "ent-nd-pam-reynolds", "ent-nd-bruce-greyson", "ent-nd-susan-blackmore"],
+      "cross_domain_parallels": [
+        "06-esotericism: Comparison of 'lucid dying' recall states with Tibetan contemplative death-stage training"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-kenneth-ring",
+      "name": "Kenneth Ring",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "United States (University of Connecticut, Psychology)",
+      "role_and_alleged_intent": "Psychologist and IANDS co-founder who modeled core NDE stages and examined psychological overlaps with UFO encounters.",
+      "detailed_profile": "Kenneth Ring is Professor Emeritus of Psychology at the University of Connecticut and a co-founder of the International Association for Near-Death Studies (IANDS). In Life at Death (1980), he interviewed 102 near-death survivors and introduced the Weighted Core Experience Index (WCEI) alongside a five-stage model moving from peace and bodily separation through darkness, light, and an unearthly realm. In Heading Toward Omega (1984), he explored long-term psychospiritual aftereffects and reported 'flashforwards' of planetary upheaval and human evolution, noting subsequently that many late-20th-century catastrophic forecasts failed to occur literally. His 1992 study The Omega Project compared NDE experiencers with UFO encounter and abduction claimants, proposing shared traits such as an 'encounter-prone personality,' heightened absorption, and childhood trauma sensitivity linked conceptually to Henry Corbin's mundus imaginalis. Skeptics argue that these statistical overlaps reflect shared dissociative or fantasy-prone traits rather than contact with an external shared intelligence or ontological realm.",
+      "source_ids": ["src-nd-ring-life-at-death", "src-nd-ring-heading-toward-omega", "src-nd-ring-omega-project"],
+      "related_entity_ids": ["ent-nd-raymond-moody", "ent-nd-iands", "ent-nd-bruce-greyson"],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Encounter-prone personality traits bridging NDErs and UFO abductees (John Mack, Budd Hopkins)",
+        "06-esotericism: Henry Corbin's mundus imaginalis and Ibn Arabi's intermediary imaginal realm"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-pam-reynolds",
+      "name": "Pam Reynolds Case",
+      "entity_type": "mechanism_or_concept",
+      "aliases": ["Pam Reynolds Lowery"],
+      "origin_or_realm": "Barrow Neurological Institute, Phoenix, Arizona (August 1991)",
+      "role_and_alleged_intent": "High-profile surgical NDE case widely debated as either veridical perception during brain standstill or anesthesia awareness.",
+      "detailed_profile": "In August 1991, singer-songwriter Pam Reynolds underwent a rare 'standstill' operation (deep hypothermic cardiac arrest) performed by neurosurgeon Robert Spetzler at Barrow Neurological Institute to repair a giant basilar artery aneurysm. Her body was cooled to roughly 60°F (15.5°C), blood was drained from her brain, her heart was stopped, her eyes were taped shut, and molded earpieces emitted loud 95-decibel clicks to monitor brainstem evoked potentials. As documented by cardiologist Michael Sabom in Light and Death (1998), Reynolds later reported floating above the operating table, accurately describing the Midas Rex bone saw (likening it to an electric toothbrush), hearing surgical dialogue about her small femoral arteries, and entering a tunnel toward deceased relatives. Survival proponents treat the case as unusually well-monitored evidence for perception decoupled from ordinary brain function. Dutch anesthesiologist Gerald Woerlee and other critics contend that Reynolds's sensory impressions occurred during partial anesthesia awareness before or after actual standstill—via bone-conducted sound and retrospective memory fusion—and stress that the exact timestamp of her subjective memories cannot be pinned to the flatline interval.",
+      "source_ids": ["src-nd-sabom-light-and-death", "src-nd-woerlee-pam-reynolds", "src-nd-sabom-recollections-of-death"],
+      "related_entity_ids": ["ent-nd-sam-parnia", "ent-nd-pim-van-lommel", "ent-nd-bruce-greyson", "ent-nd-keith-augustine"],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Parallels with out-of-body observational verification claims in OBE/RV protocols"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-uva-dops",
+      "name": "UVA Division of Perceptual Studies",
+      "entity_type": "organization",
+      "aliases": ["DOPS", "Division of Perceptual Studies"],
+      "origin_or_realm": "Charlottesville, Virginia (University of Virginia School of Medicine)",
+      "role_and_alleged_intent": "University-based research unit investigating children's past-life memories, NDEs, psi phenomena, and mind-brain relationships.",
+      "detailed_profile": "Founded in 1967 by psychiatrist Ian Stevenson within the University of Virginia School of Medicine, the Division of Perceptual Studies (DOPS) is the longest-running university-affiliated academic unit focused on survival-related anomalies and non-reductive consciousness research. Its flagship archive houses more than 2,500 cross-cultural cases of the reincarnation type (CORT), coded systematically for behavioral traits, violent deaths, intermission memories, and congenital birthmarks or birth defects. Under subsequent leadership and scholars including Jim B. Tucker, Bruce Greyson, and Edward F. Kelly, DOPS expanded to encompass clinical NDE research, neuroimaging of alleged psi states, and major theoretical works such as Irreducible Mind (2007) and Beyond Physicalism (2015). Although situated inside an accredited medical school, DOPS remains outside mainstream neuroscience consensus; critics emphasize that field studies of spontaneous cases inherit self-selection, cultural belief, and documentation constraints that cannot match controlled laboratory replication.",
+      "source_ids": ["src-nd-uva-dops-website", "src-nd-stevenson-twenty-cases", "src-nd-tucker-life-before-life", "src-nd-kelly-irreducible-mind", "src-nd-kelly-beyond-physicalism"],
+      "related_entity_ids": ["ent-nd-ian-stevenson", "ent-nd-jim-tucker", "ent-nd-bruce-greyson"],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Academic mind-brain and psi research bridging non-local perception studies",
+        "06-esotericism: Revival of F. W. H. Myers and late-19th-century psychical research frameworks"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-bics",
+      "name": "Bigelow Institute for Consciousness Studies",
+      "entity_type": "organization",
+      "aliases": ["BICS"],
+      "origin_or_realm": "Las Vegas, Nevada (Private Research Institute)",
+      "role_and_alleged_intent": "Private institute founded by aerospace entrepreneur Robert Bigelow to promote research and public essays on survival of consciousness.",
+      "detailed_profile": "Founded by aerospace entrepreneur Robert Bigelow, the Bigelow Institute for Consciousness Studies (BICS) launched a widely publicized 2021 essay contest asking: 'What is the best available evidence for the survival of human consciousness after permanent bodily death?' The competition drew 204 eligible submissions from researchers across 38 countries, reviewed by a panel of academic judges, and ultimately expanded its payout to $1.8 million across 29 winning essays. First prize ($500,000) went to Jeffrey Mishlove's nine-strand synthesis Beyond the Brain, second prize ($350,000) to Pim van Lommel's cardiac arrest review, and third prize ($150,000) to historian Leo Ruickbie's The Ghost in the Time Machine, with notable runner-up essays from Stephen Braude (evaluating living-agent psi) and Bernardo Kastrup (advancing analytic idealism). Critics point out that the contest prompt explicitly solicited pro-survival briefs rather than hosting adversarial debates with mainstream physicalist neuroscientists.",
+      "source_ids": ["src-nd-bics-2021-contest", "src-nd-bics-mishlove-2021", "src-nd-bics-van-lommel-2021", "src-nd-bics-ruickbie-2021", "src-nd-bics-braude-2021", "src-nd-bics-kastrup-2021"],
+      "related_entity_ids": ["ent-nd-pim-van-lommel", "ent-nd-bernardo-kastrup", "ent-nd-uva-dops"],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Robert Bigelow's overlapping patronage of NIDS/BAASS UAP investigations and consciousness research",
+        "02-remote-viewing: Inclusion of remote-viewing and psychical-research figures (e.g., Jeffrey Mishlove)"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-nderf",
+      "name": "NDERF",
+      "entity_type": "organization",
+      "aliases": ["Near-Death Experience Research Foundation"],
+      "origin_or_realm": "United States / Global Online Archive",
+      "role_and_alleged_intent": "Open-access online repository collecting and quantifying thousands of first-person NDE questionnaires worldwide.",
+      "detailed_profile": "Established in 1998 by radiation oncologist Jeffrey Long and attorney Jody Long, the Near-Death Experience Research Foundation (NDERF) maintains one of the world's largest publicly searchable multilingual archives of first-person NDE and NDE-like testimonies, exceeding 4,000–5,000 submitted accounts. In Evidence of the Afterlife (2010), Jeffrey Long analyzed survey responses from over 1,300 submissions, arguing that cross-cultural consistency, visual accounts from the blind, and young-child narratives point beyond conventional brain-based explanations. High-profile modern online testimonies—such as NDERF #9082 (Sandi_T)—have also turned the archive into a central hub for communities like Reddit's r/NDE. Methodological critics stress that internet-solicited, unverified self-reports are susceptible to selection bias, narrative embellishment, cultural cross-pollination, and the absence of independent medical chart audits or blinded control groups.",
+      "source_ids": ["src-nd-nderf-website", "src-nd-long-evidence-afterlife", "src-nd-sandi-t-nderf"],
+      "related_entity_ids": ["ent-nd-iands", "ent-nd-raymond-moody", "ent-nd-bruce-greyson", "ent-nd-keith-augustine"],
+      "cross_domain_parallels": [
+        "08-modern-lore: Cross-pollination of online NDE archives (e.g., Sandi_T) with Reddit r/NDE and contemporary digital spirituality"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-iands",
+      "name": "IANDS",
+      "entity_type": "organization",
+      "aliases": ["International Association for Near-Death Studies"],
+      "origin_or_realm": "United States / International",
+      "role_and_alleged_intent": "Primary international nonprofit supporting NDE research, experiencer integration groups, and publication of the Journal of Near-Death Studies.",
+      "detailed_profile": "Formally incorporated in 1981 out of the earlier Association for the Scientific Study of Near-Death Phenomena, the International Association for Near-Death Studies (IANDS) serves as the central institutional bridge between academic researchers, clinicians, and NDE experiencers. The organization hosts annual conferences, maintains regional support networks, distributes clinical education materials for hospitals and hospice staff, and publishes the peer-reviewed Journal of Near-Death Studies (formerly Anabiosis), archived in open access via the University of North Texas Digital Library. Notably, JNDS has periodically published vigorous debates between survival-sympathetic investigators and skeptical critics such as Keith Augustine and Gerald Woerlee. External observers caution that because IANDS combines peer-reviewed scholarship with community advocacy, readers must separate formal journal articles from unverified personal conference testimonials.",
+      "source_ids": ["src-nd-iands-website", "src-nd-jnds-archive", "src-nd-holden-handbook-nde"],
+      "related_entity_ids": ["ent-nd-kenneth-ring", "ent-nd-bruce-greyson", "ent-nd-nancy-evans-bush", "ent-nd-keith-augustine"],
+      "cross_domain_parallels": []
+    },
+    {
+      "entity_id": "ent-nd-dolores-cannon",
+      "name": "Dolores Cannon",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "United States (Hypnotherapy & Regression)",
+      "role_and_alleged_intent": "Developer of QHHT whose regression transcripts synthesized inter-life realms, ET seeding, lost civilizations, and the 'New Earth' shift.",
+      "detailed_profile": "Dolores Cannon (1931–2014) was an American hypnotherapist who developed Quantum Healing Hypnosis Technique (QHHT), a somnambulistic theta-state induction protocol designed to elicit past-life narratives followed by dialogue with a purported omniscient 'Subconscious' (SC) or Higher Self. Over more than three decades, she published 19+ books drawn from client sessions, spanning Jesus and the Essenes (1992), Between Death and Life (1993), Keepers of the Garden (1993), Legacy from the Stars (1996), The Custodians (1998), the five-volume Convoluted Universe series (2001–2015), and The Three Waves of Volunteers and the New Earth (2011). Her transcripts progressively moved from terrestrial historical claims to extraterrestrial genetic stewardship, benevolent reframings of UFO abductions, parallel timelines, and post-1945 'volunteer souls' assisting an alleged planetary split into a higher-vibrational 'New Earth.' Practitioners certified through QHHT Official (including later commentators like Allison Coe and Alba Weinman) continue this lineage worldwide. Psychologists and historians emphasize that Cannon's cosmology derives from unblinded, practitioner-guided hypnosis lacking external verification, making it highly vulnerable to cryptomnesia, leading prompts, and false-memory confabulation.",
+      "source_ids": ["src-nd-cannon-convoluted-universe", "src-nd-cannon-three-waves", "src-nd-cannon-between-death-life", "src-nd-cannon-keepers-garden", "src-nd-cannon-custodians", "src-nd-cannon-legacy-stars", "src-nd-cannon-jesus-essenes", "src-nd-qhht-official"],
+      "related_entity_ids": ["ent-nd-michael-newton", "ent-nd-brian-weiss", "ent-nd-council-of-elders"],
+      "cross_domain_parallels": [
+        "01-channeling: 'Three Waves of Volunteers' parallels Law of One 'wanderers' and planetary 'harvest'",
+        "04-contact-abduction: Benevolent ET custodian reframing of missing time and Grey abduction accounts",
+        "05-ancient-myth: Recurring Atlantis, Lemuria, and Qumran Essene esoteric history narratives"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-michael-newton",
+      "name": "Michael Newton",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Dr. Michael Newton"],
+      "origin_or_realm": "United States (Counseling Psychology & LBL Hypnotherapy)",
+      "role_and_alleged_intent": "Hypnotherapist who codified Life Between Lives (LBL) regression and founded The Newton Institute.",
+      "detailed_profile": "Michael Newton (1931–2016) was a counseling psychologist and certified hypnotherapist who pioneered Life Between Lives (LBL) spiritual regression, guiding clients through a past-life death scene into an alleged inter-life spirit world. His landmark Journey of Souls (1994) synthesized 29 composite cases, expanded by approximately 67 cases in Destiny of Souls (2000), mapping recurring motifs including spiritual orientation, healing energy showers, soul groups organized by color-coded development levels, archival halls of knowledge, advisory hearings before a Council of Elders, life-selection viewing rings, and physical body selection. In 2002 he established The Newton Institute (TNI) and codified his practitioner script in a 2004 manual. Admirers view the structural consistency across Newton's clients as corroboration of an organized afterlife curriculum. Skeptics counter that Newton published edited composite dialogues without raw archived transcripts or blinding controls, and warn that TNI's tightly scripted induction prompts and best-selling books actively shape what hypnotized subjects report.",
+      "source_ids": ["src-nd-newton-journey-of-souls", "src-nd-newton-destiny-of-souls", "src-nd-newton-institute"],
+      "related_entity_ids": ["ent-nd-dolores-cannon", "ent-nd-brian-weiss", "ent-nd-council-of-elders", "ent-nd-bardo-realm"],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Comparison of LBL reception stations and healing realms with Robert Monroe's Focus 27",
+        "05-ancient-myth: Plato's Myth of Er life-selection and River Lethe motifs"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-brian-weiss",
+      "name": "Brian L. Weiss",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Brian Weiss"],
+      "origin_or_realm": "United States (Psychiatry, Mount Sinai Medical Center)",
+      "role_and_alleged_intent": "Columbia- and Yale-trained psychiatrist who brought therapeutic past-life regression to mainstream audiences.",
+      "detailed_profile": "Brian L. Weiss is an American psychiatrist who gained global prominence with Many Lives, Many Masters (1988), recounting his hypnotic treatment of a patient pseudonymously called 'Catherine' for acute phobias and anxiety. According to Weiss, regression unexpectedly surfaced purported ancient past-life memories followed by inter-life communications from disincarnate teachers termed 'the Masters,' who delivered ethical maxims on fear, love, forgiveness, and karmic learning. He followed this with Messages from the Masters (1999) and subsequent workshops emphasizing therapeutic healing and soulmate reunions across incarnations. Mainstream psychiatric peers and skeptical psychologists note that Weiss's bestselling case accounts lack independent historical corroboration, peer-reviewed clinical trials, or blinding safeguards, pointing out that symptom relief via emotionally resonant metaphor does not establish the literal historicity of recalled past lives or channeled entities.",
+      "source_ids": ["src-nd-weiss-many-lives", "src-nd-fiore-you-have-been-here"],
+      "related_entity_ids": ["ent-nd-michael-newton", "ent-nd-dolores-cannon"],
+      "cross_domain_parallels": [
+        "01-channeling: Disincarnate 'Masters' commentary bridging therapeutic hypnosis and modern channeling"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-ian-stevenson",
+      "name": "Ian Stevenson",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "Canada / United States (University of Virginia Psychiatry)",
+      "role_and_alleged_intent": "Psychiatrist and UVA DOPS founder who pioneered systematic cross-cultural field investigations of children claiming past-life memories.",
+      "detailed_profile": "Ian Stevenson (1918–2007) served as Chair of the Department of Psychiatry at the University of Virginia before founding DOPS in 1967 to pursue global empirical studies of cases of the reincarnation type (CORT). Catalyzed by his prize-winning 1960/1961 essay reviewing 44 published cases of claimed former-incarnation memories, Stevenson spent four decades conducting field interviews in India, Sri Lanka, Lebanon, Burma, Brazil, Alaska, and Europe, compiling over 2,500 documented cases. His landmark works include Twenty Cases Suggestive of Reincarnation (1966/1974), the massive 2,268-page Reincarnation and Biology and its condensed companion Where Reincarnation and Biology Intersect (1997)—examining 225 detailed cases in which congenital birthmarks or birth defects allegedly corresponded to fatal wounds on autopsy or medical records—and European Cases of the Reincarnation Type (2003). While even critics often acknowledge his meticulous record-keeping, skeptics emphasize reliance on local translators, lack of written logs prior to family contact in many early cases, cultural belief bias in South Asia, and missing baseline probability models for birthmark matching.",
+      "source_ids": ["src-nd-stevenson-twenty-cases", "src-nd-stevenson-biology", "src-nd-stevenson-european-cases", "src-nd-uva-dops-website"],
+      "related_entity_ids": ["ent-nd-jim-tucker", "ent-nd-uva-dops", "ent-nd-bruce-greyson"],
+      "cross_domain_parallels": [
+        "06-esotericism: Cross-cultural rebirth traditions (Hindu, Buddhist, Druze, Tlingit, Kabbalistic gilgul)"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-jim-tucker",
+      "name": "Jim B. Tucker",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Jim Tucker"],
+      "origin_or_realm": "United States (University of Virginia DOPS)",
+      "role_and_alleged_intent": "Child psychiatrist who succeeded Ian Stevenson at UVA DOPS and analyzes American CORT and intermission-memory datasets.",
+      "detailed_profile": "Jim B. Tucker is Bonner-Lowry Professor of Psychiatry and Neurobehavioral Sciences at the University of Virginia and succeeded Ian Stevenson as director of DOPS's reincarnation research program. In Life Before Life (2005), Tucker synthesized quantitative patterns across more than 2,500 coded cases: children typically begin speaking of claimed previous lives between ages 2 and 3, memories usually fade by ages 6 to 7, violent or sudden deaths appear disproportionately often, and subsets of children report 'intermission' memories between death and rebirth (analyzed further in collaborations such as Sharma & Tucker on Burmese cases). His subsequent book Return to Life (2013) and 2016 Explore paper spotlight contemporary American cases—most notably James Leininger (allegedly recalling WWII Corsair pilot James Huston Jr. of the USS Natoma Bay) and Ryan Hammons (Hollywood extra Marty Martyn)—featuring written logs recorded before target identification. Critics such as philosopher Michael Sudduth argue that parental interpretation, subtle inaccuracies, and unrecorded early aviation media exposure substantially weaken claims that such matches defy ordinary explanation.",
+      "source_ids": ["src-nd-tucker-life-before-life", "src-nd-tucker-return-to-life", "src-nd-uva-dops-website", "src-nd-haraldsson-matlock-light"],
+      "related_entity_ids": ["ent-nd-ian-stevenson", "ent-nd-uva-dops", "ent-nd-bernardo-kastrup"],
+      "cross_domain_parallels": [
+        "08-modern-lore: Featured prominently in Leslie Kean's Surviving Death (2017) and 2021 Netflix docuseries"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-bernardo-kastrup",
+      "name": "Bernardo Kastrup",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "Netherlands (Computer Science & Philosophy of Mind)",
+      "role_and_alleged_intent": "Proponent of analytic idealism framing death as the de-dissociation of personal ego within universal consciousness.",
+      "detailed_profile": "Bernardo Kastrup is a Dutch computer scientist and philosopher who serves as executive director of the Essentia Foundation and is a leading contemporary proponent of analytic idealism—the metaphysical thesis that phenomenal consciousness is fundamental and physical matter is its extrinsic appearance. In his 2021 BICS runner-up essay, 'A Rational, Empirical Case for Postmortem Survival Based Solely on Mainstream Science,' Kastrup argues from predictive processing, psychedelic neuroimaging showing decreased brain activity during rich mystical experiences, and quantum contextuality that individual organisms are 'dissociated alters' of a broader universal consciousness. Unlike LBL regressionists who depict enduring biographical souls meeting guides in structured afterlife towns, Kastrup contends that bodily death dissolves the dissociative boundary—preserving transpersonal awareness without necessarily guaranteeing survival of ordinary autobiographical ego. Critics note that analytic idealism remains a contested metaphysical interpretation rather than empirical proof of post-mortem persistence.",
+      "source_ids": ["src-nd-bics-kastrup-2021", "src-nd-kelly-beyond-physicalism"],
+      "related_entity_ids": ["ent-nd-bics", "ent-nd-uva-dops", "ent-nd-pim-van-lommel"],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Comparison with Thomas Campbell's Larger Consciousness System virtual-reality model",
+        "08-modern-lore: Analytic idealism vs. computational digital simulation hypotheses (Bostrom, Hoffman, Faggin)"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-nancy-evans-bush",
+      "name": "Nancy Evans Bush",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "United States (IANDS & NDE Scholarship)",
+      "role_and_alleged_intent": "Former IANDS executive director and leading researcher documenting distressing, void, and hellish NDEs.",
+      "detailed_profile": "Nancy Evans Bush is a writer, former executive director of IANDS, and the foremost specialist on frightening or distressing near-death experiences, inspired by her own terrifying 1963 void NDE during childbirth. Building on foundational clinical papers co-authored with Bruce Greyson (1992), her landmark book Dancing Past the Dark (2012) classifies distressing NDEs into three primary subtypes: 'inverted' experiences (classic pleasant motifs such as a tunnel or light experienced as terrifying), 'void' experiences (oppressive cosmic isolation or non-existence), and 'hellish' experiences (menacing landscapes, flames, or tormenting entities, as famously reported in Howard Storm's 1985 account). Bush underscores that prevalence estimates vary widely—commonly cited between roughly 1% and 15% of NDEs—because fear, religious shame, and trauma suppress reporting, and she highlights long-term psychological integration challenges. Scholars frequently compare her typology with the Tibetan Bardo Thodol's warning that unintegrated inner fear projects outward as wrathful deities during post-mortem transition.",
+      "source_ids": ["src-nd-bush-dancing-past-dark", "src-nd-storm-my-descent-into-death"],
+      "related_entity_ids": ["ent-nd-bruce-greyson", "ent-nd-iands", "ent-nd-bardo-realm"],
+      "cross_domain_parallels": [
+        "06-esotericism: Parallel with projected wrathful deities in the Tibetan Bardo Thodol"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-susan-blackmore",
+      "name": "Susan Blackmore",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "United Kingdom (Psychology & Consciousness Studies)",
+      "role_and_alleged_intent": "Psychologist and author of Dying to Live who formulated the classic neurophysiological 'dying brain hypothesis' of NDEs.",
+      "detailed_profile": "Susan Blackmore is a British psychologist, visiting professor, and longtime consciousness researcher whose 1993 book Dying to Live established the classic skeptical-neuroscientific 'dying brain hypothesis' of near-death experiences. Initially inspired to study parapsychology after a personal out-of-body experience in 1970, Blackmore later concluded that NDE phenomenology can be modeled via physiological stress responses: tunnel vision from random disinhibited firing across the visual cortex under hypoxia/anoxia, peace and bliss from endogenous endorphin release, buzzing noises from temporal-lobe excitation, and out-of-body vantage points from cognitive memory reconstruction. Her model heavily influenced subsequent neurobiological debates alongside Kevin Nelson's REM intrusion research and Jimo Borjigin's gamma-surge studies. NDE proponents counter that classic simple hypoxia rarely yields the structured, hyper-lucid autobiographical recall or alleged veridical observations reported in cardiac arrest cohorts.",
+      "source_ids": ["src-nd-blackmore-dying-to-live"],
+      "related_entity_ids": ["ent-nd-christopher-french", "ent-nd-keith-augustine", "ent-nd-sam-parnia", "ent-nd-pam-reynolds"],
+      "cross_domain_parallels": []
+    },
+    {
+      "entity_id": "ent-nd-keith-augustine",
+      "name": "Keith Augustine",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "origin_or_realm": "United States (Philosophy & Skeptical NDE Critique)",
+      "role_and_alleged_intent": "Philosopher and skeptical analyst cataloging hallucinatory discrepancies and cultural conditioning in NDE literature.",
+      "detailed_profile": "Keith Augustine is an American philosopher and executive director of Internet Infidels known for rigorous textual critiques of survivalist NDE arguments. His landmark 2007 Journal of Near-Death Studies paper, 'Near-Death Experiences with Hallucinatory Features,' systematically compiled reported NDEs containing unmistakable hallucinatory anomalies—such as encountering still-living relatives mistakenly perceived as deceased, meeting fictional characters, observing impossible architectural details, and displaying sharp cultural variations in afterlife landscapes. Augustine argues that these discrepancies undercut literalist interpretations of NDEs as direct sensory tourism of an objective post-mortem world and support brain-generated hallucinatory modeling combined with retrospective cultural expectation. NDE researchers respond that symbolic, filtered, or misidentified imagery could coexist with anomalous awareness without falsifying every case, though Augustine maintains that the burden of proof for non-local survival remains unmet.",
+      "source_ids": ["src-nd-augustine-hallucinatory-2007", "src-nd-jnds-archive"],
+      "related_entity_ids": ["ent-nd-susan-blackmore", "ent-nd-christopher-french", "ent-nd-iands", "ent-nd-nderf"],
+      "cross_domain_parallels": [
+        "06-esotericism: Comparison between literal hallucination critiques and Ibn Arabi's symbolic 'imaginal' realm"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-christopher-french",
+      "name": "Christopher C. French",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Chris French"],
+      "origin_or_realm": "United Kingdom (Goldsmiths, University of London)",
+      "role_and_alleged_intent": "Professor of Anomalistic Psychology evaluating NDEs, sleep paralysis, false memory, and survival claims through cognitive science.",
+      "detailed_profile": "Christopher C. French is Emeritus Professor of Psychology at Goldsmiths, University of London, where he founded the Anomalistic Psychology Research Unit. In his influential 2005 review in Progress in Brain Research, 'Near-death experiences in cardiac arrest survivors,' French examined prospective hospital studies—including Pim van Lommel's 2001 Lancet cohort—and concluded that physiological and psychological mechanisms such as temporal-lobe excitation, hypoxia, dissociation, REM intrusion, and false-memory reconstruction remain viable explanations without invoking mind-brain dualism. Drawing on memory researchers such as Elizabeth Loftus, French also critiques hypnotic regression narratives (including both past-life and UFO abduction claims) as acutely susceptible to confabulation and expectancy effects. Pro-survival scholars acknowledge methodological limits in retrospective data but argue that no single neurochemical or cognitive mechanism yet accounts simultaneously for every recurring NDE feature.",
+      "source_ids": ["src-nd-french-cardiac-arrest-2005", "src-nd-loftus-false-memory-1995"],
+      "related_entity_ids": ["ent-nd-susan-blackmore", "ent-nd-keith-augustine", "ent-nd-pim-van-lommel"],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Shared anomalistic-psychology explanations for sleep paralysis, dissociation, and hypnotic abduction recall"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-bardo-realm",
+      "name": "Bardo (Intermediate State)",
+      "entity_type": "realm_or_density",
+      "aliases": ["Chikhai Bardo", "Chönyi Bardo", "Sidpa Bardo", "The Between"],
+      "origin_or_realm": "Tibetan Buddhist Eschatology (Nyingma Terma Tradition)",
+      "role_and_alleged_intent": "Canonical 49-day transitional state between bodily death and subsequent rebirth mapped in the Bardo Thodol.",
+      "detailed_profile": "In Tibetan Buddhism—specifically the 14th-century Nyingma terma text Bardo Thodol ('Liberation Through Hearing During the Intermediate State,' attributed to Padmasambhava and revealed by Karma Lingpa)—the bardo designates the transitional state lasting up to 49 days between death and rebirth. The post-mortem cycle unfolds across three phases: the Chikhai Bardo (encounter with the primary Clear Light of reality at the moment of death), the Chönyi Bardo (vivid luminous visions of peaceful deities on Days 1–7 and fierce wrathful deities on Days 8–14), and the Sidpa Bardo (Days 15–49, marked by karmic winds, Yama's mirror of moral reckoning, and eventual attraction toward future parents). Crucially, the text teaches that both peaceful and terrifying deities are projections of the deceased's own mind rather than external monsters, instructing the dying to recognize them for liberation. Modern comparative scholars frequently link the bardo to NDE light encounters, distressing NDE imagery (Nancy Evans Bush), and Western LBL inter-life maps (Joel Whitton, Michael Newton). Historians note that W. Y. Evans-Wentz's landmark 1927 edition overlaid heavy Theosophical phrasing compared with Robert Thurman's 1994 scholarly translation.",
+      "source_ids": ["src-nd-bardo-thodol", "src-nd-whitton-life-between-life", "src-nd-bush-dancing-past-dark"],
+      "related_entity_ids": ["ent-nd-nancy-evans-bush", "ent-nd-michael-newton", "ent-nd-raymond-moody", "ent-nd-council-of-elders"],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Comparison with Robert Monroe's Focus 27 reception center and transitional zones",
+        "06-esotericism: W. Y. Evans-Wentz Theosophical framing and Carl Jung psychological commentary"
+      ]
+    },
+    {
+      "entity_id": "ent-nd-council-of-elders",
+      "name": "Council of Elders / Board of Judgment",
+      "entity_type": "mythological_being",
+      "aliases": ["Council of Elders", "Board of Judgment", "Karmic Board"],
+      "origin_or_realm": "Inter-Life Spirit Realm (Modern LBL Regression Reports)",
+      "role_and_alleged_intent": "Reported non-physical advisory body conducting compassionate life reviews and planning future incarnational lessons.",
+      "detailed_profile": "Across Life-Between-Lives (LBL) hypnotic regression literature, the Council of Elders—described by psychiatrist Joel Whitton and journalist Joe Fisher in Life Between Life (1986) as a 'Board of Judgment' and by Michael Newton in Journey of Souls (1994) and Destiny of Souls (2000) as a 'Council of Elders'—appears as a recurring tribunal-like group of advanced, luminous beings. Rather than imposing punitive damnation, regressed subjects reportedly describe compassionate debriefings examining how choices fostered spiritual growth, followed by collaborative planning for the next incarnation alongside guides and soul-group peers. Comparative religion scholars point out structural echoes of ancient post-mortem judgment scenes such as Egypt's Hall of Two Truths (Ma'at), Yama and Chitragupta in the Garuda Purana, and Plato's judges in the Myth of Er. Memory skeptics counter that the remarkable uniformity of Council motifs across modern regressionists likely reflects shared cultural archetypes, scripted practitioner prompts, and post-1980s book cross-pollination rather than independent observation of an objective spirit bureaucracy.",
+      "source_ids": ["src-nd-newton-journey-of-souls", "src-nd-newton-destiny-of-souls", "src-nd-whitton-life-between-life"],
+      "related_entity_ids": ["ent-nd-michael-newton", "ent-nd-dolores-cannon", "ent-nd-bardo-realm"],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Structural echo of Egyptian Weighing of the Heart, Chitragupta's ledger, and Plato's Myth of Er",
+        "01-channeling: Parallels with 'Karmic Board' concepts in Ascended Master and modern channeled corpora"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-nd-001",
+      "core_question": "afterlife",
+      "topic_cluster": "clinical-nde-phenomenology",
+      "claim_title": "Moody synthesized 150 cases into fifteen recurring NDE elements",
+      "claim_text": "In Life After Life (1975), psychiatrist Raymond Moody synthesized approximately 150 retrospective accounts of clinical resuscitation into a composite model comprising roughly 15 recurring motifs, including ineffability, peace, buzzing noises, out-of-body perception, moving through a dark tunnel, encountering a Being of Light, a panoramic life review, a border or limit, reluctant return, and lasting worldview changes. Moody framed the model as an ideal composite rather than a checklist experienced uniformly by every individual. Critics note the sample was retrospective, unverified against medical charts, and potentially shaped subsequent cultural reporting.",
+      "source_ids": ["src-nd-moody-life-after-life"],
+      "entity_ids": ["ent-nd-raymond-moody"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Moody, Life After Life (1975), Ch. 2",
+      "agrees_with_hints": ["clm-nd-002", "clm-nd-003"],
+      "contradicts_hints": ["clm-nd-014", "clm-nd-016"]
+    },
+    {
+      "id": "clm-nd-002",
+      "core_question": "afterlife",
+      "topic_cluster": "clinical-nde-psychometrics",
+      "claim_title": "Greyson NDE Scale standardizes measurement across four subscales",
+      "claim_text": "Published in The Journal of Nervous and Mental Disease (1983), Bruce Greyson's NDE Scale distills 80 candidate features into a 16-item, 32-point psychometric instrument divided into four 4-item subscales: cognitive, affective, paranormal, and transcendental. A score of 7 or higher serves as the conventional research cutoff defining an NDE. Researchers note the scale ensures measurement reliability across hospital and psychedelic comparison studies, while critics emphasize that psychometric consistency quantifies subjective phenomenology rather than objective afterlife ontology.",
+      "source_ids": ["src-nd-greyson-scale-1983", "src-nd-greyson-after"],
+      "entity_ids": ["ent-nd-bruce-greyson"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Greyson, J. Nerv. Ment. Dis. 171(6), 369–375 (1983)",
+      "agrees_with_hints": ["clm-nd-001", "clm-nd-003", "clm-nd-029"],
+      "contradicts_hints": ["clm-nd-014"]
+    },
+    {
+      "id": "clm-nd-003",
+      "core_question": "afterlife",
+      "topic_cluster": "prospective-cardiac-arrest",
+      "claim_title": "van Lommel Lancet study found 18 percent NDE incidence",
+      "claim_text": "In a 2001 prospective study in The Lancet covering 344 consecutive Dutch cardiac arrest survivors across 10 hospitals, Pim van Lommel and colleagues found that 62 patients (18%) reported an NDE, including 41 describing a core or deep experience. NDE occurrence showed no statistically significant association with arrest duration, resuscitation drugs, or measured oxygen levels, and 2- and 8-year follow-ups documented sustained psychological changes. Skeptics counter that researchers cannot definitively pinpoint whether reported NDEs occurred during flatline EEG rather than induction, CPR reperfusion, or post-resuscitation memory reconstruction.",
+      "source_ids": ["src-nd-van-lommel-lancet-2001"],
+      "entity_ids": ["ent-nd-pim-van-lommel"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "van Lommel et al., The Lancet 358(9298), 2039–2045 (2001)",
+      "agrees_with_hints": ["clm-nd-004", "clm-nd-005", "clm-nd-025"],
+      "contradicts_hints": ["clm-nd-014", "clm-nd-016"]
+    },
+    {
+      "id": "clm-nd-004",
+      "core_question": "afterlife",
+      "topic_cluster": "prospective-cardiac-arrest",
+      "claim_title": "AWARE 2014 documented awareness themes but zero target hits",
+      "claim_text": "Sam Parnia's multi-center AWARE study (Resuscitation, 2014) examined 2,060 cardiac arrest events across 15 hospitals in the US, UK, and Austria. Among 140 interviewed survivors, 9% reported features consistent with NDEs, 39% described general awareness/cognitive themes across stage assessments, and 2% reported explicit visual or auditory recall—including one case matching resuscitation events during an estimated three-minute period without heartbeat. However, zero patients identified hidden visual ceiling targets because none of the visual-recall arrests occurred in target-equipped rooms.",
+      "source_ids": ["src-nd-parnia-aware-2014"],
+      "entity_ids": ["ent-nd-sam-parnia"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Parnia et al., Resuscitation 85(12), 1799–1805 (2014)",
+      "agrees_with_hints": ["clm-nd-003", "clm-nd-005"],
+      "contradicts_hints": ["clm-nd-014", "clm-nd-016"]
+    },
+    {
+      "id": "clm-nd-005",
+      "core_question": "afterlife",
+      "topic_cluster": "prospective-cardiac-arrest",
+      "claim_title": "AWARE II recorded CPR gamma spikes and 21 percent RED",
+      "claim_text": "Published in Resuscitation (2023), AWARE II evaluated 567 in-hospital cardiac arrests across 25 US and UK sites using continuous EEG and audiovisual tablet targets during CPR. Only 53 patients (9.3%) survived and 28 completed detailed cognitive interviews; 6 of 28 (21.4%, also cited as ~21.2%) reported transcendent 'Recalled Experiences of Death' (RED), while EEG detected transient spikes of gamma, beta, alpha, delta, and theta activity up to an hour into CPR. No survivor correctly identified hidden visual targets (one reported audio recall), and neuroscientists debate whether the EEG bursts reflect cortical disinhibition or disordered hypoxic firing.",
+      "source_ids": ["src-nd-parnia-aware-ii-2023", "src-nd-parnia-lucid-dying"],
+      "entity_ids": ["ent-nd-sam-parnia"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Parnia et al., Resuscitation 191, 109903 (2023)",
+      "agrees_with_hints": ["clm-nd-003", "clm-nd-004", "clm-nd-016"],
+      "contradicts_hints": ["clm-nd-025"]
+    },
+    {
+      "id": "clm-nd-006",
+      "core_question": "afterlife",
+      "topic_cluster": "online-nde-registries",
+      "claim_title": "NDERF compiles thousands of unverified self-reported NDE questionnaires",
+      "claim_text": "Founded in 1998 by Jeffrey and Jody Long, NDERF hosts over 4,000–5,000 multilingual first-person NDE narratives and structured survey entries. In Evidence of the Afterlife (2010), Long analyzed over 1,300 self-submitted responses to argue that cross-cultural consistency, visual reports in blind subjects, and child NDEs challenge purely physicalist brain accounts. Skeptics point out that internet-recruited submissions lack independent medical record verification, blinded controls, and protection against cultural expectation or self-selection bias.",
+      "source_ids": ["src-nd-nderf-website", "src-nd-long-evidence-afterlife", "src-nd-sandi-t-nderf"],
+      "entity_ids": ["ent-nd-nderf"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Long & Perry, Evidence of the Afterlife (2010); NDERF archive",
+      "agrees_with_hints": ["clm-nd-001", "clm-nd-003"],
+      "contradicts_hints": ["clm-nd-014", "clm-nd-015"]
+    },
+    {
+      "id": "clm-nd-007",
+      "core_question": "afterlife",
+      "topic_cluster": "veridical-perception-debate",
+      "claim_title": "Pam Reynolds case divides survivalists and anesthesiologists",
+      "claim_text": "During an August 1991 hypothermic cardiac arrest ('standstill') surgery at Barrow Neurological Institute to treat a giant basilar artery aneurysm, Pam Reynolds reported observing the Midas Rex bone saw and operating room dialogue despite taped eyes and 95-dB ear-click monitoring. Cardiologist Michael Sabom documented the case in Light and Death (1998) as suggestive of veridical perception during brain standstill. Anesthesiologist Gerald Woerlee (2011) countered that Reynolds's auditory impressions could stem from partial anesthesia awareness before or after actual standstill via bone conduction and retrospective memory fusion.",
+      "source_ids": ["src-nd-sabom-light-and-death", "src-nd-woerlee-pam-reynolds"],
+      "entity_ids": ["ent-nd-pam-reynolds"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Sabom, Light and Death (1998), Ch. 3; Woerlee, JNDS debate (2011)",
+      "agrees_with_hints": ["clm-nd-003", "clm-nd-004"],
+      "contradicts_hints": ["clm-nd-014", "clm-nd-015"]
+    },
+    {
+      "id": "clm-nd-008",
+      "core_question": "afterlife",
+      "topic_cluster": "distressing-ndes",
+      "claim_title": "Distressing NDEs divide into inverted, void, and hellish types",
+      "claim_text": "Former IANDS executive director Nancy Evans Bush, building on Greyson & Bush (1992), categorized frightening NDEs in Dancing Past the Dark (2012) into three subtypes: inverted (classic pleasant motifs experienced as terrifying), void (bleak cosmic isolation or non-existence), and hellish (tormenting landscapes or entities). Reported prevalence estimates span roughly 1% to 15% of NDEs, likely suppressed by fear and stigma. Researchers frequently compare these motifs with Tibetan Bardo Thodol accounts of frightening inner projections during dying.",
+      "source_ids": ["src-nd-bush-dancing-past-dark", "src-nd-bardo-thodol"],
+      "entity_ids": ["ent-nd-nancy-evans-bush", "ent-nd-bardo-realm"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Bush, Dancing Past the Dark (2012), Ch. 3",
+      "agrees_with_hints": ["clm-nd-009", "clm-nd-017"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-009",
+      "core_question": "afterlife",
+      "topic_cluster": "distressing-ndes",
+      "claim_title": "Howard Storm reported hellish NDE reversed by calling Jesus",
+      "claim_text": "In My Descent into Death (2000/2005), former atheist art professor Howard Storm recounts a 1985 medical emergency in Paris involving a perforated duodenum during which he allegedly descended into a dark realm and was attacked by cruel entities before crying out to Jesus and experiencing sudden rescue into radiant light. Storm framed the episode as a decisive moral conversion and later received angelic dialogues. Skeptics treat it as a singular, unverified anecdote heavily reframed through subsequent Christian conversion and cultural iconography.",
+      "source_ids": ["src-nd-storm-my-descent-into-death"],
+      "entity_ids": ["ent-nd-nancy-evans-bush"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Storm, My Descent into Death (2005), Ch. 2–3",
+      "agrees_with_hints": ["clm-nd-008", "clm-nd-043"],
+      "contradicts_hints": ["clm-nd-015"]
+    },
+    {
+      "id": "clm-nd-010",
+      "core_question": "afterlife",
+      "topic_cluster": "prominent-nde-accounts",
+      "claim_title": "Anita Moorjani linked NDE expansion to rapid lymphoma remission",
+      "claim_text": "In Dying to Be Me (2012), Anita Moorjani describes a 2006 coma during end-stage Hodgkin's lymphoma featuring alleged 360-degree awareness of conversations outside her hospital room, unconditional love, and a subsequent rapid cancer remission after choosing to return. Her account became widely cited in popular NDE and mind-body healing circles. Oncologists and skeptics note that Moorjani began chemotherapy around the time of the coma event, complicating claims attributing her remission exclusively to the NDE.",
+      "source_ids": ["src-nd-moorjani-dying-to-be-me"],
+      "entity_ids": ["ent-nd-nderf"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Moorjani, Dying to Be Me (2012), Ch. 5–7",
+      "agrees_with_hints": ["clm-nd-001", "clm-nd-025"],
+      "contradicts_hints": ["clm-nd-014"]
+    },
+    {
+      "id": "clm-nd-011",
+      "core_question": "afterlife",
+      "topic_cluster": "bics-survival-synthesis",
+      "claim_title": "BICS 2021 contest awarded $1.8 million for survival evidence",
+      "claim_text": "In 2021, Robert Bigelow's Bigelow Institute for Consciousness Studies (BICS) received 204 eligible essays from 38 countries addressing the best available evidence for consciousness survival after permanent bodily death, awarding $1.8 million across 29 winners. First prize ($500,000) went to Jeffrey Mishlove's nine-line synthesis (reincarnation, NDEs, mediumship, cross-correspondences, deathbed visions, ADCs, possession, ITC, and peak-in-Darien cases), second prize ($350,000) to Pim van Lommel, and third ($150,000) to historian Leo Ruickbie. Critics observe the prompt specifically solicited pro-survival briefs without adversarial skeptic entries.",
+      "source_ids": ["src-nd-bics-2021-contest", "src-nd-bics-mishlove-2021", "src-nd-bics-van-lommel-2021", "src-nd-bics-ruickbie-2021"],
+      "entity_ids": ["ent-nd-bics", "ent-nd-pim-van-lommel"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "BICS 2021 Essay Contest Archive; Mishlove, Beyond the Brain (2021)",
+      "agrees_with_hints": ["clm-nd-003", "clm-nd-012", "clm-nd-026"],
+      "contradicts_hints": ["clm-nd-013", "clm-nd-015"]
+    },
+    {
+      "id": "clm-nd-012",
+      "core_question": "afterlife",
+      "topic_cluster": "experimental-mediumship",
+      "claim_title": "Blinded Windbridge trials report above-chance mediumship target matching",
+      "claim_text": "In Explore (2007), Julie Beischel and Gary Schwartz tested eight Windbridge-screened mediums under triple-blind proxy-sitter conditions and reported statistically significant target matching (p = 0.007). A 2015 Explore replication with 20 Windbridge Certified Research Mediums conducting 58 blinded phone readings under quintuple-blind protocols similarly reported above-chance accuracy scores. Methodological critics such as Ray Hyman—who faulted earlier University of Arizona mediumship protocols (2003) for blinding and judging flaws—stress the lack of broad replication outside survival-oriented institutes.",
+      "source_ids": ["src-nd-beischel-schwartz-2007", "src-nd-beischel-2015", "src-nd-hyman-critique-mediumship", "src-nd-gary-schwartz-afterlife-exp"],
+      "entity_ids": ["ent-nd-bics"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Beischel & Schwartz, Explore 3(1), 23–27 (2007); Beischel et al., Explore 11(2) (2015)",
+      "agrees_with_hints": ["clm-nd-011"],
+      "contradicts_hints": ["clm-nd-013"]
+    },
+    {
+      "id": "clm-nd-013",
+      "core_question": "afterlife",
+      "topic_cluster": "super-psi-debate",
+      "claim_title": "Braude warns living-agent psi rivals postmortem survival accounts",
+      "claim_text": "In his 2021 BICS runner-up essay, philosopher Stephen Braude argued that even strong anomalous data from mediumship (e.g., Leonora Piper), xenoglossy, and reincarnation cases face a major conceptual hurdle: distinguishing genuine postmortem survival from 'living-agent psi' (LAP, or super-psi), in which living minds access hidden information telepathically or clairvoyantly. Rather than dismissing anomalies outright, Braude contends evidential parsimony requires testing whether deceased personality persistence truly outperforms living-agent explanations.",
+      "source_ids": ["src-nd-bics-braude-2021", "src-nd-matlock-signs-reincarnation"],
+      "entity_ids": ["ent-nd-bics"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Braude, BICS Runner-Up Essay (2021)",
+      "agrees_with_hints": [],
+      "contradicts_hints": ["clm-nd-011", "clm-nd-012"]
+    },
+    {
+      "id": "clm-nd-014",
+      "core_question": "afterlife",
+      "topic_cluster": "skeptical-neuroscience",
+      "claim_title": "Blackmore and French propose dying-brain and anomalistic models",
+      "claim_text": "In Dying to Live (1993), Susan Blackmore articulated the classic 'dying brain hypothesis,' attributing tunnel vision to random disinhibited visual-cortex excitation under anoxia, peace to endorphin surges, and out-of-body vantage points to cognitive reconstruction. Reviewing prospective studies including van Lommel (2001) in Progress in Brain Research (2005), Christopher French likewise concluded that hypoxia, temporal-lobe excitation, dissociation, and false memory remain viable non-survivalist explanations. NDE researchers respond that no single physiological theory yet explains all core features simultaneously.",
+      "source_ids": ["src-nd-blackmore-dying-to-live", "src-nd-french-cardiac-arrest-2005"],
+      "entity_ids": ["ent-nd-susan-blackmore", "ent-nd-christopher-french"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Blackmore, Dying to Live (1993); French, Prog. Brain Res. 150, 351–367 (2005)",
+      "agrees_with_hints": ["clm-nd-015", "clm-nd-016", "clm-nd-029", "clm-nd-030"],
+      "contradicts_hints": ["clm-nd-003", "clm-nd-007", "clm-nd-025"]
+    },
+    {
+      "id": "clm-nd-015",
+      "core_question": "afterlife",
+      "topic_cluster": "skeptical-neuroscience",
+      "claim_title": "Augustine catalogs living-person and fictional sightings in NDEs",
+      "claim_text": "In a 2007 Journal of Near-Death Studies critique, philosopher Keith Augustine analyzed reported NDEs containing explicit hallucinatory discrepancies, including encounters with still-living relatives mistakenly perceived as deceased, fictional characters, inconsistent architectures, and sharp cultural divergence in afterlife imagery. He argues these anomalies undermine literalist claims that NDEs represent direct perception of an objective afterlife realm. Proponents counter that symbolic, filtered, or misidentified imagery could occur without invalidating every reported case.",
+      "source_ids": ["src-nd-augustine-hallucinatory-2007", "src-nd-jnds-archive"],
+      "entity_ids": ["ent-nd-keith-augustine", "ent-nd-iands"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Augustine, Journal of Near-Death Studies 26(1), 3–45 (2007)",
+      "agrees_with_hints": ["clm-nd-014", "clm-nd-016"],
+      "contradicts_hints": ["clm-nd-006", "clm-nd-007", "clm-nd-011"]
+    },
+    {
+      "id": "clm-nd-016",
+      "core_question": "afterlife",
+      "topic_cluster": "dying-brain-physiology",
+      "claim_title": "Borjigin 2023 found hypoxic gamma surges in dying human brains",
+      "claim_text": "In a 2023 PNAS study extending earlier rodent research, Jimo Borjigin and colleagues monitored four comatose human patients undergoing life-support withdrawal; two displayed dramatic surges in high-frequency gamma power and cross-regional connectivity encompassing the temporal-parietal-occipital 'hot zone' during global hypoxia. Combined with Kevin Nelson's 2006 Neurology finding that NDErs show markedly elevated lifetime REM intrusion (n = 55 vs. matched controls), skeptics view dying-brain arousal bursts as plausible neural substrates for vivid NDE phenomenology. Critics note the tiny sample (n = 4, none surviving to report subjective recall) leaves conscious content unproven.",
+      "source_ids": ["src-nd-borjigin-human-2023", "src-nd-nelson-rem-intrusion-2006"],
+      "entity_ids": ["ent-nd-susan-blackmore", "ent-nd-sam-parnia"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Xu, Borjigin et al., PNAS 120(19) (2023); Nelson et al., Neurology 66(7) (2006)",
+      "agrees_with_hints": ["clm-nd-005", "clm-nd-014"],
+      "contradicts_hints": ["clm-nd-025"]
+    },
+    {
+      "id": "clm-nd-017",
+      "core_question": "afterlife",
+      "topic_cluster": "traditional-afterlife-maps",
+      "claim_title": "Bardo Thodol maps 49-day transitional cycle and projected deities",
+      "claim_text": "The 14th-century Nyingma Tibetan text Bardo Thodol outlines a transitional state of up to 49 days spanning the Chikhai Bardo (Clear Light at death), Chönyi Bardo (peaceful deities Days 1–7, wrathful deities Days 8–14), and Sidpa Bardo (karmic reckoning and rebirth seeking Days 15–49). Crucially, it interprets both radiant and terrifying figures as projections of the deceased's own mind rather than external beings, advising recognition for liberation. Tibetologists caution that Evans-Wentz's 1927 edition overlaid Theosophical language compared with Robert Thurman's 1994 scholarly translation.",
+      "source_ids": ["src-nd-bardo-thodol"],
+      "entity_ids": ["ent-nd-bardo-realm"],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Bardo Thodol (Thurman trans. 1994; Evans-Wentz ed. 1927)",
+      "agrees_with_hints": ["clm-nd-008", "clm-nd-018"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-018",
+      "core_question": "afterlife",
+      "topic_cluster": "traditional-afterlife-maps",
+      "claim_title": "Egyptian funerary texts chart Duat gates and Heart Weighing",
+      "claim_text": "Ancient Egyptian New Kingdom funerary texts—exemplified by the Papyrus of Ani in the Book of the Dead (Pert em Hru, c. 1250 BCE) alongside the royal Amduat and Book of Gates—map the nightly journey through twelve gates of the Duat and the judgment Hall of Two Truths. There, the deceased's heart is weighed on Anubis's scales against Ma'at's feather of truth before Osiris, facing either annihilation by Ammit or entry into the Field of Reeds. Egyptologists frame these texts as elite ritual tools for rebirth rather than uniform lay dogma.",
+      "source_ids": ["src-nd-egyptian-book-of-dead", "src-nd-amduat-book-of-gates"],
+      "entity_ids": ["ent-nd-council-of-elders"],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Papyrus of Ani (BM EA10470), Spell 125; Amduat (New Kingdom)",
+      "agrees_with_hints": ["clm-nd-019", "clm-nd-048"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-019",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "life-review-and-curriculum",
+      "claim_title": "NDE life reviews emphasize empathic ripple effects over dogma",
+      "claim_text": "Across clinical NDE compilations (Moody 1975, Ring 1984) and prominent memoirs such as Betty Eadie's Embraced by the Light (1992), experiencers frequently report panoramic life reviews in which they re-experience past actions from the emotional vantage point of others affected—highlighting unconditional love, personal growth, and 'ripple effects' rather than doctrinal conformity. Longitudinal follow-ups in van Lommel (2001) report lasting declines in materialism and fear of death. Critics note Eadie's memoir appeared nearly 20 years post-event and reflects Latter-day Saint doctrinal framing.",
+      "source_ids": ["src-nd-eadie-embraced-by-light", "src-nd-moody-life-after-life", "src-nd-van-lommel-lancet-2001"],
+      "entity_ids": ["ent-nd-raymond-moody", "ent-nd-pim-van-lommel"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Eadie, Embraced by the Light (1992); van Lommel et al., Lancet (2001)",
+      "agrees_with_hints": ["clm-nd-020", "clm-nd-021"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-020",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "lbl-spirit-world-curriculum",
+      "claim_title": "Newton LBL maps soul groups, Councils, and body selection",
+      "claim_text": "In Journey of Souls (1994, 29 cases) and Destiny of Souls (2000, ~67 additional cases), Michael Newton depicts an organized inter-life spirit world serving as a soul-evolution school. Regressed clients reportedly pass through healing showers, rejoin peer soul groups sorted by color-coded maturity levels, consult a compassionate Council of Elders, view prospective timelines in a 'ring of destiny,' and choose physical bodies suited to planned karmic lessons. Skeptics point to the absence of raw archived recordings and warn that Newton Institute scripts strongly prime expected answers.",
+      "source_ids": ["src-nd-newton-journey-of-souls", "src-nd-newton-destiny-of-souls", "src-nd-newton-institute"],
+      "entity_ids": ["ent-nd-michael-newton", "ent-nd-council-of-elders"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Newton, Journey of Souls (1994), Ch. 6–14; Destiny of Souls (2000)",
+      "agrees_with_hints": ["clm-nd-021", "clm-nd-022", "clm-nd-023"],
+      "contradicts_hints": ["clm-nd-028", "clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-021",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "lbl-spirit-world-curriculum",
+      "claim_title": "Cannon Between Death and Life describes soul schools and rest centers",
+      "claim_text": "Dolores Cannon's Between Death and Life (1993) compiles hypnotic regression dialogues depicting death as a gentle release followed by karmic debriefing, 'rest centers' for traumatized souls, specialized learning schools, and pre-birth planning with guides, closely echoing psychiatrist Joel Whitton's 'metaconscious' inter-life reports (1986). Cannon also framed lingering ghosts as disoriented consciousnesses reluctant to release earthly attachments. Critics emphasize that Whitton's co-author Joe Fisher later grew deeply skeptical of channeled guides and that hypnotic regression lacks independent verification.",
+      "source_ids": ["src-nd-cannon-between-death-life", "src-nd-whitton-life-between-life"],
+      "entity_ids": ["ent-nd-dolores-cannon", "ent-nd-council-of-elders"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Cannon, Between Death and Life (1993); Whitton & Fisher, Life Between Life (1986)",
+      "agrees_with_hints": ["clm-nd-020", "clm-nd-022"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-022",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "pre-birth-soul-contracts",
+      "claim_title": "Robert Schwartz frames severe suffering as pre-birth soul contracts",
+      "claim_text": "In Your Soul's Plan (2009) and Your Soul's Gift (2012), Robert Schwartz pairs interviews of individuals coping with disability, serious illness, bereavement, addiction, and caregiving with readings from mediums and channels who claim those hardships were pre-planned collaboratively prior to birth for compassion, healing, or karmic balance. Proponents find existential solace in framing adversity as purposeful choice rather than random cruelty. Critics contend the doctrine relies on unverifiable channeled testimony and warn it risks inverting into spiritual victim-blaming regarding trauma, abuse, and systemic harm.",
+      "source_ids": ["src-nd-schwartz-your-souls-plan"],
+      "entity_ids": ["ent-nd-council-of-elders"],
+      "epistemic_category": "channeled",
+      "citation_reference": "Schwartz, Your Soul's Plan (2009); Your Soul's Gift (2012)",
+      "agrees_with_hints": ["clm-nd-020", "clm-nd-023", "clm-nd-024"],
+      "contradicts_hints": ["clm-nd-028"]
+    },
+    {
+      "id": "clm-nd-023",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "pre-birth-veil-forgetting",
+      "claim_title": "Sundberg and Plato echo a pre-birth veil of forgetting",
+      "claim_text": "In A Walk in the Physical (2021), nuclear engineer Christian Sundberg recounts purported pre-birth memories of agreeing to enter Earth's heavy physical density through a 'veil of forgetting' that isolates the ego from non-dual love so authentic choice can occur. Comparative analysts note a striking structural lineage linking Sundberg and modern LBL reports back to Plato's Myth of Er (c. 375 BCE), in which souls select their next life before drinking from the River Lethe (forgetfulness). Critics note self-reported inner recollections cannot distinguish memory from culturally absorbed spiritual literature.",
+      "source_ids": ["src-nd-sundberg-walk-in-physical", "src-nd-plato-myth-of-er"],
+      "entity_ids": ["ent-nd-michael-newton"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Sundberg, A Walk in the Physical (2021); Plato, Republic Book X (614b–621d)",
+      "agrees_with_hints": ["clm-nd-020", "clm-nd-022", "clm-nd-024"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-024",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "pre-birth-soul-contracts",
+      "claim_title": "Wambach surveyed 750 subjects on pre-birth parent choice",
+      "claim_text": "In Life Before Life (1979), psychologist Helen Wambach administered mass-hypnosis questionnaires to 750 participants inquiring about pre-birth existence, choosing parents, and fetal soul entry. A large majority reported feeling reluctant to incarnate, perceiving life choice as voluntary counsel rather than compulsion, and entering the fetus late in gestation or around birth. Because Wambach's findings lack peer-reviewed replication and rely on group hypnosis, critics treat the data as sensitive to expectancy cues and imaginative role-play rather than empirical proof of pre-birth agency.",
+      "source_ids": ["src-nd-wambach-life-before-life"],
+      "entity_ids": ["ent-nd-michael-newton"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Wambach, Life Before Life (1979)",
+      "agrees_with_hints": ["clm-nd-020", "clm-nd-023"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-025",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "non-local-consciousness",
+      "claim_title": "Irreducible Mind revives Myers filter model against brain production",
+      "claim_text": "In Irreducible Mind (2007), Edward F. Kelly, Bruce Greyson, and UVA/Esalen colleagues synthesize research on NDEs, terminal lucidity, placebo psychophysiology, savant syndrome, and psi to revive F. W. H. Myers's 'transmission' or filter theory—proposing that brains constrain or channel consciousness rather than solely producing it. Beyond Physicalism (2015) extends this framework via dual-aspect monism, cosmopsychism, and idealism. Mainstream neuroscientists dispute that these anomalies force dualism and view transmission analogies as metaphysically under-specified.",
+      "source_ids": ["src-nd-kelly-irreducible-mind", "src-nd-kelly-beyond-physicalism", "src-nd-van-lommel-consciousness-beyond-life"],
+      "entity_ids": ["ent-nd-uva-dops", "ent-nd-bruce-greyson", "ent-nd-pim-van-lommel"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Kelly et al., Irreducible Mind (2007); Kelly, Crabtree & Marshall (2015)",
+      "agrees_with_hints": ["clm-nd-003", "clm-nd-026", "clm-nd-028"],
+      "contradicts_hints": ["clm-nd-014", "clm-nd-016"]
+    },
+    {
+      "id": "clm-nd-026",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "non-local-consciousness",
+      "claim_title": "Weiss reports Masters teaching spiritual planes of learning",
+      "claim_text": "In Many Lives, Many Masters (1988) and Messages from the Masters (1999), psychiatrist Brian Weiss recounts treating patient 'Catherine' via regression hypnosis, during which purported disincarnate teachers termed 'the Masters' spoke of layered planes of learning, karmic progression through incarnations, and souls advancing beyond physical density once core emotional lessons are mastered. Critics note the dialogues lack independent historical verification or clinical control conditions and likely reflect hypnotic suggestion.",
+      "source_ids": ["src-nd-weiss-many-lives"],
+      "entity_ids": ["ent-nd-brian-weiss"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Weiss, Many Lives, Many Masters (1988), Ch. 6–12",
+      "agrees_with_hints": ["clm-nd-020", "clm-nd-021"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-027",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "traditional-afterlife-maps",
+      "claim_title": "Zohar and Lurianic gilgul map layered souls and tikkun",
+      "claim_text": "Late-13th-century Zohar traditions and 16th-century Safed Kabbalah (Isaac Luria and Chaim Vital) systematized gilgul neshamot (transmigration of souls), ibbur (temporary benevolent soul impregnation), and tikkun (cosmic repair of divine sparks across lifetimes), alongside layered soul aspects (nefesh, ruach, neshamah). Historians emphasize that Kabbalistic reincarnation was esoteric and periodically disputed by rationalist rabbinic authorities, though modern analysts note strong thematic kinship with moral-repair narratives in Western regression and NDE literature.",
+      "source_ids": ["src-nd-zohar-gilgul"],
+      "entity_ids": ["ent-nd-ian-stevenson"],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Zohar; Chaim Vital, Shaar HaGilgulim (16th c.)",
+      "agrees_with_hints": ["clm-nd-020", "clm-nd-022"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-028",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "analytic-idealism",
+      "claim_title": "Kastrup frames death as de-dissociation rather than ego persistence",
+      "claim_text": "In his 2021 BICS runner-up essay, Bernardo Kastrup argues from analytic idealism, predictive processing, and reduced brain-activity neuroimaging under psychedelics that individual living minds are dissociated alters within universal consciousness. Accordingly, bodily death ends the dissociative boundary rather than extinguishing awareness itself—offering a secular-philosophical alternative that contrasts sharply with LBL regression accounts of enduring autobiographical soul personalities and celestial bureaucracies. Critics argue idealism remains philosophically non-falsifiable.",
+      "source_ids": ["src-nd-bics-kastrup-2021", "src-nd-katha-upanishad"],
+      "entity_ids": ["ent-nd-bernardo-kastrup", "ent-nd-bics"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Kastrup, BICS Runner-Up Essay (2021)",
+      "agrees_with_hints": ["clm-nd-025"],
+      "contradicts_hints": ["clm-nd-020", "clm-nd-022"]
+    },
+    {
+      "id": "clm-nd-029",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "neurochemical-nde-models",
+      "claim_title": "Timmermann 2018 found IV DMT overlaps with Greyson NDE Scale",
+      "claim_text": "In a 2018 Frontiers in Psychology study, Christopher Timmermann and colleagues administered intravenous DMT versus placebo to 13 healthy volunteers and scored experiences using the Greyson NDE Scale, reporting statistically significant overlap between acute DMT states and classic NDE phenomenology. The experiment echoed psychiatrist Rick Strassman's 1990s IV DMT trials (DMT: The Spirit Molecule, 2000), which sparked pineal-gland endogenous DMT speculation. Reviewers note that phenomenological resemblance does not prove endogenous dying-brain DMT release, and DMT rarely produces classic autobiographical life reviews.",
+      "source_ids": ["src-nd-timmermann-dmt-nde-2018", "src-nd-strassman-dmt-2000"],
+      "entity_ids": ["ent-nd-bruce-greyson", "ent-nd-susan-blackmore"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Timmermann et al., Front. Psychol. 9:1424 (2018); Strassman (2000)",
+      "agrees_with_hints": ["clm-nd-014", "clm-nd-030"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-030",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "neurochemical-nde-models",
+      "claim_title": "Martial 2019 ranked ketamine closest semantically to NDE reports",
+      "claim_text": "Using natural language processing in Consciousness and Cognition (2019), Charlotte Martial and collaborators compared 625 written NDE narratives against more than 15,000 psychoactive drug experience reports. Ketamine (a dissociative NMDA-receptor antagonist) achieved the highest overall semantic similarity to NDE reports, scoring ahead of classical serotonergic psychedelics such as DMT and LSD. Authors caution that lexical similarity captures vocabulary patterns rather than confirming an identical neurochemical trigger during clinical cardiac arrest.",
+      "source_ids": ["src-nd-martial-neurochemical-2019"],
+      "entity_ids": ["ent-nd-susan-blackmore"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Martial et al., Conscious. Cogn. 69, 52–69 (2019)",
+      "agrees_with_hints": ["clm-nd-014", "clm-nd-029"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-031",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "traditional-afterlife-maps",
+      "claim_title": "Ibn Arabi framed barzakh as ontological isthmus of imagination",
+      "claim_text": "Building on classical Islamic descriptions of al-barzakh as the intermediate state between death and resurrection (e.g., Al-Ghazali), 13th-century Sufi metaphysician Ibn Arabi expanded barzakh in Al-Futūḥāt al-Makkiyya into an ontological 'isthmus' of creative imagination (khayāl) mediating between pure spirit and dense matter. Later interpreter Henry Corbin rendered this as mundus imaginalis, frequently cited by Kenneth Ring (1992) and comparative NDE researchers seeking a middle ground between naive physical literalism and dismissive hallucination theories.",
+      "source_ids": ["src-nd-sufi-barzakh", "src-nd-ring-omega-project"],
+      "entity_ids": ["ent-nd-kenneth-ring", "ent-nd-bardo-realm"],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Ibn Arabi, Al-Futūḥāt al-Makkiyya (13th c.); Ring, Omega Project (1992)",
+      "agrees_with_hints": ["clm-nd-017", "clm-nd-036"],
+      "contradicts_hints": ["clm-nd-015"]
+    },
+    {
+      "id": "clm-nd-032",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "prominent-nde-accounts",
+      "claim_title": "Eben Alexander coma account faces 2013 medical dispute",
+      "claim_text": "In Proof of Heaven (2012), neurosurgeon Eben Alexander recounts a week-long 2008 coma from E. coli bacterial meningitis featuring a coarse 'Earthworm's-Eye View,' a lush 'Gateway' realm guided by a butterfly-riding woman, and an infinite abyss termed 'the Core' accompanied by a booming Om sound, asserting his neocortex was completely shut down. However, a 2013 Esquire investigation citing an attending emergency physician reported that Alexander was medically sedated into coma and exhibited delirium during awakening, sharply disputing claims of zero cortical function.",
+      "source_ids": ["src-nd-alexander-proof-of-heaven"],
+      "entity_ids": ["ent-nd-bruce-greyson"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Alexander, Proof of Heaven (2012); Esquire investigation (2013)",
+      "agrees_with_hints": ["clm-nd-001", "clm-nd-025"],
+      "contradicts_hints": ["clm-nd-014", "clm-nd-015"]
+    },
+    {
+      "id": "clm-nd-033",
+      "core_question": "other-civilizations",
+      "topic_cluster": "et-seeding-regression",
+      "claim_title": "Keepers of the Garden depicts ET seeding via single subject",
+      "claim_text": "Dolores Cannon's Keepers of the Garden (1993) documents hypnotic regression sessions with a primary subject ('Phil') reporting that extraterrestrial civilizations seeded human life on Earth, provided ongoing genetic stewardship under cosmic 'Council' oversight, and arranged alternating incarnations on alien worlds and Earth. Mainstream evolutionary biology and anthropology find no physical or genetic evidence supporting these claims, and skeptics note the narrative derives from a single unblinded hypnosis subject reflecting late-20th-century ancient-astronaut media.",
+      "source_ids": ["src-nd-cannon-keepers-garden"],
+      "entity_ids": ["ent-nd-dolores-cannon"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Cannon, Keepers of the Garden (1993)",
+      "agrees_with_hints": ["clm-nd-034", "clm-nd-035"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-034",
+      "core_question": "other-civilizations",
+      "topic_cluster": "abduction-regression",
+      "claim_title": "The Custodians reframes abductions as benevolent monitoring",
+      "claim_text": "In The Custodians (1998), Dolores Cannon compiled regression sessions addressing 'missing time,' screen memories, and encounters with Grey entities, reframing purported UFO abductions largely as benevolent biological and evolutionary monitoring rather than hostile harvesting. Mainstream cognitive psychologists cite Elizabeth Loftus's false-memory research (1995) to warn that hypnotic regression into ambiguous missing-time episodes carries an acute risk of confabulating vivid abduction narratives.",
+      "source_ids": ["src-nd-cannon-custodians", "src-nd-loftus-false-memory-1995"],
+      "entity_ids": ["ent-nd-dolores-cannon", "ent-nd-christopher-french"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Cannon, The Custodians (1998); Loftus & Pickrell (1995)",
+      "agrees_with_hints": ["clm-nd-033", "clm-nd-035"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-035",
+      "core_question": "other-civilizations",
+      "topic_cluster": "starseed-offplanet-origins",
+      "claim_title": "Legacy from the Stars links alienation to off-planet past lives",
+      "claim_text": "In Legacy from the Stars (1996), Dolores Cannon presented QHHT-style regression cases purporting to recall prior incarnations inside non-human extraterrestrial societies, asserting that many humans experience persistent alienation because their soul origins lie off-planet. This motif fed directly into contemporary 'starseed' identity lore and parallels 'wanderer' concepts in channeled texts such as The Law of One. Historians treat these narratives as unverifiable hypnotic storytelling shaped by modern sci-fi and New Age tropes.",
+      "source_ids": ["src-nd-cannon-legacy-stars", "src-nd-cannon-three-waves"],
+      "entity_ids": ["ent-nd-dolores-cannon"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Cannon, Legacy from the Stars (1996)",
+      "agrees_with_hints": ["clm-nd-033", "clm-nd-047"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-036",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nde-ufo-bridge",
+      "claim_title": "Ring Omega Project documents NDE and UFO personality overlap",
+      "claim_text": "In The Omega Project (1992), Kenneth Ring surveyed NDE experiencers and UFO encounter/abduction claimants, reporting statistically overlapping profiles marked by childhood trauma sensitivity, dissociative absorption, heightened psychic reports, and transformative worldview shifts—terming this pattern the 'encounter-prone personality.' Ring invoked Henry Corbin's imaginal realm to frame both phenomena as visionary interfaces. Skeptics counter that shared psychological traits explain the correlation without requiring contact with external non-human intelligences.",
+      "source_ids": ["src-nd-ring-omega-project"],
+      "entity_ids": ["ent-nd-kenneth-ring"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Ring, The Omega Project (1992)",
+      "agrees_with_hints": ["clm-nd-031"],
+      "contradicts_hints": ["clm-nd-014"]
+    },
+    {
+      "id": "clm-nd-037",
+      "core_question": "earth-history",
+      "topic_cluster": "lost-civilizations-regression",
+      "claim_title": "Convoluted Universe synthesizes Atlantis, Lemuria, and DNA lore",
+      "claim_text": "Across five volumes of The Convoluted Universe (2001–2015), Dolores Cannon compiled client QHHT sessions purporting to recall ancient lost civilizations including Atlantis and Lemuria, crystal-energy technologies, subterranean refuges, cataclysmic resets, and historical DNA modifications alongside parallel Earth timelines. Geologists and archaeologists find no material evidence supporting technologically advanced pre-Ice Age global civilizations, noting that Cannon's transcripts derive purely from unblinded practitioner-guided hypnosis echoing earlier Cayce and Theosophical motifs.",
+      "source_ids": ["src-nd-cannon-convoluted-universe"],
+      "entity_ids": ["ent-nd-dolores-cannon"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Cannon, The Convoluted Universe Books 1–5 (2001–2015)",
+      "agrees_with_hints": ["clm-nd-038", "clm-nd-045"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-038",
+      "core_question": "earth-history",
+      "topic_cluster": "lost-civilizations-regression",
+      "claim_title": "Cosme QHHT books link Atlantis, Sphinx records, and Star People",
+      "claim_text": "Following the QHHT lineage, Sarah Breskman Cosme's A Hypnotist's Journey series (2020–2022) compiles regression narratives depicting Atlantean refugees, concealed archives beneath the Giza Sphinx ('Hall of Records'), and indigenous/extraterrestrial 'Star People' interactions. Archaeologists treat the series as speculative hypnotic storytelling lacking stratigraphic, epigraphic, or physical corroboration, noting heavy thematic borrowing from Edgar Cayce's 1930s–1940s trance readings.",
+      "source_ids": ["src-nd-cosme-hypnotists-journey"],
+      "entity_ids": ["ent-nd-dolores-cannon"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Cosme, A Hypnotist's Journey Series (2020–2022)",
+      "agrees_with_hints": ["clm-nd-037"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-039",
+      "core_question": "earth-history",
+      "topic_cluster": "historical-regression-demographics",
+      "claim_title": "Wambach tabulated past-life demographics from 1,000 group regressions",
+      "claim_text": "In Reliving Past Lives (1978/1979), psychologist Helen Wambach led group hypnotic regressions for more than 1,000 participants and tabulated reported gender ratios, social classes, footwear, and eating utensils across historical epochs (e.g., 2000 BCE through 1900 CE), arguing that ordinary-peasant distributions countered claims that everyone recalls royalty. Independent historians and methodologists note no peer-reviewed replication exists and argue that educated Westerners can plausibly reconstruct mundane historical demographics from schoolbooks and media.",
+      "source_ids": ["src-nd-wambach-life-before-life"],
+      "entity_ids": ["ent-nd-michael-newton"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Wambach, Reliving Past Lives (1978/1979)",
+      "agrees_with_hints": ["clm-nd-024"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-040",
+      "core_question": "human-history",
+      "topic_cluster": "empirical-reincarnation-cort",
+      "claim_title": "Stevenson documented 2,500 CORT cases and 225 birthmark anomalies",
+      "claim_text": "Beginning around 1960–1961 and formalizing UVA DOPS in 1967, Ian Stevenson investigated more than 2,500 cases of young children across India, Sri Lanka, Lebanon, Brazil, Europe, and Alaska claiming spontaneous memories of deceased individuals. In Reincarnation and Biology and Where Reincarnation and Biology Intersect (1997), he detailed 225 cases where congenital birthmarks or defects allegedly corresponded to fatal wounds verified via autopsy or medical records (roughly 35% of analyzed subsets reported birthmarks/defects). Critics cite translator dependency, cultural belief bias, lack of pre-contact written records in many cases, and missing birthmark base-rate controls.",
+      "source_ids": ["src-nd-stevenson-twenty-cases", "src-nd-stevenson-biology", "src-nd-stevenson-european-cases", "src-nd-pasricha-claims-india"],
+      "entity_ids": ["ent-nd-ian-stevenson", "ent-nd-uva-dops"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Stevenson, Twenty Cases (1966/1974); Where Reincarnation and Biology Intersect (1997)",
+      "agrees_with_hints": ["clm-nd-041"],
+      "contradicts_hints": ["clm-nd-013"]
+    },
+    {
+      "id": "clm-nd-041",
+      "core_question": "human-history",
+      "topic_cluster": "empirical-reincarnation-cort",
+      "claim_title": "Tucker tracked intermission memories and James Leininger case",
+      "claim_text": "At UVA DOPS, Jim B. Tucker documented quantitative CORT patterns across 2,500+ archived cases—onset ages 2–3, fading by ages 6–7, high violent-death rates, and intermission memories between lives (e.g., Sharma & Tucker analyses). In Return to Life (2013) and a 2016 Explore paper, Tucker profiled American boy James Leininger, whose early WWII plane-crash nightmares and statements matched U.S. Navy pilot James Huston Jr., killed off the USS Natoma Bay near Iwo Jima (flying an FM-2 Wildcat, though young James referenced 'Corsair' toys/models). Critics such as Michael Sudduth argue parental prompting, subtle mismatches, and aviation media weaken non-ordinary claims.",
+      "source_ids": ["src-nd-tucker-life-before-life", "src-nd-tucker-return-to-life", "src-nd-haraldsson-matlock-light"],
+      "entity_ids": ["ent-nd-jim-tucker", "ent-nd-uva-dops"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Tucker, Return to Life (2013); Explore 12(3), 200–207 (2016)",
+      "agrees_with_hints": ["clm-nd-040"],
+      "contradicts_hints": ["clm-nd-013"]
+    },
+    {
+      "id": "clm-nd-042",
+      "core_question": "human-history",
+      "topic_cluster": "hypnotic-confabulation-critique",
+      "claim_title": "Loftus false-memory trials undercut hypnotic regression historicity",
+      "claim_text": "In a landmark 1995 Psychiatric Annals study using the 'lost in the mall' paradigm, Elizabeth Loftus and Jacqueline Pickrell demonstrated that roughly 25% of participants developed vivid false autobiographical memories of a fabricated childhood event following suggestive interviews. Memory researchers apply this misinformation effect—alongside cryptomnesia and hypnotic hypersuggestibility—directly to past-life regression claims (such as Dolores Cannon's Jesus and the Essenes Qumran transcripts, Michael Newton's LBL scripts, and UFO abduction hypnosis), explaining how vivid internal narratives form without historical veracity.",
+      "source_ids": ["src-nd-loftus-false-memory-1995", "src-nd-cannon-jesus-essenes", "src-nd-newton-institute"],
+      "entity_ids": ["ent-nd-christopher-french", "ent-nd-dolores-cannon", "ent-nd-michael-newton"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Loftus & Pickrell, Psychiatric Annals 25(12), 720–725 (1995)",
+      "agrees_with_hints": ["clm-nd-014"],
+      "contradicts_hints": ["clm-nd-020", "clm-nd-021", "clm-nd-033", "clm-nd-034", "clm-nd-037", "clm-nd-038", "clm-nd-039"]
+    },
+    {
+      "id": "clm-nd-043",
+      "core_question": "time-travel-future",
+      "topic_cluster": "nde-prophetic-visions",
+      "claim_title": "Howard Storm reported angelic future-Earth and ET dialogues",
+      "claim_text": "Following his 1985 hellish NDE turnaround, Howard Storm reports engaging in extended Q&A dialogues with luminous angelic beings describing alternative human futures—including a stark warning of nuclear/ecological devastation if humanity persisted in aggression, versus a cooperative agrarian/telepathic 'Garden' civilization roughly 200 years ahead—alongside brief assertions that non-human civilizations exist elsewhere in the universe. Later commentators have highlighted ambiguities and unverified status regarding Storm's memory of these 200-year future predictions.",
+      "source_ids": ["src-nd-storm-my-descent-into-death"],
+      "entity_ids": ["ent-nd-nancy-evans-bush"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Storm, My Descent into Death (2005), Ch. 4–5",
+      "agrees_with_hints": ["clm-nd-009", "clm-nd-044"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-044",
+      "core_question": "time-travel-future",
+      "topic_cluster": "nde-prophetic-visions",
+      "claim_title": "Brinkley claimed 13 Beings of Light gave 100+ future visions",
+      "claim_text": "In Saved by the Light (1994), Dannion Brinkley recounts a 1975 lightning strike and cardiac arrest in which he allegedly visited a crystal city, met 13 'Beings of Light,' and received 'Boxes of Knowledge' containing over 100 geopolitical visions of late-20th-century history—similar to 'flashforwards' cataloged earlier by Kenneth Ring in Heading Toward Omega (1984). Investigative journalists challenged elements of Brinkley's biographical account and retrospective fitting of predictions, while Ring noted many late-1980s/1990s catastrophe flashforwards failed to occur literally.",
+      "source_ids": ["src-nd-brinkley-saved-by-light", "src-nd-ring-heading-toward-omega"],
+      "entity_ids": ["ent-nd-kenneth-ring"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Brinkley & Perry, Saved by the Light (1994); Ring, Heading Toward Omega (1984)",
+      "agrees_with_hints": ["clm-nd-043"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-045",
+      "core_question": "time-travel-future",
+      "topic_cluster": "new-earth-eschatology",
+      "claim_title": "Cannon and Coe QHHT predict timeline split into New Earth",
+      "claim_text": "Late volumes of Dolores Cannon's Convoluted Universe, Three Waves of Volunteers (2011), and modern QHHT practitioner syntheses such as Allison Coe and Alba Weinman's archives predict a vibrational bifurcation splitting humanity's collective timeline into an older turbulent '3D Earth' and a harmonious higher-frequency 'New Earth,' often associated online with an imminent 'Event' or solar flash. Observers note repeated projected dates for 'The Event' have passed without physical manifestation, situating the narrative within recurring modern millenarian prophecy cycles.",
+      "source_ids": ["src-nd-cannon-three-waves", "src-nd-coe-qhht-archive", "src-nd-weinman-discourse"],
+      "entity_ids": ["ent-nd-dolores-cannon"],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Cannon, Three Waves (2011); Coe QHHT Reports (2015–present)",
+      "agrees_with_hints": ["clm-nd-037", "clm-nd-047"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-046",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "cosmic-void-cosmogenesis",
+      "claim_title": "Mellen-Thomas Benedict described Void of potential and light matrix",
+      "claim_text": "In a widely circulated 1982 NDE narrative reported during terminal brain cancer, Mellen-Thomas Benedict describes bypassing conventional hell or tunnel imagery into a luminous 'Void' of pure zero-point potential prior to cosmic birth, followed by a tour of galactic origins, fractal light matrices, and reincarnation framed as voluntary exploration. No peer-reviewed medical report independently verifies Benedict's claimed 90-minute death duration or spontaneous remission, so scholars classify the account as influential modern visionary testimony.",
+      "source_ids": ["src-nd-benedict-nde"],
+      "entity_ids": ["ent-nd-nderf"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Benedict NDE testimony (1982–present, mellen-thomas.com)",
+      "agrees_with_hints": ["clm-nd-028"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-047",
+      "core_question": "civilization-management",
+      "topic_cluster": "volunteer-soul-intervention",
+      "claim_title": "Cannon describes Three Waves responding to 1945 nuclear call",
+      "claim_text": "In The Three Waves of Volunteers and the New Earth (2011), Dolores Cannon synthesizes QHHT transcripts claiming that following 1945 nuclear detonations, Earth emitted a distress signal prompting three successive generational 'waves' of volunteer souls from higher dimensions and other worlds to incarnate as buffers—quietly raising planetary vibration to avert self-destruction without violating human free will. Analysts highlight close parallels with 'wanderers' in The Law of One and 1990s Indigo/Crystal children lore, noting the framework lacks empirical testability.",
+      "source_ids": ["src-nd-cannon-three-waves", "src-nd-qhht-official"],
+      "entity_ids": ["ent-nd-dolores-cannon"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Cannon, The Three Waves of Volunteers and the New Earth (2011), Ch. 1–4",
+      "agrees_with_hints": ["clm-nd-035", "clm-nd-045"],
+      "contradicts_hints": ["clm-nd-042"]
+    },
+    {
+      "id": "clm-nd-048",
+      "core_question": "civilization-management",
+      "topic_cluster": "karmic-accountability-ledgers",
+      "claim_title": "Garuda Purana links karmic ledger governance to funerary rites",
+      "claim_text": "The Hindu Garuda Purana (Pretakalpa, c. 4th–10th century CE) details the journey of the subtle preta body across the Vaitarani River toward Yamaloka, where Yama's scribe Chitragupta audits every lifetime deed from a karmic ledger to determine rebirth or temporary punishment, while prescribing earthly shraddha rites to assist ancestors. Historians observe that alongside Egyptian Ma'at judgment scales and medieval Ars Moriendi manuals, such afterlife ledgers functioned historically as potent moral and social-governance frameworks reinforcing ethical norms.",
+      "source_ids": ["src-nd-garuda-purana", "src-nd-ars-moriendi", "src-nd-egyptian-book-of-dead"],
+      "entity_ids": ["ent-nd-council-of-elders"],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Garuda Purana, Pretakalpa; Ars Moriendi (c. 1415–1450 CE)",
+      "agrees_with_hints": ["clm-nd-018", "clm-nd-020"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-049",
+      "core_question": "afterlife",
+      "topic_cluster": "traditional-afterlife-maps",
+      "claim_title": "Katha Upanishad distinguishes eternal Atman from perishable body",
+      "claim_text": "Composed c. 5th–3rd century BCE, the Hindu Katha Upanishad stages a philosophical dialogue between the youth Nachiketa and Yama, Lord of Death, examining what persists when the body perishes. Using the allegory of a chariot (body), horses (senses), reins (mind), and driver (intellect), it asserts that the underlying Atman (witnessing Self) neither is born nor dies, contrasting the paths of immediate pleasure (preyas) and enduring wisdom (shreyas). Comparative philosophers link this non-dual persistence motif with modern analytic idealism.",
+      "source_ids": ["src-nd-katha-upanishad"],
+      "entity_ids": ["ent-nd-bernardo-kastrup"],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Katha Upanishad 1.2–1.3 (c. 5th–3rd c. BCE)",
+      "agrees_with_hints": ["clm-nd-028"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-nd-050",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "empirical-reincarnation-cort",
+      "claim_title": "Haraldsson found elevated dissociation traits in some child claimants",
+      "claim_text": "In I Saw a Light and Came Here (2016), Icelandic psychologist Erlendur Haraldsson and anthropologist James G. Matlock review decades of field investigations across Sri Lanka, Lebanon (Druze), and Iceland, uniquely supplementing interviews with standardized psychological tests comparing child reincarnation claimants against matched peer controls. While documenting numerous solved cases and intermission reports, Haraldsson found elevated dissociation and PTSD-like indicators in certain child subjects—fueling ongoing debate over whether anomalous reports reflect genuine carryover or trauma-linked fantasy.",
+      "source_ids": ["src-nd-haraldsson-matlock-light", "src-nd-matlock-signs-reincarnation"],
+      "entity_ids": ["ent-nd-ian-stevenson", "ent-nd-jim-tucker"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Haraldsson & Matlock, I Saw a Light and Came Here (2016)",
+      "agrees_with_hints": ["clm-nd-040", "clm-nd-041"],
+      "contradicts_hints": []
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-nd-newton-lbl",
+      "tradition_name": "Newton LBL Spirit World Stages",
+      "source_ids": ["src-nd-newton-journey-of-souls", "src-nd-newton-destiny-of-souls", "src-nd-newton-institute"],
+      "spacetime_framework": "Non-physical educational spirit world operating outside linear earthly time, structured around iterative incarnation, karmic learning, and voluntary body selection (derived from composite hypnotic regression transcripts).",
+      "layers": [
+        {
+          "level": "Stage 1",
+          "name": "Departure, Crossing & Orientation",
+          "description": "Soul separates from the physical body, moves past residual earthly attachments toward a luminous gateway, is met by a personal guide or familiar souls, and undergoes an initial gentle debriefing of the completed lifetime.",
+          "comparable_to": ["Moody NDE tunnel & greeting", "Monroe Focus 23–27 reception center"]
+        },
+        {
+          "level": "Stage 2",
+          "name": "Healing Shower & Restoration",
+          "description": "Energy-restoration zone ('healing shower') cleansing lingering emotional trauma, confusion, or dense physical-life damage—with special rest sanctuaries described for souls exiting violent or deeply distressing lives.",
+          "comparable_to": ["Cannon 'rest centers'", "Monroe Focus 27 Park healing centers"]
+        },
+        {
+          "level": "Stage 3",
+          "name": "Soul Group & Color-Coded Maturity Levels",
+          "description": "Return to a primary cluster of roughly 3–25 peer souls sharing recurring earthly roles; energy hues (e.g., white, yellow, blue, indigo) signify developmental experience across incarnational curricula.",
+          "comparable_to": ["Law of One social memory / density progression", "Theosophical causal-body planes"]
+        },
+        {
+          "level": "Stage 4",
+          "name": "Council of Elders Review",
+          "description": "Compassionate hearing before a panel of advanced, radiant beings who review choices, empathy, and missed opportunities from the completed life without punitive condemnation, advising next steps.",
+          "comparable_to": ["Whitton 'Board of Judgment'", "Egyptian Weighing of the Heart", "Garuda Purana Chitragupta"]
+        },
+        {
+          "level": "Stage 5",
+          "name": "Halls of Knowledge & Specialist Training",
+          "description": "Inter-life archival libraries, energy-weaving workshops, and recreational spaces where souls study cosmic records, review historical earth eras, and specialize (e.g., healers, archivists, world-builders).",
+          "comparable_to": ["Akashic Records", "Eadie spiritual libraries"]
+        },
+        {
+          "level": "Stage 6",
+          "name": "Ring of Destiny (Life Selection)",
+          "description": "Panoramic screening room where prospective future lifetimes and branching probabilities are previewed so the soul can weigh key challenges, family relationships, and lessons prior to committing.",
+          "comparable_to": ["Plato's Myth of Er life selection", "Robert Schwartz pre-birth planning"]
+        },
+        {
+          "level": "Stage 7",
+          "name": "Body Selection, Veil & Embarkation",
+          "description": "Matching with a suitable fetal brain-body temperament, receiving subtle memory-recognition cues ('signposts'), and entering physical incarnation behind a temporary veil of amnesia.",
+          "comparable_to": ["Plato's River Lethe", "Christian Sundberg veil of forgetting", "Helen Wambach fetal entry"]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-nd-bardo-thodol",
+      "tradition_name": "Tibetan Bardo Thodol 49-Day Cycle",
+      "source_ids": ["src-nd-bardo-thodol"],
+      "spacetime_framework": "Sequential 49-day transitional state (seven cycles of seven days) between bodily death and rebirth, framed within Buddhist non-duality where visionary realms are projections of the mind's own luminosity and karma.",
+      "layers": [
+        {
+          "level": "Stage 1",
+          "name": "Chikhai Bardo (Primary Clear Light)",
+          "description": "Moment of death when coarse bodily elements dissolve and the naked, radiant Primary Clear Light (Ösel) of reality dawns; immediate recognition grants direct liberation from samsara.",
+          "comparable_to": ["NDE Being of Light / pure luminosity", "Katha Upanishad Atman realization"]
+        },
+        {
+          "level": "Stage 2",
+          "name": "Chikhai Bardo (Secondary Clear Light)",
+          "description": "Brief secondary luminosity (~3–4 days) during which ordinary karmic habits begin reasserting themselves as the subtle consciousness detaches fully from the corpse.",
+          "comparable_to": ["Early OBE detachment", "Parnia reversible dying interval"]
+        },
+        {
+          "level": "Stage 3",
+          "name": "Chönyi Bardo — Peaceful Deities (Days 1–7)",
+          "description": "Dazzling displays of five Buddha families and peaceful luminous deities accompanied by intense colored lights and roaring natural sounds; fear of the brilliance drives uninitiated minds toward dimmer karmic realms.",
+          "comparable_to": ["Transcendent NDE light realms", "Eben Alexander Gateway"]
+        },
+        {
+          "level": "Stage 4",
+          "name": "Chönyi Bardo — Wrathful Deities (Days 8–14)",
+          "description": "Fierce, flaming, multi-headed wrathful deities emerge as stark energetic mirrors of grasping and delusion. The text instructs the deceased not to flee, recognizing them as empty projections of enlightened awareness.",
+          "comparable_to": ["Nancy Evans Bush distressing/hellish NDEs", "Howard Storm frightening entities"]
+        },
+        {
+          "level": "Stage 5",
+          "name": "Sidpa Bardo — Karmic Reckoning & Rebirth (Days 15–49)",
+          "description": "Karmic winds propel a mental body toward Yama's mirror of good and bad deeds, six-realm rebirth lights, and visions of copulating couples until consciousness enters a new womb on or before Day 49.",
+          "comparable_to": ["NDE life review", "LBL body selection", "Garuda Purana Yamaloka"]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-nd-egyptian-duat",
+      "tradition_name": "Egyptian Duat & Weighing of the Heart",
+      "source_ids": ["src-nd-egyptian-book-of-dead", "src-nd-amduat-book-of-gates"],
+      "spacetime_framework": "Mythic nocturnal underworld traversed by both the sun god Ra's barque and the justified deceased soul (ba/ka), culminating in moral heart-weighing and solar rebirth at dawn.",
+      "layers": [
+        {
+          "level": "Stage 1",
+          "name": "Tomb Threshold & Magical Passwords",
+          "description": "Funerary preparation using Book of the Dead (Pert em Hru) spells inscribed on papyrus or tomb walls to preserve the deceased's name, heart, and mobility while opening the western horizon.",
+          "comparable_to": ["Ars Moriendi deathbed preparation", "Bardo Thodol recitation guidance"]
+        },
+        {
+          "level": "Stage 2",
+          "name": "Twelve Hours / Gates of the Duat",
+          "description": "Nocturnal descent through twelve caverns or gated domains guarded by named demonic gatekeepers, fiery lakes, and the chaos serpent Apep threatening Ra's solar barque.",
+          "comparable_to": ["Gnostic/Hermetic planetary gatekeepers", "Dante's nine circles"]
+        },
+        {
+          "level": "Stage 3",
+          "name": "Hall of Two Truths (Weighing of the Heart)",
+          "description": "After reciting the 42 Negative Confessions, the deceased's heart (ib) is weighed by Anubis against Ma'at's feather of cosmic truth and justice while Thoth records the verdict before Osiris.",
+          "comparable_to": ["NDE moral life review", "Garuda Purana Chitragupta", "Council of Elders"]
+        },
+        {
+          "level": "Stage 4",
+          "name": "Ammit & the Second Death (Negative Verdict)",
+          "description": "Hearts weighed down by wrongdoing are consumed by the hybrid devourer Ammit, extinguishing individual afterlife continuity in total non-existence ('second death').",
+          "comparable_to": ["Distressing void NDEs", "Final dissolution motifs"]
+        },
+        {
+          "level": "Stage 5",
+          "name": "Field of Reeds (Aaru)",
+          "description": "Justified souls ('true of voice') cross to an idealized mirror-world of fertile Egyptian harvests, reunion with kin, and eternal cyclical voyage alongside Ra's morning rebirth.",
+          "comparable_to": ["Eadie heavenly garden realm", "Plato's meadow & rebirth cycle"]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-nd-cannon-new-earth",
+      "tradition_name": "Cannon Multidimensional Earth & New Earth Shift",
+      "source_ids": ["src-nd-cannon-convoluted-universe", "src-nd-cannon-three-waves", "src-nd-cannon-between-death-life", "src-nd-coe-qhht-archive"],
+      "spacetime_framework": "Nested vibrational-frequency multiverse in which dense physical Earth undergoes a planetary ascension split into distinct experiential timelines overseen by higher-self consciousness ('The Subconscious') and volunteer souls.",
+      "layers": [
+        {
+          "level": "Layer 1",
+          "name": "Source / The Subconscious (SC)",
+          "description": "All-knowing unified energetic field accessed during somnambulistic theta-state QHHT hypnosis, framed as timeless, omniscient, and capable of instant physical or karmic reframing.",
+          "comparable_to": ["Analytic idealism universal consciousness", "Ra / Law of One Intelligent Infinity"]
+        },
+        {
+          "level": "Layer 2",
+          "name": "Higher-Dimensional Star Realms & Volunteer Staging",
+          "description": "Non-terrestrial or light-being civilizations from which Three Waves of Volunteers reportedly originate, answering Earth's post-1945 nuclear distress call via voluntary incarnation.",
+          "comparable_to": ["Law of One wanderers", "Starseed lore", "Legacy from the Stars"]
+        },
+        {
+          "level": "Layer 3",
+          "name": "Dense 3D 'Old Earth' School",
+          "description": "Low-frequency physical plane marked by linear time, duality, forgetting, karma, conflict, and material crisis—populated in later lore alongside 'backdrop people' metaphors.",
+          "comparable_to": ["Law of One 3rd density", "Gnostic material world", "Bardo samsara"]
+        },
+        {
+          "level": "Layer 4",
+          "name": "Ascending 'New Earth' Timeline (5D Bifurcation)",
+          "description": "Higher-frequency Earth reality purported to separate gradually (or via a sudden 'Event' / solar flash in later QHHT commentary) as compatible consciousnesses shift away from old dense patterns.",
+          "comparable_to": ["Law of One 4th-density harvest", "Bringers of the Dawn vibrational shift"]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-nd-001",
+      "era_bucket": "historical-esoteric",
+      "date_label": "c. 1550–1250 BCE",
+      "sort_order": -1550,
+      "title": "Egyptian Book of the Dead & Papyrus of Ani",
+      "description": "New Kingdom funerary scribes compiled Pert em Hru ('Book of Going Forth by Day'), exemplified by the Papyrus of Ani (c. 1250 BCE). Its spells map twelve-hour Duat passages and Spell 125's Weighing of the Heart against Ma'at's feather before Osiris.",
+      "tradition": "Ancient Egyptian",
+      "source_ids": ["src-nd-egyptian-book-of-dead", "src-nd-amduat-book-of-gates"],
+      "entity_ids": ["ent-nd-council-of-elders"]
+    },
+    {
+      "id": "tl-nd-002",
+      "era_bucket": "historical-esoteric",
+      "date_label": "c. 375 BCE",
+      "sort_order": -375,
+      "title": "Plato's Myth of Er (Republic, Book X)",
+      "description": "Plato concludes the Republic with the account of the soldier Er reviving on his funeral pyre after twelve days. His description of moral judgment, pre-birth life selection at the Spindle of Necessity, and drinking from the River Lethe prefigures modern NDE and LBL motifs.",
+      "tradition": "Classical Greek Philosophy",
+      "source_ids": ["src-nd-plato-myth-of-er"],
+      "entity_ids": ["ent-nd-raymond-moody", "ent-nd-michael-newton"]
+    },
+    {
+      "id": "tl-nd-003",
+      "era_bucket": "historical-esoteric",
+      "date_label": "14th century CE",
+      "sort_order": 1350,
+      "title": "Bardo Thodol Terma Revealed by Karma Lingpa",
+      "description": "The Nyingma Tibetan text Liberation Through Hearing During the Intermediate State enters recorded circulation as a terma attributed to Padmasambhava. It maps a 49-day transitional cycle of Clear Light, peaceful and wrathful mind-projected deities, and karmic rebirth.",
+      "tradition": "Tibetan Buddhism (Nyingma)",
+      "source_ids": ["src-nd-bardo-thodol"],
+      "entity_ids": ["ent-nd-bardo-realm", "ent-nd-nancy-evans-bush"]
+    },
+    {
+      "id": "tl-nd-004",
+      "era_bucket": "historical-esoteric",
+      "date_label": "late 13th–16th c. CE",
+      "sort_order": 1570,
+      "title": "Zohar & Lurianic Gilgul Neshamot Systematization",
+      "description": "Beginning with the late-13th-century Zohar and systematized by Isaac Luria and Chaim Vital in 16th-century Safed, Kabbalah formulated gilgul neshamot (soul transmigration), ibbur, and tikkun (cosmic repair). Historians note its enduring esoteric debate with rationalist rabbinic authorities.",
+      "tradition": "Kabbalistic Judaism",
+      "source_ids": ["src-nd-zohar-gilgul"],
+      "entity_ids": ["ent-nd-ian-stevenson"]
+    },
+    {
+      "id": "tl-nd-005",
+      "era_bucket": "modern-era",
+      "date_label": "1960–1961",
+      "sort_order": 1961,
+      "title": "Ian Stevenson Launches Systematic Reincarnation Fieldwork",
+      "description": "Following his prize-winning 1960/1961 essay reviewing 44 published cases of claimed former-incarnation memories, psychiatrist Ian Stevenson initiated global field investigations in India, Sri Lanka, and Alaska. This launched four decades of empirical CORT data collection totaling 2,500+ cases.",
+      "tradition": "Empirical Parapsychology",
+      "source_ids": ["src-nd-stevenson-twenty-cases", "src-nd-uva-dops-website"],
+      "entity_ids": ["ent-nd-ian-stevenson", "ent-nd-uva-dops"]
+    },
+    {
+      "id": "tl-nd-006",
+      "era_bucket": "modern-era",
+      "date_label": "1967",
+      "sort_order": 1967,
+      "title": "Founding of UVA Division of Perceptual Studies (DOPS)",
+      "description": "Ian Stevenson established the Division of Perceptual Studies inside the University of Virginia School of Medicine. DOPS later grew to house clinical NDE scholarship, the 2,500+ CORT database, and non-reductive mind-brain syntheses including Irreducible Mind (2007).",
+      "tradition": "Academic Parapsychology",
+      "source_ids": ["src-nd-uva-dops-website", "src-nd-kelly-irreducible-mind"],
+      "entity_ids": ["ent-nd-uva-dops", "ent-nd-ian-stevenson", "ent-nd-bruce-greyson"]
+    },
+    {
+      "id": "tl-nd-007",
+      "era_bucket": "modern-era",
+      "date_label": "1975",
+      "sort_order": 1975,
+      "title": "Raymond Moody Publishes Life After Life",
+      "description": "Psychiatrist Raymond Moody coined the phrase 'near-death experience' in Life After Life, distilling ~150 retrospective accounts into 15 recurring motifs. The bestseller catalyzed modern clinical curiosity, IANDS's founding in 1981, and skeptical warnings about cultural narrative shaping.",
+      "tradition": "Clinical NDE Studies",
+      "source_ids": ["src-nd-moody-life-after-life", "src-nd-iands-website"],
+      "entity_ids": ["ent-nd-raymond-moody", "ent-nd-iands"]
+    },
+    {
+      "id": "tl-nd-008",
+      "era_bucket": "modern-era",
+      "date_label": "1983",
+      "sort_order": 1983,
+      "title": "Greyson NDE Scale Published in JNMD",
+      "description": "Bruce Greyson introduced the 16-item, 32-point Greyson NDE Scale across cognitive, affective, paranormal, and transcendental subscales with a threshold of 7+. It became the standard psychometric instrument across hospital cardiac-arrest cohorts and psychedelic comparison trials.",
+      "tradition": "Clinical NDE Studies",
+      "source_ids": ["src-nd-greyson-scale-1983"],
+      "entity_ids": ["ent-nd-bruce-greyson"]
+    },
+    {
+      "id": "tl-nd-009",
+      "era_bucket": "modern-era",
+      "date_label": "August 1991",
+      "sort_order": 1991,
+      "title": "Pam Reynolds Standstill Aneurysm Surgery",
+      "description": "Pam Reynolds underwent deep hypothermic cardiac arrest ('standstill') surgery at Barrow Neurological Institute while monitored with 95-dB ear clicks. Her later detailed operating-room recollections became the centerpiece debate between Michael Sabom (1998) and anesthesiologist Gerald Woerlee (2011).",
+      "tradition": "Clinical NDE Case Study",
+      "source_ids": ["src-nd-sabom-light-and-death", "src-nd-woerlee-pam-reynolds"],
+      "entity_ids": ["ent-nd-pam-reynolds"]
+    },
+    {
+      "id": "tl-nd-010",
+      "era_bucket": "modern-era",
+      "date_label": "1994",
+      "sort_order": 1994,
+      "title": "Michael Newton Publishes Journey of Souls",
+      "description": "Counseling psychologist Michael Newton synthesized 29 composite hypnotic regression cases into Journey of Souls, establishing the modern Life-Between-Lives (LBL) template featuring soul groups, Councils of Elders, and body selection. It preceded Destiny of Souls (2000) and The Newton Institute (2002).",
+      "tradition": "LBL Hypnotic Regression",
+      "source_ids": ["src-nd-newton-journey-of-souls", "src-nd-newton-destiny-of-souls", "src-nd-newton-institute"],
+      "entity_ids": ["ent-nd-michael-newton", "ent-nd-council-of-elders"]
+    },
+    {
+      "id": "tl-nd-011",
+      "era_bucket": "modern-era",
+      "date_label": "December 2001",
+      "sort_order": 2001,
+      "title": "van Lommel Publishes Lancet Cardiac Arrest Study",
+      "description": "Pim van Lommel and colleagues reported in The Lancet on 344 consecutive Dutch cardiac arrest survivors, finding 62 (18%) experienced NDEs (41 core/deep) with 2- and 8-year follow-ups showing sustained life changes. The paper brought prospective NDE research squarely into mainstream medical journals and skeptical scrutiny.",
+      "tradition": "Clinical NDE Studies",
+      "source_ids": ["src-nd-van-lommel-lancet-2001"],
+      "entity_ids": ["ent-nd-pim-van-lommel", "ent-nd-christopher-french"]
+    },
+    {
+      "id": "tl-nd-012",
+      "era_bucket": "modern-era",
+      "date_label": "2011",
+      "sort_order": 2011,
+      "title": "Cannon Publishes Three Waves of Volunteers and New Earth",
+      "description": "Dolores Cannon released The Three Waves of Volunteers and the New Earth, framing post-1945 generations of regressed subjects as volunteer souls from higher realms helping raise Earth's vibration. The volume cemented modern starseed and 'New Earth' timeline-splitting motifs across New Age regression communities.",
+      "tradition": "QHHT Regression",
+      "source_ids": ["src-nd-cannon-three-waves", "src-nd-qhht-official"],
+      "entity_ids": ["ent-nd-dolores-cannon"]
+    },
+    {
+      "id": "tl-nd-013",
+      "era_bucket": "modern-era",
+      "date_label": "2014",
+      "sort_order": 2014,
+      "title": "AWARE Multi-Center Cardiac Arrest Study Published",
+      "description": "Sam Parnia's team published AWARE in Resuscitation covering 2,060 cardiac arrest events across 15 hospitals (140 interviewed survivors). While 9% reported NDEs and one case recalled resuscitation events over ~3 minutes without heartbeat, zero visual-recall arrests occurred under hidden ceiling targets.",
+      "tradition": "Clinical Resuscitation Research",
+      "source_ids": ["src-nd-parnia-aware-2014"],
+      "entity_ids": ["ent-nd-sam-parnia"]
+    },
+    {
+      "id": "tl-nd-014",
+      "era_bucket": "modern-era",
+      "date_label": "2021",
+      "sort_order": 2021,
+      "title": "BICS $1.8M Postmortem Survival Essay Contest",
+      "description": "The Bigelow Institute for Consciousness Studies judged 204 essays from 38 countries and distributed $1.8 million across 29 winners led by Jeffrey Mishlove ($500k), Pim van Lommel ($350k), and Leo Ruickbie ($150k). Runner-up essays by Stephen Braude and Bernardo Kastrup sharpened debates on living-agent psi and analytic idealism.",
+      "tradition": "Survival Research & Philosophy",
+      "source_ids": ["src-nd-bics-2021-contest", "src-nd-bics-mishlove-2021", "src-nd-bics-braude-2021", "src-nd-bics-kastrup-2021"],
+      "entity_ids": ["ent-nd-bics", "ent-nd-pim-van-lommel", "ent-nd-bernardo-kastrup"]
+    },
+    {
+      "id": "tl-nd-015",
+      "era_bucket": "modern-era",
+      "date_label": "2023",
+      "sort_order": 2023,
+      "title": "AWARE II & Borjigin Human Gamma Surge Studies",
+      "description": "Two landmark 2023 papers documented high-frequency brain oscillations during human cardiac crisis: Borjigin et al. (PNAS) observed hypoxic gamma surges in 2 of 4 dying patients, while Parnia's AWARE II (Resuscitation, 567 arrests, 28 interviews) recorded CPR EEG spikes alongside 6 'Recalled Experiences of Death' (21.4%). Identical neurophysiological observations prompted sharply divergent interpretations.",
+      "tradition": "Resuscitation & Dying-Brain Neuroscience",
+      "source_ids": ["src-nd-parnia-aware-ii-2023", "src-nd-borjigin-human-2023"],
+      "entity_ids": ["ent-nd-sam-parnia", "ent-nd-susan-blackmore"]
+    },
+    {
+      "id": "tl-nd-016",
+      "era_bucket": "future-horizon",
+      "date_label": "Projected Early 21st c. (Unspecified)",
+      "sort_order": 2030,
+      "title": "Projected 'New Earth' Shift & Solar Flash Motif",
+      "description": "Modern QHHT syntheses by Dolores Cannon followers (including Allison Coe and Alba Weinman) project an approaching vibrational bifurcation—often tied to an alleged 'Event' or solar flash—separating dense 'Old Earth' from a harmonious 'New Earth.' External observers note that repeated prior target dates passed without physical manifestation.",
+      "tradition": "QHHT / Modern Ascension Lore",
+      "source_ids": ["src-nd-cannon-three-waves", "src-nd-coe-qhht-archive", "src-nd-weinman-discourse"],
+      "entity_ids": ["ent-nd-dolores-cannon"]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-nd-001",
+      "title": "EEG Gamma Surges vs. 'Lucid Dying' Disinhibition",
+      "level": 5,
+      "summary": "Two 2023 peer-reviewed studies converged on remarkably similar high-frequency EEG bursts in dying or resuscitated human brains yet reached opposing conclusions about consciousness. Xu, Borjigin et al. (PNAS 2023) recorded hypoxic gamma power and cross-regional TPO 'hot zone' connectivity in 2 of 4 comatose patients after life-support withdrawal, interpreting the signal as a physiological substrate for dying-brain hallucinations—though none survived to report recall. Conversely, Sam Parnia's AWARE II (Resuscitation 2023) detected gamma-to-delta EEG spikes up to an hour into CPR alongside 6 'Recalled Experiences of Death' (21.4% of 28 interviewed survivors), framing them in Lucid Dying (2024) as cortical disinhibition revealing structured moral awareness. Neither dataset achieved a visual hit on hidden ceiling targets, leaving causality unresolved between reductive neurophysiology and non-local mind models.",
+      "newly_discovered_sources": [
+        "Xu, Mihaylova, Li, Tian, Borjigin et al. (2023) PNAS 120(19) — dying human gamma coupling",
+        "Borjigin et al. (2013) PNAS rodent cardiac-arrest gamma surge precursor",
+        "Parnia et al. (2023) Resuscitation 191 — AWARE II continuous CPR EEG protocol"
+      ],
+      "linked_domains": ["06-esotericism"],
+      "linked_entity_ids": ["ent-nd-sam-parnia", "ent-nd-susan-blackmore", "ent-nd-bruce-greyson"]
+    },
+    {
+      "id": "rh-nd-002",
+      "title": "Pam Reynolds Standstill Surgery vs. Anesthesia Awareness Rebuttal",
+      "level": 5,
+      "summary": "The August 1991 Barrow Neurological Institute surgery of Pam Reynolds remains the most exhaustively debated single clinical NDE case. Proponents following Michael Sabom's Light and Death (1998) emphasize deep hypothermic cardiac arrest ('standstill'), drained cranial blood, barbiturate burst suppression, taped eyes, and 95-dB ear-click monitoring as formidable barriers to ordinary sensory perception of the Midas Rex bone saw and arterial dialogue. Critics led by Dutch anesthesiologist Gerald Woerlee (2011 JNDS debates) counter that the reported impressions align with partial anesthesia awareness during induction or rewarming phases via bone-conducted sound rather than flatline standstill. Disagreement turns strictly on reconstructing timeline precision between recorded EEG suppression intervals and retrospective patient narrative, highlighting why prospective studies like AWARE II attempted hidden randomized targets.",
+      "newly_discovered_sources": [
+        "Sabom (1998) Light and Death surgical log timeline reconstruction",
+        "Woerlee (2011) Journal of Near-Death Studies anesthesia-awareness critique",
+        "Holden, Greyson & James (2009) veridical perception case audit"
+      ],
+      "linked_domains": ["02-remote-viewing"],
+      "linked_entity_ids": ["ent-nd-pam-reynolds", "ent-nd-sam-parnia", "ent-nd-keith-augustine"]
+    },
+    {
+      "id": "rh-nd-003",
+      "title": "Hypnotic Regression Scripting, False Memory Labs & LBL Convergence",
+      "level": 5,
+      "summary": "Life-Between-Lives (LBL) and QHHT proponents frequently cite striking internal uniformity—soul groups, Councils of Elders, healing centers, and Earth 'school' metaphors—across Michael Newton, Dolores Cannon, and Brian Weiss as empirical triangulation of an objective afterlife. Cognitive and memory researchers counter by juxtaposing The Newton Institute's standardized 2004 induction script and QHHT theta-state questioning against Elizabeth Loftus and Jacqueline Pickrell's 1995 'lost in the mall' paradigm, where ~25% of participants formed vivid false autobiographical memories under suggestive cues. Without raw, unedited archival recordings, blinded facilitators, or pre-contact external verification (unlike the stricter subset of UVA DOPS childhood CORT cases), cross-client convergence cannot distinguish genuine memory retrieval from shared cultural templates and practitioner priming.",
+      "newly_discovered_sources": [
+        "Loftus & Pickrell (1995) Psychiatric Annals — false memory implantation",
+        "Newton (2004) Life Between Lives: Hypnotherapy for Spiritual Regression practitioner manual",
+        "Spanos et al. hypnotic past-life regression expectancy studies (referenced in skeptical literature)"
+      ],
+      "linked_domains": ["04-contact-abduction"],
+      "linked_entity_ids": ["ent-nd-dolores-cannon", "ent-nd-michael-newton", "ent-nd-brian-weiss", "ent-nd-christopher-french"]
+    },
+    {
+      "id": "rh-nd-004",
+      "title": "Living-Agent Psi (Super-Psi) vs. Post-Mortem Survival",
+      "level": 5,
+      "summary": "Even if controlled Windbridge mediumship trials (Beischel & Schwartz 2007; Beischel et al. 2015) and UVA DOPS childhood reincarnation files (Stevenson, Tucker, Haraldsson) withstand skeptical allegations of cold reading, bias, or cultural cueing, philosophers of parapsychology identify a deeper logical fork. In his 2021 BICS runner-up essay, Stephen Braude distinguishes post-mortem survival from 'living-agent psi' (LAP / super-psi), wherein living mediums or children hypothetically access hidden historical data telepathically or clairvoyantly and dramatize it as a deceased persona. Meanwhile, Bernardo Kastrup's 2021 BICS essay reframes survival via analytic idealism—arguing death dissolves the egoic alter within universal consciousness without necessarily preserving individual autobiographical identity. Thus, the survival debate splinters three ways: physicalism, living-agent psi, and transpersonal vs. personal persistence.",
+      "newly_discovered_sources": [
+        "Braude (2021) BICS Essay — A Rational Guide to the Best Evidence of Postmortem Survival",
+        "Kastrup (2021) BICS Essay — analytic idealism and de-dissociation",
+        "Beischel et al. (2015) Explore 11(2) — quintuple-blind mediumship replication"
+      ],
+      "linked_domains": ["02-remote-viewing", "06-esotericism", "08-modern-lore"],
+      "linked_entity_ids": ["ent-nd-bics", "ent-nd-bernardo-kastrup", "ent-nd-ian-stevenson", "ent-nd-jim-tucker"]
+    },
+    {
+      "id": "rh-nd-005",
+      "title": "Distressing NDEs, Wrathful Bardo Deities & Pre-Birth Soul Contract Ethics",
+      "level": 5,
+      "summary": "Popular NDE media overwhelmingly emphasizes blissful tunnels of love, obscuring both distressing accounts and ethical dilemmas surrounding pre-birth planning. Nancy Evans Bush's Dancing Past the Dark (2012) catalogs inverted, cosmic void, and hellish NDEs—exemplified by Howard Storm's 1985 Paris crisis—highlighting how stigma masks true prevalence (cited ~1–15%). Intriguingly, the Tibetan Bardo Thodol anticipated this polarity by framing Days 8–14 wrathful deities not as objective demons but as unintegrated inner fear requiring calm recognition. Parallel tension surfaces in Robert Schwartz's pre-birth 'soul contract' doctrine: while comforting some individuals facing chronic illness or bereavement, critics warn that claiming severe abuse or tragedy was pre-consented can inadvertently foster spiritual victim-blaming and dampen compassion for systemic harm.",
+      "newly_discovered_sources": [
+        "Greyson & Bush (1992) Psychiatry — distressing NDE taxonomy precursor",
+        "Thurman (1994) The Tibetan Book of the Dead scholarly translation",
+        "Schwartz (2009/2012) Your Soul's Plan & Your Soul's Gift"
+      ],
+      "linked_domains": ["06-esotericism", "08-modern-lore"],
+      "linked_entity_ids": ["ent-nd-nancy-evans-bush", "ent-nd-bardo-realm", "ent-nd-council-of-elders"]
+    },
+    {
+      "id": "rh-nd-006",
+      "title": "The NDE–UFO–New Earth Convergence Bridge",
+      "level": 5,
+      "summary": "Domain 07 intersects directly with channeling (01), abduction research (04), and esoteric history (05–06) through two converging vectors. Empirically, Kenneth Ring's Omega Project (1992) identified statistically overlapping personality, dissociation, and trauma-sensitivity traits linking NDErs and UFO encounter claimants, interpreting both through Henry Corbin's Ibn Arabi-derived mundus imaginalis. Culturally, Dolores Cannon's regression corpus progressed from Earth-bound historical claims to ET genetic seeding (Keepers of the Garden), benevolent Grey custodians (The Custodians), and post-1945 'Three Waves of Volunteers' catalyzing a planetary 'New Earth' bifurcation—mirroring Law of One 'wanderers' and 4th-density harvest lore. Tracing these crossovers reveals how NDE, UFO, and regression communities continually borrow shared vocabulary across seven decades of modern myth-making.",
+      "newly_discovered_sources": [
+        "Ring (1992) The Omega Project — NDE and UFO encounter survey",
+        "Cannon (1998/2011) The Custodians & Three Waves of Volunteers",
+        "Ibn Arabi, Al-Futūḥāt al-Makkiyya (via Henry Corbin's mundus imaginalis)"
+      ],
+      "linked_domains": ["01-channeling", "04-contact-abduction", "05-ancient-myth", "06-esotericism", "08-modern-lore"],
+      "linked_entity_ids": ["ent-nd-kenneth-ring", "ent-nd-dolores-cannon", "ent-nd-raymond-moody"]
+    }
+  ]
+}

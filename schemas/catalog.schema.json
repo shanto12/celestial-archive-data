@@ -1,0 +1,339 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://esoteric-cosmology-kg.local/schemas/catalog.schema.json",
+  "title": "Domain Source Catalog",
+  "description": "Schema for Level 1-3 domain catalog files in data/catalog/<domain_id>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "domain_id",
+    "domain_name",
+    "level2_subjects",
+    "sources",
+    "seed_entities",
+    "rabbit_hole_leads"
+  ],
+  "properties": {
+    "domain_id": {
+      "$ref": "#/$defs/domainId"
+    },
+    "domain_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level2_subjects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "description",
+          "core_questions_addressed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "description": "Unique kebab-case subject identifier within the domain."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "core_questions_addressed": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/coreQuestion"
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "type",
+          "authors_or_channels",
+          "purported_source_entity",
+          "year_or_span",
+          "url",
+          "url_verified",
+          "level2_subject_id",
+          "secondary_domains",
+          "priority_tier",
+          "epistemic_category",
+          "core_questions",
+          "summary",
+          "key_concepts",
+          "notable_cross_links",
+          "controversies_or_caveats"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^src-[a-z0-9][a-z0-9-]*$",
+            "description": "Globally unique source identifier prefixed with src-."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "$ref": "#/$defs/sourceType"
+          },
+          "authors_or_channels": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "purported_source_entity": {
+            "type": ["string", "null"]
+          },
+          "year_or_span": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": ["string", "null"],
+            "pattern": "^https?://.+"
+          },
+          "url_verified": {
+            "type": "boolean"
+          },
+          "level2_subject_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "description": "Must match an entry in level2_subjects[].id within the same file."
+          },
+          "secondary_domains": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/domainId"
+            }
+          },
+          "priority_tier": {
+            "$ref": "#/$defs/priorityTier"
+          },
+          "epistemic_category": {
+            "$ref": "#/$defs/epistemicCategory"
+          },
+          "core_questions": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/coreQuestion"
+            }
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "key_concepts": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "notable_cross_links": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "controversies_or_caveats": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    },
+    "seed_entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "entity_type",
+          "aliases",
+          "primary_sources",
+          "brief_description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^ent-[a-z0-9][a-z0-9-]*$",
+            "description": "Globally unique entity identifier prefixed with ent-."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "entity_type": {
+            "$ref": "#/$defs/entityType"
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "primary_sources": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^src-[a-z0-9][a-z0-9-]*$"
+            },
+            "description": "Source IDs belonging to sources[] in the same catalog file."
+          },
+          "brief_description": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "rabbit_hole_leads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "topic",
+          "why_interesting",
+          "suggested_next_sources"
+        ],
+        "properties": {
+          "topic": {
+            "type": "string",
+            "minLength": 1
+          },
+          "why_interesting": {
+            "type": "string",
+            "minLength": 1
+          },
+          "suggested_next_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "domainId": {
+      "type": "string",
+      "enum": [
+        "01-channeling",
+        "02-remote-viewing",
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "05-ancient-myth",
+        "06-esotericism",
+        "07-afterlife-nde",
+        "08-modern-lore",
+        "09-interviews-social",
+        "10-psychedelics-shamanism",
+        "11-megaliths-anomalies",
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy",
+        "14-alchemy-sound-healing",
+        "15-cycles-memory-nonlocal"
+      ]
+    },
+    "coreQuestion": {
+      "type": "string",
+      "enum": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "earth-history",
+        "human-history",
+        "other-civilizations",
+        "afterlife",
+        "purpose-of-life",
+        "civilization-management",
+        "time-travel-future"
+      ]
+    },
+    "sourceType": {
+      "type": "string",
+      "enum": [
+        "book_series",
+        "book",
+        "transcript_archive",
+        "website",
+        "declassified_doc",
+        "paper",
+        "podcast",
+        "youtube_channel",
+        "forum_thread",
+        "social_post",
+        "documentary",
+        "lecture_series",
+        "interview"
+      ]
+    },
+    "priorityTier": {
+      "type": "string",
+      "enum": ["S", "A", "B", "C"]
+    },
+    "epistemicCategory": {
+      "type": "string",
+      "enum": [
+        "channeled",
+        "remote_viewing",
+        "government_declassified",
+        "witness_testimony",
+        "historical_text",
+        "esoteric_treatise",
+        "empirical_parapsychology",
+        "regression_transcript",
+        "modern_online_lore",
+        "secondary_analysis",
+        "entheogenic_report",
+        "archaeological_anomaly"
+      ]
+    },
+    "entityType": {
+      "type": "string",
+      "enum": [
+        "channeled_entity",
+        "nhi_species",
+        "historical_civilization",
+        "mythological_being",
+        "organization",
+        "realm_or_density",
+        "mechanism_or_concept",
+        "location",
+        "researcher_or_channel"
+      ]
+    }
+  }
+}

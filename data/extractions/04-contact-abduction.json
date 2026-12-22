@@ -1,0 +1,1649 @@
+{
+  "domain_id": "04-contact-abduction",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-ca-greys",
+      "name": "Greys (Zeta Reticulans)",
+      "entity_type": "nhi_species",
+      "aliases": ["Small Greys", "Tall Greys", "Reticulans", "The Visitors", "Zetas"],
+      "origin_or_realm": "Allegedly the Zeta Reticuli binary star system (~39 light-years away), alternate dimensions, or future Earth timelines (per competing hypotheses)",
+      "role_and_alleged_intent": "Central figures in modern abduction testimony, variously described as clinical medical/reproductive technicians, intermediaries for higher entities, spiritual catalysts, or covert hybridization operators.",
+      "detailed_profile": "The Grey archetype—small, hairless bipedal humanoids with greyish skin, oversized heads, and large dark almond-shaped eyes—became the dominant visual icon of late-20th-century abduction lore following the Betty and Barney Hill case (1961), Budd Hopkins's Missing Time (1981), and the cover portrait of Whitley Strieber's Communion (1987). Researchers frequently distinguish between smaller, task-oriented Greys reported conducting examinations and taller Greys described in supervisory or communicative roles, often claiming telepathic interaction. Their association with Zeta Reticuli stems primarily from Marjorie Fish's 1969–1974 three-dimensional bead-model interpretation of Betty Hill's hypnotic star-map sketch, a match criticized by Carl Sagan and Steven Soter and weakened by later Hipparcos astrometry. While abduction investigators diverge sharply on their alleged motives—from John E. Mack's ecological/transformative view and the FREE survey's largely neutral-to-positive reports to David M. Jacobs's covert-threat model—cognitive scientists note that the archetype strongly parallels cultural imagery diffused through television, film, and paperback covers from the 1960s onward.",
+      "source_ids": [
+        "src-ca-hill-interrupted-journey",
+        "src-ca-dickinson-zeta-reticuli",
+        "src-ca-strieber-communion",
+        "src-ca-hopkins-missing-time",
+        "src-ca-jacobs-threat",
+        "src-ca-mack-abduction",
+        "src-ca-free-beyond-ufos"
+      ],
+      "related_entity_ids": [
+        "ent-ca-mantids",
+        "ent-ca-reptilians",
+        "ent-ca-nordics-pleiadians",
+        "ent-ca-whitley-strieber",
+        "ent-ca-budd-hopkins",
+        "ent-ca-david-jacobs",
+        "ent-ca-john-mack",
+        "ent-ca-missing-time"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Bashar and Lyssa Royal Zeta Reticuli hybridization narratives",
+        "03-ufo-crashes: Roswell and post-1980s crash-retrieval occupant descriptions",
+        "05-ancient-myth: Medieval incubi and fairy abduction figures",
+        "08-modern-lore: Extratempestrial future-human anatomy speculation"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-nordics-pleiadians",
+      "name": "Nordics / Pleiadians",
+      "entity_type": "nhi_species",
+      "aliases": ["Space Brothers", "Tall Blonds", "Plejaren", "Venusians (1950s era)"],
+      "origin_or_realm": "Allegedly Venus, Mars, and Saturn in 1950s contactee accounts; later relocated to the Pleiades star cluster or shifted space-time dimensions ('Plejaren')",
+      "role_and_alleged_intent": "Typically portrayed as benevolent, tall, human-appearing guardians or elder siblings warning humanity against nuclear weapons, environmental collapse, and spiritual stagnation.",
+      "detailed_profile": "Human-like blond extraterrestrials debuted prominently in 1950s contactee literature—most famously George Adamski's alleged 1952 Desert Center meeting with the Venusian 'Orthon' and Howard Menger's New Jersey accounts—before expanding through George Van Tassel's Ashtar transmissions and George King's Aetherius Society. When robotic planetary probes disproved habitable surface conditions on Venus and Mars, subsequent contactees shifted these beings' purported origins outward to distant star systems or shifted dimensions, exemplified by Billy Meier's 1975 claims regarding the 'Plejaren' (Semjase, Ptaah, Quetzal) from the Erra/Plejaren configuration. In later abduction literature (e.g., David M. Jacobs and Karla Turner), Nordic-type figures occasionally appear alongside Greys as deceptive or ambiguous facilitators rather than unambiguously benign saviors. Historians of new religious movements note how the Nordic 'Space Brother' archetype absorbed older Theosophical 'Ascended Master' motifs and served as the direct bridge to 1990s Pleiadian channeling and contemporary starseed culture.",
+      "source_ids": [
+        "src-ca-adamski-landed",
+        "src-ca-adamski-inside",
+        "src-ca-menger-outer-space",
+        "src-ca-meier-figu",
+        "src-ca-meier-futureofmankind",
+        "src-ca-harvey-ufo-religions"
+      ],
+      "related_entity_ids": [
+        "ent-ca-george-adamski",
+        "ent-ca-billy-meier",
+        "ent-ca-george-van-tassel",
+        "ent-ca-figu",
+        "ent-ca-aetherius-society",
+        "ent-ca-lyrans",
+        "ent-ca-alex-collier"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Barbara Marciniak Pleiadians and Ashtar Command transmissions",
+        "06-esotericism: Theosophical Great White Brotherhood and Ascended Masters",
+        "08-modern-lore: Starseed identity movements and exopolitics federations"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-reptilians",
+      "name": "Reptilians / Draconians",
+      "entity_type": "nhi_species",
+      "aliases": ["Alpha Draconians", "Reptoids", "Dargos", "Lizzies"],
+      "origin_or_realm": "Allegedly Alpha Draconis (Thuban), subterranean Earth realms, or lower astral/interdimensional planes",
+      "role_and_alleged_intent": "Usually depicted as predatory, hierarchical, or adversarial intelligences seeking territorial dominance, genetic exploitation, or covert sociopolitical control.",
+      "detailed_profile": "Reptilian or lizard-like non-humanoid figures entered modern encounter lore sparsely through mid-century pulp fiction and early sightings before surging in the 1990s via abduction narratives (Karla Turner, David M. Jacobs), contactee galactic-history lectures (Alex Collier's 'Alpha Draconians'), and conspiratorial syntheses (David Icke's The Biggest Secret, 1999). In Collier's Andromedan compendium and Elena Danaan's modern exopolitics writings, Draconian reptilians are framed as an ancient interstellar empire antagonistic to Lyran-descended humans. By contrast, some abduction accounts—such as the 1978 Fortunato Zanfretta case in Italy involving towering green-skinned beings ('Dargos')—blend physical encounter reports with intense fear and hypnotic regression testimony. Skeptics and folklore scholars emphasize the archetype's deep roots in mythic serpent deities, pulp science fiction, and conspiracy tropes, noting zero physical or biological corroboration.",
+      "source_ids": [
+        "src-ca-collier-sacred-ground",
+        "src-ca-icke-biggest-secret",
+        "src-ca-turner-masquerade",
+        "src-ca-zanfretta-1978",
+        "src-ca-danaan-gift-stars",
+        "src-ca-dolan-alien-agendas"
+      ],
+      "related_entity_ids": [
+        "ent-ca-alex-collier",
+        "ent-ca-karla-turner",
+        "ent-ca-david-jacobs",
+        "ent-ca-greys",
+        "ent-ca-mantids",
+        "ent-ca-lyrans"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Orion Group and 'lizzies' creator-god narratives",
+        "05-ancient-myth: Nagas, Quetzalcoatl, Anunnaki serpent lore, and Gnostic Archons",
+        "08-modern-lore: David Icke shapeshifter theory and prison-planet discourse"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-mantids",
+      "name": "Mantids / Insectoids",
+      "entity_type": "nhi_species",
+      "aliases": ["Praying Mantis beings", "Insectoids", "Mantid supervisors"],
+      "origin_or_realm": "Allegedly interdimensional realms, deep space, or high-level command tiers aboard abduction craft",
+      "role_and_alleged_intent": "Commonly described as tall (6–9 ft), calm, telepathic overseers directing Small Greys during alleged medical or consciousness-altering procedures.",
+      "detailed_profile": "Insectoid or praying-mantis-like beings were virtually absent from classic 1950s–1970s contactee and abduction reports, yet rose sharply in prominence from the 1990s onward across hypnotic regression literature (David M. Jacobs, Karla Turner, John E. Mack), online experiencer archives (r/Experiencers), and psychedelic/DMT phenomenology. Witnesses generally describe them as elongated, slender figures with triangular heads, large faceted or dark eyes, and folded forelimbs, often clad in robes or cloaks and radiating detached authority or reassuring telepathic calm. Jacobs interprets them as the apex supervisory tier orchestrating the alleged hybridization hierarchy, whereas many FREE survey contributors and Reddit experiencers frame them as neutral healers or multidimensional guides. Researchers remain divided over whether the cross-domain overlap between abduction testimony and DMT trip reports reflects a genuine shared non-physical phenomenology, neurological visual-processing templates, or post-internet memetic cross-pollination.",
+      "source_ids": [
+        "src-ca-jacobs-threat",
+        "src-ca-jacobs-walking",
+        "src-ca-mack-abduction",
+        "src-ca-free-beyond-ufos",
+        "src-ca-reddit-experiencers",
+        "src-ca-dolan-alien-agendas"
+      ],
+      "related_entity_ids": [
+        "ent-ca-greys",
+        "ent-ca-reptilians",
+        "ent-ca-david-jacobs",
+        "ent-ca-john-mack",
+        "ent-ca-free-ccri"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Rick Strassman DMT entity reports and psychedelic insectoids",
+        "08-modern-lore: r/MantisEncounters and online experiencer convergence studies"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-tall-whites",
+      "name": "Tall Whites",
+      "entity_type": "nhi_species",
+      "aliases": ["Nellis Tall Whites", "Pale Nordic-variant ETs"],
+      "origin_or_realm": "Allegedly deep-space star systems utilizing desert subterranean bases on Earth (per Charles J. Hall)",
+      "role_and_alleged_intent": "Depicted as cautious, ultra-longevity extraterrestrials maintaining conditional, secret logistical agreements with U.S. military personnel in exchange for basic technology transfers.",
+      "detailed_profile": "The 'Tall Whites' typology entered modern UFO lore primarily through Charles J. Hall's multi-volume memoir series Millennial Hospitality (2002–2009). Hall, a former U.S. Air Force weather observer stationed at Indian Springs / Nellis Air Force Range in Nevada during 1965–1967, claimed repeated physical interactions with pale, chalk-white humanoids averaging 6 to 7.5 feet tall with disproportionately large eyes and long lifespans. According to Hall, these beings traveled in scout craft and maintained a staging base in the Nevada desert alongside guarded arrangements with base commanders. The claim gained visibility in contemporary exopolitics and leaked-briefing discussions, yet skeptics and UFO historians note the absence of independent corroborating eyewitnesses, official documentation, or physical evidence verifying Hall's desert encounters. Within comparative taxonomies, Tall Whites are treated as a distinct modern subtype bridging classic Nordic humanoids and military-collaboration lore.",
+      "source_ids": [
+        "src-ca-hall-millennial-hospitality",
+        "src-ca-dolan-alien-agendas",
+        "src-ca-danaan-gift-stars"
+      ],
+      "related_entity_ids": [
+        "ent-ca-nordics-pleiadians",
+        "ent-ca-greys",
+        "ent-ca-ultraterrestrial-hyp"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Nellis/Area 51 military collaboration and base lore",
+        "08-modern-lore: Modern exopolitics briefings and leaked-document culture"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-blue-avians",
+      "name": "Blue Avians",
+      "entity_type": "nhi_species",
+      "aliases": ["Sphere Being Alliance", "6th-density avian beings"],
+      "origin_or_realm": "Allegedly higher-density realms ('sixth density') associated with the Sphere Being Alliance",
+      "role_and_alleged_intent": "Described in modern Secret Space Program narratives as benevolent emissaries promoting forgiveness, service-to-others ethics, and planetary ascension.",
+      "detailed_profile": "The Blue Avians—depicted as tall, blue-feathered bird-like humanoids—emerged around 2015 through the online disclosures of Corey Goode and collaborator David Wilcock via Gaia streaming media, later overlapping conceptually with Law of One terminology such as 'sixth density' and 'service to others.' Goode claimed the Blue Avians belonged to a 'Sphere Being Alliance' using giant orbital spheres to buffer energetic shifts entering the solar system during humanity's transition. Unlike historical 1950s contactee movements or clinical abduction case collections, the Blue Avians narrative unfolded primarily inside serialized streaming entertainment and subscription conferences. Between 2020 and 2025, federal litigation in the U.S. District Court for the District of Colorado between Goode and Gaia, Inc. examined intellectual-property claims, trademark disputes, and the commercial nature of the 'Sphere Being Alliance' narrative—widely cited by researchers as a case study in modern myth-making and media commercialization.",
+      "source_ids": [
+        "src-ca-goode-blue-avians-litigation",
+        "src-ca-danaan-gift-stars"
+      ],
+      "related_entity_ids": [
+        "ent-ca-nordics-pleiadians",
+        "ent-ca-arcturians",
+        "ent-ca-alex-collier"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: L/L Research Law of One density and Ra terminology borrowing",
+        "08-modern-lore: Secret Space Program media ecology and Gaia litigation"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-shadow-beings",
+      "name": "Shadow Beings",
+      "entity_type": "nhi_species",
+      "aliases": ["Shadow People", "Hat Man", "Bedroom Visitors"],
+      "origin_or_realm": "Variously attributed to liminal sleep-wake states, interdimensional bleed-through, or traditional spirit/djinn realms",
+      "role_and_alleged_intent": "Typically described as silent, dark silhouetted figures observing sleepers from bedroom doorways or bedsides, often eliciting dread, paralysis, or curiosity.",
+      "detailed_profile": "Shadow Beings—dark, featureless humanoid silhouettes sometimes depicted wearing a broad-brimmed hat ('Hat Man')—became a distinct modern category popularized in the early 2000s by authors such as Heidi Hollis (The Secret War, 2001) and Rosemary Ellen Guiley (The Djinn Connection, 2013). While earlier traditions interpreted similar nocturnal figures as ghosts, demons, fairies, or Islamic djinn, modern experiencers frequently report them alongside classic alien-abduction markers such as sudden immobility, buzzing sounds, and intense fear. Cognitive neuroscientists and psychologists (including Richard J. McNally and Susan A. Clancy) identify shadow-figure perceptions as hallmark hypnagogic or hypnopompic hallucinations occurring during REM sleep paralysis, when amygdala threat-detection circuits activate in low-light environments. Their persistence across centuries and cultures makes them a central empirical bridge between folklore studies, abduction research, and sleep neuroscience.",
+      "source_ids": [
+        "src-ca-hollis-secret-war",
+        "src-ca-guiley-djinn-connection",
+        "src-ca-mcnally-clancy-2005",
+        "src-ca-clancy-abducted",
+        "src-ca-reddit-experiencers"
+      ],
+      "related_entity_ids": [
+        "ent-ca-sleep-paralysis",
+        "ent-ca-fairies-djinn",
+        "ent-ca-greys",
+        "ent-ca-susan-clancy"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Old Hag folklore and medieval nocturnal visitation accounts",
+        "07-afterlife-nde: Hypnagogic threshold experiences and OBE onset states",
+        "08-modern-lore: Internet creepypasta and 'Hat Man' viral folklore"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-fairies-djinn",
+      "name": "Fairies / Sidhe & Djinn",
+      "entity_type": "mythological_being",
+      "aliases": ["Fair Folk", "Good People", "Gentry", "Jinn", "Elementals"],
+      "origin_or_realm": "Celtic 'Otherworld' / Magonia (folklore); 'smokeless fire' realm (Islamic cosmology); concealed terrestrial/interdimensional strata (modern hypotheses)",
+      "role_and_alleged_intent": "Ambiguous, trickster-like non-human communities described as alternating between helpful, capricious, and predatory interactions with humans, including abduction and hybrid offspring motifs.",
+      "detailed_profile": "Scholarly and comparative UFO literature frequently highlights structural parallels between pre-industrial accounts of Celtic fairies (documented in W. Y. Evans-Wentz's 1911 field survey The Fairy-Faith in Celtic Countries), Middle Eastern djinn traditions, and modern alien abduction testimony. Shared motifs include nocturnal paralysis, missing time ('fairy years'), circular rings or bright lights, bodily examinations, changeling or hybrid-child narratives, and cryptic taboos or warnings. Jacques Vallée systematically cataloged these correspondences in Passport to Magonia (1969), proposing that a persistent non-human phenomenon adapts its outward guise to each era's cultural expectations—from gods and elves to technological spacecraft. In 2024, Tim Lomas, Brendan Case, and Michael P. Masters echoed this comparative framing under their 'Magical Cryptoterrestrial' sub-hypothesis. Skeptics counter that such cross-era parallels reflect enduring human neurobiology—especially sleep paralysis, temporal-lobe anomalies, and dream phenomenology—filtered through evolving cultural metaphors.",
+      "source_ids": [
+        "src-ca-evans-wentz-fairy-faith",
+        "src-ca-vallee-magonia",
+        "src-ca-guiley-djinn-connection",
+        "src-ca-lomas-cryptoterrestrial-2024",
+        "src-ca-mcnally-clancy-2005"
+      ],
+      "related_entity_ids": [
+        "ent-ca-jacques-vallee",
+        "ent-ca-john-keel",
+        "ent-ca-ultraterrestrial-hyp",
+        "ent-ca-shadow-beings",
+        "ent-ca-sleep-paralysis"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Celtic Sidhe, Islamic jinn, and European changeling folklore",
+        "06-esotericism: Paracelsian elementals and astral-plane intelligences"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-ultraterrestrial-hyp",
+      "name": "Ultraterrestrial, Cryptoterrestrial & Extratempestrial Hypotheses",
+      "entity_type": "mechanism_or_concept",
+      "aliases": ["ETH alternatives", "Interdimensional hypothesis", "CTH", "Future-human hypothesis"],
+      "origin_or_realm": "Theoretical frameworks situating UAP/NHI origins in Earth's hidden niches, parallel dimensions, paraphysical spectra, or future human timelines",
+      "role_and_alleged_intent": "Explanatory frameworks developed to account for anomalous encounter features—such as shape-shifting, absurd messages, humanoid anatomy, and folklore continuity—that sit uneasily with the standard Extraterrestrial Hypothesis (ETH).",
+      "detailed_profile": "Beginning in the late 1960s, investigators including Jacques Vallée and John A. Keel challenged the mainstream nuts-and-bolts Extraterrestrial Hypothesis by proposing 'ultraterrestrial' or interdimensional origins: intelligences coexisting alongside humanity that project culturally tailored illusions or operate as a psychosocial control system. Mac Tonnies later coined the term 'cryptoterrestrials' (published posthumously in 2010) to describe hypothetical indigenous terrestrial humanoids living covertly on Earth while masquerading as off-world visitors. In Identified Flying Objects (2019), biological anthropologist Michael P. Masters advanced the 'extratempestrial' model, hypothesizing that bipedal, large-brained Grey-like occupants could represent future human descendants traveling backward in time to study hominin evolution. In 2024, Harvard affiliates Tim Lomas and Brendan Case joined Masters in Philosophy and Cosmology to outline four formal Cryptoterrestrial sub-hypotheses while explicitly characterizing the idea as speculative and 'in all likelihood false.' Critics note all non-ETH models currently lack falsifiable physical evidence and remain difficult to distinguish from folklore or psychological hypotheses.",
+      "source_ids": [
+        "src-ca-keel-trojan-horse",
+        "src-ca-keel-eighth-tower",
+        "src-ca-vallee-magonia",
+        "src-ca-vallee-dimensions",
+        "src-ca-tonnies-cryptoterrestrials",
+        "src-ca-masters-ifo",
+        "src-ca-lomas-cryptoterrestrial-2024"
+      ],
+      "related_entity_ids": [
+        "ent-ca-john-keel",
+        "ent-ca-jacques-vallee",
+        "ent-ca-fairies-djinn",
+        "ent-ca-greys",
+        "ent-ca-shadow-beings"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Non-ETH explanations for modern UAP/transmedium sightings",
+        "05-ancient-myth: Subterranean and lost-civilization myths (Silurian hypothesis)",
+        "08-modern-lore: Simulation theory and time-loop narratives"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-george-adamski",
+      "name": "George Adamski",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Professor Adamski", "Palomar Gardens contactee"],
+      "origin_or_realm": "United States (Palomar Gardens, California); claimed physical meetings with Venusian/Martian/Saturnian beings",
+      "role_and_alleged_intent": "Archetypal 1950s contactee who popularized the benevolent 'Space Brothers' trope, anti-nuclear warnings, and controversial saucer photography.",
+      "detailed_profile": "Polish-born American mystic, amateur astronomer, and café operator George Adamski (1891–1965) ignited the modern contactee movement by recounting an alleged November 20, 1952 desert meeting near Desert Center, California, with a handsome, long-haired Venusian named Orthon. Co-authored with Desmond Leslie, Flying Saucers Have Landed (1953) paired Adamski's narrative and bell-shaped scout-craft photographs with ancient-myth flying-craft lore, followed by Inside the Space Ships (1955), describing rides aboard motherships and inhabited cities on the Moon, Venus, and Mars. Adamski lectured globally, drawing enthusiastic audiences at the Mojave Desert Giant Rock Spacecraft Conventions and influencing contactee groups across Europe and South America. However, mainstream scientists, skeptical investigators, and many conventional ufologists thoroughly rejected his claims: his photographs drew allegations of household models (such as surgical lamp shades or bottle coolers), and subsequent robotic space probes conclusively refuted his habitable-solar-system astronomy. Despite evidentiary dismissal, historians recognize Adamski as a foundational figure in modern UFO mythology and religion.",
+      "source_ids": [
+        "src-ca-adamski-landed",
+        "src-ca-adamski-inside",
+        "src-ca-harvey-ufo-religions",
+        "src-ca-sheaffer-ufo-verdict"
+      ],
+      "related_entity_ids": [
+        "ent-ca-nordics-pleiadians",
+        "ent-ca-george-van-tassel",
+        "ent-ca-daniel-fry",
+        "ent-ca-giant-rock-integratron",
+        "ent-ca-billy-meier"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Early contactee-to-channeling convergence",
+        "05-ancient-myth: Desmond Leslie vimana and ancient-astronaut precursors",
+        "06-esotericism: Theosophical solar-system evolution ideas"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-george-van-tassel",
+      "name": "George Van Tassel",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Giant Rock host", "Integratron builder"],
+      "origin_or_realm": "United States (Giant Rock / Landers, Mojave Desert, California)",
+      "role_and_alleged_intent": "Aircraft mechanic and contactee who fused physical saucer claims with telepathic channeling, initiating Ashtar Command lore and constructing the Integratron.",
+      "detailed_profile": "George Van Tassel (1910–1978), a former aircraft inspector and flight engineer, established an airstrip and community hub beneath Giant Rock in California's Mojave Desert, hosting annual Spacecraft Conventions beginning in the 1950s that drew thousands of attendees. In 1952, he published I Rode a Flying Saucer, containing telepathic transcripts purportedly received from extraterrestrial commanders including 'Ashtar' and the Council of Seven Lights—marking a decisive fusion of contactee storytelling with Spiritualist-style channeling that birthed the enduring Ashtar Command movement. Beginning in 1954, Van Tassel began constructing the Integratron, a nail-free wooden electrostatic dome in Landers, California, claiming its design combined Venusian instructions with Nikola Tesla's concepts to achieve cellular rejuvenation, anti-gravity, and time travel. Historians and scientists treat his claims as unverified esoteric architecture rather than functioning physics, and the Integratron survives today primarily as a historic desert landmark and acoustic sound-bath venue.",
+      "source_ids": [
+        "src-ca-van-tassel-rode",
+        "src-ca-integratron-site",
+        "src-ca-harvey-ufo-religions"
+      ],
+      "related_entity_ids": [
+        "ent-ca-giant-rock-integratron",
+        "ent-ca-george-adamski",
+        "ent-ca-nordics-pleiadians",
+        "ent-ca-aetherius-society"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Direct origin of the Ashtar Command channeled tradition",
+        "06-esotericism: Tesla free-energy lore and mid-century esoteric technology"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-billy-meier",
+      "name": "Billy Meier",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Eduard Albert Meier", "BEAM"],
+      "origin_or_realm": "Switzerland (Hinterschmidrüti / Semjase Silver Star Center)",
+      "role_and_alleged_intent": "Swiss farmer and founder of FIGU claiming ongoing physical and telepathic contacts since childhood with 'Plejaren' extraterrestrials promoting 'Spirit Teaching' and prophetic warnings.",
+      "detailed_profile": "Eduard Albert 'Billy' Meier (b. 1937) became the most debated post-1970s contactee after releasing hundreds of sharp daytime photographs, Super-8 films, and audio recordings of alleged metallic 'beamships' starting in 1975. Founding the non-profit FIGU (Freie Interessengemeinschaft), Meier published thousands of pages of Contact Reports recounting conversations with Plejaren representatives (Semjase, Ptaah, Quetzal), cosmic histories involving ancient Lyran migrations, and overpopulation/ecological warnings. While supporters cite alleged metal sample analyses and local witness accounts, forensic and skeptical investigators—most notably Kal K. Korff in Spaceships of the Pleiades (1995), Robert Sheaffer, and former associates—presented extensive evidence of hoaxing, including staged tabletop models (notably the 'wedding cake' craft resembling household lids/parts), fishing-line suspensions, and space/time-travel photographs closely matching published NASA and sci-fi imagery. Regardless of forensic rejection, Meier's Plejaren iconography profoundly shaped decades of global Pleiadian channeling and New Age cosmology.",
+      "source_ids": [
+        "src-ca-meier-figu",
+        "src-ca-meier-futureofmankind",
+        "src-ca-korff-spaceships-pleiades",
+        "src-ca-sheaffer-bad-ufos"
+      ],
+      "related_entity_ids": [
+        "ent-ca-figu",
+        "ent-ca-nordics-pleiadians",
+        "ent-ca-lyrans",
+        "ent-ca-george-adamski"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Direct precursor to 1980s–1990s Pleiadian channeling",
+        "05-ancient-myth: Talmud of Jmmanuel controversy and Lyran human-origin lore"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-sixto-paz-wells",
+      "name": "Sixto Paz Wells",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Mission Rama founder"],
+      "origin_or_realm": "Peru (Lima and Chilca desert); claimed contact with guides from Ganymede and Orion",
+      "role_and_alleged_intent": "Co-founder of Mission Rama who pioneered group meditation, automatic writing (psychography), and outdoor field vigils aimed at human-initiated contact.",
+      "detailed_profile": "Sixto Paz Wells (b. 1955) launched the Peruvian contact movement Mission Rama (later reorganized into Rahma networks) in Lima in 1974 after reporting telepathic 'psychography' messages received during group meditation from an entity identified as 'Oxalc' of Ganymede. Documented in Los Guías Extraterrestres (English edition: The Invitation), Wells described multi-witness desert sightings near Chilca, claimed crossings through luminous dimensional portals called 'Xendras,' and teachings emphasizing spiritual discipline, ethical reform, and ecological stewardship. Scholars of UFO religions classify Mission Rama as a significant Latin American new religious and contactee movement that anticipated later CE-5 / Human-Initiated Contact Event (HICE) practices by nearly two decades. Critics note that group field sightings remain anecdotal without independent instrumentation or verifiable physical data, and internal organizational schisms splintered the original movement across subsequent decades.",
+      "source_ids": [
+        "src-ca-paz-wells-guias",
+        "src-ca-harvey-ufo-religions",
+        "src-ca-burkes-contact-underground"
+      ],
+      "related_entity_ids": [
+        "ent-ca-ce5-hice",
+        "ent-ca-steven-greer",
+        "ent-ca-nordics-pleiadians"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Psychography / automatic writing traditions",
+        "02-remote-viewing: Group meditative protocols for anomalous signaling"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-alex-collier",
+      "name": "Alex Collier",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Andromedan contactee"],
+      "origin_or_realm": "United States; claimed physical/telepathic encounters with human-like Andromedans (Moraney and Vasais)",
+      "role_and_alleged_intent": "Contemporary contactee and lecturer disseminating an elaborate galactic-history cosmology involving Lyrans, Alpha Draconians, Greys, and future-timeline threats to Earth.",
+      "detailed_profile": "American contactee Alex Collier began lecturing publicly in the 1990s regarding alleged contacts with beings from the Andromeda constellation named Moraney and Vasais, compiled in Valdamar Valerian's Defending Sacred Ground: The Andromedan Compendium (1997). Collier's lectures depict a crowded cosmic geopolitics in which an Andromedan Council monitors an ancient conflict between Lyran-descended human civilizations and predatory Alpha Draconian reptilians, alongside claims that Greys represent a declining, sterile clone race intervening from a future timeline. His material heavily cross-pollinated 1990s conspiracy literature, Secret Space Program lore, and modern exopolitics webinars hosted on alexcollier.org. Critics and historians point out that Collier's assertions lack physical corroboration, rely solely on personal testimony, overlap with science-fiction tropes, and include several dated 1990s forecasts that failed to materialize.",
+      "source_ids": [
+        "src-ca-collier-sacred-ground",
+        "src-ca-collier-site"
+      ],
+      "related_entity_ids": [
+        "ent-ca-reptilians",
+        "ent-ca-lyrans",
+        "ent-ca-greys",
+        "ent-ca-nordics-pleiadians"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Galactic Federation and Lyran star-race narratives",
+        "08-modern-lore: Contemporary exopolitics and conspiracy webinar ecosystem"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-john-mack",
+      "name": "John E. Mack",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["John Mack", "PEERS founder"],
+      "origin_or_realm": "United States (Harvard Medical School / Cambridge Hospital, Massachusetts)",
+      "role_and_alleged_intent": "Pulitzer Prize-winning psychiatrist who conducted clinical interviews with over 100 experiencers and the Ariel School pupils, framing encounters as potentially real, consciousness-expanding transformational events.",
+      "detailed_profile": "John E. Mack (1929–2004), professor of psychiatry at Harvard Medical School and Pulitzer Prize winner for his biography of T. E. Lawrence, shifted abduction research into mainstream academic controversy with Abduction: Human Encounters with Aliens (1994) and Passport to the Cosmos (1999). Presenting clinical case studies of sincere, functional individuals reporting encounters, Mack concluded they displayed no psychosis or hoaxing motive and often underwent profound personal awakening, ecological concern, and loosening of strict materialist assumptions. In 1994, he traveled to Ruwa, Zimbabwe, to interview pupils following the Ariel School sighting. His work triggered an unprecedented 14-month confidential peer review by a Harvard Medical School ad hoc committee examining clinical standards and hypnotic regression; the inquiry concluded in 1995 without disciplinary action while cautioning on evidentiary rigor. Critics such as Susan Clancy and Robert Sheaffer argue that Mack's non-skeptical posture and use of hypnosis reinforced patients' false memories and unverified ontological beliefs.",
+      "source_ids": [
+        "src-ca-mack-abduction",
+        "src-ca-mack-passport",
+        "src-ca-bryan-mit-conference",
+        "src-ca-ariel-phenomenon-doc",
+        "src-ca-clancy-abducted"
+      ],
+      "related_entity_ids": [
+        "ent-ca-ariel-school",
+        "ent-ca-susan-clancy",
+        "ent-ca-budd-hopkins",
+        "ent-ca-david-jacobs",
+        "ent-ca-greys",
+        "ent-ca-mantids"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Transformational aftereffects and NDE–UFO personality parallels",
+        "06-esotericism: Ontological expansion and critique of strict materialism"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-budd-hopkins",
+      "name": "Budd Hopkins",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Intruders Foundation founder"],
+      "origin_or_realm": "United States (New York City)",
+      "role_and_alleged_intent": "Artist-turned-abduction researcher who codified the 'missing time' template and genetic/reproductive abduction thesis through hypnotic regression cases.",
+      "detailed_profile": "New York abstract expressionist painter Budd Hopkins (1931–2011) pioneered systematic abduction investigation following his own 1964 sighting, publishing Missing Time (1981), Intruders (1987), and Witnessed (1996). Using hypnotic regression to probe gaps in witnesses' memories, Hopkins identified recurring narrative motifs—unexplained scars, nocturnal bedroom intrusions, extracted ova/sperm, and presentations of hybrid infants—that became the standard template of American abduction lore. Alongside David M. Jacobs and Ron Westrum, Hopkins co-authored the controversial 1992 Roper Poll analysis suggesting millions of Americans might meet 'abduction indicator' criteria. His later high-profile case, Linda Napolitano's alleged 1989 Brooklyn Bridge abduction (revisited in the 2024 docuseries The Manhattan Alien Abduction), drew fierce controversy and skepticism regarding evidentiary verification and alleged hoaxing. Cognitive psychologists and skeptics like Philip Klass contended that Hopkins's strong prior expectations and suggestive hypnosis unwittingly generated confabulated narratives.",
+      "source_ids": [
+        "src-ca-hopkins-missing-time",
+        "src-ca-hopkins-intruders",
+        "src-ca-hopkins-witnessed",
+        "src-ca-roper-poll-1992",
+        "src-ca-manhattan-abduction-doc",
+        "src-ca-klass-dangerous-game"
+      ],
+      "related_entity_ids": [
+        "ent-ca-david-jacobs",
+        "ent-ca-john-mack",
+        "ent-ca-karla-turner",
+        "ent-ca-missing-time",
+        "ent-ca-greys"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Competing interpretations of hybridization narratives"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-david-jacobs",
+      "name": "David M. Jacobs",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["ICAR founder", "Temple University historian"],
+      "origin_or_realm": "United States (Temple University, Philadelphia)",
+      "role_and_alleged_intent": "Historian and abduction researcher who used hundreds of hypnotic regressions to argue for a strictly covert, predatory alien hybridization and societal-control program.",
+      "detailed_profile": "David M. Jacobs (b. 1942), a retired Temple University associate professor of history whose 1973 doctoral dissertation examined the UFO controversy, emerged as the leading proponent of the 'threat' interpretation of alien abductions through Secret Life (1992), The Threat (1998), and Walking Among Us (2015). Drawing on hundreds of hypnotic regression sessions conducted through his International Center for Abduction Research (ICAR), Jacobs asserted that non-human entities operate a rigid hierarchy—Insectoid/Mantid directors over Tall and Small Greys—aimed at replacing or subordinating human civilization via late-stage human-alien hybrids ('hubrids') integrated into society. His dystopian conclusions stand in stark opposition to John E. Mack's transformational framework and the FREE survey's predominantly positive reports. Skeptics, memory researchers, and even several fellow UFO investigators strongly criticize Jacobs's sole reliance on hypnosis, noting intense risks of interviewer expectancy effects, leading questioning, and confabulation.",
+      "source_ids": [
+        "src-ca-jacobs-secret-life",
+        "src-ca-jacobs-threat",
+        "src-ca-jacobs-walking",
+        "src-ca-roper-poll-1992",
+        "src-ca-clancy-abducted"
+      ],
+      "related_entity_ids": [
+        "ent-ca-budd-hopkins",
+        "ent-ca-john-mack",
+        "ent-ca-karla-turner",
+        "ent-ca-greys",
+        "ent-ca-mantids",
+        "ent-ca-missing-time"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Polar opposite framing of hybridization vs. Bashar/Pleiadian optimism",
+        "08-modern-lore: Covert infiltration and prison-planet tropes"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-karla-turner",
+      "name": "Karla Turner",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Kelt Works"],
+      "origin_or_realm": "United States (Texas / Arkansas)",
+      "role_and_alleged_intent": "University English instructor and self-identified experiencer who documented negative, deceptive, and trauma-heavy abduction accounts, warning against uncritical trust in screen memories or 'benevolent' contact.",
+      "detailed_profile": "Karla Turner (1947–1996), who held a Ph.D. in Old English studies, became an influential voice in 1990s abduction research through Into the Fringe (1992), Taken (1994), and Masquerade of Angels (1994, co-authored with Ted Rice). Combining personal family claims with dozens of case interviews, Turner emphasized themes largely downplayed by optimistic contactees and transformation theorists: physical pain, overt deception, 'virtual reality' screen memories disguising unpleasant procedures, reptilian and angelic/military disguises, and apparent human-military involvement in some abduction scenarios. Though she shared Jacobs's skeptical stance toward benevolent alien agendas, she resisted rigid single-program models, framing the entities as manipulative actors employing psychological camouflage. Her writings remain central to darker strands of experiencer discourse and military-abduction ('MILAB') lore, while critics point to heavy reliance on hypnotic regression and unverified subjective accounts.",
+      "source_ids": [
+        "src-ca-turner-into-fringe",
+        "src-ca-turner-taken",
+        "src-ca-turner-masquerade"
+      ],
+      "related_entity_ids": [
+        "ent-ca-david-jacobs",
+        "ent-ca-budd-hopkins",
+        "ent-ca-john-mack",
+        "ent-ca-reptilians",
+        "ent-ca-missing-time"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: MILAB and intelligence-deception intersections",
+        "05-ancient-myth: Deceptive trickster entities and Archon parallels"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-whitley-strieber",
+      "name": "Whitley Strieber",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Communion author", "Unknowncountry host"],
+      "origin_or_realm": "United States (upstate New York cabin / Texas); ongoing 'visitor' encounters",
+      "role_and_alleged_intent": "Horror novelist turned prominent experiencer whose bestselling 1987 memoir Communion embedded the almond-eyed 'visitor' face into global culture and gradually shifted toward consciousness and afterlife themes.",
+      "detailed_profile": "American author Whitley Strieber (b. 1945) transformed alien abduction from a niche ufology topic into a mainstream cultural phenomenon with Communion: A True Story (February 1987). Recounting a traumatic December 26, 1985 night at his family's cabin in upstate New York—alongside subsequent hypnotic sessions with Dr. Donald Klein and Budd Hopkins—Strieber refused to commit rigidly to the extraterrestrial hypothesis, preferring the agnostic label 'the visitors.' Ted Seth Jacobs's haunting cover painting permanently codified the bulbous-headed, black-eyed Grey portrait in popular consciousness. Across Transformation (1988), Them (2023), and his long-running Unknowncountry / Dreamland media platform, Strieber progressively reframed the encounters as mysterious consciousness-to-consciousness interactions touching grief, death, and afterlife continuity. Skeptics argue that a horror novelist's vivid imagination, temporal-lobe sensitivity, sleep paralysis, and hypnotic regression fully account for the narrative without invoking non-human agency.",
+      "source_ids": [
+        "src-ca-strieber-communion",
+        "src-ca-strieber-transformation",
+        "src-ca-strieber-them",
+        "src-ca-strieber-unknowncountry",
+        "src-ca-klass-dangerous-game"
+      ],
+      "related_entity_ids": [
+        "ent-ca-greys",
+        "ent-ca-budd-hopkins",
+        "ent-ca-john-mack",
+        "ent-ca-sleep-paralysis",
+        "ent-ca-missing-time"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Strieber's later linkage of visitors with the dead and afterlife realms"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-free-ccri",
+      "name": "FREE Foundation / CCRI",
+      "entity_type": "organization",
+      "aliases": ["Dr. Edgar Mitchell Foundation", "Consciousness and Contact Research Institute"],
+      "origin_or_realm": "International research coalition led by Reinerio (Rey) Hernandez, Edgar Mitchell, Rudy Schild, and Jon Klimo",
+      "role_and_alleged_intent": "Non-profit survey and research initiative studying self-identified Non-Human Intelligence experiencers across multiple 'contact modalities' through a consciousness-first lens.",
+      "detailed_profile": "The Dr. Edgar Mitchell Foundation for Research into Extraterrestrial and Extraordinary Encounters (FREE) was founded to gather quantitative and qualitative survey data from individuals reporting contact with non-human intelligence. Published in July 2018 as Beyond UFOs: The Science of Consciousness & Contact with Non Human Intelligence (Vol. 1), the five-year multi-phase study collected responses from over 4,200 individuals across more than 100 countries, making it one of the largest experiencer surveys ever compiled. Its findings reported heavy overlap between UFO contact and other anomalous states (such as 81% of Phase 1 respondents reporting out-of-body experiences), widespread perception of entities as multidimensional rather than strictly physical space travelers, and broadly positive psychological/spiritual transformations. Its successor, the Consciousness and Contact Research Institute (CCRI), expanded this comparative agenda via the A Greater Reality anthology series (2022–present). Academic methodologists note that self-selected convenience samples of enthusiastic experiencers inherently inflate positive and interconnected reports relative to randomized population controls.",
+      "source_ids": [
+        "src-ca-free-beyond-ufos",
+        "src-ca-ccri-greater-reality",
+        "src-ca-dennett-healings"
+      ],
+      "related_entity_ids": [
+        "ent-ca-john-mack",
+        "ent-ca-mantids",
+        "ent-ca-greys",
+        "ent-ca-ultraterrestrial-hyp",
+        "ent-ca-ce5-hice"
+      ],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Non-local consciousness and RV-contact overlap",
+        "07-afterlife-nde: Cross-modality links between NDEs, OBEs, and NHI contact"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-jacques-vallee",
+      "name": "Jacques Vallée",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Jacques F. Vallée"],
+      "origin_or_realm": "France / United States (computer scientist, astronomer, venture capitalist)",
+      "role_and_alleged_intent": "Veteran UFO investigator who moved the field beyond simple nuts-and-bolts extraterrestrialism toward folklore continuity, interdimensional hypotheses, and psychosocial 'control system' models.",
+      "detailed_profile": "Astrophysicist and computer scientist Jacques Vallée (b. 1939) served as an early mentor and collaborator to J. Allen Hynek before breaking decisively with simple extraterrestrial assumptions. In Passport to Magonia (1969), Messengers of Deception (1979), and Dimensions (1988), Vallée cataloged uncanny structural parallels between modern close encounters and historical accounts of fairies, angels, sylphs, and religious apparitions. He hypothesized that the phenomenon operates as a 'control system' using absurd, symbolic staging to manipulate human belief systems and cultural evolution rather than representing straightforward biological visitors from another star. Vallée also sounded early warnings against contactee cults and manipulated intelligence-community narratives. Mainstream skeptics commend his critique of naive ETH claims and cult dynamics, yet argue that his interdimensional control-system hypothesis remains unfalsifiable compared to sociological and cognitive explanations.",
+      "source_ids": [
+        "src-ca-vallee-magonia",
+        "src-ca-vallee-messengers",
+        "src-ca-vallee-dimensions",
+        "src-ca-hynek-ufo-experience",
+        "src-ca-valensole-1965"
+      ],
+      "related_entity_ids": [
+        "ent-ca-john-keel",
+        "ent-ca-j-allen-hynek",
+        "ent-ca-fairies-djinn",
+        "ent-ca-ultraterrestrial-hyp",
+        "ent-ca-john-mack"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Trinity and modern UAP archival investigations",
+        "05-ancient-myth: Magonia, fairy lore, and Marian apparition comparisons",
+        "06-esotericism: Esoteric/Rosicrucian symbolic interfaces"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-john-keel",
+      "name": "John A. Keel",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Alva John Kiehle", "Mothman author"],
+      "origin_or_realm": "United States (journalist and Fortean investigator)",
+      "role_and_alleged_intent": "Prolific Fortean writer who coined 'ultraterrestrials' and argued that UFOs, cryptids, poltergeists, and contactee messages stem from deceptive paraphysical intelligences exploiting an electromagnetic 'superspectrum.'",
+      "detailed_profile": "Journalist and investigator John A. Keel (1930–2009) began as a conventional UFO researcher before immersing himself in the 1966–1967 Point Pleasant, West Virginia flap, later chronicled in The Mothman Prophecies (1975). In Operation Trojan Horse (1970) and The Eighth Tower (1975), Keel rejected the Extraterrestrial Hypothesis outright, arguing that the sheer absurdity, contradiction, and historical antiquity of encounter reports pointed to indigenous 'ultraterrestrials' operating across an invisible electromagnetic 'superspectrum.' According to Keel, these paraphysical actors routinely impersonated Venusians, angels, Men in Black, or monsters, feeding witnesses deceptive prophecies and exploiting human suggestibility. Keel's deeply skeptical view of contactee messages influenced decades of high-strangeness and cryptoterrestrial thought. Conventional skeptics appreciate his unmasking of contactee contradictions and hoax dynamics, while rejecting his paraphysical superspectrum cosmology as speculative and untestable.",
+      "source_ids": [
+        "src-ca-keel-trojan-horse",
+        "src-ca-keel-mothman",
+        "src-ca-keel-eighth-tower"
+      ],
+      "related_entity_ids": [
+        "ent-ca-jacques-vallee",
+        "ent-ca-ultraterrestrial-hyp",
+        "ent-ca-fairies-djinn",
+        "ent-ca-shadow-beings"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: High-strangeness flaps, Men in Black, and disinformation",
+        "05-ancient-myth: Demonology, trickster gods, and historical apparitions"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-susan-clancy",
+      "name": "Susan A. Clancy",
+      "entity_type": "researcher_or_channel",
+      "aliases": ["Harvard cognitive psychologist"],
+      "origin_or_realm": "United States (Harvard University Department of Psychology)",
+      "role_and_alleged_intent": "Experimental cognitive psychologist who investigated sincere, non-psychotic abductees and advanced the sleep-paralysis, false-memory, and cultural-script model of abduction beliefs.",
+      "detailed_profile": "Susan A. Clancy conducted doctoral and postdoctoral research at Harvard University alongside Richard J. McNally—just years after Harvard psychiatrist John E. Mack's high-profile endorsement of abduction testimony—summarized in Abducted: How People Come to Believe They Were Kidnapped by Aliens (2005) and peer-reviewed papers in Psychological Science (2004) and Transcultural Psychiatry (2005). Testing self-identified abductees on standardized memory-distortion paradigms (DRM lists), Clancy and colleagues found elevated susceptibility to false memories, high absorption/fantasy-proneness, and frequent episodes of REM sleep paralysis accompanied by vivid hallucinations. Critically, their 2004 psychophysiological study demonstrated that abductees exhibit genuine PTSD-comparable heart-rate and skin-conductance spikes when recalling abduction scripts—proving that subjective emotional conviction feels physiologically real even without an external alien event. Clancy emphasized that abductees are generally sane, sincere individuals interpreting bizarre nocturnal physiology through culturally available alien narratives.",
+      "source_ids": [
+        "src-ca-clancy-abducted",
+        "src-ca-mcnally-clancy-2005",
+        "src-ca-sagan-demon-haunted"
+      ],
+      "related_entity_ids": [
+        "ent-ca-john-mack",
+        "ent-ca-sleep-paralysis",
+        "ent-ca-missing-time",
+        "ent-ca-shadow-beings",
+        "ent-ca-greys"
+      ],
+      "cross_domain_parallels": [
+        "07-afterlife-nde: Memory construction and physiological correlates of extraordinary experiences"
+      ]
+    },
+    {
+      "entity_id": "ent-ca-ariel-school",
+      "name": "Ariel School (Ruwa, Zimbabwe)",
+      "entity_type": "location",
+      "aliases": ["Ruwa 1994", "Ariel School incident"],
+      "origin_or_realm": "Private primary school in Ruwa, approximately 22 km southeast of Harare, Zimbabwe",
+      "role_and_alleged_intent": "Site of a widely publicized September 16, 1994 mass schoolyard sighting in which roughly 62 pupils reported a landed craft and small entities conveying ecological warnings.",
+      "detailed_profile": "At roughly 10:00 a.m. on September 16, 1994, during mid-morning recess at Ariel School in Ruwa, Zimbabwe, approximately 62 pupils aged 6 to 12 reported witnessing one or more silver disc-shaped craft descend near the scrubland bordering the playground, accompanied in several accounts by small black-suited humanoid figures with large dark eyes. Around 200 other students present reported seeing nothing unusual. Zimbabwean investigator Cynthia Hind gathered early drawings and interviews within days, followed by Harvard psychiatrist John E. Mack, who concluded the children were describing a genuine anomalous encounter rather than a hoax or mass hysteria. Many witnesses reported receiving telepathic impressions warning against environmental destruction and unchecked technology, motifs preserved into adulthood in Randall Nickerson's 2022 documentary Ariel Phenomenon. Skeptical researchers note that two nights earlier (September 14, 1994), the bright reentry fireball of a Russian Zenit-2 rocket booster (Cosmos 2290) triggered intense regional UFO media coverage, arguing that social priming, group interviews, and suggestion may have shaped evolving narratives.",
+      "source_ids": [
+        "src-ca-ariel-phenomenon-doc",
+        "src-ca-mack-passport",
+        "src-ca-hind-african-encounters"
+      ],
+      "related_entity_ids": [
+        "ent-ca-john-mack",
+        "ent-ca-greys",
+        "ent-ca-susan-clancy"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Ecological prophecy motifs across modern apparitions and encounters"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ca-001",
+      "core_question": "other-civilizations",
+      "topic_cluster": "classic-contactees",
+      "claim_title": "Adamski 1952 Desert Center Venusian encounter claim",
+      "claim_text": "George Adamski asserted that on November 20, 1952, near Desert Center, California, he left a group of companions to meet a long-haired, human-looking Venusian named 'Orthon' who stepped from a translucent scout craft. According to Adamski, Orthon communicated via telepathy and gestures to express grave concern over Earth's atomic weapons testing and its alleged effects across the solar system. Companions made plaster casts of footprints in the desert sand, though no independent physical or photographic verification of the occupant exists.",
+      "source_ids": ["src-ca-adamski-landed"],
+      "entity_ids": ["ent-ca-george-adamski", "ent-ca-nordics-pleiadians"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Desmond Leslie & George Adamski, Flying Saucers Have Landed (1953), Part II",
+      "agrees_with_hints": ["clm-ca-003", "clm-ca-005"],
+      "contradicts_hints": ["clm-ca-002"]
+    },
+    {
+      "id": "clm-ca-002",
+      "core_question": "other-civilizations",
+      "topic_cluster": "classic-contactees",
+      "claim_title": "Adamski habitable planets refuted by space probes",
+      "claim_text": "In Inside the Space Ships (1955), George Adamski claimed to have boarded motherships revealing breathable atmospheres, vegetation, and human-like civilizations inhabiting Venus, Mars, and the far side of the Moon. Subsequent robotic space missions conclusively demonstrated extreme greenhouse temperatures (~465 °C) and crushing pressures on Venus, a thin cold CO2 atmosphere on Mars, and an airless, cratered lunar surface, directly falsifying those astronomical claims. Skeptics also alleged that Adamski's famous scout-craft photographs depicted staged household items such as surgical lamp shades or bottle coolers.",
+      "source_ids": ["src-ca-adamski-inside", "src-ca-sheaffer-ufo-verdict"],
+      "entity_ids": ["ent-ca-george-adamski", "ent-ca-nordics-pleiadians"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "George Adamski, Inside the Space Ships (1955); Robert Sheaffer, The UFO Verdict (1981)",
+      "agrees_with_hints": ["clm-ca-006"],
+      "contradicts_hints": ["clm-ca-001"]
+    },
+    {
+      "id": "clm-ca-003",
+      "core_question": "civilization-management",
+      "topic_cluster": "classic-contactees",
+      "claim_title": "Van Tassel 1952 Ashtar channeling and Integratron dome",
+      "claim_text": "In I Rode a Flying Saucer (1952), George Van Tassel published telepathic transcriptions purportedly originating from an extraterrestrial commander named 'Ashtar' and the Council of Seven Lights, warning humanity against nuclear escalation. Beginning in 1954, Van Tassel constructed the nail-free wooden Integratron dome in Landers, California, alleging it synthesized Venusian blueprints and Nikola Tesla's concepts for cellular rejuvenation, anti-gravity, and time travel. Scholars treat the text as the catalyst for Ashtar Command channeling traditions, while noting no empirical evidence supports the Integratron's claimed biophysical functions.",
+      "source_ids": ["src-ca-van-tassel-rode", "src-ca-integratron-site", "src-ca-harvey-ufo-religions"],
+      "entity_ids": ["ent-ca-george-van-tassel", "ent-ca-giant-rock-integratron", "ent-ca-nordics-pleiadians"],
+      "epistemic_category": "channeled",
+      "citation_reference": "George Van Tassel, I Rode a Flying Saucer (1952); integratron.com archive",
+      "agrees_with_hints": ["clm-ca-001", "clm-ca-004"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-004",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "classic-contactees",
+      "claim_title": "George King and Aetherius Society Cosmic Masters",
+      "claim_text": "Yoga practitioner George King founded the Aetherius Society in London in 1955 after claiming trance contact with 'Aetherius' of Venus and an 'Interplanetary Parliament' of Cosmic Masters. The Society synthesized contactee beliefs with Theosophical karma doctrines, structured pilgrimages ('Operation Starlight'), and 'spiritual energy batteries' intended to radiate prayer energy during earthly crises. Scholars of religion classify it as one of the earliest and most durable institutionalized UFO religions, despite scientific incompatibility regarding habitable planets within the solar system.",
+      "source_ids": ["src-ca-king-aetherius", "src-ca-harvey-ufo-religions"],
+      "entity_ids": ["ent-ca-aetherius-society", "ent-ca-nordics-pleiadians"],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Aetherius Society Archive (aetherius.org); James R. Lewis (ed.), Encyclopedic Sourcebook of UFO Religions (2003)",
+      "agrees_with_hints": ["clm-ca-003"],
+      "contradicts_hints": ["clm-ca-002"]
+    },
+    {
+      "id": "clm-ca-005",
+      "core_question": "human-history",
+      "topic_cluster": "billy-meier-plejaren",
+      "claim_title": "Billy Meier Plejaren contacts and Lyran human origins",
+      "claim_text": "Starting in 1975, Swiss farmer Eduard 'Billy' Meier and his organization FIGU published hundreds of daytime beamship photographs alongside voluminous Contact Reports attributed to the 'Plejaren'—human extraterrestrials such as Semjase, Ptaah, and Quetzal claiming to inhabit a shifted dimension beyond the Pleiades. The transcripts assert ancient Lyran/Vega human migrations to Earth, advocate Meier's non-religious 'Spirit Teaching,' and issue sweeping prophecies regarding overpopulation and ecological collapse. Meier's narratives heavily shaped later Pleiadian channeling movements despite enduring skepticism over his physical evidence.",
+      "source_ids": ["src-ca-meier-figu", "src-ca-meier-futureofmankind"],
+      "entity_ids": ["ent-ca-billy-meier", "ent-ca-figu", "ent-ca-nordics-pleiadians", "ent-ca-lyrans"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "FIGU Official Archive (figu.org); Future of Mankind Contact Reports Wiki",
+      "agrees_with_hints": ["clm-ca-008", "clm-ca-033"],
+      "contradicts_hints": ["clm-ca-006"]
+    },
+    {
+      "id": "clm-ca-006",
+      "core_question": "other-civilizations",
+      "topic_cluster": "billy-meier-plejaren",
+      "claim_title": "Korff 1995 forensic critique of Billy Meier hoax",
+      "claim_text": "In Spaceships of the Pleiades (1995), investigator Kal K. Korff documented extensive forensic indicators undermining Billy Meier's photographic and documentary evidence following an undercover visit to the Semjase Silver Star Center. Korff and subsequent skeptical analysts highlighted multi-tiered 'wedding cake' craft resembling small tabletop models built from household components (such as garbage-can lid profiles and everyday fittings), suspension artifacts, and alleged space- or time-travel images matching officially released NASA photography and science-fiction illustrations. Pro-Meier advocates contest these conclusions by citing contested witness testimonies and metal analyses, yet the case remains widely rejected among mainstream skeptics.",
+      "source_ids": ["src-ca-korff-spaceships-pleiades", "src-ca-sheaffer-bad-ufos"],
+      "entity_ids": ["ent-ca-billy-meier", "ent-ca-figu"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Kal K. Korff, Spaceships of the Pleiades: The Billy Meier Story (Prometheus Books, 1995)",
+      "agrees_with_hints": ["clm-ca-002"],
+      "contradicts_hints": ["clm-ca-005"]
+    },
+    {
+      "id": "clm-ca-007",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "classic-contactees",
+      "claim_title": "Sixto Paz Wells Mission Rama and Xendra portals",
+      "claim_text": "Peruvian contactee Sixto Paz Wells documented the 1974 founding of Mission Rama in Lima, recounting group automatic writing ('psychography') that allegedly contacted extraterrestrial guides such as 'Oxalc' from Ganymede. Participants reported organized desert vigils near Chilca featuring anomalous lights and alleged crossings through luminous dimensional thresholds termed 'Xendras.' While historians recognize Mission Rama as a pioneering precursor to modern group-initiated contact protocols (CE-5/HICE), skeptics note the absence of independent instrumental verification and subsequent organizational schisms.",
+      "source_ids": ["src-ca-paz-wells-guias", "src-ca-harvey-ufo-religions"],
+      "entity_ids": ["ent-ca-sixto-paz-wells", "ent-ca-ce5-hice"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Sixto Paz Wells, Los Guías Extraterrestres / The Invitation (1993–2000)",
+      "agrees_with_hints": ["clm-ca-043"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-008",
+      "core_question": "civilization-management",
+      "topic_cluster": "classic-contactees",
+      "claim_title": "Alex Collier Andromedan Council galactic geopolitics",
+      "claim_text": "In Defending Sacred Ground (1997) and ongoing webinars, Alex Collier relayed purported briefings from human-like beings of the Andromeda constellation ('Moraney' and 'Vasais'), depicting Earth as a contested node in ancient galactic history. Collier claimed an Andromedan Council monitors conflicts involving Lyran-descended humans, predatory Alpha Draconian reptilians, and declining Grey clones allegedly intervening across time loops. Critics emphasize that these sweeping geopolitical narratives lack corroborating evidence and contain dated 1990s predictions that did not occur.",
+      "source_ids": ["src-ca-collier-sacred-ground", "src-ca-collier-site"],
+      "entity_ids": ["ent-ca-alex-collier", "ent-ca-reptilians", "ent-ca-lyrans", "ent-ca-greys"],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Alex Collier & Valdamar Valerian, Defending Sacred Ground (1997); alexcollier.org",
+      "agrees_with_hints": ["clm-ca-009", "clm-ca-034"],
+      "contradicts_hints": ["clm-ca-045"]
+    },
+    {
+      "id": "clm-ca-009",
+      "core_question": "other-civilizations",
+      "topic_cluster": "classic-contactees",
+      "claim_title": "Elena Danaan Galactic Federation of Worlds narrative",
+      "claim_text": "In A Gift from the Stars (2020), former French archaeologist Elena Danaan published an illustrated compendium of alleged extraterrestrial species alongside claims of childhood rescue from Greys and ongoing communications with 'Thor Han Eredyon' of a 'Galactic Federation of Worlds.' Her platform exemplifies contemporary online exopolitics blending contactee memoir, star-nation taxonomies, and galactic-conflict storytelling. Skeptics and several UFO historians criticize the material as unverifiable personal lore closely resembling modern science-fiction worldbuilding.",
+      "source_ids": ["src-ca-danaan-gift-stars"],
+      "entity_ids": ["ent-ca-greys", "ent-ca-nordics-pleiadians", "ent-ca-reptilians"],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Elena Danaan, A Gift from the Stars (2020); elenadanaan.org",
+      "agrees_with_hints": ["clm-ca-008", "clm-ca-037"],
+      "contradicts_hints": ["clm-ca-045"]
+    },
+    {
+      "id": "clm-ca-010",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "abduction-research",
+      "claim_title": "John Mack transformational non-pathological abduction model",
+      "claim_text": "In Abduction: Human Encounters with Aliens (1994), Harvard Medical School psychiatrist John E. Mack presented thirteen detailed clinical case studies of individuals reporting encounters, finding no signs of psychosis, severe personality disorder, or deliberate hoaxing. Mack noted recurring reports of hybridization procedures coupled with profound ecological warnings and spiritual awakening, arguing that clinicians should refrain from reducing the experiences solely to materialist pathology. He emphasized 'ontological shock'—a disruption of consensus physical reality—as a core hallmark of the experiencer's distress and subsequent personal growth.",
+      "source_ids": ["src-ca-mack-abduction"],
+      "entity_ids": ["ent-ca-john-mack", "ent-ca-greys"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "John E. Mack, Abduction: Human Encounters with Aliens (Scribner, 1994)",
+      "agrees_with_hints": ["clm-ca-012", "clm-ca-018"],
+      "contradicts_hints": ["clm-ca-014", "clm-ca-045"]
+    },
+    {
+      "id": "clm-ca-011",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "abduction-research",
+      "claim_title": "Harvard Medical School 1994–1995 Mack peer-review inquiry",
+      "claim_text": "Following publication of Abduction (1994), Harvard Medical School convened a confidential ad hoc committee that conducted a 14-month inquiry into John E. Mack's clinical methodology, use of hypnotic regression, and public framing of abduction stories as potentially real events. Concluded in 1995, the review took no disciplinary action and reaffirmed academic freedom, while issuing cautions urging Mack to maintain rigorous evidentiary boundaries in clinical care. Researchers cite the episode as a landmark boundary test between clinical psychiatry, anomalous experience claims, and scientific orthodoxy.",
+      "source_ids": ["src-ca-mack-abduction", "src-ca-bryan-mit-conference"],
+      "entity_ids": ["ent-ca-john-mack"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "C. D. B. Bryan, Close Encounters of the Fourth Kind (1995); Harvard Medical School 1995 review context",
+      "agrees_with_hints": ["clm-ca-048"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-012",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "abduction-research",
+      "claim_title": "Mack Passport to the Cosmos cross-cultural framing",
+      "claim_text": "In Passport to the Cosmos (1999), John E. Mack broadened his analysis beyond American bedroom abductions to encompass indigenous shamanic perspectives (including Lakota and African witnesses) and the 1994 Ariel School encounter in Zimbabwe. He proposed that abduction phenomena might bridge consensus material reality and subtle, non-ordinary realms rather than representing purely literal nuts-and-bolts spacecraft voyages. Critics countered that cross-cultural comparison does not resolve the absence of independent physical evidence or control for shared human neurobiology.",
+      "source_ids": ["src-ca-mack-passport", "src-ca-clarke-star-people"],
+      "entity_ids": ["ent-ca-john-mack", "ent-ca-ariel-school", "ent-ca-ultraterrestrial-hyp"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "John E. Mack, Passport to the Cosmos (Crown, 1999)",
+      "agrees_with_hints": ["clm-ca-010", "clm-ca-018", "clm-ca-029"],
+      "contradicts_hints": ["clm-ca-014", "clm-ca-046"]
+    },
+    {
+      "id": "clm-ca-013",
+      "core_question": "other-civilizations",
+      "topic_cluster": "abduction-research",
+      "claim_title": "Budd Hopkins missing-time reproductive abduction template",
+      "claim_text": "Through Missing Time (1981) and Intruders (1987), Budd Hopkins systematized hypnotic-regression case reports emphasizing unexplained temporal gaps, small bodily scars, extraction of reproductive materials, and alleged presentations of hybrid offspring. Hopkins argued that the striking consistency of these elements across unrelated witnesses pointed to an ongoing, covert extraterrestrial program rather than isolated dreams. Critics—including Philip J. Klass and later cognitive scientists—contended that widespread media diffusion and suggestive hypnotic probing could readily account for recurring motifs.",
+      "source_ids": ["src-ca-hopkins-missing-time", "src-ca-hopkins-intruders", "src-ca-klass-dangerous-game"],
+      "entity_ids": ["ent-ca-budd-hopkins", "ent-ca-missing-time", "ent-ca-greys"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Budd Hopkins, Missing Time (1981) & Intruders: The Incredible Visitations at Copley Woods (1987)",
+      "agrees_with_hints": ["clm-ca-014"],
+      "contradicts_hints": ["clm-ca-048"]
+    },
+    {
+      "id": "clm-ca-014",
+      "core_question": "civilization-management",
+      "topic_cluster": "abduction-research",
+      "claim_title": "David Jacobs covert hybridization and infiltration thesis",
+      "claim_text": "Drawing on hundreds of regression transcripts across Secret Life (1992), The Threat (1998), and Walking Among Us (2015), Temple University historian David M. Jacobs contended that abductions reflect a clandestine, hierarchical program to replace or dominate humanity. Jacobs claimed Insectoid/Mantid beings direct Tall and Small Greys to produce increasingly human-looking hybrids ('hubrids') destined to infiltrate everyday society during an anticipated transition termed 'The Change.' This bleak interpretation sharply contradicts John E. Mack's transformational view and FREE survey optimism, and faces intense criticism for relying exclusively on hypnosis vulnerable to interviewer expectancy effects.",
+      "source_ids": ["src-ca-jacobs-secret-life", "src-ca-jacobs-threat", "src-ca-jacobs-walking"],
+      "entity_ids": ["ent-ca-david-jacobs", "ent-ca-greys", "ent-ca-mantids"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "David M. Jacobs, The Threat (1998) & Walking Among Us (2015)",
+      "agrees_with_hints": ["clm-ca-013", "clm-ca-015"],
+      "contradicts_hints": ["clm-ca-010", "clm-ca-018", "clm-ca-048"]
+    },
+    {
+      "id": "clm-ca-015",
+      "core_question": "civilization-management",
+      "topic_cluster": "abduction-research",
+      "claim_title": "Karla Turner screen-memory deception and negative agenda",
+      "claim_text": "In Taken (1994) and Masquerade of Angels (1994), Karla Turner argued that non-human abductors routinely employ psychological deception, 'virtual reality' screen memories, and benign or angelic disguises to conceal traumatic procedures and manipulate human perceptions. Turner also highlighted anomalous reports suggesting human military involvement in certain abduction episodes, challenging both New Age benevolent-guide narratives and single-track extraterrestrial models. Skeptics point out that her conclusions depend heavily on uncorroborated memories recovered through regression and subjective personal distress.",
+      "source_ids": ["src-ca-turner-into-fringe", "src-ca-turner-taken", "src-ca-turner-masquerade"],
+      "entity_ids": ["ent-ca-karla-turner", "ent-ca-missing-time", "ent-ca-reptilians"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Karla Turner, Taken (1994) & Masquerade of Angels (1994, with Ted Rice)",
+      "agrees_with_hints": ["clm-ca-014", "clm-ca-038"],
+      "contradicts_hints": ["clm-ca-010", "clm-ca-018"]
+    },
+    {
+      "id": "clm-ca-016",
+      "core_question": "afterlife",
+      "topic_cluster": "iconic-cases",
+      "claim_title": "Whitley Strieber Communion visitors and afterlife shift",
+      "claim_text": "In Communion (February 1987), novelist Whitley Strieber recounted a December 26, 1985 nocturnal encounter at his upstate New York cabin featuring paralysis, missing time, and almond-eyed beings he cautiously termed 'the visitors' rather than definitively labeling them extraterrestrials. Across subsequent works including Transformation (1988) and Them (2023), Strieber increasingly framed the phenomenon around consciousness expansion, human evolution, and perceived continuity between the visitors and the souls of the deceased. Skeptics interpret the account as an amalgam of sleep paralysis, vivid dream imagery, creative imagination, and hypnotic elaboration.",
+      "source_ids": ["src-ca-strieber-communion", "src-ca-strieber-transformation", "src-ca-strieber-them", "src-ca-strieber-unknowncountry"],
+      "entity_ids": ["ent-ca-whitley-strieber", "ent-ca-greys", "ent-ca-sleep-paralysis", "ent-ca-missing-time"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Whitley Strieber, Communion (1987) & Them (2023)",
+      "agrees_with_hints": ["clm-ca-018"],
+      "contradicts_hints": ["clm-ca-046"]
+    },
+    {
+      "id": "clm-ca-017",
+      "core_question": "other-civilizations",
+      "topic_cluster": "abduction-research",
+      "claim_title": "1992 Roper Poll 3.7 million abduction estimate",
+      "claim_text": "In Unusual Personal Experiences (1992), Budd Hopkins, David M. Jacobs, and sociologist Ron Westrum analyzed three 1991 Roper Organization national surveys totaling 5,947 U.S. adults across five 'key indicator' experiences (waking paralyzed with a presence, missing time, unexplained scars, feeling of floating, and strange lights in a room). Only 0.3% (18 respondents) reported all five indicators, while 2% (119 respondents) reported four or five—yielding a widely publicized projection of roughly 3.7 million probable abductees. Statisticians and skeptics writing in Skeptical Inquirer sharply criticized the extrapolation as conflating ordinary sleep paralysis, minor memories, and leading questionnaire wording with alien abduction.",
+      "source_ids": ["src-ca-roper-poll-1992", "src-ca-klass-dangerous-game"],
+      "entity_ids": ["ent-ca-budd-hopkins", "ent-ca-david-jacobs", "ent-ca-sleep-paralysis", "ent-ca-missing-time"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Hopkins, Jacobs & Westrum, Unusual Personal Experiences (1992)",
+      "agrees_with_hints": ["clm-ca-013"],
+      "contradicts_hints": ["clm-ca-046"]
+    },
+    {
+      "id": "clm-ca-018",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "free-survey",
+      "claim_title": "FREE Beyond UFOs survey 4,200+ experiencer dataset",
+      "claim_text": "Published in July 2018 by the Dr. Edgar Mitchell Foundation (FREE), Beyond UFOs reported five-year multi-phase survey results from over 4,200 self-identified non-human intelligence experiencers across more than 100 countries. Notably, 81% of Phase 1 respondents reported out-of-body experiences, and roughly three-quarters perceived the encountered intelligences as existing in a real but alternate dimension or combined physical/non-physical reality rather than solely literal outer-space travelers, alongside widespread reports of positive spiritual and ecological transformation. Methodologists caution that self-selected convenience samples over-represent spiritually inclined respondents and cannot establish objective ontology or population prevalence.",
+      "source_ids": ["src-ca-free-beyond-ufos", "src-ca-ccri-greater-reality"],
+      "entity_ids": ["ent-ca-free-ccri", "ent-ca-john-mack", "ent-ca-ultraterrestrial-hyp"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Hernandez, Klimo & Schild (eds.), Beyond UFOs, Vol. 1 (FREE Foundation, July 2018)",
+      "agrees_with_hints": ["clm-ca-010", "clm-ca-012", "clm-ca-016"],
+      "contradicts_hints": ["clm-ca-014", "clm-ca-015"]
+    },
+    {
+      "id": "clm-ca-019",
+      "core_question": "other-civilizations",
+      "topic_cluster": "iconic-cases",
+      "claim_title": "Betty and Barney Hill 1961 abduction and hypnosis",
+      "claim_text": "During the night of September 19–20, 1961, Betty and Barney Hill reported encountering a luminous hovering craft in New Hampshire's White Mountains before noticing approximately two hours of missing time upon returning home. Starting in late 1963, Boston psychiatrist Dr. Benjamin Simon conducted hypnotic regressions in which the couple described being taken aboard a disc by greyish humanoids and subjected to medical examinations, documented in John G. Fuller's The Interrupted Journey (1966). Significantly, Dr. Simon himself concluded that the recovered abduction narrative likely reflected a vivid shared dream or psychological fantasy rather than a literal physical event.",
+      "source_ids": ["src-ca-hill-interrupted-journey", "src-ca-sheaffer-ufo-verdict"],
+      "entity_ids": ["ent-ca-greys", "ent-ca-missing-time"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "John G. Fuller, The Interrupted Journey (Dial Press, 1966)",
+      "agrees_with_hints": ["clm-ca-013", "clm-ca-020"],
+      "contradicts_hints": ["clm-ca-048"]
+    },
+    {
+      "id": "clm-ca-020",
+      "core_question": "other-civilizations",
+      "topic_cluster": "zeta-reticuli",
+      "claim_title": "Marjorie Fish Zeta Reticuli star map and Sagan critique",
+      "claim_text": "Between 1969 and 1974, amateur astronomer Marjorie Fish built three-dimensional bead models using the 1969 Gliese Catalogue of Nearby Stars and reported that a selective grouping of Sun-like stars viewed from Zeta Reticuli (~39 light-years away) closely matched a star-map sketch Betty Hill drew following hypnosis, featured in Astronomy magazine's December 1974 cover story. In a sharp rebuttal published in the same stream, Carl Sagan and Steven Soter argued that arbitrary line-drawing between scattered dots amounted to 'leading the witness,' demonstrating subjective confirmation bias in star selection. Later precision parallax measurements from ESA's Hipparcos satellite further disrupted the geometric match, though Zeta Reticuli remained permanently embedded in UFO culture as the Greys' mythic homeworld.",
+      "source_ids": ["src-ca-dickinson-zeta-reticuli", "src-ca-hill-interrupted-journey"],
+      "entity_ids": ["ent-ca-greys"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Terence Dickinson, 'The Zeta Reticuli Incident,' Astronomy (Dec 1974); Sagan & Soter rebuttal",
+      "agrees_with_hints": ["clm-ca-019"],
+      "contradicts_hints": ["clm-ca-032"]
+    },
+    {
+      "id": "clm-ca-021",
+      "core_question": "other-civilizations",
+      "topic_cluster": "iconic-cases",
+      "claim_title": "Antonio Villas Boas 1957 Brazilian abduction prototype",
+      "claim_text": "In October 1957, Brazilian farmer Antônio Villas Boas claimed he was overpowered in his field near São Francisco de Sales by short, coverall-clad beings who carried him aboard an egg-shaped craft, drew blood, and initiated a sexual encounter with a human-like female occupant. Investigated by Dr. Olavo Fontes and reported in Flying Saucer Review, the account predated the Hill case by four years and served as an early non-hypnotic prototype of reproductive abduction motifs. Skeptics point out the absence of corroborating witnesses and note that the narrative parallels mid-century pulp-science-fiction tropes.",
+      "source_ids": ["src-ca-villas-boas-1957"],
+      "entity_ids": ["ent-ca-nordics-pleiadians", "ent-ca-greys"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Olavo Fontes / João Martins / Gordon Creighton reports, Flying Saucer Review (1957–1965)",
+      "agrees_with_hints": ["clm-ca-013"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-022",
+      "core_question": "other-civilizations",
+      "topic_cluster": "close-encounters",
+      "claim_title": "Socorro 1964 Lonnie Zamora physical trace case",
+      "claim_text": "On April 24, 1964, New Mexico police officer Lonnie Zamora reported pursuing a roaring flame into a desert arroyo outside Socorro, where he observed a white egg-shaped craft bearing a red insignia alongside two small white-suited figures before it lifted off with a blue flame. Investigators including Project Blue Book consultant J. Allen Hynek documented landing indentations, charred bushes, and sand vitrification, classifying the incident as 'Unidentified' in official Air Force records. Skeptics have proposed misidentification of a classified lunar-lander test vehicle or an elaborate local college prank, though no definitive terrestrial explanation has gained universal consensus.",
+      "source_ids": ["src-ca-socorro-zamora-1964", "src-ca-hynek-ufo-experience"],
+      "entity_ids": ["ent-ca-j-allen-hynek"],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "U.S. Air Force Project Blue Book Case File (Socorro, NM, April 24, 1964); Hynek (1972)",
+      "agrees_with_hints": ["clm-ca-023", "clm-ca-028"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-023",
+      "core_question": "civilization-management",
+      "topic_cluster": "schoolyard-encounters",
+      "claim_title": "Westall 1966 Melbourne mass schoolyard sighting",
+      "claim_text": "On April 6, 1966, more than 200 students and teachers at Westall High School in Melbourne, Australia, reported watching a silvery disc-shaped object maneuver over the campus, descend into a nearby paddock ('The Grange'), and rapidly climb away. Several witnesses later alleged that school authorities and unnamed men in suits discouraged discussion of the event and confiscated a camera. Archival and skeptical researchers have investigated whether a drifting HIBAL high-altitude weather balloon released in Victoria could explain the sighting, while eyewitnesses interviewed decades later insist the observed agility and shape ruled out a balloon.",
+      "source_ids": ["src-ca-westall-1966"],
+      "entity_ids": [],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Westall '66 Documentary & Archival Witness Testimonies (1966–2010)",
+      "agrees_with_hints": ["clm-ca-022", "clm-ca-029"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-024",
+      "core_question": "other-civilizations",
+      "topic_cluster": "iconic-cases",
+      "claim_title": "Pascagoula 1973 Hickson and Parker river encounter",
+      "claim_text": "On October 11, 1973, shipyard coworkers Charles Hickson and Calvin Parker told Jackson County deputies they were paralyzed on a pier along the Pascagoula River in Mississippi and floated into a glowing craft by pale, wrinkled humanoids with pointed ear-like projections and claw-like hands. A secret tape recorder left running in the police interrogation room captured the pair expressing intense distress and prayer while believing they were alone, persuading investigators such as J. Allen Hynek of their emotional sincerity. Skeptics attributed the episode to a shared hoax, alcohol, or severe panic-induced illusion, noting the absence of radar or physical corroboration.",
+      "source_ids": ["src-ca-pascagoula-hickson", "src-ca-pascagoula-parker"],
+      "entity_ids": ["ent-ca-j-allen-hynek"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Charles Hickson & William Mendez, UFO Contact at Pascagoula (1983); Calvin Parker (2018)",
+      "agrees_with_hints": ["clm-ca-025", "clm-ca-026"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-025",
+      "core_question": "other-civilizations",
+      "topic_cluster": "iconic-cases",
+      "claim_title": "Travis Walton 1975 Arizona disappearance and debates",
+      "claim_text": "On November 5, 1975, forestry worker Travis Walton vanished for five days near Snowflake, Arizona, after six coworkers reported seeing him struck down by a bluish beam from a hovering disc in Apache-Sitgreaves National Forest. Walton later described awakening aboard a craft surrounded by short, hairless big-eyed beings before encountering human-looking figures and returning near Heber. Supporters emphasize corroborating coworker polygraphs and the initial police investigation treating it as a potential homicide; skeptics such as Philip J. Klass argued the incident was an elaborate financial hoax timed around publicity and failed or disputed polygraph tests.",
+      "source_ids": ["src-ca-walton-experience", "src-ca-walton-site", "src-ca-klass-dangerous-game"],
+      "entity_ids": ["ent-ca-greys", "ent-ca-nordics-pleiadians"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Travis Walton, The Walton Experience / Fire in the Sky (1978); Philip J. Klass (1988)",
+      "agrees_with_hints": ["clm-ca-024", "clm-ca-026"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-026",
+      "core_question": "other-civilizations",
+      "topic_cluster": "iconic-cases",
+      "claim_title": "Allagash 1976 multi-witness Maine abduction regression",
+      "claim_text": "During a nighttime canoe trip on Maine's Allagash Wilderness Waterway on August 20, 1976, twin brothers Jack and Jim Weiner and friends Chuck Rak and Charlie Foltz observed a bright sphere before finding their campfire abruptly burnt down to cold embers. Years later, following nightmares, Raymond E. Fowler arranged hypnotic regressions in which all four described remarkably parallel memories of being lifted aboard a ship and examined by four-fingered beings, documented in The Allagash Abductions (1993). Skeptics note that mutual discussion prior to regression, leading hypnosis, and later public doubts voiced by Rak undermine the case's independence.",
+      "source_ids": ["src-ca-fowler-allagash"],
+      "entity_ids": ["ent-ca-raymond-fowler", "ent-ca-greys", "ent-ca-missing-time"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Raymond E. Fowler, The Allagash Abductions (1993)",
+      "agrees_with_hints": ["clm-ca-013", "clm-ca-024"],
+      "contradicts_hints": ["clm-ca-048"]
+    },
+    {
+      "id": "clm-ca-027",
+      "core_question": "afterlife",
+      "topic_cluster": "iconic-cases",
+      "claim_title": "Betty Andreasson visionary religious abduction imagery",
+      "claim_text": "In The Andreasson Affair (1979), investigator Raymond E. Fowler documented hypnotic regressions of Massachusetts homemaker Betty Andreasson regarding an alleged 1967 home encounter. Unlike purely clinical examinations, Andreasson's account intertwined classic humanoid entities with intense Christian-mystical imagery, including passing through a shimmering barrier, witnessing a fiery phoenix resurrection, and receiving luminous divine messages. Researchers frequently highlight the case as evidence that abduction experiences often adopt religiously resonant, NDE-like visionary forms shaped by the witness's internal worldview.",
+      "source_ids": ["src-ca-fowler-andreasson"],
+      "entity_ids": ["ent-ca-raymond-fowler", "ent-ca-greys"],
+      "epistemic_category": "regression_transcript",
+      "citation_reference": "Raymond E. Fowler, The Andreasson Affair (Prentice-Hall, 1979)",
+      "agrees_with_hints": ["clm-ca-016", "clm-ca-031"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-028",
+      "core_question": "earth-history",
+      "topic_cluster": "close-encounters",
+      "claim_title": "Cash-Landrum 1980 radiation injury and federal lawsuit",
+      "claim_text": "On December 29, 1980, Betty Cash, Vickie Landrum, and grandson Colby reported encountering a blazing, diamond-shaped craft hovering over a pine road near Huffman, Texas, reportedly trailed by roughly two dozen tandem-rotor helicopters. Within hours, the witnesses suffered severe burns, vomiting, hair loss, and blisters diagnosed by physicians as consistent with acute ionizing radiation or high-intensity thermal exposure. A subsequent $20 million federal lawsuit against the U.S. government was dismissed in 1986 for lack of proof that the government owned or operated any such craft; skeptics and researchers continue debating classified aerospace testing versus misidentified aircraft or alternative injury causes.",
+      "source_ids": ["src-ca-cash-landrum-1980"],
+      "entity_ids": [],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "John Schuessler, Cash-Landrum Incident Records; U.S. District Court (S.D. Tex., 1986)",
+      "agrees_with_hints": ["clm-ca-022"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-029",
+      "core_question": "civilization-management",
+      "topic_cluster": "schoolyard-encounters",
+      "claim_title": "Ariel School 1994 mass sighting and ecological warnings",
+      "claim_text": "On September 16, 1994, around 62 pupils aged 6 to 12 at Ariel School in Ruwa, Zimbabwe, reported seeing one or more silver discs land beyond the schoolyard perimeter, with several children drawing small dark-eyed beings clad in black suits. Interviewed shortly afterward by Cynthia Hind and later by Harvard psychiatrist John E. Mack, multiple pupils described receiving silent, telepathic impressions warning humanity about environmental destruction and dangerous technological excess. Adults interviewed decades later in the 2022 documentary Ariel Phenomenon largely maintained the sincerity and core consistency of their childhood accounts.",
+      "source_ids": ["src-ca-ariel-phenomenon-doc", "src-ca-mack-passport", "src-ca-hind-african-encounters"],
+      "entity_ids": ["ent-ca-ariel-school", "ent-ca-john-mack", "ent-ca-greys"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Ariel Phenomenon (2022); John E. Mack, Passport to the Cosmos (1999); Cynthia Hind archival interviews",
+      "agrees_with_hints": ["clm-ca-012", "clm-ca-023"],
+      "contradicts_hints": ["clm-ca-030"]
+    },
+    {
+      "id": "clm-ca-030",
+      "core_question": "civilization-management",
+      "topic_cluster": "schoolyard-encounters",
+      "claim_title": "Ariel School Zenit-2 priming and contagion hypothesis",
+      "claim_text": "Skeptical investigators evaluating the September 16, 1994 Ariel School report note that two nights earlier—on September 14, 1994—the spectacular atmospheric reentry of a Russian Zenit-2 rocket booster (Cosmos 2290) produced widespread fireball sightings and intense UFO speculation across Zimbabwean media. Critics argue that local excitement, combined with group discussions on the playground and group-setting interviews conducted by ufologists, created fertile conditions for memory contagion, misinterpretation of mundane figures or shadows, and suggestion-shaped ecological themes. Roughly 200 other pupils present on school grounds reportedly observed nothing unusual.",
+      "source_ids": ["src-ca-ariel-phenomenon-doc", "src-ca-sheaffer-bad-ufos"],
+      "entity_ids": ["ent-ca-ariel-school", "ent-ca-susan-clancy"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Zenit-2 / Cosmos 2290 reentry records (Sept 14, 1994); Gideon Reid & skeptical timeline analyses",
+      "agrees_with_hints": ["clm-ca-045"],
+      "contradicts_hints": ["clm-ca-029"]
+    },
+    {
+      "id": "clm-ca-031",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "close-encounters",
+      "claim_title": "Chris Bledsoe orbs, The Lady, and Marian parallels",
+      "claim_text": "In UFO of God (2023), North Carolina builder Chris Bledsoe recounted a January 2007 Cape Fear River sighting followed by ongoing encounters with luminous orbs, apparent medical healings, and apparitions of a radiant female figure ('The Lady') linked to Hathor and Marian symbolism. The case attracted notable interest from former intelligence and aerospace figures alongside religious-studies scholars comparing modern orb phenomena to Fátima (1917) and Zeitoun (1968). Skeptics note the reliance on anecdotal testimony, ambiguous night-sky videos potentially showing satellites or flares, and religious interpretation of anomalous lights.",
+      "source_ids": ["src-ca-bledsoe-ufo-of-god"],
+      "entity_ids": ["ent-ca-ultraterrestrial-hyp"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Chris Bledsoe, UFO of God: The Extraordinary True Story of Chris Bledsoe (2023)",
+      "agrees_with_hints": ["clm-ca-027", "clm-ca-039"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-032",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nhi-typologies",
+      "claim_title": "Greys typology split between Small and Tall roles",
+      "claim_text": "Modern abduction compendia and regression accounts routinely divide the Grey archetype into two primary functional tiers: shorter (3–4 ft) Small Greys depicted performing repetitive medical or physical retrieval tasks, and taller (5–6 ft) Tall Greys portrayed supervising procedures and communicating telepathically. Their cultural identification as 'Zeta Reticulans' persists widely despite scientific refutations of Marjorie Fish's 1974 map match. Within alternative-origin models, some theorists speculate Greys may represent biological drones, post-biological avatars, or evolved future hominins rather than star-faring mammals.",
+      "source_ids": ["src-ca-jacobs-secret-life", "src-ca-dolan-alien-agendas", "src-ca-dickinson-zeta-reticuli"],
+      "entity_ids": ["ent-ca-greys", "ent-ca-mantids"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "David M. Jacobs, Secret Life (1992); Richard M. Dolan, The Alien Agendas (2020)",
+      "agrees_with_hints": ["clm-ca-014", "clm-ca-042"],
+      "contradicts_hints": ["clm-ca-020"]
+    },
+    {
+      "id": "clm-ca-033",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nhi-typologies",
+      "claim_title": "Nordic Space Brothers evolution into galactic federations",
+      "claim_text": "Comparative historians trace a direct 70-year lineage from 1950s human-looking 'Space Brothers' (Adamski's Venusians, Van Tassel's Ashtar, Menger's visitors) through 1970s Plejaren narratives (Billy Meier) to contemporary channeled Pleiadians and Galactic Federation lore. As planetary science ruled out inhabited worlds inside the solar system, the Nordic archetype migrated outward to distant constellations or higher vibrational densities, steadily absorbing Theosophical Ascended Master terminology. Scholars regard this trajectory as a vivid demonstration of adaptive myth-making mirroring each decade's scientific and cultural vocabulary.",
+      "source_ids": ["src-ca-adamski-landed", "src-ca-meier-figu", "src-ca-harvey-ufo-religions"],
+      "entity_ids": ["ent-ca-nordics-pleiadians", "ent-ca-george-adamski", "ent-ca-billy-meier"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "James R. Lewis (ed.), Encyclopedic Sourcebook of UFO Religions (2003)",
+      "agrees_with_hints": ["clm-ca-005", "clm-ca-009"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-034",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nhi-typologies",
+      "claim_title": "Reptilian and Draconian archetype across lore and conspiracy",
+      "claim_text": "Reptilian or Alpha Draconian entities gained major prominence in the 1990s through Alex Collier's Andromedan lectures, Karla Turner's dark abduction cases, and David Icke's conspiratorial synthesis The Biggest Secret (1999), which alleged subterranean, shapeshifting reptilian elites secretly guiding human geopolitics. Earlier isolated reports, such as Italy's 1978 Fortunato Zanfretta case involving towering green beings, also entered the Reptilian taxonomy retroactively. Academics note that the archetype blends ancient serpent myths, science-fiction lizard tropes, and conspiracy narratives without physical or biological evidence.",
+      "source_ids": ["src-ca-collier-sacred-ground", "src-ca-icke-biggest-secret", "src-ca-zanfretta-1978"],
+      "entity_ids": ["ent-ca-reptilians", "ent-ca-alex-collier", "ent-ca-karla-turner"],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "David Icke, The Biggest Secret (1999); Alex Collier (1997); Zanfretta files (1978–1981)",
+      "agrees_with_hints": ["clm-ca-008"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-035",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "nhi-typologies",
+      "claim_title": "Mantid insectoid emergence across abductions and online forums",
+      "claim_text": "Praying-mantis-like insectoid entities were rare in 1950s–1970s UFO literature yet proliferated after 1990 in hypnotic regression cases (Jacobs, Mack), contemporary experiencer communities (r/Experiencers), and psychedelic/DMT encounter accounts. Reports consistently characterize Mantids as tall, cloaked, calm telepathic directors occupying supervisory roles above Small Greys or performing energetic/medical work. Researchers debate whether this cross-domain convergence signals a genuine non-local archetype, shared human neurocognitive imagery under altered states, or rapid internet-era memetic diffusion.",
+      "source_ids": ["src-ca-jacobs-threat", "src-ca-free-beyond-ufos", "src-ca-reddit-experiencers"],
+      "entity_ids": ["ent-ca-mantids", "ent-ca-greys", "ent-ca-david-jacobs"],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "David M. Jacobs, The Threat (1998); r/Experiencers community archive (2022–present)",
+      "agrees_with_hints": ["clm-ca-014", "clm-ca-018"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-036",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nhi-typologies",
+      "claim_title": "Charles Hall Tall Whites Nevada desert base claims",
+      "claim_text": "In the Millennial Hospitality book series (2002–2009), former U.S. Air Force weather observer Charles J. Hall asserted that while stationed at Indian Springs / Nellis Air Force Range during 1965–1967, he regularly encountered pale, 6–7.5 ft humanoid 'Tall Whites' living on Earth under conditional U.S. military arrangements. Hall claimed these long-lived beings operated scout craft and deep-space transport vehicles from desert valleys while maintaining strict behavioral protocols around humans. Critics emphasize that no declassified records, radar logs, or independent servicemembers corroborate Hall's extraordinary account.",
+      "source_ids": ["src-ca-hall-millennial-hospitality", "src-ca-dolan-alien-agendas"],
+      "entity_ids": ["ent-ca-tall-whites"],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Charles J. Hall, Millennial Hospitality series (2002–2009)",
+      "agrees_with_hints": [],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-037",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nhi-typologies",
+      "claim_title": "Blue Avians Sphere Being Alliance and Gaia litigation",
+      "claim_text": "Beginning in 2015, media personality Corey Goode introduced 'Blue Avians' of a 'Sphere Being Alliance' via streaming programs on Gaia, incorporating terms closely resembling Law of One concepts ('sixth density,' 'service to others') into Secret Space Program narratives. Between 2020 and 2025, federal litigation in the U.S. District Court for the District of Colorado between Goode and Gaia, Inc. contested intellectual-property ownership and commercial rights surrounding the fictionalized/claimed mythology. Researchers cite the case as illustrating the blurred boundary between contemporary online channeling, commercial entertainment IP, and disclosure culture.",
+      "source_ids": ["src-ca-goode-blue-avians-litigation"],
+      "entity_ids": ["ent-ca-blue-avians"],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "U.S. District Court (D. Colo.) Goode v. Gaia, Inc. litigation record (2020–2025)",
+      "agrees_with_hints": ["clm-ca-009"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-038",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "ultraterrestrial-models",
+      "claim_title": "John Keel ultraterrestrial hypothesis and superspectrum",
+      "claim_text": "In Operation Trojan Horse (1970) and The Eighth Tower (1975), journalist John A. Keel rejected the Extraterrestrial Hypothesis in favor of 'ultraterrestrials'—paraphysical intelligences allegedly coexisting within an unseen electromagnetic 'superspectrum.' Drawing on the 1966–1967 Mothman flap in Point Pleasant, West Virginia, Keel argued that UFO occupants, Men in Black, cryptids, and contactee prophets reflect deceptive masquerades designed to confuse or manipulate human belief rather than honest extraterrestrial diplomacy. Skeptics endorse his exposure of contactee contradictions while dismissing the paraphysical superspectrum framework as unfalsifiable.",
+      "source_ids": ["src-ca-keel-trojan-horse", "src-ca-keel-eighth-tower", "src-ca-keel-mothman"],
+      "entity_ids": ["ent-ca-john-keel", "ent-ca-ultraterrestrial-hyp"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "John A. Keel, Operation Trojan Horse (1970) & The Eighth Tower (1975)",
+      "agrees_with_hints": ["clm-ca-015", "clm-ca-039"],
+      "contradicts_hints": ["clm-ca-001", "clm-ca-005"]
+    },
+    {
+      "id": "clm-ca-039",
+      "core_question": "human-history",
+      "topic_cluster": "ultraterrestrial-models",
+      "claim_title": "Jacques Vallee Passport to Magonia folklore continuity",
+      "claim_text": "In Passport to Magonia (1969) and Dimensions (1988), Jacques Vallée cataloged enduring structural parallels between modern alien abductions and pre-industrial folklore—including Celtic fairy abductions (Evans-Wentz, 1911), djinn narratives, and Marian apparitions—highlighting shared themes of paralysis, missing time, hybrid changelings, and absurd symbolic messages. Vallée proposed an interdimensional 'control system' operating across history by staging phenomena tailored to each era's cultural expectations. Critics counter that psychological archetypes and universal sleep-paralysis neurobiology more parsimoniously explain cross-era continuity.",
+      "source_ids": ["src-ca-vallee-magonia", "src-ca-vallee-dimensions", "src-ca-evans-wentz-fairy-faith", "src-ca-guiley-djinn-connection"],
+      "entity_ids": ["ent-ca-jacques-vallee", "ent-ca-fairies-djinn", "ent-ca-ultraterrestrial-hyp"],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Jacques Vallée, Passport to Magonia (1969); W. Y. Evans-Wentz, The Fairy-Faith in Celtic Countries (1911)",
+      "agrees_with_hints": ["clm-ca-031", "clm-ca-038", "clm-ca-041"],
+      "contradicts_hints": ["clm-ca-046"]
+    },
+    {
+      "id": "clm-ca-040",
+      "core_question": "earth-history",
+      "topic_cluster": "ultraterrestrial-models",
+      "claim_title": "Mac Tonnies cryptoterrestrial hidden terrestrial humanoids",
+      "claim_text": "In The Cryptoterrestrials (2010), author Mac Tonnies hypothesized that some alleged extraterrestrial encounters actually involve an indigenous, technologically advanced humanoid population living covertly on Earth alongside humanity. Tonnies argued that masquerading as distant star travelers would serve as an effective misdirection strategy to mask subterranean, oceanic, or remote terrestrial habitats. Critics note the absence of verifiable archaeological, genetic, or ecological footprints expected of an industrial terrestrial sibling species.",
+      "source_ids": ["src-ca-tonnies-cryptoterrestrials"],
+      "entity_ids": ["ent-ca-ultraterrestrial-hyp"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Mac Tonnies, The Cryptoterrestrials (Anomalist Books, 2010)",
+      "agrees_with_hints": ["clm-ca-041", "clm-ca-038"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-041",
+      "core_question": "earth-history",
+      "topic_cluster": "ultraterrestrial-models",
+      "claim_title": "Lomas Case Masters 2024 four cryptoterrestrial sub-hypotheses",
+      "claim_text": "In a 2024 paper published in Philosophy and Cosmology, Tim Lomas and Brendan Case (Harvard Human Flourishing Program) alongside Michael P. Masters (Montana Tech) evaluated the Cryptoterrestrial Hypothesis (CTH) across four distinct sub-models: (1) human cryptoterrestrials from a concealed ancient civilization, (2) hominid or theropod non-human terrestrial species, (3) former extraterrestrials or future-human extratempestrials concealed on/near Earth, and (4) 'magical' cryptoterrestrials akin to fairies or earthbound spirits. Crucially, the authors explicitly stressed that these proposals are speculative thought experiments 'in all likelihood false,' advocating only for epistemic openness in examining anomalous data. Mainstream scientists and philosophers of science note the acute lack of geological or physical evidence supporting any hidden industrial civilization.",
+      "source_ids": ["src-ca-lomas-cryptoterrestrial-2024"],
+      "entity_ids": ["ent-ca-ultraterrestrial-hyp", "ent-ca-fairies-djinn"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Lomas, Case & Masters, Philosophy and Cosmology (2024)",
+      "agrees_with_hints": ["clm-ca-039", "clm-ca-040", "clm-ca-042"],
+      "contradicts_hints": ["clm-ca-045"]
+    },
+    {
+      "id": "clm-ca-042",
+      "core_question": "time-travel-future",
+      "topic_cluster": "ultraterrestrial-models",
+      "claim_title": "Michael Masters extratempestrial future-human model",
+      "claim_text": "In Identified Flying Objects (2019), biological anthropologist Michael P. Masters argued that the remarkably bipedal, pentadactyl, large-brained anatomy reported for Grey-like occupants is far more consistent with future human evolutionary descendants than with convergent alien evolution on an unrelated exoplanet. His 'extratempestrial' model proposes that advanced descendants might travel backward in time as anthropological observers studying ancestral hominin history. Skeptics point out that backward time travel remains theoretically unproven and faces severe causal paradoxes, while human-shaped entities are readily explained by anthropomorphic projection and sci-fi culture.",
+      "source_ids": ["src-ca-masters-ifo"],
+      "entity_ids": ["ent-ca-ultraterrestrial-hyp", "ent-ca-greys"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Michael P. Masters, Identified Flying Objects (2019)",
+      "agrees_with_hints": ["clm-ca-041", "clm-ca-032"],
+      "contradicts_hints": ["clm-ca-045"]
+    },
+    {
+      "id": "clm-ca-043",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "ce5-hice",
+      "claim_title": "CE-5 HICE intentional contact vs Virtual Experience Hypothesis",
+      "claim_text": "Beginning in 1990 with CSETI, Steven M. Greer popularized Close Encounters of the Fifth Kind (CE-5)—meditative, laser-assisted, and sound-based protocols purporting to initiate peaceful contact with non-human craft via non-local consciousness. Former CSETI collaborator Joseph Burkes later proposed the broader 'Virtual Experience Hypothesis' on Contact Underground, arguing that many close-encounter sightings may involve consciousness-staged holographic illusions rather than solely solid hardware craft. Both approaches echo earlier Mission Rama group-contact concepts, though neither has produced replicable, independently instrumented evidence of summoned craft.",
+      "source_ids": ["src-ca-greer-hidden-truth", "src-ca-greer-sirius-site", "src-ca-burkes-contact-underground", "src-ca-cameron-contact-modalities"],
+      "entity_ids": ["ent-ca-steven-greer", "ent-ca-cseti", "ent-ca-ce5-hice"],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Steven M. Greer, Hidden Truth, Forbidden Knowledge (2006); Joseph Burkes, contactunderground.org",
+      "agrees_with_hints": ["clm-ca-007", "clm-ca-018"],
+      "contradicts_hints": ["clm-ca-044"]
+    },
+    {
+      "id": "clm-ca-044",
+      "core_question": "civilization-management",
+      "topic_cluster": "ce5-hice",
+      "claim_title": "CE-5 field controversies over flares and commercialization",
+      "claim_text": "Investigative journalists and skeptical skywatchers have criticized commercialized CE-5 expeditions—charging thousands of dollars for desert field retreats—alleging instances of misidentified satellites, drifting flares, or unverified nocturnal lights presented as responsive alien craft. Former participants and non-commercial HICE organizers (including Joseph Burkes) have similarly raised concerns about confirmation bias, group suggestibility under dark-sky conditions, and financial conflicts of interest surrounding paid contact tours. Supporters counter that subjective anomalous experiences occur independently of isolated misidentifications or expedition fees.",
+      "source_ids": ["src-ca-greer-sirius-site", "src-ca-burkes-contact-underground", "src-ca-sheaffer-bad-ufos"],
+      "entity_ids": ["ent-ca-steven-greer", "ent-ca-cseti", "ent-ca-ce5-hice"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Robert Sheaffer, Bad UFOs (2011–present); Contact Underground critiques",
+      "agrees_with_hints": ["clm-ca-045"],
+      "contradicts_hints": ["clm-ca-043"]
+    },
+    {
+      "id": "clm-ca-045",
+      "core_question": "human-history",
+      "topic_cluster": "skeptical-cognitive",
+      "claim_title": "Susan Clancy cultural script and false-memory model",
+      "claim_text": "In Abducted: How People Come to Believe They Were Kidnapped by Aliens (2005), Harvard cognitive psychologist Susan A. Clancy concluded that self-identified abductees are psychologically healthy, sincere individuals who construct false autobiographical memories through an understandable convergence of unusual sleep events, suggestive therapies, and cultural exposure. Laboratory memory tests showed higher false-recall tendencies and absorption traits among abductee cohorts compared to controls. Rather than dismissing experiencers as delusional, Clancy highlighted how humans naturally weave bewildering sensory anomalies into the most compelling available narrative template—modern alien abduction.",
+      "source_ids": ["src-ca-clancy-abducted", "src-ca-sagan-demon-haunted"],
+      "entity_ids": ["ent-ca-susan-clancy", "ent-ca-sleep-paralysis", "ent-ca-missing-time"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Susan A. Clancy, Abducted (Harvard University Press, 2005)",
+      "agrees_with_hints": ["clm-ca-046", "clm-ca-047", "clm-ca-048"],
+      "contradicts_hints": ["clm-ca-010", "clm-ca-014"]
+    },
+    {
+      "id": "clm-ca-046",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "skeptical-cognitive",
+      "claim_title": "McNally and Clancy 2005 sleep paralysis etiology",
+      "claim_text": "In their 2005 Transcultural Psychiatry study, Richard J. McNally and Susan A. Clancy demonstrated that classic nocturnal abduction reports map closely onto isolated REM sleep paralysis—a temporary physiological dissociation causing waking immobility alongside vivid hypnopompic hallucinations, buzzing sounds, floating sensations, and sensed presences. They also noted elevated sleep-paralysis rates among adults reporting repressed childhood trauma, showing that the physiological event itself is distinct from literal nocturnal assault or alien visitation. Experiencers unfamiliar with REM sleep physiology routinely interpret the terrifying event via culturally prominent narratives (demons, fairies, shadow beings, or aliens).",
+      "source_ids": ["src-ca-mcnally-clancy-2005", "src-ca-clancy-abducted"],
+      "entity_ids": ["ent-ca-susan-clancy", "ent-ca-sleep-paralysis", "ent-ca-shadow-beings", "ent-ca-fairies-djinn"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "McNally & Clancy, 'Sleep Paralysis, Sexual Abuse, and Space Alien Abduction,' Transcultural Psychiatry 42(1): 113–122 (2005)",
+      "agrees_with_hints": ["clm-ca-045", "clm-ca-047"],
+      "contradicts_hints": ["clm-ca-016", "clm-ca-017", "clm-ca-039"]
+    },
+    {
+      "id": "clm-ca-047",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "skeptical-cognitive",
+      "claim_title": "McNally 2004 PTSD-like arousal to abduction scripts",
+      "claim_text": "In a landmark 2004 Psychological Science experiment, Richard J. McNally, Susan A. Clancy, Natasha Lasko, Michael Macklin, Roger Pitman, and Scott Orr measured heart rate, skin conductance, and facial muscle tension while self-reported abductees listened to script-driven imagery of their encounters. Participants exhibited significantly heightened autonomic reactivity comparable to combat veterans with PTSD recalling verified battlefield trauma. The authors concluded that deeply held belief in a traumatic event generates genuine, intense physiological distress regardless of whether the event occurred in objective physical reality.",
+      "source_ids": ["src-ca-clancy-abducted", "src-ca-mcnally-clancy-2005"],
+      "entity_ids": ["ent-ca-susan-clancy", "ent-ca-sleep-paralysis"],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "McNally et al., Psychological Science 15(7): 493–497 (2004)",
+      "agrees_with_hints": ["clm-ca-045", "clm-ca-046"],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ca-048",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "skeptical-cognitive",
+      "claim_title": "Hypnotic confabulation and skeptical scientific benchmark",
+      "claim_text": "Memory scientists alongside skeptics Philip J. Klass (UFO Abductions: A Dangerous Game, 1988) and Carl Sagan (The Demon-Haunted World, 1995) highlight hypnotic regression as a high-risk source of confabulation rather than a reliable truth-recovery tool. Controlled studies show hypnosis increases witness confidence and vividness while sharply elevating susceptibility to leading cues, interviewer expectations, and blended pop-culture imagery. Sagan further noted that claims of advanced star-faring civilizations conducting repetitive, low-tech physical examinations over cosmic distances demand extraordinary physical evidence that remains entirely absent from peer-reviewed science.",
+      "source_ids": ["src-ca-klass-dangerous-game", "src-ca-sagan-demon-haunted", "src-ca-sheaffer-ufo-verdict"],
+      "entity_ids": ["ent-ca-susan-clancy", "ent-ca-budd-hopkins", "ent-ca-david-jacobs", "ent-ca-missing-time"],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Philip J. Klass (1988); Carl Sagan, The Demon-Haunted World (1995)",
+      "agrees_with_hints": ["clm-ca-045", "clm-ca-011"],
+      "contradicts_hints": ["clm-ca-013", "clm-ca-014", "clm-ca-019", "clm-ca-026"]
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-ca-nhi-origin-matrix",
+      "tradition_name": "NHI Origin Typology Matrix (ETH, Interdimensional, Ultraterrestrial, Cryptoterrestrial, Extratempestrial & Psychosocial)",
+      "source_ids": [
+        "src-ca-keel-trojan-horse",
+        "src-ca-vallee-dimensions",
+        "src-ca-tonnies-cryptoterrestrials",
+        "src-ca-lomas-cryptoterrestrial-2024",
+        "src-ca-masters-ifo",
+        "src-ca-clancy-abducted"
+      ],
+      "spacetime_framework": "Comparative explanatory matrix placing candidate origins for encounter phenomena across physical interstellar space, concealed terrestrial habitats, paraphysical/interdimensional spectra, closed/backward timelines, and cognitive neuroscience.",
+      "layers": [
+        {
+          "level": "Tier 1",
+          "name": "Extraterrestrial Hypothesis (ETH)",
+          "description": "Proposes biological or robotic visitors arriving physically across interstellar distances from exoplanets or binary systems (e.g., Zeta Reticuli, Pleiades, Andromeda); favored in classic contactee lore and Hopkins/Jacobs abduction models.",
+          "comparable_to": ["01-channeling star-nation lineages", "03-ufo-crashes nuts-and-bolts craft hypothesis"]
+        },
+        {
+          "level": "Tier 2",
+          "name": "Ultraterrestrial / Interdimensional Control System",
+          "description": "Proposed by John Keel and Jacques Vallée: non-human intelligences coexisting in adjacent dimensions or an electromagnetic 'superspectrum,' staging culturally adapted illusions (fairies, angels, UFOs) to influence human belief.",
+          "comparable_to": ["05-ancient-myth Magonia & fairy folklore", "06-esotericism subtle/astral planes"]
+        },
+        {
+          "level": "Tier 3",
+          "name": "Cryptoterrestrial Hypothesis (CTH 1–4)",
+          "description": "Developed by Mac Tonnies (2010) and formalized into four speculative sub-models by Lomas, Case & Masters (2024): hidden ancient human remnants, intelligent hominid/theropod species, concealed former ETs/time travelers, or 'magical' earthbound entities.",
+          "comparable_to": ["05-ancient-myth subterranean & lost-civilization myths", "Silurian hypothesis (deep-time geology)"]
+        },
+        {
+          "level": "Tier 4",
+          "name": "Extratempestrial (Future-Human) Model",
+          "description": "Advanced by Michael P. Masters (2019): humanoid, large-brained Grey occupants represent evolved human descendants using future technology to travel backward in time for anthropological observation.",
+          "comparable_to": ["08-modern-lore time-loop & simulation narratives"]
+        },
+        {
+          "level": "Tier 5",
+          "name": "Psychosocial & Cognitive-Neurobiological Model",
+          "description": "Grounded in Susan Clancy, Richard McNally, Carl Sagan, and Philip Klass: encounter reports arise from genuine REM sleep paralysis, hypnopompic hallucinations, hypnotic confabulation, social contagion, and cultural-script interpretation without non-human actors.",
+          "comparable_to": ["07-afterlife-nde neurobiological threshold explanations"]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ca-mack-free-consciousness",
+      "tradition_name": "Mack & FREE Consciousness-First Contact Model",
+      "source_ids": [
+        "src-ca-mack-abduction",
+        "src-ca-mack-passport",
+        "src-ca-free-beyond-ufos",
+        "src-ca-ccri-greater-reality",
+        "src-ca-burkes-contact-underground"
+      ],
+      "spacetime_framework": "Non-materialist, participatory reality framework treating consciousness as primary and physical encounters as one interface inside a broader spectrum of anomalous contact modalities (UAP, OBEs, NDEs, telepathy, mystical states).",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Consensus Physical Spacetime",
+          "description": "Everyday sensory reality punctuated occasionally by radar-visual anomalies, orbs, or physical-trace encounters experienced as 'ontological shock' when violating materialist assumptions.",
+          "comparable_to": ["02-remote-viewing material target domain"]
+        },
+        {
+          "level": 2,
+          "name": "Transitional Liminal & Energy States",
+          "description": "Altered states—sleep paralysis boundaries, deep meditation (CE-5/HICE), vibrations, bright lights, and OBE onset (reported by 81% of FREE Phase 1 respondents)—acting as perceived gateways to contact.",
+          "comparable_to": ["02-remote-viewing Monroe Focus levels", "07-afterlife-nde out-of-body threshold"]
+        },
+        {
+          "level": 3,
+          "name": "Multidimensional Contact Realm",
+          "description": "Perceived real-but-non-ordinary dimensions inhabited by diverse intelligences (Greys, Mantids, luminous beings, 'The Lady'); roughly three-quarters of FREE respondents frame encounters in multidimensional terms rather than literal space travel.",
+          "comparable_to": ["01-channeling density frameworks", "06-esotericism subtle worlds"]
+        },
+        {
+          "level": 4,
+          "name": "Transformational & Ecological Catalyst",
+          "description": "Core clinical theme emphasized by Mack and FREE: reported telepathic warnings against nuclear/ecological destruction, diminished fear of death, heightened intuition, and shift away from rigid dogma toward universal spirituality.",
+          "comparable_to": ["07-afterlife-nde Greyson NDE aftereffects"]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ca-jacobs-hybridization",
+      "tradition_name": "Jacobs–Hopkins–Turner Covert Hybridization Hierarchy",
+      "source_ids": [
+        "src-ca-hopkins-intruders",
+        "src-ca-jacobs-secret-life",
+        "src-ca-jacobs-threat",
+        "src-ca-jacobs-walking",
+        "src-ca-turner-taken"
+      ],
+      "spacetime_framework": "Strictly physical/clandestine operational hierarchy reconstructed from hypnotic regression narratives (explicitly contested by Mack, FREE researchers, and cognitive memory scientists).",
+      "layers": [
+        {
+          "level": "Level 1",
+          "name": "Insectoid / Mantid Supervisors",
+          "description": "Apex command tier depicted in Jacobs's regression corpus as tall, mantis-like overseers directing overall strategy, genetic selection, and operational oversight aboard craft.",
+          "comparable_to": ["08-modern-lore Mantid encounter hierarchies"]
+        },
+        {
+          "level": "Level 2",
+          "name": "Tall Greys (Operational Managers)",
+          "description": "Mid-level biological directors overseeing examination rooms, administering neurological control ('screen memories'), and interacting directly with human abductees.",
+          "comparable_to": ["01-channeling Orion hierarchical structures"]
+        },
+        {
+          "level": "Level 3",
+          "name": "Small Greys (Procedural Workers)",
+          "description": "Short, drone-like assistants reported handling physical transport, restraint, and routine tissue or reproductive collection under silent telepathic coordination.",
+          "comparable_to": ["03-ufo-crashes alleged retrieval occupants"]
+        },
+        {
+          "level": "Level 4",
+          "name": "Hybrids & Late-Stage 'Hubrids'",
+          "description": "Hypothesized cross-bred intermediates trained to pass as ordinary humans and allegedly assigned to live covertly among the public ahead of a systemic transition Jacobs calls 'The Change.'",
+          "comparable_to": ["05-ancient-myth changeling & Nephilim hybrid motifs"]
+        },
+        {
+          "level": "Level 5",
+          "name": "Human Experiencers & Screen-Memory Layer",
+          "description": "Civilians subjected to missing time, memory erasure, and deceptive cover imagery (highlighted strongly by Karla Turner), framed in skeptical science as artifacts of suggestive hypnosis and sleep paralysis.",
+          "comparable_to": ["07-afterlife-nde memory-reliability debates"]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-ca-001",
+      "era_bucket": "historical-esoteric",
+      "date_label": "1911",
+      "sort_order": 1911,
+      "title": "Evans-Wentz Publishes The Fairy-Faith in Celtic Countries",
+      "description": "Oxford-trained folklorist W. Y. Evans-Wentz compiled oral fieldwork documenting Celtic fairy-abduction beliefs—missing time, changelings, paralysis, and glowing rings. Decades later, Jacques Vallée and cryptoterrestrial theorists cited the anthology as a key baseline for comparing pre-industrial encounters with modern UFO abductions.",
+      "tradition": "Folklore & Comparative Mythology",
+      "source_ids": ["src-ca-evans-wentz-fairy-faith", "src-ca-vallee-magonia"],
+      "entity_ids": ["ent-ca-fairies-djinn", "ent-ca-jacques-vallee"]
+    },
+    {
+      "id": "tl-ca-002",
+      "era_bucket": "modern-era",
+      "date_label": "Nov 20, 1952",
+      "sort_order": 1952.89,
+      "title": "Adamski Desert Center Encounter & Van Tassel's Ashtar Text",
+      "description": "George Adamski claimed a desert meeting near Desert Center, California, with a Venusian named Orthon (published in 1953's Flying Saucers Have Landed), while George Van Tassel released I Rode a Flying Saucer introducing telepathic 'Ashtar' transmissions. Together they launched the 1950s 'Space Brothers' contactee movement and Mojave Desert Giant Rock culture.",
+      "tradition": "Classic Contactees",
+      "source_ids": ["src-ca-adamski-landed", "src-ca-van-tassel-rode"],
+      "entity_ids": ["ent-ca-george-adamski", "ent-ca-george-van-tassel", "ent-ca-nordics-pleiadians", "ent-ca-giant-rock-integratron"]
+    },
+    {
+      "id": "tl-ca-003",
+      "era_bucket": "modern-era",
+      "date_label": "1955",
+      "sort_order": 1955,
+      "title": "Aetherius Society Founded & Kelly–Hopkinsville Incident",
+      "description": "George King founded the Aetherius Society in London, institutionalizing contactee beliefs about Cosmic Masters into a durable new religious movement. The same year, the Kelly–Hopkinsville farmhouse encounter in Kentucky drew Project Blue Book attention and popularized small glowing-eyed humanoid motifs.",
+      "tradition": "Contactee Movements & Close Encounters",
+      "source_ids": ["src-ca-king-aetherius", "src-ca-kelly-hopkinsville-1955"],
+      "entity_ids": ["ent-ca-aetherius-society", "ent-ca-nordics-pleiadians"]
+    },
+    {
+      "id": "tl-ca-004",
+      "era_bucket": "modern-era",
+      "date_label": "Oct 1957",
+      "sort_order": 1957.79,
+      "title": "Antônio Villas Boas Abduction Report in Brazil",
+      "description": "Brazilian farmer Antônio Villas Boas reported being captured in his field and taken aboard an egg-shaped craft for a physical and sexual encounter with a human-like female occupant. Documented by Dr. Olavo Fontes, the case became one of the earliest modern abduction narratives featuring reproductive themes.",
+      "tradition": "Abduction Lore",
+      "source_ids": ["src-ca-villas-boas-1957"],
+      "entity_ids": ["ent-ca-nordics-pleiadians", "ent-ca-greys"]
+    },
+    {
+      "id": "tl-ca-005",
+      "era_bucket": "modern-era",
+      "date_label": "Sept 19–20, 1961",
+      "sort_order": 1961.72,
+      "title": "Betty & Barney Hill Missing Time & Abduction Case",
+      "description": "Driving through New Hampshire's White Mountains, Betty and Barney Hill reported a hovering craft and two hours of unexplained missing time. Subsequent hypnotic regressions conducted by Dr. Benjamin Simon beginning in 1963—though interpreted by Simon himself as a likely shared dream—codified the modern Grey-alien medical-abduction blueprint.",
+      "tradition": "Iconic Abduction Cases",
+      "source_ids": ["src-ca-hill-interrupted-journey"],
+      "entity_ids": ["ent-ca-greys", "ent-ca-missing-time"]
+    },
+    {
+      "id": "tl-ca-006",
+      "era_bucket": "modern-era",
+      "date_label": "Apr 24, 1964",
+      "sort_order": 1964.31,
+      "title": "Socorro / Lonnie Zamora Physical Trace Encounter",
+      "description": "Police officer Lonnie Zamora reported a white egg-shaped craft with a red insignia and two small white-suited figures lifting off outside Socorro, New Mexico, leaving landing marks and scorched brush. Project Blue Book and J. Allen Hynek carried the case as 'Unidentified,' making it a benchmark daylight physical-trace incident.",
+      "tradition": "Physical Trace Close Encounters",
+      "source_ids": ["src-ca-socorro-zamora-1964", "src-ca-hynek-ufo-experience"],
+      "entity_ids": ["ent-ca-j-allen-hynek"]
+    },
+    {
+      "id": "tl-ca-007",
+      "era_bucket": "modern-era",
+      "date_label": "Apr 6, 1966",
+      "sort_order": 1966.26,
+      "title": "Westall High School Mass Sighting (Melbourne)",
+      "description": "Over 200 students and faculty at Westall High School in Melbourne, Australia, reported watching a silvery disc descend into an adjacent paddock before accelerating away. Witness accounts citing official pushback and alternative HIBAL weather-balloon analyses sustain ongoing debate decades later.",
+      "tradition": "Mass Schoolyard Sightings",
+      "source_ids": ["src-ca-westall-1966"],
+      "entity_ids": []
+    },
+    {
+      "id": "tl-ca-008",
+      "era_bucket": "modern-era",
+      "date_label": "1969–1970",
+      "sort_order": 1969.5,
+      "title": "Vallée's Passport to Magonia & Keel's Operation Trojan Horse",
+      "description": "Jacques Vallée (1969) and John A. Keel (1970) independently challenged the simple nuts-and-bolts Extraterrestrial Hypothesis within a single year. Their books linked modern encounters directly to Celtic fairy lore, medieval apparitions, and deceptive paraphysical 'ultraterrestrial' control systems.",
+      "tradition": "Ultraterrestrial & Folklore Hypotheses",
+      "source_ids": ["src-ca-vallee-magonia", "src-ca-keel-trojan-horse"],
+      "entity_ids": ["ent-ca-jacques-vallee", "ent-ca-john-keel", "ent-ca-ultraterrestrial-hyp", "ent-ca-fairies-djinn"]
+    },
+    {
+      "id": "tl-ca-009",
+      "era_bucket": "modern-era",
+      "date_label": "Oct 11, 1973",
+      "sort_order": 1973.78,
+      "title": "Pascagoula River Encounter (Hickson & Parker)",
+      "description": "Fishermen Charles Hickson and Calvin Parker reported being paralyzed and taken into a craft by wrinkled, claw-handed humanoids along Mississippi's Pascagoula River. Secretly recorded distress dialogue at the sheriff's office convinced many observers of their sincerity, though skeptics found no external physical corroboration.",
+      "tradition": "Iconic Abduction Cases",
+      "source_ids": ["src-ca-pascagoula-hickson", "src-ca-pascagoula-parker"],
+      "entity_ids": ["ent-ca-j-allen-hynek"]
+    },
+    {
+      "id": "tl-ca-010",
+      "era_bucket": "modern-era",
+      "date_label": "1974",
+      "sort_order": 1974.9,
+      "title": "Zeta Reticuli Astronomy Feature & Mission Rama Founding",
+      "description": "Astronomy magazine published Terence Dickinson's December 1974 feature highlighting Marjorie Fish's Zeta Reticuli model of Betty Hill's star map, provoking Carl Sagan and Steven Soter's critical rebuttal while cementing Zeta Reticuli in UFO lore. The same year in Lima, Peru, Sixto Paz Wells co-founded Mission Rama around group meditation and psychographic contact.",
+      "tradition": "Star-Map Lore & Group Contact",
+      "source_ids": ["src-ca-dickinson-zeta-reticuli", "src-ca-paz-wells-guias"],
+      "entity_ids": ["ent-ca-greys", "ent-ca-sixto-paz-wells"]
+    },
+    {
+      "id": "tl-ca-011",
+      "era_bucket": "modern-era",
+      "date_label": "1975",
+      "sort_order": 1975.85,
+      "title": "Travis Walton Disappearance & Billy Meier Plejaren Claims",
+      "description": "On November 5, 1975, forestry worker Travis Walton vanished for five days in Arizona after coworkers reported a glowing disc striking him with a light beam, sparking fierce hoax versus witness debates. That same year in Switzerland, Billy Meier founded FIGU and released his first controversial daytime beamship photographs and Plejaren contact reports.",
+      "tradition": "Iconic Abductions & Contactees",
+      "source_ids": ["src-ca-walton-experience", "src-ca-meier-figu"],
+      "entity_ids": ["ent-ca-billy-meier", "ent-ca-figu", "ent-ca-greys", "ent-ca-nordics-pleiadians"]
+    },
+    {
+      "id": "tl-ca-012",
+      "era_bucket": "modern-era",
+      "date_label": "1976–1981",
+      "sort_order": 1976.64,
+      "title": "Allagash Regression, Andreasson Affair & Hopkins's Missing Time",
+      "description": "Following the August 20, 1976 Allagash Waterway canoe trip (later regressed by Raymond E. Fowler) and Fowler's The Andreasson Affair (1979), Budd Hopkins published Missing Time (1981). Together with the December 1980 Cash–Landrum radiation-injury incident, this span firmly established hypnotic-regression abduction templates in North American culture.",
+      "tradition": "Abduction Research Boom",
+      "source_ids": ["src-ca-fowler-allagash", "src-ca-fowler-andreasson", "src-ca-hopkins-missing-time", "src-ca-cash-landrum-1980"],
+      "entity_ids": ["ent-ca-raymond-fowler", "ent-ca-budd-hopkins", "ent-ca-missing-time", "ent-ca-greys"]
+    },
+    {
+      "id": "tl-ca-013",
+      "era_bucket": "modern-era",
+      "date_label": "Feb 1987",
+      "sort_order": 1987.1,
+      "title": "Whitley Strieber Publishes Communion",
+      "description": "Drawing on a December 26, 1985 cabin encounter in upstate New York, Whitley Strieber's bestselling memoir Communion brought abduction reports squarely into mainstream consciousness. Its iconic cover portrait permanently popularized the bulbous-headed, black-eyed Grey archetype while reframing encounters around ambiguity and consciousness.",
+      "tradition": "Mainstream Experiencer Memoirs",
+      "source_ids": ["src-ca-strieber-communion"],
+      "entity_ids": ["ent-ca-whitley-strieber", "ent-ca-greys"]
+    },
+    {
+      "id": "tl-ca-014",
+      "era_bucket": "modern-era",
+      "date_label": "1992–1995",
+      "sort_order": 1994.71,
+      "title": "MIT Conference, Mack's Abduction, Ariel School & Korff Exposé",
+      "description": "The 1992 MIT Abduction Study Conference and Roper Poll preceded John E. Mack's Abduction (1994), David Jacobs's Secret Life (1992), Karla Turner's Taken (1994), and the September 16, 1994 Ariel School sighting in Ruwa, Zimbabwe (roughly 62 pupils). In 1995, Harvard concluded its 14-month inquiry into Mack while Kal K. Korff published Spaceships of the Pleiades, forensically challenging Billy Meier's photos.",
+      "tradition": "Peak Abduction Era & Skeptical Pushback",
+      "source_ids": ["src-ca-bryan-mit-conference", "src-ca-roper-poll-1992", "src-ca-mack-abduction", "src-ca-ariel-phenomenon-doc", "src-ca-korff-spaceships-pleiades"],
+      "entity_ids": ["ent-ca-john-mack", "ent-ca-ariel-school", "ent-ca-billy-meier", "ent-ca-david-jacobs", "ent-ca-karla-turner"]
+    },
+    {
+      "id": "tl-ca-015",
+      "era_bucket": "modern-era",
+      "date_label": "2004–2005",
+      "sort_order": 2005,
+      "title": "McNally & Clancy Cognitive & Sleep-Paralysis Studies",
+      "description": "Richard J. McNally, Susan A. Clancy, and colleagues published psychophysiological imagery findings in Psychological Science (2004), Transcultural Psychiatry (2005), and Clancy's book Abducted (2005). Their work demonstrated genuine PTSD-like stress arousal during abduction recall while attributing the phenomenon's origin to REM sleep paralysis, false-memory tendencies, and cultural scripts.",
+      "tradition": "Cognitive & Skeptical Psychology",
+      "source_ids": ["src-ca-clancy-abducted", "src-ca-mcnally-clancy-2005"],
+      "entity_ids": ["ent-ca-susan-clancy", "ent-ca-sleep-paralysis"]
+    },
+    {
+      "id": "tl-ca-016",
+      "era_bucket": "modern-era",
+      "date_label": "2018–2024",
+      "sort_order": 2024.4,
+      "title": "FREE Survey, Bledsoe's UFO of God & Cryptoterrestrial Paper",
+      "description": "The FREE Foundation published Beyond UFOs (2018), compiling data from 4,200+ experiencers across 100+ countries, followed by Elena Danaan (2020) and Chris Bledsoe's orb/Marian-linked memoir UFO of God (2023). In 2024, Tim Lomas, Brendan Case, and Michael P. Masters published their speculative Cryptoterrestrial Hypothesis paper in Philosophy and Cosmology.",
+      "tradition": "Modern Consciousness & Non-ETH Research",
+      "source_ids": ["src-ca-free-beyond-ufos", "src-ca-danaan-gift-stars", "src-ca-bledsoe-ufo-of-god", "src-ca-lomas-cryptoterrestrial-2024"],
+      "entity_ids": ["ent-ca-free-ccri", "ent-ca-ultraterrestrial-hyp"]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-ca-001",
+      "title": "Two Harvard Perspectives: John E. Mack vs. Susan A. Clancy & Richard McNally",
+      "level": 5,
+      "summary": "Within a single decade at Harvard University, Pulitzer Prize-winning psychiatrist John E. Mack (Abduction, 1994; Passport to the Cosmos, 1999) and cognitive psychologists Susan A. Clancy and Richard J. McNally (Psychological Science, 2004; Abducted, 2005) examined remarkably similar pools of sincere, non-psychotic self-identified abductees yet reached diametrically opposed ontological conclusions. Both sides agreed that experiencers are generally not fabricating stories and exhibit genuine physiological distress when recalling encounters—proven by McNally et al.'s PTSD-level heart-rate and skin-conductance findings. The decisive split centered on hypnotic regression methodology and epistemology: Mack interpreted persistent consistency, ecological themes, and 'ontological shock' as indicators of a reality-expanding mystery, whereas Clancy and McNally viewed those same narratives as sincere false memories anchored in REM sleep paralysis, absorption, and cultural scripts. The contrast remains a textbook case study in how disciplinary frameworks and evidentiary thresholds determine conclusions drawn from identical human testimony.",
+      "newly_discovered_sources": [
+        "1994–1995 Harvard Medical School Ad Hoc Committee peer-review context",
+        "Ralph Blumenthal, The Believer: Alien Encounters, Hard Science, and the Passion of John Mack (2021)",
+        "McNally, Lasko, Clancy, Macklin, Pitman & Orr, Psychological Science 15(7): 493–497 (2004)"
+      ],
+      "linked_domains": ["04-contact-abduction", "07-afterlife-nde"],
+      "linked_entity_ids": ["ent-ca-john-mack", "ent-ca-susan-clancy", "ent-ca-sleep-paralysis", "ent-ca-missing-time"]
+    },
+    {
+      "id": "rh-ca-002",
+      "title": "Benevolent Transformation vs. Covert Threat: The Great Abduction Schism",
+      "level": 5,
+      "summary": "One of the sharpest internal fault lines in abduction research separates investigators reporting overwhelmingly positive, spiritually transformative contact (John E. Mack, the 4,200+ respondent FREE Beyond UFOs survey, CE-5/Mission Rama) from those reporting dread, manipulation, and covert domination (David M. Jacobs's The Threat/Walking Among Us, Karla Turner's Taken/Masquerade of Angels, and aspects of Budd Hopkins's work). Strikingly, both camps draw heavily on sincere experiencer testimony and hypnotic regressions describing the same broad archetypes—Small Greys, Tall Greys, and Mantids—yet diverge starkly on alleged motives and emotional tone. Hypotheses explaining the divergence include investigator expectancy and leading cues during hypnosis (strongly emphasized by cognitive scientists), self-selection sampling bias inside FREE and support networks, psychological projection reflecting witness trauma, or the speculative possibility of heterogeneous non-human factions employing deceptive screen memories. Cross-domain comparison with channeled corpora reveals the same split between optimistic Confederation/Pleiadian teachings and adversarial Orion/Draconian warnings.",
+      "newly_discovered_sources": [
+        "Andrea Pritchard et al., Alien Discussions: Proceedings of the 1992 MIT Abduction Study Conference (1994)",
+        "Psychological research on hypnotic interviewer expectancy effects",
+        "01-channeling comparison: Confederation/Pleiadian vs. Orion/Draconian factions"
+      ],
+      "linked_domains": ["01-channeling", "04-contact-abduction", "08-modern-lore"],
+      "linked_entity_ids": ["ent-ca-john-mack", "ent-ca-david-jacobs", "ent-ca-karla-turner", "ent-ca-budd-hopkins", "ent-ca-free-ccri", "ent-ca-greys", "ent-ca-mantids"]
+    },
+    {
+      "id": "rh-ca-003",
+      "title": "Betty Hill's Star Map, Marjorie Fish & Precision Astrometry (Gliese to Gaia)",
+      "level": 5,
+      "summary": "How did the obscure binary star system Zeta Reticuli (~39 light-years away) become the permanent cultural address of the Grey alien archetype? Between 1969 and 1974, amateur astronomer Marjorie Fish built physical three-dimensional bead models from the 1969 Gliese Catalogue of Nearby Stars, filtering for Sun-like candidates until a specific perspective matched a star-map sketch Betty Hill drew after hypnotic regression. Terence Dickinson's December 1974 Astronomy magazine cover story vaulted the match into global notoriety, even as Carl Sagan and Steven Soter immediately demonstrated that connecting arbitrary dots selectively allowed 'leading the witness' confirmation bias. Subsequent high-precision parallax measurements from ESA's Hipparcos mission (and modern Gaia astrometry) shifted key stellar distances sufficiently to dissolve the neat planar alignment, yet the Zeta Reticuli mythos persisted across later crash lore, channeling (Bashar, Lyssa Royal), and pop culture—illustrating how contested scientific visualization solidifies into lasting folklore.",
+      "newly_discovered_sources": [
+        "Carl Sagan & Steven Soter critical rebuttal in Astronomy (1974–1975)",
+        "ESA Hipparcos & Gaia astrometric parallax updates for Gliese catalogue nearby stars",
+        "The Outer Limits 'The Bellero Shield' (Feb 10, 1964) broadcast timing comparison"
+      ],
+      "linked_domains": ["01-channeling", "04-contact-abduction"],
+      "linked_entity_ids": ["ent-ca-greys", "ent-ca-missing-time"]
+    },
+    {
+      "id": "rh-ca-004",
+      "title": "The Fairy–UFO–Djinn Triangle & REM Sleep-Paralysis Neurobiology",
+      "level": 5,
+      "summary": "Comparative study across W. Y. Evans-Wentz's Celtic folklore fieldwork (1911), Jacques Vallée's Passport to Magonia (1969), Rosemary Ellen Guiley's Islamic djinn comparisons (2013), and contemporary sleep-science literature reveals striking motif convergence across centuries. Pre-industrial fairy encounters, medieval incubi, Islamic djinn narratives, and modern alien abductions repeatedly feature nocturnal paralysis, buzzing/roaring sensations, missing time ('fairy years'), bright rings or portals, bodily/reproductive obsessions, hybrid changelings, and mysterious taboo warnings. Folklorist David Hufford's 'Old Hag' studies alongside McNally and Clancy's (2005) clinical work trace the core somatic trigger to REM sleep intrusion and hypnopompic hallucinations—an invariant human neurobiological template onto which each era projects locally credible actors. While ultraterrestrial theorists argue an external trickster intelligence masks itself inside those cultural scripts, cognitive science notes the neurological mechanism alone suffices to explain the cross-cultural pattern.",
+      "newly_discovered_sources": [
+        "David J. Hufford, The Terror That Comes in the Night (1982) — Old Hag phenomenology",
+        "Simon Young, Fairy Investigation Society historical surveys",
+        "05-ancient-myth cross-comparison of non-human folklore and changeling myths"
+      ],
+      "linked_domains": ["04-contact-abduction", "05-ancient-myth", "07-afterlife-nde"],
+      "linked_entity_ids": ["ent-ca-fairies-djinn", "ent-ca-jacques-vallee", "ent-ca-shadow-beings", "ent-ca-sleep-paralysis", "ent-ca-susan-clancy"]
+    },
+    {
+      "id": "rh-ca-005",
+      "title": "Cryptoterrestrial vs. Extratempestrial vs. Ultraterrestrial: Non-ETH Explanations",
+      "level": 5,
+      "summary": "Discontent with the biological and relativistic hurdles of interstellar travel prompted a lineage of alternative non-ETH frameworks spanning John Keel's ultraterrestrials (1970), Jacques Vallée's interdimensional control system (1969–1988), Mac Tonnies's hidden terrestrial humanoids (2010), Michael P. Masters's future-human extratempestrial model (2019), and Lomas, Case & Masters's four-part 2024 Philosophy and Cosmology paper. Each framework attempts to explain persistent anomalies—humanoid bipedal anatomy, absurd symbolic messaging, folklore continuity, and transmedium behavior—without requiring countless alien civilizations independently crossing light-years to conduct repetitive examinations. Yet the 2024 authors themselves cautiously classify the Cryptoterrestrial Hypothesis as speculative and 'in all likelihood false,' confronting the same geological constraints explored in Adam Frank and Gavin Schmidt's 'Silurian Hypothesis' (2018): an ancient or hidden industrial civilization would be expected to leave unmistakable isotopic, ecological, or stratigraphic signatures that remain undetected.",
+      "newly_discovered_sources": [
+        "Adam Frank & Gavin Schmidt, 'The Silurian Hypothesis' (International Journal of Astrobiology, 2018)",
+        "Michael P. Masters, The Extratempestrial Model (2022)",
+        "Critical philosophy-of-science responses to Lomas, Case & Masters (2024)"
+      ],
+      "linked_domains": ["03-ufo-crashes", "04-contact-abduction", "05-ancient-myth", "08-modern-lore"],
+      "linked_entity_ids": ["ent-ca-ultraterrestrial-hyp", "ent-ca-john-keel", "ent-ca-jacques-vallee", "ent-ca-fairies-djinn", "ent-ca-greys"]
+    },
+    {
+      "id": "rh-ca-006",
+      "title": "From 1950s Space Brothers to 2020s Starseeds, Mantids & Exopolitics",
+      "level": 5,
+      "summary": "Tracing contactee culture across 70 years reveals a continuous adaptive genealogy: George Adamski's Venusian Space Brothers (1952) and George Van Tassel's Ashtar transmissions bridged older Theosophical Ascended Masters into Cold War anti-nuclear prophecies, while Billy Meier's Plejaren (1975) shifted origins to shifted dimensions—surviving Kal Korff's forensic hoax exposé (1995) to inspire global Pleiadian channeling. By the 1990s–2020s, Sixto Paz Wells's group-contact psychography, Alex Collier's galactic geopolitics, Elena Danaan's Galactic Federation compendia, and Corey Goode's Blue Avians (subsequently contested in federal IP litigation) blended starseed identity narratives with streaming exopolitics media. Simultaneously, online peer forums such as r/Experiencers saw a striking surge in Mantid/insectoid reports overlapping with DMT psychedelic lore—creating an active laboratory for studying cross-domain experiential convergence versus rapid internet-era memetic diffusion.",
+      "newly_discovered_sources": [
+        "Christopher Partridge (ed.), UFO Religions (Routledge, 2003)",
+        "Rick Strassman, DMT: The Spirit Molecule (2001) — comparative insectoid entity reports",
+        "Wendelle Stevens, UFO... Contact from the Pleiades (1979) vs. Kal Korff (1995) archive comparison"
+      ],
+      "linked_domains": ["01-channeling", "04-contact-abduction", "07-afterlife-nde", "08-modern-lore"],
+      "linked_entity_ids": ["ent-ca-george-adamski", "ent-ca-george-van-tassel", "ent-ca-billy-meier", "ent-ca-alex-collier", "ent-ca-blue-avians", "ent-ca-mantids", "ent-ca-nordics-pleiadians"]
+    }
+  ]
+}

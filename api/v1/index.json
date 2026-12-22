@@ -1,0 +1,184 @@
+{
+  "name": "Celestial Archive Static JSON API",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-22T20:26:54.000Z",
+  "sqlite_database": {
+    "path": "db/celestial-archive.sqlite",
+    "schema_path": "db/schema.sql",
+    "bytes": 24702976
+  },
+  "registries_csv": [
+    "registry/all-topics.csv",
+    "registry/all-items.csv",
+    "registry/all-sources.csv"
+  ],
+  "counts": {
+    "sources": 2151,
+    "raw_sources": 2308,
+    "verified_urls": 905,
+    "domains": 15,
+    "level2_subjects": 124,
+    "entities": 747,
+    "enriched_entities": 367,
+    "claims": 834,
+    "graph_nodes": 3912,
+    "graph_edges": 20910,
+    "cross_domain_edges": 7769,
+    "featured_nodes": 546,
+    "featured_edges": 2542,
+    "convergence_clusters": 66,
+    "convergence_claims_covered": 834,
+    "timeline_events": 286,
+    "cosmology_models": 57,
+    "cosmology_layers": 275,
+    "cosmology_strata": 8,
+    "essays": 13,
+    "essay_words": 26484,
+    "books": 5,
+    "chapters": 45,
+    "book_words": 40542,
+    "rabbit_holes": 215,
+    "deep_dives": 99,
+    "registry_topics": 575,
+    "registry_items": 4890,
+    "registry_sources": 2151,
+    "future_scenarios": 8,
+    "synthesis_answers": 10,
+    "exploratory_topics": 32,
+    "beings_directory_total": 340,
+    "channeled_beings": 63,
+    "ascended_masters_angels": 64,
+    "nhi_species_civilizations": 56,
+    "people": 99,
+    "landmark_sessions": 58
+  },
+  "endpoint_count": 18,
+  "endpoints": [
+    {
+      "file": "summary.json",
+      "api_path": "/api/v1/summary.json",
+      "web_path": "/data/summary.json",
+      "bytes": 31491,
+      "description": "Top-level KPI counts, 15-domain summaries, 9 core questions, top entities, and featured clusters."
+    },
+    {
+      "file": "catalog.json",
+      "api_path": "/api/v1/catalog.json",
+      "web_path": "/data/catalog.json",
+      "bytes": 2876707,
+      "description": "All 2,151 canonical deduplicated sources, 124 Level-2 subjects, and source alias map."
+    },
+    {
+      "file": "entities.json",
+      "api_path": "/api/v1/entities.json",
+      "web_path": "/data/entities.json",
+      "bytes": 1925893,
+      "description": "All 747 canonical entities with 367 enriched cross-domain dossiers and back-references."
+    },
+    {
+      "file": "claims.json",
+      "api_path": "/api/v1/claims.json",
+      "web_path": "/data/claims.json",
+      "bytes": 1085043,
+      "description": "All 834 atomic claims linked to canonical sources, entities, and convergence clusters."
+    },
+    {
+      "file": "graph.json",
+      "api_path": "/api/v1/graph.json",
+      "web_path": "/data/graph.json",
+      "bytes": 10033204,
+      "description": "Full knowledge graph (3,912 nodes, 20,910 edges) plus curated featured subgraph."
+    },
+    {
+      "file": "convergence.json",
+      "api_path": "/api/v1/convergence.json",
+      "web_path": "/data/convergence.json",
+      "bytes": 207025,
+      "description": "All 66 thematic convergence clusters (Tiers 1-4) covering 100% of claims."
+    },
+    {
+      "file": "timeline.json",
+      "api_path": "/api/v1/timeline.json",
+      "web_path": "/data/timeline.json",
+      "bytes": 202945,
+      "description": "All 286 chronological events grouped across 7 deep-time and modern era buckets."
+    },
+    {
+      "file": "cosmology.json",
+      "api_path": "/api/v1/cosmology.json",
+      "web_path": "/data/cosmology.json",
+      "bytes": 393344,
+      "description": "All 57 cosmology models and 275 layers aligned across 8 unified ontological strata."
+    },
+    {
+      "file": "essays.json",
+      "api_path": "/api/v1/essays.json",
+      "web_path": "/data/essays.json",
+      "bytes": 366436,
+      "description": "All 13 comparative synthesis essays with alias-resolved citations."
+    },
+    {
+      "file": "books.json",
+      "api_path": "/api/v1/books.json",
+      "web_path": "/data/books.json",
+      "bytes": 417960,
+      "description": "All 5 book blueprints, 45 chapters, and full embedded markdown manuscripts."
+    },
+    {
+      "file": "rabbit-holes.json",
+      "api_path": "/api/v1/rabbit-holes.json",
+      "web_path": "/data/rabbit-holes.json",
+      "bytes": 372404,
+      "description": "All 215 grouped rabbit-hole clusters and 99 Level-5 recursive deep dives."
+    },
+    {
+      "file": "registry-topics.json",
+      "api_path": "/api/v1/registry-topics.json",
+      "web_path": "/data/registry-topics.json",
+      "bytes": 359643,
+      "description": "Exhaustive Master Topic Registry (575 topics across L1, L2, questions, clusters, strata, eras, rabbit holes, deep dives, and emergent exploratory topics)."
+    },
+    {
+      "file": "registry-items.json",
+      "api_path": "/api/v1/registry-items.json",
+      "web_path": "/data/registry-items.json",
+      "bytes": 1917427,
+      "description": "Exhaustive compact Master Item Registry (4,890 discrete items across all 17 record types)."
+    },
+    {
+      "file": "registry-sources.json",
+      "api_path": "/api/v1/registry-sources.json",
+      "web_path": "/data/registry-sources.json",
+      "bytes": 1045859,
+      "description": "Exhaustive Master Source Bibliography (2,151 canonical sources with type, domain, epistemic, tier, and URL verification stats)."
+    },
+    {
+      "file": "future.json",
+      "api_path": "/api/v1/future.json",
+      "web_path": "/data/future.json",
+      "bytes": 27240,
+      "description": "Comparative Future Scenarios Observatory (8 structured scenarios contrasting esoteric/fringe framings with scientific/empirical baselines, plausibility ratings, and signposts)."
+    },
+    {
+      "file": "synthesis.json",
+      "api_path": "/api/v1/synthesis.json",
+      "web_path": "/data/synthesis.json",
+      "bytes": 131455,
+      "description": "Flagship Grand Synthesis (10 Corpus Consensus Answers and 107 Who-Said-What attributions across all 15 domains with alias-resolved sources and graph entity links)."
+    },
+    {
+      "file": "explorations.json",
+      "api_path": "/api/v1/explorations.json",
+      "web_path": "/data/explorations.json",
+      "bytes": 128544,
+      "description": "Self-Discovered Exploratory Topics (32 emergent cross-domain questions with corpus consensus, 224 who-said-what voices, agreements, contradictions, and alias-resolved citations)."
+    },
+    {
+      "file": "beings.json",
+      "api_path": "/api/v1/beings.json",
+      "web_path": "/data/beings.json",
+      "bytes": 310592,
+      "description": "Beings, Ascended Masters, NHI, People & Sessions Encyclopedia (340 records: 63 channeled beings, 64 masters/angels, 56 NHI species/civilizations, 99 people, 58 landmark sessions)."
+    }
+  ]
+}

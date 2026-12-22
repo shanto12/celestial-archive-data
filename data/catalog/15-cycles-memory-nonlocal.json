@@ -1,0 +1,5159 @@
+{
+  "domain_id": "15-cycles-memory-nonlocal",
+  "domain_name": "Cosmic Cycles, Catastrophism, Non-Local Memory, Savants & Non-Human Earth Minds",
+  "level2_subjects": [
+    {
+      "id": "catastrophism-cycles",
+      "name": "Cosmic Catastrophism, Crustal Shift & Orbital Cycles",
+      "description": "Velikovsky's cometary Venus, Hapgood's earth-crust displacement, Milankovitch orbital forcing, LaViolette's galactic superwave and the Younger Dryas debate, each set against mainstream astronomy and plate tectonics (Sagan, Hays/Imbrie/Shackleton).",
+      "core_questions_addressed": [
+        "earth-history",
+        "human-history",
+        "time-travel-future"
+      ]
+    },
+    {
+      "id": "solar-geomagnetic-events",
+      "name": "Solar, Geomagnetic & Cosmic-Ray Events (Laschamp, Carrington, Miyake)",
+      "description": "Empirically documented extreme space-weather and geomagnetic events (Laschamp/Adams Event, Carrington 1859, Miyake spikes), Chizhevsky's heliobiology, and clearly attributed fringe solar-micronova/pole-shift lore with mainstream critiques.",
+      "core_questions_addressed": [
+        "earth-history",
+        "human-history",
+        "civilization-management",
+        "time-travel-future"
+      ]
+    },
+    {
+      "id": "precession-calendars",
+      "name": "Precession, Sacred Calendars & Mayan Long Count",
+      "description": "Axial precession and the Great Year, Hamlet's Mill, Schwaller de Lubicz/West/Bauval/Hancock Egyptian astro-archaeology, and academic Maya calendar scholarship (Aveni, Stuart) versus 2012 pop-cosmology.",
+      "core_questions_addressed": [
+        "human-history",
+        "earth-history",
+        "time-travel-future"
+      ]
+    },
+    {
+      "id": "savant-xenoglossy",
+      "name": "Savant Syndrome, Xenoglossy & Reincarnation Memory",
+      "description": "Treffert's acquired/sudden savant research and genetic-memory hypothesis, Stevenson's xenoglossy cases and Thomason's linguistic critique, Tucker's child past-life memory casework.",
+      "core_questions_addressed": [
+        "human-history",
+        "afterlife",
+        "purpose-of-life"
+      ]
+    },
+    {
+      "id": "nonlocal-fields-telepathy",
+      "name": "Non-Local Memory, Morphic Fields & Telepathy Claims",
+      "description": "Sheldrake's morphic resonance and pet-telepathy work with Wiseman's critique, Playfair on twin telepathy, Powell on autism and ESP, the ganzfeld debate and the Telepathy Tapes podcast.",
+      "core_questions_addressed": [
+        "origin-of-universe",
+        "purpose-of-life",
+        "human-history"
+      ]
+    },
+    {
+      "id": "neuro-mind-brain",
+      "name": "Neuroscience of Anomalous Mind: Penfield, Sacks, Taylor, Split-Brain & Filter Theory",
+      "description": "Neurological case literature (Sacks, Taylor), Penfield's dualism, Sperry/Gazzaniga split-brain science, McGilchrist's divided brain, James/Myers filter theory and Irreducible Mind.",
+      "core_questions_addressed": [
+        "afterlife",
+        "purpose-of-life",
+        "human-history"
+      ]
+    },
+    {
+      "id": "animal-cephalopod-cetacean",
+      "name": "Cephalopod, Cetacean & Animal Minds",
+      "description": "Godfrey-Smith on octopus minds, de Waal, Yong's Umwelt, Cambridge/NY consciousness declarations, Lilly's dolphin program, Herzing, and Project CETI's sperm-whale alphabet.",
+      "core_questions_addressed": [
+        "other-civilizations",
+        "purpose-of-life",
+        "dimensions-densities",
+        "earth-history"
+      ]
+    },
+    {
+      "id": "plant-fungal-gaia",
+      "name": "Plant, Fungal & Gaian Planetary Mind",
+      "description": "Gagliano and Mancuso on plant cognition vs. Taiz et al., Simard's mycorrhizal networks vs. Karst et al. 2023, Backster's primary perception and failed replications, and the Lovelock/Margulis Gaia hypothesis.",
+      "core_questions_addressed": [
+        "earth-history",
+        "purpose-of-life",
+        "origin-of-universe"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cm-worlds-in-collision",
+      "title": "Worlds in Collision",
+      "type": "book",
+      "authors_or_channels": [
+        "Immanuel Velikovsky"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1950",
+      "url": "https://en.wikipedia.org/wiki/Worlds_in_Collision",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Velikovsky reads world myths and the Old Testament as memories of near-collisions of a comet-born Venus (and Mars) with Earth c. 1500-700 BCE, causing the Exodus plagues and Joshua's long day.",
+      "key_concepts": [
+        "Venus as ejected comet",
+        "Exodus plagues",
+        "global mythic memory",
+        "electromagnetic planetary interaction"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Rejected by mainstream astronomy: no celestial-mechanics mechanism, and Venus's high surface temperature was a claimed 'prediction' that is disputed. Publisher Macmillan dropped it under pressure in 1950 (the 'Velikovsky affair')."
+    },
+    {
+      "id": "src-cm-earth-in-upheaval",
+      "title": "Earth in Upheaval",
+      "type": "book",
+      "authors_or_channels": [
+        "Immanuel Velikovsky"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1955",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Velikovsky's geological/paleontological companion volume arguing that mass-extinction fossil beds, mammoth graveyards and raised shorelines record global catastrophes in the recent past.",
+      "key_concepts": [
+        "mass-extinction beds",
+        "mammoth graveyards",
+        "uniformitarianism critique",
+        "recent catastrophes"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Geologists attribute the cited deposits to well-understood glacial, fluvial and marine processes; dating contradicts his compressed chronology."
+    },
+    {
+      "id": "src-cm-velikovsky-wikipedia",
+      "title": "Immanuel Velikovsky (biography and reception)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Immanuel_Velikovsky",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Neutral biographical overview of Velikovsky, his publication history, and the scientific reception of his catastrophist theories.",
+      "key_concepts": [
+        "Velikovsky",
+        "catastrophism",
+        "psychoanalyst-turned-cosmologist"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Encyclopedia summary; consult primary and scholarly critiques for detail."
+    },
+    {
+      "id": "src-cm-velikovsky-affair",
+      "title": "The Velikovsky Affair (suppression controversy)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Velikovsky_affair",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Account of the 1950s-1970s controversy over alleged scientific censorship of Velikovsky, including the 1974 AAAS symposium where Carl Sagan presented the astronomical critique.",
+      "key_concepts": [
+        "AAAS 1974 symposium",
+        "Carl Sagan critique",
+        "sociology of science",
+        "demarcation problem"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Debate persists on whether the response was legitimate peer review or improper boycott; critics consider the science itself refuted."
+    },
+    {
+      "id": "src-cm-scientists-confront-velikovsky",
+      "title": "Scientists Confront Velikovsky (incl. Sagan, 'An Analysis of Worlds in Collision')",
+      "type": "book",
+      "authors_or_channels": [
+        "Donald Goldsmith (ed.)",
+        "Carl Sagan"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1977",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Proceedings of the 1974 AAAS symposium with Carl Sagan's point-by-point critique of Worlds in Collision: orbital dynamics, Venusian temperature, and the lack of cuneiform records of Venus's close passes.",
+      "key_concepts": [
+        "orbital dynamics refutation",
+        "Venus temperature",
+        "cuneiform records",
+        "scientific method"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Velikovskians dispute the fairness of the symposium; mainstream consensus follows Sagan."
+    },
+    {
+      "id": "src-cm-earths-shifting-crust",
+      "title": "Earth's Shifting Crust: A Key to Some Basic Problems of Earth Science (foreword by Albert Einstein)",
+      "type": "book",
+      "authors_or_channels": [
+        "Charles Hapgood"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1958",
+      "url": "https://en.wikipedia.org/wiki/Charles_Hapgood",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Hapgood proposes that the whole lithosphere can slide over the mantle, shifting poles and ending ice ages; Einstein wrote a supportive foreword and called the idea original and of great importance if true.",
+      "key_concepts": [
+        "earth crust displacement",
+        "Einstein foreword",
+        "pole shift",
+        "Antarctic ice-free maps"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Plate tectonics (accepted 1960s-70s) explains continental movement through plate motion, not whole-crust slippage; whole-mantle rotation ('true polar wander') exists but is slow (tens of millions of years)."
+    },
+    {
+      "id": "src-cm-path-of-the-pole",
+      "title": "Path of the Pole",
+      "type": "book",
+      "authors_or_channels": [
+        "Charles Hapgood"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1970",
+      "url": "https://en.wikipedia.org/wiki/Earth_crust_displacement_theory",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Expanded Hapgood thesis arguing for a sequence of rapid crustal displacements, including a purported displacement c. 12,000 BP linked to the end of the Pleistocene.",
+      "key_concepts": [
+        "crustal displacement",
+        "Pleistocene extinctions",
+        "polar wandering"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Rejected by geophysicists; popularised by Graham Hancock's lost-civilization writing."
+    },
+    {
+      "id": "src-cm-maps-ancient-sea-kings",
+      "title": "Maps of the Ancient Sea Kings",
+      "type": "book",
+      "authors_or_channels": [
+        "Charles Hapgood"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1966",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "human-history",
+        "other-civilizations"
+      ],
+      "summary": "Hapgood argues that medieval portolan charts and the Piri Reis map preserve data from an advanced pre-glacial seafaring culture.",
+      "key_concepts": [
+        "Piri Reis map",
+        "Oronteus Finaeus",
+        "lost maritime civilization"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Cartographic historians interpret the features as known coastlines plus Renaissance distortion and the Terra Australis tradition."
+    },
+    {
+      "id": "src-cm-plate-tectonics",
+      "title": "Plate tectonics (mainstream rebuttal context)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Plate_tectonics",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Overview of the mainstream plate-tectonic and true-polar-wander paradigm used to evaluate Hapgood's crust-displacement thesis.",
+      "key_concepts": [
+        "sea-floor spreading",
+        "paleomagnetism",
+        "true polar wander",
+        "mantle convection"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Reference-level summary."
+    },
+    {
+      "id": "src-cm-milankovitch-cycles",
+      "title": "Milankovitch cycles",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Milankovitch_cycles",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Overview of Milutin Milankovitch's theory linking eccentricity (~100 kyr), obliquity (~41 kyr) and precession (~21-26 kyr) to ice-age timing.",
+      "key_concepts": [
+        "eccentricity",
+        "obliquity",
+        "axial precession",
+        "insolation forcing"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Supported by deep-sea cores (Hays, Imbrie & Shackleton 1976) but the 100-kyr 'problem' remains partially open."
+    },
+    {
+      "id": "src-cm-milankovitch-canon",
+      "title": "Canon of Insolation and the Ice-Age Problem (Kanon der Erdbestrahlung)",
+      "type": "book",
+      "authors_or_channels": [
+        "Milutin Milankovic"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1941 (English 1969)",
+      "url": "https://en.wikipedia.org/wiki/Milutin_Milankovi%C4%87",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Milankovitch's mathematical climate monograph computing latitudinal solar radiation over 600,000 years from orbital elements.",
+      "key_concepts": [
+        "insolation curves",
+        "astronomical theory of ice ages"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Initially ignored; vindicated by 1970s paleoclimate work."
+    },
+    {
+      "id": "src-cm-hays-imbrie-shackleton-1976",
+      "title": "Variations in the Earth's Orbit: Pacemaker of the Ice Ages",
+      "type": "paper",
+      "authors_or_channels": [
+        "J. D. Hays",
+        "John Imbrie",
+        "N. J. Shackleton"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1976",
+      "url": "https://doi.org/10.1126/science.194.4270.1121",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Science paper showing deep-sea oxygen-isotope records contain the Milankovitch frequencies, confirming orbital pacing of ice ages.",
+      "key_concepts": [
+        "oxygen isotopes",
+        "deep-sea cores",
+        "orbital pacemaker"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-earth-under-fire",
+      "title": "Earth Under Fire: Humanity's Survival of the Ice Age (Galactic Superwave)",
+      "type": "book",
+      "authors_or_channels": [
+        "Paul A. LaViolette"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1997 (4th ed. 2005)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history",
+        "time-travel-future"
+      ],
+      "summary": "LaViolette hypothesises periodic galactic-core cosmic-ray 'superwaves' that triggered Pleistocene deglaciation, extinctions and solar outbursts, with a possible future recurrence.",
+      "key_concepts": [
+        "galactic superwave",
+        "Sgr A* outbursts",
+        "Younger Dryas",
+        "solar flare Carrington-like events"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Fringe: not accepted in astrophysics; evidence offered (Greenland ice 10Be, nitrate spikes) has conventional alternatives. LaViolette is a systems scientist with an unconventional publication record."
+    },
+    {
+      "id": "src-cm-laviolette-wikipedia",
+      "title": "Paul LaViolette (profile and critiques)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Neutral summary of LaViolette's subquantum kinetics and superwave claims and critical responses.",
+      "key_concepts": [
+        "subquantum kinetics",
+        "superwave"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Encyclopedic overview."
+    },
+    {
+      "id": "src-cm-younger-dryas-impact",
+      "title": "Younger Dryas impact hypothesis (overview of evidence and critiques)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Younger_Dryas_impact_hypothesis",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Survey of Firestone/Kennett et al.'s cosmic-impact proposal for the c. 12,900 BP Younger Dryas cooling and the geochemical replication critiques.",
+      "key_concepts": [
+        "Younger Dryas",
+        "black mat",
+        "nanodiamonds",
+        "Clovis decline"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Highly contested; many peer-reviewed replication failures and counter-claims."
+    },
+    {
+      "id": "src-cm-hancock-magicians-gods",
+      "title": "Magicians of the Gods",
+      "type": "book",
+      "authors_or_channels": [
+        "Graham Hancock"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2015",
+      "url": "https://en.wikipedia.org/wiki/Magicians_of_the_Gods",
+      "url_verified": true,
+      "level2_subject_id": "catastrophism-cycles",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "earth-history",
+        "human-history",
+        "other-civilizations"
+      ],
+      "summary": "Hancock synthesises Younger Dryas impact evidence, Göbekli Tepe and mythic memory of a lost advanced culture destroyed c. 12,800 BP.",
+      "key_concepts": [
+        "lost civilization",
+        "Younger Dryas",
+        "cometary fragments",
+        "Göbekli Tepe"
+      ],
+      "notable_cross_links": [
+        "Younger Dryas impact hypothesis",
+        "Plato's Atlantis account",
+        "Edgar Cayce earth changes"
+      ],
+      "controversies_or_caveats": "Mainstream archaeologists reject a lost advanced culture; evidence is selectively interpreted."
+    },
+    {
+      "id": "src-cm-cooper-2021-laschamp",
+      "title": "A global environmental crisis 42,000 years ago",
+      "type": "paper",
+      "authors_or_channels": [
+        "Alan Cooper",
+        "Chris S. M. Turney",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2021",
+      "url": "https://doi.org/10.1126/science.abb8677",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Science paper linking the Laschamp geomagnetic excursion (~42 ka), a weakened field and solar minimum ('Adams Event') to global climate, megafaunal and ecological change using the New Zealand kauri tree-ring record.",
+      "key_concepts": [
+        "Laschamp excursion",
+        "Adams Event",
+        "kauri tree rings",
+        "radiocarbon spike"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "The causal link to megafaunal extinction and human behavior is debated; media coined 'Adams Event' after Douglas Adams."
+    },
+    {
+      "id": "src-cm-laschamp-event",
+      "title": "Laschamp event (geomagnetic excursion)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Laschamp_event",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Overview of the ~41-42 ka partial geomagnetic reversal first recorded in French lava flows (Laschamp).",
+      "key_concepts": [
+        "geomagnetic excursion",
+        "10Be spike",
+        "field intensity ~5%"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "A short, partial excursion, not a full reversal."
+    },
+    {
+      "id": "src-cm-geomagnetic-reversal",
+      "title": "Geomagnetic reversal (Brunhes-Matuyama and excursions)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Geomagnetic_reversal",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Mainstream geophysics of geomagnetic reversals, whose timescale is thousands of years, and the absence of linked mass extinctions.",
+      "key_concepts": [
+        "Brunhes-Matuyama",
+        "dynamo",
+        "reversal rate"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Context for critiquing sudden pole-shift lore."
+    },
+    {
+      "id": "src-cm-carrington-event",
+      "title": "Carrington Event (solar storm of 1859)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Solar_storm_of_1859",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "earth-history",
+        "civilization-management",
+        "time-travel-future"
+      ],
+      "summary": "The strongest recorded geomagnetic storm, observed by Richard Carrington and Richard Hodgson on 1 September 1859, which disabled telegraph systems and produced low-latitude aurora.",
+      "key_concepts": [
+        "solar flare / CME",
+        "telegraph failures",
+        "Carrington-class risk"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "A recurrence today would endanger power grids; probability estimates vary."
+    },
+    {
+      "id": "src-cm-carrington-1859-paper",
+      "title": "Description of a Singular Appearance seen in the Sun on September 1, 1859",
+      "type": "paper",
+      "authors_or_channels": [
+        "Richard C. Carrington"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1859",
+      "url": "https://doi.org/10.1093/mnras/20.1.13",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Carrington's original Monthly Notices of the Royal Astronomical Society report of the white-light flare.",
+      "key_concepts": [
+        "white-light flare",
+        "sunspot group",
+        "first observed flare"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-miyake-events",
+      "title": "Miyake events (774-775 CE and other cosmic-ray spikes)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Miyake_event",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Overview of sudden spikes in tree-ring radiocarbon (774 CE, 993 CE, 660 BCE, 5259 BCE) discovered by Fusa Miyake, probably from extreme solar particle storms.",
+      "key_concepts": [
+        "radiocarbon spikes",
+        "extreme solar proton events",
+        "tree rings"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Cause (solar vs. galactic/GRB) was debated; solar superflares now favoured."
+    },
+    {
+      "id": "src-cm-miyake-2012-nature",
+      "title": "A signature of cosmic-ray increase in AD 774-775 from tree rings in Japan",
+      "type": "paper",
+      "authors_or_channels": [
+        "Fusa Miyake",
+        "Kentaro Nagaya",
+        "Kimiaki Masuda",
+        "Toshio Nakamura"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2012",
+      "url": "https://doi.org/10.1038/nature11123",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Original Nature paper reporting a ~1.2% jump in carbon-14 in Japanese cedar rings for 774-775 CE.",
+      "key_concepts": [
+        "C-14 jump",
+        "cedar rings",
+        "cosmic ray event"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-chizhevsky-wikipedia",
+      "title": "Alexander Chizhevsky (heliobiology)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Chizhevsky",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "civilization-management"
+      ],
+      "summary": "Biography of the Russian biophysicist who proposed that the 11-year solar cycle correlates with wars, revolutions, epidemics and economic booms, and was imprisoned under Stalin.",
+      "key_concepts": [
+        "heliobiology",
+        "solar cycle & history",
+        "aeroions",
+        "Chizhevsky chandelier"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Statistical correlations are suggestive but contested; correlation does not demonstrate causation."
+    },
+    {
+      "id": "src-cm-chizhevsky-physical-factors",
+      "title": "The Terrestrial Echo of Solar Storms (Zemnoe ekho solnechnykh bur)",
+      "type": "book",
+      "authors_or_channels": [
+        "Alexander L. Chizhevsky"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1936 (1976 ed.)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "human-history",
+        "civilization-management"
+      ],
+      "summary": "Chizhevsky's major work on correlations between sunspot maxima and mass social upheaval, epidemics and biological rhythms.",
+      "key_concepts": [
+        "sunspot maximum",
+        "historical statistics",
+        "social-psychological solar influence"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Suppressed in USSR; later heliobiology literature mixed in quality."
+    },
+    {
+      "id": "src-cm-suspicious0bservers",
+      "title": "Suspicious0bservers (Ben Davidson) - solar and Earth-change monitoring",
+      "type": "website",
+      "authors_or_channels": [
+        "Ben Davidson"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2012-present",
+      "url": "https://suspicious0bservers.org/",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "earth-history",
+        "time-travel-future"
+      ],
+      "summary": "Daily solar-activity and geophysical video reports whose host promotes a 'Magnetic Excursion / Solar Micronova' (Ice Age 'Revolution of Earth') thesis of cyclical solar-driven pole excursions.",
+      "key_concepts": [
+        "magnetic excursion",
+        "solar micronova",
+        "Ice Age Now",
+        "space-weather reporting"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Mainstream geophysicists and solar physicists reject an imminent excursion and any micronova mechanism; the daily data reporting is a separate, more credible element."
+    },
+    {
+      "id": "src-cm-davidson-pole-shift-book",
+      "title": "Pole Shift (and 'Magnetic Excursion' presentations)",
+      "type": "documentary",
+      "authors_or_channels": [
+        "Ben Davidson"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2012-2020",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "earth-history",
+        "time-travel-future"
+      ],
+      "summary": "Davidson's presentations of historical geomagnetic excursions, ice-core spikes and solar cycles as precursors of civilizational resets.",
+      "key_concepts": [
+        "magnetic excursion",
+        "ice-core spikes"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Not peer reviewed; claims clearly attributed only."
+    },
+    {
+      "id": "src-cm-vogt-diehold",
+      "title": "Diehold Foundation / Douglas Vogt - 'Reset' and Solar Micronova theory (Conspiracy of Light)",
+      "type": "book",
+      "authors_or_channels": [
+        "Douglas Vogt"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2000s-2020s",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Vogt's self-published thesis that the Sun's repeated 'micronova' bursts have shaped Earth, with ancient monuments as warnings.",
+      "key_concepts": [
+        "micronova",
+        "ancient monuments as warnings",
+        "reset cycles"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Self-published; unsupported by solar astrophysics (the Sun cannot undergo a micronova, which is a white-dwarf phenomenon). Attribution only."
+    },
+    {
+      "id": "src-cm-micronova-astrophysics",
+      "title": "Micronova (astrophysics definition)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Nova",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe"
+      ],
+      "summary": "Background on novae from accreting white dwarfs, relevant to why the Sun cannot be a micronova candidate.",
+      "key_concepts": [
+        "white dwarf",
+        "thermonuclear runaway"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Context entry for critique."
+    },
+    {
+      "id": "src-cm-superflares-sun-like-stars",
+      "title": "Superflares on Solar-type Stars",
+      "type": "paper",
+      "authors_or_channels": [
+        "Hiroyuki Maehara",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2012",
+      "url": "https://doi.org/10.1038/nature11063",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "time-travel-future"
+      ],
+      "summary": "Nature paper reporting superflares on solar-type stars with energies 10-10,000 times the largest solar flares, informing risk models for extreme Miyake-type events.",
+      "key_concepts": [
+        "Kepler superflares",
+        "G-type stars"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": "Frequency for Sun-like stars with slow rotation is lower."
+    },
+    {
+      "id": "src-cm-solar-cycle",
+      "title": "Solar cycle",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Solar_cycle",
+      "url_verified": true,
+      "level2_subject_id": "solar-geomagnetic-events",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Overview of the ~11-year sunspot cycle and the ~22-year Hale cycle used in Chizhevsky's heliobiology.",
+      "key_concepts": [
+        "Hale cycle",
+        "Maunder minimum"
+      ],
+      "notable_cross_links": [
+        "Laschamp excursion",
+        "Pole-shift lore",
+        "Heliobiology"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-precession-equinoxes",
+      "title": "Precession of the equinoxes",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Axial_precession",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Astronomical explanation of the ~25,772-year axial precession cycle and the 'Platonic Year'/Great Year concept.",
+      "key_concepts": [
+        "axial precession",
+        "Great Year",
+        "ages of the zodiac"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-hamlets-mill",
+      "title": "Hamlet's Mill: An Essay on Myth and the Frame of Time",
+      "type": "book",
+      "authors_or_channels": [
+        "Giorgio de Santillana",
+        "Hertha von Dechend"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1969",
+      "url": "https://en.wikipedia.org/wiki/Hamlet%27s_Mill",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Argues that world mythology encodes precessional knowledge ('the ruin of the world' as shifting equinoctial ages) in astronomical code.",
+      "key_concepts": [
+        "mythic astronomy",
+        "precession in myth",
+        "Mill/Sampo"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Historians of astronomy find the core claim of widespread ancient knowledge of precession unproven; Hipparchus is the documented discoverer."
+    },
+    {
+      "id": "src-cm-schwaller-temple-man",
+      "title": "The Temple of Man (Le Temple de l'Homme)",
+      "type": "book",
+      "authors_or_channels": [
+        "R. A. Schwaller de Lubicz"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1957",
+      "url": "https://en.wikipedia.org/wiki/Schwaller_de_Lubicz",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Schwaller's 'symbolist' reading of the Luxor temple as a map of cosmic and human anatomy, with precessional ideas informing the notion of an older Sphinx.",
+      "key_concepts": [
+        "symbolist Egyptology",
+        "Luxor temple",
+        "sacred geometry"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Egyptologists reject the symbolist premise as unsupported."
+    },
+    {
+      "id": "src-cm-schwaller-sacred-science",
+      "title": "Sacred Science: The King of Pharaonic Theocracy",
+      "type": "book",
+      "authors_or_channels": [
+        "R. A. Schwaller de Lubicz"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1961",
+      "url": "https://en.wikipedia.org/wiki/Schwaller_de_Lubicz",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "human-history",
+        "earth-history"
+      ],
+      "summary": "Holds Egyptian civilization derives from a far older culture and that water erosion on the Sphinx signals a pre-dynastic origin.",
+      "key_concepts": [
+        "Sphinx water erosion",
+        "Atlantean ancestry"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Ideas dependent on Schwaller's own interpretive framework."
+    },
+    {
+      "id": "src-cm-west-serpent-sky",
+      "title": "Serpent in the Sky: The High Wisdom of Ancient Egypt",
+      "type": "book",
+      "authors_or_channels": [
+        "John Anthony West"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1979",
+      "url": "https://en.wikipedia.org/wiki/John_Anthony_West",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "human-history",
+        "earth-history"
+      ],
+      "summary": "West popularises Schwaller's thesis and, with geologist Robert Schoch, proposes the Sphinx was eroded by rainfall, implying a date well before 2500 BCE.",
+      "key_concepts": [
+        "Sphinx water erosion",
+        "Schoch redating",
+        "Egyptian high wisdom"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Egyptologists and most geologists argue the erosion is explicable by wind, salt weathering, and groundwater."
+    },
+    {
+      "id": "src-cm-schoch-sphinx",
+      "title": "Redating the Great Sphinx of Giza (Geology)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Robert M. Schoch"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1992",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Schoch's 1992 Geological Society of America presentation arguing for precipitation-induced weathering of the Sphinx enclosure.",
+      "key_concepts": [
+        "subsurface weathering",
+        "rainfall"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Mainstream rejection; debated at 1992 AAAS meeting."
+    },
+    {
+      "id": "src-cm-orion-mystery",
+      "title": "The Orion Mystery: Unlocking the Secrets of the Pyramids",
+      "type": "book",
+      "authors_or_channels": [
+        "Robert Bauval",
+        "Adrian Gilbert"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1994",
+      "url": "https://en.wikipedia.org/wiki/Orion_correlation_theory",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Proposes the three Giza pyramids mirror Orion's Belt and that the Great Pyramid's shafts align with stars at c. 2500 BCE.",
+      "key_concepts": [
+        "Orion correlation",
+        "air shafts",
+        "stellar alignment"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Egyptologists (e.g. Edwards, Krupp) contest the map and note adjustments."
+    },
+    {
+      "id": "src-cm-hancock-fingerprints",
+      "title": "Fingerprints of the Gods",
+      "type": "book",
+      "authors_or_channels": [
+        "Graham Hancock"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1995",
+      "url": "https://en.wikipedia.org/wiki/Fingerprints_of_the_Gods",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "human-history",
+        "earth-history",
+        "other-civilizations"
+      ],
+      "summary": "Hancock argues ancient monuments encode precessional astronomy from a lost advanced culture destroyed by a global cataclysm.",
+      "key_concepts": [
+        "precession",
+        "crustal shift",
+        "lost civilization"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Rejected by archaeologists; selective use of evidence."
+    },
+    {
+      "id": "src-cm-aveni-skywatchers",
+      "title": "Skywatchers: A Revised and Updated Version of Skywatchers of Ancient Mexico",
+      "type": "book",
+      "authors_or_channels": [
+        "Anthony Aveni"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2001",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Aveni",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Authoritative archaeoastronomy of Mesoamerican calendars, Venus tables and astronomical alignments, distinct from popular precession lore.",
+      "key_concepts": [
+        "Dresden Codex Venus table",
+        "archaeoastronomy",
+        "Maya calendar"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Academic baseline against 2012-pop-cosmology."
+    },
+    {
+      "id": "src-cm-aveni-end-of-time",
+      "title": "The End of Time: The Maya Mystery of 2012",
+      "type": "book",
+      "authors_or_channels": [
+        "Anthony Aveni"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2009",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "time-travel-future"
+      ],
+      "summary": "Aveni evaluates 2012 end-of-cycle claims, arguing the Maya never prophesied a world's end on 21 December 2012.",
+      "key_concepts": [
+        "2012 phenomenon",
+        "Long Count"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-stuart-order-of-days",
+      "title": "The Order of Days: The Maya World and the Truth About 2012",
+      "type": "book",
+      "authors_or_channels": [
+        "David Stuart"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2011",
+      "url": "https://en.wikipedia.org/wiki/David_Stuart_(Mayanist)",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "time-travel-future"
+      ],
+      "summary": "Epigrapher David Stuart clarifies the Long Count, Monument 6 of Tortuguero, and why 13.0.0.0.0 marked a calendrical turn, not an apocalypse.",
+      "key_concepts": [
+        "Tortuguero Monument 6",
+        "Bolon Yokte",
+        "Long Count"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-long-count",
+      "title": "Mesoamerican Long Count calendar",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Mesoamerican_Long_Count_calendar",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "time-travel-future"
+      ],
+      "summary": "Describes baktun cycles, the 13.0.0.0.0 date on 21 Dec 2012 (GMT correlation) and inscriptions to far-future dates.",
+      "key_concepts": [
+        "baktun",
+        "GMT correlation",
+        "Creation date 3114 BCE"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-2012-phenomenon",
+      "title": "2012 phenomenon",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/2012_phenomenon",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "time-travel-future",
+        "human-history"
+      ],
+      "summary": "Reviews New Age and pseudoscientific claims (Galactic alignment, Planet X, pole-shift) around December 2012 and scientific rebuttals.",
+      "key_concepts": [
+        "Galactic Alignment",
+        "Planet X",
+        "Mayan prophecy"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Notable case study of failed end-date predictions."
+    },
+    {
+      "id": "src-cm-jenkins-maya-cosmogenesis",
+      "title": "Maya Cosmogenesis 2012: The True Meaning of the Maya Calendar End-Date",
+      "type": "book",
+      "authors_or_channels": [
+        "John Major Jenkins"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1998",
+      "url": "https://en.wikipedia.org/wiki/John_Major_Jenkins",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "human-history",
+        "time-travel-future"
+      ],
+      "summary": "Argues that the Maya Long Count end-date was aligned with a rare galactic-equator/solstice-sun alignment and intended as a spiritual transformation.",
+      "key_concepts": [
+        "Galactic Alignment",
+        "Izapa",
+        "Milky Way dark rift"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Mayanists find the alignment is neither rare nor demonstrated in Maya texts."
+    },
+    {
+      "id": "src-cm-great-year-platonic",
+      "title": "Great Year (Platonic year) and Yuga cycles",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Great_Year",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Compares Plato's Great Year, Hindu yuga cycles and Greek ages of man as ancient cycle schemata.",
+      "key_concepts": [
+        "Yuga",
+        "Ages of Man",
+        "Platonic Year"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-sri-yukteswar-holy-science",
+      "title": "The Holy Science (yuga/precession reinterpretation)",
+      "type": "book",
+      "authors_or_channels": [
+        "Swami Sri Yukteswar"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1894",
+      "url": "https://en.wikipedia.org/wiki/Sri_Yukteswar",
+      "url_verified": true,
+      "level2_subject_id": "precession-calendars",
+      "secondary_domains": [
+        "06-esotericism",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "human-history",
+        "time-travel-future"
+      ],
+      "summary": "Proposes the yuga cycle tied to precession of the equinoxes with an ascending age beginning 1699 CE.",
+      "key_concepts": [
+        "Yuga",
+        "Binary star hypothesis"
+      ],
+      "notable_cross_links": [
+        "Orion Correlation Theory",
+        "Great Year / Platonic Year",
+        "Law of One cycles"
+      ],
+      "controversies_or_caveats": "Astronomically unsupported (binary-star companion)."
+    },
+    {
+      "id": "src-cm-treffert-islands-of-genius",
+      "title": "Islands of Genius: The Bountiful Mind of the Autistic, Acquired, and Sudden Savant",
+      "type": "book",
+      "authors_or_channels": [
+        "Darold A. Treffert"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2010",
+      "url": "https://en.wikipedia.org/wiki/Darold_Treffert",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Psychiatrist Treffert catalogs congenital, acquired and sudden savant syndrome and posits latent 'genetic memory' and hemispheric rewiring as plausible explanations.",
+      "key_concepts": [
+        "acquired savant",
+        "sudden savant",
+        "genetic memory",
+        "left-brain injury, right-brain compensation"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": "Treffert's 'genetic memory' hypothesis is speculative; mainstream view emphasises plasticity and massive practice."
+    },
+    {
+      "id": "src-cm-treffert-extraordinary-people",
+      "title": "Extraordinary People: Understanding Savant Syndrome",
+      "type": "book",
+      "authors_or_channels": [
+        "Darold A. Treffert"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1989",
+      "url": "https://en.wikipedia.org/wiki/Savant_syndrome",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Classic survey of savant skills (calendar calculating, music, art), including Leslie Lemke and Kim Peek.",
+      "key_concepts": [
+        "calendar calculating",
+        "Rain Man",
+        "Leslie Lemke"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-savant-syndrome",
+      "title": "Savant syndrome (overview)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Savant_syndrome",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Reference overview of congenital, acquired and sudden savant forms and proposed neural mechanisms.",
+      "key_concepts": [
+        "acquired savantism",
+        "FTD artists"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-snyder-savant-skills",
+      "title": "Savant-like skills exposed in normal people by suppressing the left fronto-temporal lobe",
+      "type": "paper",
+      "authors_or_channels": [
+        "Allan Snyder",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2003",
+      "url": "https://doi.org/10.1142/s0219635203000287",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Reports that transcranial magnetic stimulation of left fronto-temporal cortex transiently produced savant-like drawing and proofreading changes, supporting the 'latent mind' idea.",
+      "key_concepts": [
+        "TMS",
+        "left anterior temporal lobe",
+        "latent capacity"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": "Small samples; replication mixed."
+    },
+    {
+      "id": "src-cm-kim-peek",
+      "title": "Kim Peek (megasavant)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Kim_Peek",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "witness_testimony",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Profile of the 'real Rain Man', memorized ~12,000 books and had agenesis of the corpus callosum.",
+      "key_concepts": [
+        "memory",
+        "corpus callosum agenesis"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-tammet-born-blue-day",
+      "title": "Born on a Blue Day",
+      "type": "book",
+      "authors_or_channels": [
+        "Daniel Tammet"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2006",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Tammet",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "witness_testimony",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Autobiographical account of synesthesia, number perception and savant memory by an autistic savant.",
+      "key_concepts": [
+        "synesthesia",
+        "pi recitation"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": "Memory records claims (e.g., pi) are self-reported/verified by contests only."
+    },
+    {
+      "id": "src-cm-stevenson-xenoglossy",
+      "title": "Xenoglossy: A Review and Report of a Case",
+      "type": "book",
+      "authors_or_channels": [
+        "Ian Stevenson"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1974",
+      "url": "https://en.wikipedia.org/wiki/Xenoglossy",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "human-history",
+        "afterlife"
+      ],
+      "summary": "Stevenson's study of 'Jensen' (Swedish spoken by an American hypnotised woman, 'Gretchen') as potential evidence of responsive xenoglossy and survival.",
+      "key_concepts": [
+        "responsive xenoglossy",
+        "Jensen case",
+        "past-life personality"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": "Linguists note limited vocabulary, possible cryptomnesia and fraud/ gaps; Sarah Thomason found no fluent responsive speech."
+    },
+    {
+      "id": "src-cm-stevenson-unlearned-language",
+      "title": "Unlearned Language: New Studies in Xenoglossy",
+      "type": "book",
+      "authors_or_channels": [
+        "Ian Stevenson"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1984",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "human-history",
+        "afterlife"
+      ],
+      "summary": "Stevenson analyses Sharada (Bengali) and further cases of apparent unlearned language competence.",
+      "key_concepts": [
+        "Sharada case",
+        "Bengali",
+        "recitative xenoglossy"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": "Contested by Thomason and others."
+    },
+    {
+      "id": "src-cm-thomason-xenoglossy-critique",
+      "title": "Past Tongues Remembered? (Skeptical Inquirer)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Sarah G. Thomason"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1987",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Thomason",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Linguist Sarah Thomason argues the Jensen and Sharada cases fall short of genuine foreign-language competence.",
+      "key_concepts": [
+        "linguistic critique",
+        "formulaic phrases"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-tucker-life-before-life",
+      "title": "Life Before Life: A Scientific Investigation of Children's Memories of Previous Lives",
+      "type": "book",
+      "authors_or_channels": [
+        "Jim B. Tucker"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2005",
+      "url": "https://en.wikipedia.org/wiki/Jim_B._Tucker",
+      "url_verified": true,
+      "level2_subject_id": "savant-xenoglossy",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "afterlife",
+        "human-history"
+      ],
+      "summary": "Tucker presents UVA Division of Perceptual Studies casework on children who report previous-life memories, including birthmarks and verified statements.",
+      "key_concepts": [
+        "past-life memory",
+        "birthmarks"
+      ],
+      "notable_cross_links": [
+        "Reincarnation research (Stevenson)",
+        "Akashic-record lore",
+        "Genetic/ancestral memory"
+      ],
+      "controversies_or_caveats": "Critics cite cultural contamination and weak controls."
+    },
+    {
+      "id": "src-cm-playfair-twin-telepathy",
+      "title": "Twin Telepathy: The Psychic Connection",
+      "type": "book",
+      "authors_or_channels": [
+        "Guy Lyon Playfair"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2002",
+      "url": "https://en.wikipedia.org/wiki/Guy_Lyon_Playfair",
+      "url_verified": true,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life",
+        "human-history"
+      ],
+      "summary": "Playfair surveys anecdotal and experimental evidence for twin telepathy, including shared sensations, 'twin language', and lab studies.",
+      "key_concepts": [
+        "twin telepathy",
+        "cryptophasia",
+        "shared sensations"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Anecdotal and selective; no robust replication."
+    },
+    {
+      "id": "src-cm-sheldrake-dogs",
+      "title": "Dogs That Know When Their Owners Are Coming Home, and Other Unexplained Powers of Animals",
+      "type": "book",
+      "authors_or_channels": [
+        "Rupert Sheldrake"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1999",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Sheldrake reports data from owners and videotaped experiments (Jaytee) suggesting some pets anticipate their owners' return.",
+      "key_concepts": [
+        "Jaytee",
+        "pet telepathy",
+        "morphic field"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Wiseman and Smith's replication found dog behaviour explicable by routine; Sheldrake disputes the analysis."
+    },
+    {
+      "id": "src-cm-wiseman-jaytee",
+      "title": "Can animals detect when their owners are returning home? An experimental test of the 'psychic pet' phenomenon",
+      "type": "paper",
+      "authors_or_channels": [
+        "Richard Wiseman",
+        "Matthew Smith",
+        "Julie Milton"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1998",
+      "url": "https://doi.org/10.1111/j.2044-8295.1998.tb02696.x",
+      "url_verified": true,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "British Journal of Psychology paper reporting skeptical experimental tests of the dog Jaytee, finding no reliable anticipation.",
+      "key_concepts": [
+        "Jaytee",
+        "replication"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Sheldrake disputes the analysis, arguing Wiseman's data show anticipatory behaviour in the first part of absences."
+    },
+    {
+      "id": "src-cm-sheldrake-new-science-life",
+      "title": "A New Science of Life: The Hypothesis of Formative Causation",
+      "type": "book",
+      "authors_or_channels": [
+        "Rupert Sheldrake"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1981",
+      "url": "https://en.wikipedia.org/wiki/Morphic_resonance",
+      "url_verified": true,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe",
+        "human-history"
+      ],
+      "summary": "Proposes morphic resonance: self-organising systems inherit a collective memory through non-local resonance with past similar forms.",
+      "key_concepts": [
+        "morphic resonance",
+        "formative causation",
+        "morphogenetic fields"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Nature's editor (1981) called it 'the best candidate for burning'; critics note no mechanism and conflict with conservation laws; Sheldrake maintains empirical testability."
+    },
+    {
+      "id": "src-cm-sheldrake-presence-past",
+      "title": "The Presence of the Past: Morphic Resonance and the Habits of Nature",
+      "type": "book",
+      "authors_or_channels": [
+        "Rupert Sheldrake"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1988",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe"
+      ],
+      "summary": "Extends morphic resonance to memory, crystals, behaviour and human collective memory.",
+      "key_concepts": [
+        "habit",
+        "collective memory",
+        "rat learning"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Evidence relies on reanalysis of learning data; disputed."
+    },
+    {
+      "id": "src-cm-sheldrake-wikipedia",
+      "title": "Morphic resonance",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Morphic_resonance",
+      "url_verified": true,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe"
+      ],
+      "summary": "Summary of the hypothesis and critical scientific reception.",
+      "key_concepts": [
+        "pseudoscience critique"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-powell-esp-enigma",
+      "title": "The ESP Enigma: The Scientific Case for Psychic Phenomena",
+      "type": "book",
+      "authors_or_channels": [
+        "Diane Hennacy Powell"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2009",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life",
+        "human-history"
+      ],
+      "summary": "Psychiatrist Powell argues telepathy and precognition exist and presents case studies including an autistic boy (Jason) who apparently read minds.",
+      "key_concepts": [
+        "autism & telepathy",
+        "Jason case",
+        "psi-friendly neuroscience"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Case studies are uncontrolled; mainstream skeptics reject."
+    },
+    {
+      "id": "src-cm-telepathy-tapes",
+      "title": "Telepathy Tapes (podcast) on non-speaking autism and telepathy claims",
+      "type": "podcast",
+      "authors_or_channels": [
+        "Ky Dickens"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2024-2025",
+      "url": "https://thetelepathytapes.com/",
+      "url_verified": true,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Podcast presenting anecdotes of non-speaking autistic children allegedly communicating telepathically via letterboard.",
+      "key_concepts": [
+        "facilitated communication",
+        "autism and telepathy"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Facilitated-communication methods are widely discredited for cueing effects; no controlled test supports telepathy."
+    },
+    {
+      "id": "src-cm-ganzfeld-bem-honorton",
+      "title": "Does psi exist? Replicable evidence for an anomalous process of information transfer (Bem & Honorton)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Daryl Bem",
+        "Charles Honorton"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1994",
+      "url": "https://doi.org/10.1037/0033-2909.115.1.4",
+      "url_verified": true,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Psychological Bulletin paper claiming above-chance ganzfeld telepathy hit rates (~32% vs 25%).",
+      "key_concepts": [
+        "ganzfeld",
+        "meta-analysis"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Debated by Hyman/Milton & Wiseman; later meta-analyses reduced effect."
+    },
+    {
+      "id": "src-cm-sheldrake-seven-experiments",
+      "title": "Seven Experiments That Could Change the World",
+      "type": "book",
+      "authors_or_channels": [
+        "Rupert Sheldrake"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1994",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Proposes low-cost experiments on pet telepathy, the sense of being stared at and homing pigeon navigation.",
+      "key_concepts": [
+        "sense of being stared at",
+        "homing"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Critics claim methodological flaws."
+    },
+    {
+      "id": "src-cm-sheldrake-science-delusion",
+      "title": "The Science Delusion (Science Set Free)",
+      "type": "book",
+      "authors_or_channels": [
+        "Rupert Sheldrake"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2012",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nonlocal-fields-telepathy",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life"
+      ],
+      "summary": "Challenges ten 'dogmas' of materialist science including that memory is stored in brains.",
+      "key_concepts": [
+        "dogmas",
+        "memory traces",
+        "constants"
+      ],
+      "notable_cross_links": [
+        "Remote viewing nonlocality",
+        "Bohm implicate order",
+        "Morphic resonance"
+      ],
+      "controversies_or_caveats": "Opposed by many scientists."
+    },
+    {
+      "id": "src-cm-sacks-man-mistook",
+      "title": "The Man Who Mistook His Wife for a Hat and Other Clinical Tales",
+      "type": "book",
+      "authors_or_channels": [
+        "Oliver Sacks"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1985",
+      "url": "https://en.wikipedia.org/wiki/The_Man_Who_Mistook_His_Wife_for_a_Hat",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Case histories of neurological disorders illuminating perception, identity and the brain-mind relation.",
+      "key_concepts": [
+        "prosopagnosia",
+        "clinical tales",
+        "identity"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": "Literary case reconstruction; some details embellished."
+    },
+    {
+      "id": "src-cm-sacks-hallucinations",
+      "title": "Hallucinations",
+      "type": "book",
+      "authors_or_channels": [
+        "Oliver Sacks"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2012",
+      "url": "https://en.wikipedia.org/wiki/Hallucinations_(book)",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "afterlife",
+        "purpose-of-life"
+      ],
+      "summary": "Explores Charles Bonnet syndrome, migraine auras, sensed presence and out-of-body experiences as neurological phenomena.",
+      "key_concepts": [
+        "sensed presence",
+        "Charles Bonnet",
+        "OBE"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": "Naturalistic reading."
+    },
+    {
+      "id": "src-cm-sacks-musicophilia",
+      "title": "Musicophilia: Tales of Music and the Brain",
+      "type": "book",
+      "authors_or_channels": [
+        "Oliver Sacks"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2007",
+      "url": "https://en.wikipedia.org/wiki/Musicophilia",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Includes the case of Tony Cicoria, who acquired a sudden musical obsession after being struck by lightning.",
+      "key_concepts": [
+        "acquired musicality",
+        "Cicoria"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-taylor-stroke-of-insight",
+      "title": "My Stroke of Insight: A Brain Scientist's Personal Journey",
+      "type": "book",
+      "authors_or_channels": [
+        "Jill Bolte Taylor"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2008",
+      "url": "https://en.wikipedia.org/wiki/My_Stroke_of_Insight",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "witness_testimony",
+      "core_questions": [
+        "afterlife",
+        "purpose-of-life"
+      ],
+      "summary": "Harvard neuroanatomist Taylor describes a left-hemisphere hemorrhage in 1996 that produced boundless 'oneness' and bliss.",
+      "key_concepts": [
+        "left/right hemisphere",
+        "nirvana state"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": "Hemispheric dichotomy is popular simplification; neuroscientists disagree with strong lateralization claims."
+    },
+    {
+      "id": "src-cm-taylor-ted",
+      "title": "My Stroke of Insight (TED Talk)",
+      "type": "lecture_series",
+      "authors_or_channels": [
+        "Jill Bolte Taylor"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2008",
+      "url": "https://www.ted.com/talks/jill_bolte_taylor_my_stroke_of_insight",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "witness_testimony",
+      "core_questions": [
+        "afterlife",
+        "purpose-of-life"
+      ],
+      "summary": "Widely viewed talk narrating her stroke experience.",
+      "key_concepts": [
+        "TED",
+        "stroke"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-penfield-mystery-of-mind",
+      "title": "The Mystery of the Mind: A Critical Study of Consciousness and the Human Brain",
+      "type": "book",
+      "authors_or_channels": [
+        "Wilder Penfield"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1975",
+      "url": "https://en.wikipedia.org/wiki/Wilder_Penfield",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "afterlife",
+        "purpose-of-life"
+      ],
+      "summary": "The Montreal neurosurgeon concludes after decades of cortical stimulation that the mind cannot be fully explained by brain action and endorses dualism.",
+      "key_concepts": [
+        "dualism",
+        "cortical stimulation",
+        "interpretive cortex"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": "Dualism is a minority position; Penfield's 'memory replay' interpretation was later revised."
+    },
+    {
+      "id": "src-cm-penfield-cerebral-cortex",
+      "title": "Penfield & Rasmussen - The Cerebral Cortex of Man",
+      "type": "book",
+      "authors_or_channels": [
+        "Wilder Penfield",
+        "Theodore Rasmussen"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1950",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Foundational maps of the motor and sensory homunculus from awake cortical stimulation.",
+      "key_concepts": [
+        "homunculus",
+        "experiential responses"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-sperry-split-brain",
+      "title": "Some effects of disconnecting the cerebral hemispheres (Nobel lecture)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Roger W. Sperry"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1982 (Nobel lecture 1981)",
+      "url": "https://doi.org/10.1126/science.7112125",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Sperry's Nobel work on split-brain patients demonstrating independent processing in each hemisphere.",
+      "key_concepts": [
+        "corpus callosotomy",
+        "hemispheric specialization"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-gazzaniga-social-brain",
+      "title": "The Social Brain / Human: The Science Behind What Makes Us Unique",
+      "type": "book",
+      "authors_or_channels": [
+        "Michael S. Gazzaniga"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1985",
+      "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Gazzaniga's 'interpreter' module account of unified self-narrative arising from modular brain.",
+      "key_concepts": [
+        "left-brain interpreter",
+        "modular mind"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-mcgilchrist-master-emissary",
+      "title": "The Master and His Emissary: The Divided Brain and the Making of the Western World",
+      "type": "book",
+      "authors_or_channels": [
+        "Iain McGilchrist"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2009",
+      "url": "https://en.wikipedia.org/wiki/The_Master_and_His_Emissary",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life",
+        "civilization-management"
+      ],
+      "summary": "Psychiatrist McGilchrist argues hemispheric attention styles shape cultural history, with the right hemisphere disclosing a living cosmos.",
+      "key_concepts": [
+        "hemisphere hypothesis",
+        "Western culture",
+        "attention"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": "Neuroscientists dispute simple lateralization of cultural traits."
+    },
+    {
+      "id": "src-cm-mcgilchrist-matter-things",
+      "title": "The Matter with Things",
+      "type": "book",
+      "authors_or_channels": [
+        "Iain McGilchrist"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2021",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life"
+      ],
+      "summary": "Two-volume metaphysical extension challenging reductionism and defending a conscious, purposive cosmos.",
+      "key_concepts": [
+        "purposive cosmos",
+        "hemisphere"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-split-brain",
+      "title": "Lateralization of brain function (split-brain overview)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Lateralization_of_brain_function",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Overview of lateralization and split-brain findings.",
+      "key_concepts": [
+        "lateralization"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-filter-theory-james",
+      "title": "Human Immortality: Two Supposed Objections to the Doctrine",
+      "type": "book",
+      "authors_or_channels": [
+        "William James"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1898",
+      "url": "https://en.wikipedia.org/wiki/William_James",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "afterlife"
+      ],
+      "summary": "James's transmission/filter theory proposing that the brain permits rather than produces consciousness.",
+      "key_concepts": [
+        "filter theory",
+        "transmission theory"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": "Philosophical, not empirical."
+    },
+    {
+      "id": "src-cm-kelly-irreducible-mind",
+      "title": "Irreducible Mind: Toward a Psychology for the 21st Century",
+      "type": "book",
+      "authors_or_channels": [
+        "Edward Kelly",
+        "Emily Williams Kelly",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2007",
+      "url": "https://en.wikipedia.org/wiki/Irreducible_Mind",
+      "url_verified": true,
+      "level2_subject_id": "neuro-mind-brain",
+      "secondary_domains": [
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "afterlife",
+        "purpose-of-life"
+      ],
+      "summary": "Revives F.W.H. Myers's model of a subliminal self and argues that brain-based theories fail to explain memory, psi and mystical states.",
+      "key_concepts": [
+        "Myers",
+        "subliminal self",
+        "filter"
+      ],
+      "notable_cross_links": [
+        "Near-death experience",
+        "Filter/transmission theory of mind",
+        "Bohm implicate order"
+      ],
+      "controversies_or_caveats": "Criticised as inconclusive and dualist."
+    },
+    {
+      "id": "src-cm-godfrey-smith-other-minds",
+      "title": "Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness",
+      "type": "book",
+      "authors_or_channels": [
+        "Peter Godfrey-Smith"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2016",
+      "url": "https://en.wikipedia.org/wiki/Peter_Godfrey-Smith",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "earth-history"
+      ],
+      "summary": "Philosopher-diver Godfrey-Smith argues cephalopod minds evolved independently of vertebrates, representing an 'alien intelligence' on Earth.",
+      "key_concepts": [
+        "cephalopod intelligence",
+        "independent origin of mind"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-godfrey-smith-metazoa",
+      "title": "Metazoa: Animal Life and the Birth of the Mind",
+      "type": "book",
+      "authors_or_channels": [
+        "Peter Godfrey-Smith"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2020",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "purpose-of-life"
+      ],
+      "summary": "Follows the evolution of subjective experience from early animals to modern brains.",
+      "key_concepts": [
+        "origin of experience",
+        "Cambrian"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-cephalopod-intelligence",
+      "title": "Cephalopod intelligence",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Cephalopod_intelligence",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Overview of octopus problem-solving, tool use and cognition.",
+      "key_concepts": [
+        "octopus",
+        "distributed neurons"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-dewaal-smart-enough",
+      "title": "Are We Smart Enough to Know How Smart Animals Are?",
+      "type": "book",
+      "authors_or_channels": [
+        "Frans de Waal"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2016",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "human-history"
+      ],
+      "summary": "De Waal critiques anthropocentric tests and surveys evidence for animal cognition, empathy and culture.",
+      "key_concepts": [
+        "anthropodenial",
+        "evolutionary cognition"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-yong-immense-world",
+      "title": "An Immense World: How Animal Senses Reveal the Hidden Realms Around Us",
+      "type": "book",
+      "authors_or_channels": [
+        "Ed Yong"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2022",
+      "url": "https://en.wikipedia.org/wiki/An_Immense_World",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Yong popularises Jakob von Uexküll's Umwelt concept, surveying electric, magnetic, echolocation and other senses unavailable to humans.",
+      "key_concepts": [
+        "Umwelt",
+        "magnetoreception",
+        "sensory ecology"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-cambridge-declaration",
+      "title": "Cambridge Declaration on Consciousness",
+      "type": "declassified_doc",
+      "authors_or_channels": [
+        "Low, Edelman, Koch, et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2012",
+      "url": "https://en.wikipedia.org/wiki/Cambridge_Declaration_on_Consciousness",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Neuroscientists declare that non-human animals including birds and octopuses possess neurological substrates of conscious states.",
+      "key_concepts": [
+        "animal consciousness"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-ny-declaration-animal-consciousness",
+      "title": "New York Declaration on Animal Consciousness",
+      "type": "declassified_doc",
+      "authors_or_channels": [
+        "Jonathan Birch",
+        "Kristin Andrews",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2024",
+      "url": "https://en.wikipedia.org/wiki/New_York_Declaration_on_Animal_Consciousness",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Declaration supporting a realistic possibility of consciousness in vertebrates and many invertebrates.",
+      "key_concepts": [
+        "precautionary approach"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-lilly-man-dolphin",
+      "title": "Man and Dolphin",
+      "type": "book",
+      "authors_or_channels": [
+        "John C. Lilly"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1961",
+      "url": "https://en.wikipedia.org/wiki/John_C._Lilly",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "04-contact-abduction",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "other-civilizations",
+        "purpose-of-life"
+      ],
+      "summary": "Lilly proposes that dolphins have language-level intelligence, forming a basis for interspecies communication and SETI analogies.",
+      "key_concepts": [
+        "cetacean language",
+        "interspecies communication"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": "His later LSD/isolation experiments and claims of dolphin language were discredited; Margaret Howe Lovatt's controversial 1965 experiment."
+    },
+    {
+      "id": "src-cm-lilly-mind-of-dolphin",
+      "title": "The Mind of the Dolphin: A Nonhuman Intelligence",
+      "type": "book",
+      "authors_or_channels": [
+        "John C. Lilly"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1967",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "other-civilizations",
+        "purpose-of-life"
+      ],
+      "summary": "Lilly argues dolphin brains could be larger than humans' and capable of rich communication.",
+      "key_concepts": [
+        "encephalization",
+        "language"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": "Dolphin language not demonstrated."
+    },
+    {
+      "id": "src-cm-lilly-wikipedia",
+      "title": "Dolphin communication",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Dolphin_communication",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Overview of signature whistles and ongoing research.",
+      "key_concepts": [
+        "signature whistles"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-herzing-wild-dolphin",
+      "title": "Dolphin Diaries: My 25 Years with Spotted Dolphins in the Bahamas",
+      "type": "book",
+      "authors_or_channels": [
+        "Denise L. Herzing"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2011",
+      "url": "https://en.wikipedia.org/wiki/Denise_Herzing",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "witness_testimony",
+      "core_questions": [
+        "other-civilizations",
+        "purpose-of-life"
+      ],
+      "summary": "Herzing's Wild Dolphin Project documents long-term interactions and the CHAT underwater computer translation attempt.",
+      "key_concepts": [
+        "CHAT",
+        "spotted dolphins"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-wild-dolphin-project",
+      "title": "Wild Dolphin Project",
+      "type": "website",
+      "authors_or_channels": [
+        "Denise Herzing",
+        "Wild Dolphin Project"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1985-present",
+      "url": "https://www.wilddolphinproject.org/",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "other-civilizations",
+        "purpose-of-life"
+      ],
+      "summary": "Longest-running underwater dolphin research project observing a community of Atlantic spotted dolphins.",
+      "key_concepts": [
+        "long-term field study"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-sharma-2024-sperm-whale",
+      "title": "Contextual and combinatorial structure in sperm whale vocalisations",
+      "type": "paper",
+      "authors_or_channels": [
+        "Pratyusha Sharma",
+        "Shane Gero",
+        "Daniela Rus",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2024",
+      "url": "https://doi.org/10.1038/s41467-024-47221-8",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "other-civilizations",
+        "purpose-of-life"
+      ],
+      "summary": "Nature Communications paper identifying a 'phonetic alphabet' of rubato and ornamentation in sperm whale codas, from Project CETI.",
+      "key_concepts": [
+        "codas",
+        "phonetic alphabet",
+        "rubato"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": "Does not demonstrate language or semantics."
+    },
+    {
+      "id": "src-cm-project-ceti",
+      "title": "Project CETI (Cetacean Translation Initiative)",
+      "type": "website",
+      "authors_or_channels": [
+        "Project CETI",
+        "David Gruber"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2020-present",
+      "url": "https://www.projectceti.org/",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "other-civilizations",
+        "purpose-of-life"
+      ],
+      "summary": "Interdisciplinary effort using AI to decode sperm whale communication.",
+      "key_concepts": [
+        "machine learning",
+        "codas"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-andreas-2022-sperm-whale-ml",
+      "title": "Towards understanding the communication in sperm whales (Andreas et al.)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Jacob Andreas",
+        "Gasper Begus",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2022",
+      "url": "https://doi.org/10.1016/j.isci.2022.104393",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "other-civilizations"
+      ],
+      "summary": "iScience paper on machine-learning analysis of sperm whale click sequences.",
+      "key_concepts": [
+        "ML decoding"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-sagan-dolphins-seti",
+      "title": "The Cosmic Connection (dolphin chapter)",
+      "type": "book",
+      "authors_or_channels": [
+        "Carl Sagan"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1973",
+      "url": "https://en.wikipedia.org/wiki/The_Cosmic_Connection",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "04-contact-abduction"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "other-civilizations"
+      ],
+      "summary": "Sagan discusses interspecies communication as practice for SETI.",
+      "key_concepts": [
+        "SETI",
+        "interspecies"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-pepperberg-alex",
+      "title": "Alex the parrot",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Alex_(parrot)",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Irene Pepperberg's work showing numeracy and category concepts in an African grey parrot.",
+      "key_concepts": [
+        "parrot cognition"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-umwelt",
+      "title": "Umwelt",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Umwelt",
+      "url_verified": true,
+      "level2_subject_id": "animal-cephalopod-cetacean",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "dimensions-densities"
+      ],
+      "summary": "Jakob von Uexküll's concept of species-specific perceptual worlds.",
+      "key_concepts": [
+        "subjective world",
+        "biosemiotics"
+      ],
+      "notable_cross_links": [
+        "Dolphin SETI",
+        "Non-human intelligence",
+        "Umwelt"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-gagliano-thus-spoke",
+      "title": "Thus Spoke the Plant: A Remarkable Journey of Groundbreaking Scientific Discoveries and Personal Encounters with Plants",
+      "type": "book",
+      "authors_or_channels": [
+        "Monica Gagliano"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2018",
+      "url": "https://en.wikipedia.org/wiki/Monica_Gagliano",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Gagliano reports habituation learning in Mimosa pudica and plant bioacoustics, plus first-person plant-teacher encounters.",
+      "key_concepts": [
+        "Mimosa learning",
+        "plant bioacoustics",
+        "plant teachers"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Replications are mixed; botanists question the learning interpretation."
+    },
+    {
+      "id": "src-cm-gagliano-mimosa-2014",
+      "title": "Experience teaches plants to learn faster and forget slower in environments where it matters",
+      "type": "paper",
+      "authors_or_channels": [
+        "Monica Gagliano",
+        "Michael Renton",
+        "Martial Depczynski",
+        "Stefano Mancuso"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2014",
+      "url": "https://doi.org/10.1007/s00442-013-2873-7",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Oecologia paper reporting Mimosa pudica habituation lasting weeks.",
+      "key_concepts": [
+        "habituation",
+        "Mimosa pudica"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "A 2021 replication-style study found weaker evidence."
+    },
+    {
+      "id": "src-cm-taiz-2020-consciousness",
+      "title": "Plants Neither Possess nor Require Consciousness",
+      "type": "paper",
+      "authors_or_channels": [
+        "Lincoln Taiz",
+        "Daniel Alkon",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2019",
+      "url": "https://doi.org/10.1016/j.tplants.2019.05.008",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Trends in Plant Science rebuttal of plant consciousness and 'plant neurobiology' claims.",
+      "key_concepts": [
+        "plant neurobiology critique",
+        "consciousness criteria"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Plant-neurobiology proponents dispute the standards applied."
+    },
+    {
+      "id": "src-cm-plant-perception",
+      "title": "Plant perception (physiology)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Plant_perception_(physiology)",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Overview of plant signalling, tropisms, and the plant neurobiology debate.",
+      "key_concepts": [
+        "tropism",
+        "signalling"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-simard-mother-tree",
+      "title": "Finding the Mother Tree: Discovering the Wisdom of the Forest",
+      "type": "book",
+      "authors_or_channels": [
+        "Suzanne Simard"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2021",
+      "url": "https://en.wikipedia.org/wiki/Suzanne_Simard",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "earth-history"
+      ],
+      "summary": "Simard describes mycorrhizal 'wood wide web' networks and 'mother trees' sharing carbon with seedlings.",
+      "key_concepts": [
+        "mother trees",
+        "mycorrhizal networks",
+        "carbon transfer"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Karst et al. 2023 argue claims outpace evidence."
+    },
+    {
+      "id": "src-cm-simard-1997-nature",
+      "title": "Net transfer of carbon between ectomycorrhizal tree species in the field",
+      "type": "paper",
+      "authors_or_channels": [
+        "Suzanne W. Simard",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1997",
+      "url": "https://doi.org/10.1038/41557",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "purpose-of-life"
+      ],
+      "summary": "Landmark Nature paper reporting carbon transfer between birch and Douglas fir.",
+      "key_concepts": [
+        "isotope tracing",
+        "wood wide web"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Later work questions ecological significance."
+    },
+    {
+      "id": "src-cm-karst-2023-nee",
+      "title": "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests",
+      "type": "paper",
+      "authors_or_channels": [
+        "Justine Karst",
+        "Melanie Jones",
+        "Jason Hoeksema"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2023",
+      "url": "https://doi.org/10.1038/s41559-023-01986-1",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Nature Ecology & Evolution critique arguing evidence for mother-tree resource-sharing and kin-recognition is overstated.",
+      "key_concepts": [
+        "citation bias",
+        "CMN critique"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Simard and collaborators dispute its framing."
+    },
+    {
+      "id": "src-cm-mancuso-brilliant-green",
+      "title": "Brilliant Green: The Surprising History and Science of Plant Intelligence",
+      "type": "book",
+      "authors_or_channels": [
+        "Stefano Mancuso",
+        "Alessandra Viola"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2015",
+      "url": "https://en.wikipedia.org/wiki/Stefano_Mancuso",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Mancuso argues plants possess distributed intelligence and should be granted rights.",
+      "key_concepts": [
+        "plant intelligence",
+        "root brain"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Disputed by the Taiz group."
+    },
+    {
+      "id": "src-cm-backster-primary-perception",
+      "title": "Primary Perception: Biocommunication with Plants, Living Foods, and Human Cells",
+      "type": "book",
+      "authors_or_channels": [
+        "Cleve Backster"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2003",
+      "url": "https://en.wikipedia.org/wiki/Cleve_Backster",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Backster, a CIA-trained polygraph examiner, reports galvanometer responses in plants to threats to nearby organisms (1966).",
+      "key_concepts": [
+        "Backster effect",
+        "primary perception"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Horowitz et al. (1975) and Kmetz (1978) failed to replicate; Mythbusters tests inconclusive."
+    },
+    {
+      "id": "src-cm-tompkins-secret-life",
+      "title": "The Secret Life of Plants",
+      "type": "book",
+      "authors_or_channels": [
+        "Peter Tompkins",
+        "Christopher Bird"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1973",
+      "url": "https://en.wikipedia.org/wiki/The_Secret_Life_of_Plants",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Popular bestseller promoting plant sentience, Backster's work and Findhorn.",
+      "key_concepts": [
+        "plant sentience",
+        "Findhorn"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Claims largely not replicated."
+    },
+    {
+      "id": "src-cm-horowitz-backster-replication",
+      "title": "Plant 'primary perception': electrophysiological unresponsiveness to brine shrimp killing",
+      "type": "paper",
+      "authors_or_channels": [
+        "Kenneth A. Horowitz",
+        "Donald C. Lewis",
+        "Edgar L. Gasteiger"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1975",
+      "url": "https://doi.org/10.1126/science.189.4201.478",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Science paper failing to replicate Backster's plant-electrical reactions.",
+      "key_concepts": [
+        "failed replication"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-lovelock-gaia",
+      "title": "Gaia: A New Look at Life on Earth",
+      "type": "book",
+      "authors_or_channels": [
+        "James Lovelock"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1979",
+      "url": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "purpose-of-life"
+      ],
+      "summary": "Presents Earth as a self-regulating system in which life maintains habitable conditions.",
+      "key_concepts": [
+        "Gaia",
+        "homeostasis",
+        "Daisyworld"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Earth-system scientists treat 'strong Gaia' (teleology) as untenable but accept coupled feedbacks."
+    },
+    {
+      "id": "src-cm-margulis-symbiotic-planet",
+      "title": "Symbiotic Planet: A New Look at Evolution",
+      "type": "book",
+      "authors_or_channels": [
+        "Lynn Margulis"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1998",
+      "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Margulis argues symbiogenesis and microbial networks drive evolution and planetary regulation (Gaia as tough bacteria).",
+      "key_concepts": [
+        "symbiogenesis",
+        "endosymbiosis"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-lovelock-margulis-1974",
+      "title": "Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis",
+      "type": "paper",
+      "authors_or_channels": [
+        "James E. Lovelock",
+        "Lynn Margulis"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1974",
+      "url": "https://doi.org/10.3402/tellusa.v26i1-2.9731",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "First joint scientific statement of the Gaia hypothesis in Tellus.",
+      "key_concepts": [
+        "atmospheric homeostasis"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-watson-lovelock-daisyworld",
+      "title": "Biological homeostasis of the global environment: the parable of Daisyworld",
+      "type": "paper",
+      "authors_or_channels": [
+        "Andrew J. Watson",
+        "James E. Lovelock"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1983",
+      "url": "https://doi.org/10.3402/tellusb.v35i4.14616",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Model demonstrating planetary temperature regulation from simple life-environment feedbacks.",
+      "key_concepts": [
+        "Daisyworld",
+        "feedback"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-kirchner-gaia",
+      "title": "The Gaia hypotheses: Are they testable? Are they useful?",
+      "type": "paper",
+      "authors_or_channels": [
+        "James W. Kirchner"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2002",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Critical classification of Gaia hypotheses from weak to strong.",
+      "key_concepts": [
+        "testability"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-gaia-wikipedia",
+      "title": "Gaia hypothesis (overview)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "Overview and critical reception.",
+      "key_concepts": [
+        "Gaia",
+        "CLAW hypothesis"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-wood-wide-web",
+      "title": "Mycorrhizal network (common mycorrhizal networks)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Mycorrhizal_network",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Overview of CMN.",
+      "key_concepts": [
+        "mycorrhiza"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-slime-mold-intelligence",
+      "title": "Physarum polycephalum (slime mold problem solving)",
+      "type": "website",
+      "authors_or_channels": [
+        "Wikipedia contributors"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "accessed 2026",
+      "url": "https://en.wikipedia.org/wiki/Physarum_polycephalum",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Slime mold maze-solving and network design as brainless cognition.",
+      "key_concepts": [
+        "Tokyo rail network"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-sheldrake-entangled-life",
+      "title": "Entangled Life: How Fungi Make Our Worlds",
+      "type": "book",
+      "authors_or_channels": [
+        "Merlin Sheldrake"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2020",
+      "url": "https://en.wikipedia.org/wiki/Entangled_Life",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "earth-history"
+      ],
+      "summary": "Merlin Sheldrake explores fungal networks, mycelial computation and psychedelics.",
+      "key_concepts": [
+        "mycelium",
+        "fungal cognition"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": null
+    },
+    {
+      "id": "src-cm-buhner-plant-intelligence",
+      "title": "Plant Intelligence and the Imaginal Realm",
+      "type": "book",
+      "authors_or_channels": [
+        "Stephen Harrod Buhner"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2014",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Harrod_Buhner",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Herbalist Buhner argues for plant intelligence and Goethean perception.",
+      "key_concepts": [
+        "Goethean science",
+        "plant teachers"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Non-academic."
+    },
+    {
+      "id": "src-cm-strassman-dmt",
+      "title": "DMT: The Spirit Molecule",
+      "type": "book",
+      "authors_or_channels": [
+        "Rick Strassman"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2001",
+      "url": "https://en.wikipedia.org/wiki/Rick_Strassman",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "entheogenic_report",
+      "core_questions": [
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "UNM DMT trials reporting entity encounters; bridges plant-chemistry and non-human minds.",
+      "key_concepts": [
+        "DMT entities"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Subjective reports only."
+    },
+    {
+      "id": "src-cm-narby-cosmic-serpent",
+      "title": "The Cosmic Serpent: DNA and the Origins of Knowledge",
+      "type": "book",
+      "authors_or_channels": [
+        "Jeremy Narby"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1998",
+      "url": "https://en.wikipedia.org/wiki/Jeremy_Narby",
+      "url_verified": true,
+      "level2_subject_id": "plant-fungal-gaia",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "entheogenic_report",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Anthropologist Narby proposes DNA is the source of shamanic ayahuasca knowledge about plants.",
+      "key_concepts": [
+        "ayahuasca",
+        "DNA serpent"
+      ],
+      "notable_cross_links": [
+        "Ayahuasca plant teachers",
+        "Gaia consciousness",
+        "Panpsychism"
+      ],
+      "controversies_or_caveats": "Speculative."
+    }
+  ],
+  "seed_entities": [
+    {
+      "id": "ent-cm-velikovsky",
+      "name": "Immanuel Velikovsky",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Velikovsky"
+      ],
+      "primary_sources": [
+        "src-cm-worlds-in-collision",
+        "src-cm-earth-in-upheaval",
+        "src-cm-velikovsky-wikipedia",
+        "src-cm-velikovsky-affair"
+      ],
+      "brief_description": "Russian-born psychoanalyst whose catastrophist reading of myth and scripture posited Venus's cometary near-collisions with Earth; rejected by astronomers."
+    },
+    {
+      "id": "ent-cm-hapgood",
+      "name": "Charles Hapgood",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Charles Hutchins Hapgood"
+      ],
+      "primary_sources": [
+        "src-cm-earths-shifting-crust",
+        "src-cm-path-of-the-pole",
+        "src-cm-maps-ancient-sea-kings"
+      ],
+      "brief_description": "American historian of science who proposed earth-crust displacement and ancient pre-glacial maps; Einstein wrote a foreword to his 1958 book."
+    },
+    {
+      "id": "ent-cm-milankovitch",
+      "name": "Milutin Milankovitch",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Milutin Milanković"
+      ],
+      "primary_sources": [
+        "src-cm-milankovitch-cycles",
+        "src-cm-milankovitch-canon",
+        "src-cm-hays-imbrie-shackleton-1976"
+      ],
+      "brief_description": "Serbian geophysicist whose orbital-forcing theory of ice ages was vindicated by deep-sea cores."
+    },
+    {
+      "id": "ent-cm-laviolette",
+      "name": "Paul A. LaViolette",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Paul LaViolette"
+      ],
+      "primary_sources": [
+        "src-cm-earth-under-fire",
+        "src-cm-laviolette-wikipedia"
+      ],
+      "brief_description": "Systems scientist who proposes recurring galactic-core superwaves as drivers of ice-age transitions; fringe."
+    },
+    {
+      "id": "ent-cm-chizhevsky",
+      "name": "Alexander Chizhevsky",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Aleksandr Leonidovich Chizhevsky"
+      ],
+      "primary_sources": [
+        "src-cm-chizhevsky-wikipedia",
+        "src-cm-chizhevsky-physical-factors",
+        "src-cm-solar-cycle"
+      ],
+      "brief_description": "Russian biophysicist who founded heliobiology and linked solar cycles to epidemics, wars and revolutions."
+    },
+    {
+      "id": "ent-cm-carl-sagan",
+      "name": "Carl Sagan",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Sagan"
+      ],
+      "primary_sources": [
+        "src-cm-scientists-confront-velikovsky",
+        "src-cm-velikovsky-affair",
+        "src-cm-sagan-dolphins-seti"
+      ],
+      "brief_description": "Astronomer who delivered the definitive 1974 AAAS critique of Velikovsky and wrote on interspecies communication and SETI."
+    },
+    {
+      "id": "ent-cm-laschamp-excursion",
+      "name": "Laschamp Excursion / Adams Event",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Laschamp event",
+        "Adams Event",
+        "42,000 BP geomagnetic excursion"
+      ],
+      "primary_sources": [
+        "src-cm-cooper-2021-laschamp",
+        "src-cm-laschamp-event",
+        "src-cm-geomagnetic-reversal"
+      ],
+      "brief_description": "Brief geomagnetic field collapse c. 42 ka, proposed by Cooper et al. 2021 to have driven global climate and ecological upheaval."
+    },
+    {
+      "id": "ent-cm-carrington-event",
+      "name": "Carrington Event",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Solar storm of 1859"
+      ],
+      "primary_sources": [
+        "src-cm-carrington-event",
+        "src-cm-carrington-1859-paper"
+      ],
+      "brief_description": "The most intense recorded geomagnetic storm, September 1859."
+    },
+    {
+      "id": "ent-cm-miyake-events",
+      "name": "Miyake Events",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "774-775 CE radiocarbon spike",
+        "Extreme solar particle events"
+      ],
+      "primary_sources": [
+        "src-cm-miyake-events",
+        "src-cm-miyake-2012-nature",
+        "src-cm-superflares-sun-like-stars"
+      ],
+      "brief_description": "Abrupt cosmic-ray radiocarbon increases recorded in tree rings, likely from extreme solar storms."
+    },
+    {
+      "id": "ent-cm-ben-davidson",
+      "name": "Ben Davidson (Suspicious0bservers)",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Suspicious Observers",
+        "S0"
+      ],
+      "primary_sources": [
+        "src-cm-suspicious0bservers",
+        "src-cm-davidson-pole-shift-book"
+      ],
+      "brief_description": "Space-weather commentator promoting a magnetic-excursion/solar-micronova thesis; claims not accepted by mainstream geophysics."
+    },
+    {
+      "id": "ent-cm-douglas-vogt",
+      "name": "Douglas Vogt",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Diehold Foundation founder"
+      ],
+      "primary_sources": [
+        "src-cm-vogt-diehold",
+        "src-cm-micronova-astrophysics"
+      ],
+      "brief_description": "Self-published author of a solar micronova and ancient-warning-monument thesis."
+    },
+    {
+      "id": "ent-cm-schwaller-de-lubicz",
+      "name": "R. A. Schwaller de Lubicz",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Schwaller",
+        "Aor"
+      ],
+      "primary_sources": [
+        "src-cm-schwaller-temple-man",
+        "src-cm-schwaller-sacred-science"
+      ],
+      "brief_description": "Alsatian esoteric Egyptologist advancing symbolist readings of Luxor and an older Sphinx."
+    },
+    {
+      "id": "ent-cm-john-anthony-west",
+      "name": "John Anthony West",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "J. A. West"
+      ],
+      "primary_sources": [
+        "src-cm-west-serpent-sky",
+        "src-cm-schoch-sphinx"
+      ],
+      "brief_description": "Egyptology gadfly who popularised Schwaller and the water-erosion Sphinx redating."
+    },
+    {
+      "id": "ent-cm-robert-bauval",
+      "name": "Robert Bauval",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Bauval"
+      ],
+      "primary_sources": [
+        "src-cm-orion-mystery"
+      ],
+      "brief_description": "Author of the Orion Correlation Theory linking Giza to Orion's Belt."
+    },
+    {
+      "id": "ent-cm-graham-hancock",
+      "name": "Graham Hancock",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Hancock"
+      ],
+      "primary_sources": [
+        "src-cm-hancock-fingerprints",
+        "src-cm-hancock-magicians-gods",
+        "src-cm-younger-dryas-impact"
+      ],
+      "brief_description": "Popular author of lost-civilization and cataclysm narratives."
+    },
+    {
+      "id": "ent-cm-anthony-aveni",
+      "name": "Anthony Aveni",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Aveni"
+      ],
+      "primary_sources": [
+        "src-cm-aveni-skywatchers",
+        "src-cm-aveni-end-of-time"
+      ],
+      "brief_description": "Colgate archaeoastronomer, authority on Mesoamerican calendars."
+    },
+    {
+      "id": "ent-cm-david-stuart",
+      "name": "David Stuart",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Stuart"
+      ],
+      "primary_sources": [
+        "src-cm-stuart-order-of-days",
+        "src-cm-long-count"
+      ],
+      "brief_description": "Maya epigrapher who clarified Long Count inscriptions including Tortuguero Monument 6."
+    },
+    {
+      "id": "ent-cm-long-count",
+      "name": "Mesoamerican Long Count",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "13.0.0.0.0",
+        "baktun cycle"
+      ],
+      "primary_sources": [
+        "src-cm-long-count",
+        "src-cm-2012-phenomenon",
+        "src-cm-jenkins-maya-cosmogenesis"
+      ],
+      "brief_description": "Maya linear day-count; 13.0.0.0.0 fell on 21 Dec 2012."
+    },
+    {
+      "id": "ent-cm-axial-precession",
+      "name": "Axial Precession / Great Year",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Platonic Year",
+        "Precession of the equinoxes"
+      ],
+      "primary_sources": [
+        "src-cm-precession-equinoxes",
+        "src-cm-hamlets-mill",
+        "src-cm-great-year-platonic",
+        "src-cm-sri-yukteswar-holy-science"
+      ],
+      "brief_description": "~25,772-year wobble of Earth's axis underlying 'ages' schemes."
+    },
+    {
+      "id": "ent-cm-darold-treffert",
+      "name": "Darold Treffert",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Darold A. Treffert"
+      ],
+      "primary_sources": [
+        "src-cm-treffert-islands-of-genius",
+        "src-cm-treffert-extraordinary-people",
+        "src-cm-savant-syndrome"
+      ],
+      "brief_description": "Wisconsin psychiatrist, leading savant syndrome researcher and advisor for Rain Man."
+    },
+    {
+      "id": "ent-cm-savant-syndrome",
+      "name": "Savant Syndrome (congenital, acquired, sudden)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Genius after brain injury"
+      ],
+      "primary_sources": [
+        "src-cm-savant-syndrome",
+        "src-cm-treffert-islands-of-genius",
+        "src-cm-snyder-savant-skills",
+        "src-cm-kim-peek",
+        "src-cm-tammet-born-blue-day"
+      ],
+      "brief_description": "Rare condition with extraordinary islands of skill, sometimes emerging after injury."
+    },
+    {
+      "id": "ent-cm-ian-stevenson",
+      "name": "Ian Stevenson",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Stevenson"
+      ],
+      "primary_sources": [
+        "src-cm-stevenson-xenoglossy",
+        "src-cm-stevenson-unlearned-language",
+        "src-cm-tucker-life-before-life"
+      ],
+      "brief_description": "University of Virginia psychiatrist who investigated children's past-life memories and xenoglossy."
+    },
+    {
+      "id": "ent-cm-sarah-thomason",
+      "name": "Sarah Thomason",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Sarah G. Thomason"
+      ],
+      "primary_sources": [
+        "src-cm-thomason-xenoglossy-critique"
+      ],
+      "brief_description": "Linguist who evaluated Stevenson's xenoglossy cases and found them wanting."
+    },
+    {
+      "id": "ent-cm-guy-lyon-playfair",
+      "name": "Guy Lyon Playfair",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Playfair"
+      ],
+      "primary_sources": [
+        "src-cm-playfair-twin-telepathy"
+      ],
+      "brief_description": "British author on twin telepathy and poltergeists."
+    },
+    {
+      "id": "ent-cm-rupert-sheldrake",
+      "name": "Rupert Sheldrake",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Sheldrake"
+      ],
+      "primary_sources": [
+        "src-cm-sheldrake-new-science-life",
+        "src-cm-sheldrake-presence-past",
+        "src-cm-sheldrake-dogs",
+        "src-cm-sheldrake-seven-experiments",
+        "src-cm-sheldrake-science-delusion",
+        "src-cm-sheldrake-wikipedia"
+      ],
+      "brief_description": "Biologist proponent of morphic resonance."
+    },
+    {
+      "id": "ent-cm-morphic-resonance",
+      "name": "Morphic Resonance / Morphic Fields",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Formative causation"
+      ],
+      "primary_sources": [
+        "src-cm-sheldrake-new-science-life",
+        "src-cm-sheldrake-wikipedia"
+      ],
+      "brief_description": "Hypothesis of non-local, cumulative collective memory in nature."
+    },
+    {
+      "id": "ent-cm-richard-wiseman",
+      "name": "Richard Wiseman",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Wiseman"
+      ],
+      "primary_sources": [
+        "src-cm-wiseman-jaytee"
+      ],
+      "brief_description": "Psychologist and leading skeptical tester of psi claims."
+    },
+    {
+      "id": "ent-cm-diane-powell",
+      "name": "Diane Hennacy Powell",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Diane Powell"
+      ],
+      "primary_sources": [
+        "src-cm-powell-esp-enigma",
+        "src-cm-telepathy-tapes"
+      ],
+      "brief_description": "Psychiatrist who claims telepathy in some autistic persons."
+    },
+    {
+      "id": "ent-cm-oliver-sacks",
+      "name": "Oliver Sacks",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Sacks"
+      ],
+      "primary_sources": [
+        "src-cm-sacks-man-mistook",
+        "src-cm-sacks-hallucinations",
+        "src-cm-sacks-musicophilia"
+      ],
+      "brief_description": "Neurologist-author of clinical case narratives."
+    },
+    {
+      "id": "ent-cm-jill-bolte-taylor",
+      "name": "Jill Bolte Taylor",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Jill Taylor"
+      ],
+      "primary_sources": [
+        "src-cm-taylor-stroke-of-insight",
+        "src-cm-taylor-ted"
+      ],
+      "brief_description": "Neuroanatomist whose stroke narrative describes right-hemisphere oneness."
+    },
+    {
+      "id": "ent-cm-wilder-penfield",
+      "name": "Wilder Penfield",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Penfield"
+      ],
+      "primary_sources": [
+        "src-cm-penfield-mystery-of-mind",
+        "src-cm-penfield-cerebral-cortex"
+      ],
+      "brief_description": "Canadian-American neurosurgeon who mapped cortex and endorsed dualism."
+    },
+    {
+      "id": "ent-cm-roger-sperry",
+      "name": "Roger Sperry",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Sperry"
+      ],
+      "primary_sources": [
+        "src-cm-sperry-split-brain",
+        "src-cm-split-brain"
+      ],
+      "brief_description": "Nobel-winning split-brain neuroscientist."
+    },
+    {
+      "id": "ent-cm-michael-gazzaniga",
+      "name": "Michael Gazzaniga",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Gazzaniga"
+      ],
+      "primary_sources": [
+        "src-cm-gazzaniga-social-brain",
+        "src-cm-split-brain"
+      ],
+      "brief_description": "Neuroscientist, 'left-brain interpreter' proponent."
+    },
+    {
+      "id": "ent-cm-iain-mcgilchrist",
+      "name": "Iain McGilchrist",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "McGilchrist"
+      ],
+      "primary_sources": [
+        "src-cm-mcgilchrist-master-emissary",
+        "src-cm-mcgilchrist-matter-things"
+      ],
+      "brief_description": "Psychiatrist-philosopher of the divided brain."
+    },
+    {
+      "id": "ent-cm-filter-theory",
+      "name": "Filter / Transmission Theory of Mind",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Myers-James filter model"
+      ],
+      "primary_sources": [
+        "src-cm-filter-theory-james",
+        "src-cm-kelly-irreducible-mind",
+        "src-cm-penfield-mystery-of-mind"
+      ],
+      "brief_description": "Brain as receiver or filter of a larger consciousness."
+    },
+    {
+      "id": "ent-cm-peter-godfrey-smith",
+      "name": "Peter Godfrey-Smith",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Godfrey-Smith"
+      ],
+      "primary_sources": [
+        "src-cm-godfrey-smith-other-minds",
+        "src-cm-godfrey-smith-metazoa"
+      ],
+      "brief_description": "Philosopher of biology on octopus minds."
+    },
+    {
+      "id": "ent-cm-frans-de-waal",
+      "name": "Frans de Waal",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "de Waal"
+      ],
+      "primary_sources": [
+        "src-cm-dewaal-smart-enough"
+      ],
+      "brief_description": "Primatologist of animal cognition."
+    },
+    {
+      "id": "ent-cm-ed-yong",
+      "name": "Ed Yong",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Yong"
+      ],
+      "primary_sources": [
+        "src-cm-yong-immense-world",
+        "src-cm-umwelt"
+      ],
+      "brief_description": "Science journalist on animal senses."
+    },
+    {
+      "id": "ent-cm-cephalopod-mind",
+      "name": "Cephalopod Mind",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Octopus intelligence"
+      ],
+      "primary_sources": [
+        "src-cm-godfrey-smith-other-minds",
+        "src-cm-cephalopod-intelligence"
+      ],
+      "brief_description": "Independently evolved invertebrate intelligence."
+    },
+    {
+      "id": "ent-cm-monica-gagliano",
+      "name": "Monica Gagliano",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Gagliano"
+      ],
+      "primary_sources": [
+        "src-cm-gagliano-thus-spoke",
+        "src-cm-gagliano-mimosa-2014"
+      ],
+      "brief_description": "Ecologist studying plant learning and bioacoustics."
+    },
+    {
+      "id": "ent-cm-lincoln-taiz",
+      "name": "Lincoln Taiz",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Taiz et al."
+      ],
+      "primary_sources": [
+        "src-cm-taiz-2020-consciousness"
+      ],
+      "brief_description": "Plant physiologist lead author of the critique of plant consciousness claims."
+    },
+    {
+      "id": "ent-cm-suzanne-simard",
+      "name": "Suzanne Simard",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Simard"
+      ],
+      "primary_sources": [
+        "src-cm-simard-mother-tree",
+        "src-cm-simard-1997-nature"
+      ],
+      "brief_description": "Forest ecologist of mycorrhizal networks."
+    },
+    {
+      "id": "ent-cm-justine-karst",
+      "name": "Justine Karst",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Karst"
+      ],
+      "primary_sources": [
+        "src-cm-karst-2023-nee"
+      ],
+      "brief_description": "Ecologist who led the 2023 critique of CMN claims."
+    },
+    {
+      "id": "ent-cm-stefano-mancuso",
+      "name": "Stefano Mancuso",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Mancuso"
+      ],
+      "primary_sources": [
+        "src-cm-mancuso-brilliant-green"
+      ],
+      "brief_description": "Founder of the International Laboratory of Plant Neurobiology."
+    },
+    {
+      "id": "ent-cm-cleve-backster",
+      "name": "Cleve Backster",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Backster"
+      ],
+      "primary_sources": [
+        "src-cm-backster-primary-perception",
+        "src-cm-tompkins-secret-life",
+        "src-cm-horowitz-backster-replication"
+      ],
+      "brief_description": "Polygraph examiner behind the 'Backster effect.'"
+    },
+    {
+      "id": "ent-cm-john-c-lilly",
+      "name": "John C. Lilly",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Lilly"
+      ],
+      "primary_sources": [
+        "src-cm-lilly-man-dolphin",
+        "src-cm-lilly-mind-of-dolphin",
+        "src-cm-lilly-wikipedia"
+      ],
+      "brief_description": "Neuroscientist and dolphin-communication pioneer."
+    },
+    {
+      "id": "ent-cm-denise-herzing",
+      "name": "Denise Herzing",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Herzing"
+      ],
+      "primary_sources": [
+        "src-cm-herzing-wild-dolphin",
+        "src-cm-wild-dolphin-project"
+      ],
+      "brief_description": "Founder of the Wild Dolphin Project."
+    },
+    {
+      "id": "ent-cm-project-ceti",
+      "name": "Project CETI",
+      "entity_type": "organization",
+      "aliases": [
+        "Cetacean Translation Initiative"
+      ],
+      "primary_sources": [
+        "src-cm-project-ceti",
+        "src-cm-sharma-2024-sperm-whale",
+        "src-cm-andreas-2022-sperm-whale-ml"
+      ],
+      "brief_description": "Initiative decoding sperm whale vocalisations."
+    },
+    {
+      "id": "ent-cm-james-lovelock",
+      "name": "James Lovelock",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Lovelock"
+      ],
+      "primary_sources": [
+        "src-cm-lovelock-gaia",
+        "src-cm-lovelock-margulis-1974",
+        "src-cm-watson-lovelock-daisyworld"
+      ],
+      "brief_description": "Originator of the Gaia hypothesis."
+    },
+    {
+      "id": "ent-cm-lynn-margulis",
+      "name": "Lynn Margulis",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Margulis"
+      ],
+      "primary_sources": [
+        "src-cm-margulis-symbiotic-planet",
+        "src-cm-lovelock-margulis-1974"
+      ],
+      "brief_description": "Symbiogenesis biologist and Gaia co-author."
+    },
+    {
+      "id": "ent-cm-gaia-hypothesis",
+      "name": "Gaia Hypothesis",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Gaia theory",
+        "Earth system self-regulation"
+      ],
+      "primary_sources": [
+        "src-cm-lovelock-gaia",
+        "src-cm-gaia-wikipedia",
+        "src-cm-kirchner-gaia"
+      ],
+      "brief_description": "Earth as self-regulating system of life and environment."
+    },
+    {
+      "id": "ent-cm-mycorrhizal-network",
+      "name": "Common Mycorrhizal Network",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Wood wide web"
+      ],
+      "primary_sources": [
+        "src-cm-wood-wide-web",
+        "src-cm-simard-1997-nature",
+        "src-cm-karst-2023-nee",
+        "src-cm-sheldrake-entangled-life"
+      ],
+      "brief_description": "Fungal links among tree roots."
+    },
+    {
+      "id": "ent-cm-younger-dryas-impact",
+      "name": "Younger Dryas Impact Hypothesis",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "YDIH"
+      ],
+      "primary_sources": [
+        "src-cm-younger-dryas-impact"
+      ],
+      "brief_description": "Proposed cosmic impact c. 12,900 BP."
+    }
+  ],
+  "rabbit_hole_leads": [
+    {
+      "topic": "Laschamp/Adams Event and the megafauna debate",
+      "why_interesting": "Whether the 42 ka field collapse really drove global ecological change is actively debated.",
+      "suggested_next_sources": [
+        "Cooper et al. 2021 and rebuttals",
+        "Panovska et al. GEOMAGIA reconstructions",
+        "Kauri tree-ring chronology"
+      ]
+    },
+    {
+      "topic": "Miyake events and Carrington-scale risk to civilization",
+      "why_interesting": "Tree-ring spikes show extreme solar storms are 10x larger than 1859; relevance to power grids.",
+      "suggested_next_sources": [
+        "Cliver et al. extreme solar events",
+        "Usoskin 2023 review",
+        "Lloyd's 2013 Carrington-scenario report"
+      ]
+    },
+    {
+      "topic": "Velikovsky's Venus predictions vs. NASA data",
+      "why_interesting": "Evaluates the 'successful predictions' (Jupiter radio, hot Venus) claimed by Velikovskians.",
+      "suggested_next_sources": [
+        "Ginenthal critique archives",
+        "Sagan 1974 AAAS transcript",
+        "Mariner 2 data"
+      ]
+    },
+    {
+      "topic": "True polar wander vs. Hapgood crust displacement",
+      "why_interesting": "Real paleomagnetic polar wander research offers the closest mainstream counterpart to Hapgood.",
+      "suggested_next_sources": [
+        "Evans 2003 true polar wander",
+        "Steinberger & Torsvik 2008",
+        "Einstein-Hapgood correspondence"
+      ]
+    },
+    {
+      "topic": "LaViolette superwave vs. astrophysical GRB/cosmic-ray models",
+      "why_interesting": "Test the superwave hypothesis against Ice-core 10Be and nitrate datasets and ordinary explanations.",
+      "suggested_next_sources": [
+        "Ice-core 10Be databases (Greenland/Antarctica)",
+        "Melott gamma-ray burst extinction papers"
+      ]
+    },
+    {
+      "topic": "Xenoglossy case re-evaluation (Jensen, Sharada, Dolores Jackson)",
+      "why_interesting": "Original tapes and later linguistic reanalyses are the key to evaluating Stevenson.",
+      "suggested_next_sources": [
+        "Stevenson 1974/1984 transcripts",
+        "Thomason critiques in Skeptical Inquirer",
+        "Bryan/Wills-Brandon critiques"
+      ]
+    },
+    {
+      "topic": "Acquired savant syndrome and the genetic-memory hypothesis",
+      "why_interesting": "Cases such as Jason Padgett and Orlando Serrell raise the latent-capacity question.",
+      "suggested_next_sources": [
+        "Treffert Wisconsin Medical Society papers",
+        "Snyder TMS replications",
+        "Padgett Struck by Genius"
+      ]
+    },
+    {
+      "topic": "Morphic resonance experimental record",
+      "why_interesting": "Rat-learning, crystallisation, and pet-telepathy trials with proponent/skeptic exchanges.",
+      "suggested_next_sources": [
+        "Sheldrake Jaytee videotapes",
+        "Schlitz/Wiseman staring studies",
+        "Nature 1981 editorial"
+      ]
+    },
+    {
+      "topic": "Facilitated communication and the Telepathy Tapes",
+      "why_interesting": "Controlled tests of spelling-to-communicate methods versus claimed telepathy.",
+      "suggested_next_sources": [
+        "ASHA position on FC",
+        "Autism research critiques of S2C",
+        "Powell commentary"
+      ]
+    },
+    {
+      "topic": "Penfield's dualism vs. modern cortical stimulation",
+      "why_interesting": "Reconstructing his experiential-response data and later interpretation.",
+      "suggested_next_sources": [
+        "Penfield & Perot 1963 Brain",
+        "Ojemann cortical mapping",
+        "Sperry-Eccles-Popper dualism exchanges"
+      ]
+    },
+    {
+      "topic": "Plant cognition: Gagliano vs. Taiz and the Mimosa replications",
+      "why_interesting": "A live methodological dispute with mixed replications.",
+      "suggested_next_sources": [
+        "Markel 2020 Mimosa replication",
+        "Gagliano plant sound papers",
+        "Taiz 2019/2020 rebuttals"
+      ]
+    },
+    {
+      "topic": "Simard/Karst mother-tree dispute",
+      "why_interesting": "How a 1997 Nature result became a popular 'wood wide web' narrative and the 2023 pushback.",
+      "suggested_next_sources": [
+        "Karst et al. 2023 and responses",
+        "Klein et al. 2016 Science",
+        "Beiler 2010 mycorrhizal hubs"
+      ]
+    },
+    {
+      "topic": "Project CETI and the limits of decoding cetacean 'language'",
+      "why_interesting": "Whether sperm whale codas have semantics.",
+      "suggested_next_sources": [
+        "Gero et al. dialect studies",
+        "Earth Species Project",
+        "Herzing CHAT"
+      ]
+    },
+    {
+      "topic": "Gaia hypothesis from Daisyworld to Earth-system science",
+      "why_interesting": "How strong vs. weak Gaia evolved and relates to planetary consciousness narratives.",
+      "suggested_next_sources": [
+        "Kirchner 2002/2003",
+        "Lenton Earth System Science",
+        "Latour Facing Gaia"
+      ]
+    }
+  ]
+}

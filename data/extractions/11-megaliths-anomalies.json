@@ -1,0 +1,2387 @@
+{
+  "domain_id": "11-megaliths-anomalies",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-ma-great-pyramid-giza",
+      "name": "Great Pyramid of Giza (Khufu)",
+      "entity_type": "location",
+      "aliases": [
+        "Pyramid of Khufu",
+        "Akhet-Khufu",
+        "Cheops Pyramid",
+        "ScanPyramids Big Void"
+      ],
+      "origin_or_realm": "Giza Plateau, Egypt (Fourth Dynasty Old Kingdom, c. 2560 BCE)",
+      "role_and_alleged_intent": "Monumental royal funerary complex of Pharaoh Khufu documented in contemporaneous Old Kingdom papyri; reinterpreted in alternative literature as a piezoelectric acoustic power plant or pre-dynastic astronomical archive.",
+      "detailed_profile": "Built c. 2560 BCE on the Giza Plateau, the Great Pyramid of Khufu originally stood 146.6 m tall with base-leveling accuracy within ~2.1 cm, first surveyed with trigonometrical rigor by W. M. Flinders Petrie in 1883 (who refuted Charles Piazzi Smyth's biblical 'pyramid inch' while documenting granite saw cuts and Core #7 spiral striations). Mainstream Egyptology—synthesized by Mark Lehner, Zahi Hawass, and civil engineer Craig B. Smith—grounds its construction in Fourth Dynasty state logistics, the Heit el-Ghurab workers' town, and the 2013 discovery of the Wadi al-Jarf papyri ('Diary of Merer,' published by Pierre Tallet in 2017), which record Inspector Merer hauling Tura limestone casing blocks by Nile canal directly to 'Akhet-Khufu' in Khufu's 27th regnal year. Experimental archaeology by Denys Stocks further demonstrated that bow-driven copper tubular drills fed with quartz-sand slurry reproduce Petrie's granite striations. Non-destructive cosmic-ray muon tomography by the ScanPyramids Collaboration confirmed two previously unknown internal cavities: the >30 m-long 'Big Void' above the Grand Gallery (Nature, 2017, >5-sigma significance) and the ~9 m North Face Corridor behind the entrance chevrons (Nature Communications, 2023), visually confirmed by endoscopy. Alternative engineer Christopher Dunn (The Giza Power Plant, 1998) instead argues the pyramid functioned as a coupled acoustic-piezoelectric resonator and hydrogen-maser generator—a hypothesis rejected by Egyptologists and physicists for lacking chemical residues, power-distribution infrastructure, or harmony with Fourth Dynasty epigraphy.",
+      "source_ids": [
+        "src-ma-petrie-pyramids-gizeh",
+        "src-ma-lehner-complete-pyramids",
+        "src-ma-hawass-lehner-giza",
+        "src-ma-tallet-diary-of-merer",
+        "src-ma-dunn-giza-power-plant",
+        "src-ma-scanpyramids-2017-nature",
+        "src-ma-scanpyramids-2023-natcomm",
+        "src-ma-stocks-stoneworking",
+        "src-ma-smith-how-great-pyramid-built"
+      ],
+      "related_entity_ids": [
+        "ent-ma-great-sphinx",
+        "ent-ma-orion-correlation",
+        "ent-ma-christopher-dunn",
+        "ent-ma-ley-lines-earth-grid"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Ra Material (Law of One) claims Giza was built by thought-form for healing and initiation",
+        "05-ancient-myth: Old Kingdom Pyramid Texts & Zep Tepi cosmology",
+        "06-esotericism: Hermetic and pyramidal initiation traditions"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-great-sphinx",
+      "name": "Great Sphinx of Giza",
+      "entity_type": "location",
+      "aliases": [
+        "Sphinx Enclosure",
+        "Horemakhet",
+        "Horus in the Horizon"
+      ],
+      "origin_or_realm": "Giza Plateau, Egypt (Mokattam Formation limestone bedrock)",
+      "role_and_alleged_intent": "Monolithic royal lion-human statue traditionally attributed to Khafre (c. 2500 BCE), whose weathered enclosure walls anchor a multi-decade geological dating dispute over pre-dynastic antiquity.",
+      "detailed_profile": "Carved directly from the layered limestone strata of the Giza Plateau beside Khafre's Valley Temple, the Great Sphinx is dated by mainstream Egyptologists (Mark Lehner, Zahi Hawass) to the Fourth Dynasty (~2558–2532 BCE) based on quarry sequences, architectural integration with Khafre's causeway, and Old Kingdom stonework. In 1991–1992, Boston University geologist Robert M. Schoch and geophysicist Thomas L. Dobecki presented seismic-refraction weathering profiles and vertical fissure patterns on the western enclosure walls, arguing they reflect sustained precipitation-induced water runoff requiring a wetter pre-dynastic epoch (5000–7000 BCE or earlier, during the African Humid Period). Geomorphologist Colin D. Reader (Archaeometry, 2001) offered an intermediate peer-reviewed model, arguing Giza's hydrological drainage indicates the Sphinx pre-dates Khafre's quarrying by only a few centuries (Early Dynastic / Late Predynastic) rather than millennia. Mainstream geologists and Egyptologists (including James Harrell, K. Lal Gauri, and Lehner) attribute the undulating erosion profiles to haloclasty (salt-crystal exfoliation), moisture wicking through alternating soft marl and hard limestone beds, and episodic Old Kingdom flash floods.",
+      "source_ids": [
+        "src-ma-schoch-sphinx-erosion",
+        "src-ma-reader-giza-geomorphology",
+        "src-ma-hawass-lehner-giza",
+        "src-ma-lehner-complete-pyramids"
+      ],
+      "related_entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-orion-correlation",
+        "ent-ma-yonaguni"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Edgar Cayce 'Hall of Records' beneath the Sphinx's right paw",
+        "05-ancient-myth: Pre-dynastic Zep Tepi and lost Ice Age civilization debates"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-baalbek-trilithon",
+      "name": "Baalbek Trilithon & Quarry Monoliths",
+      "entity_type": "location",
+      "aliases": [
+        "Heliopolis Temple of Jupiter",
+        "Hajjar al-Hibla",
+        "Stone of the Pregnant Woman",
+        "1,650-Tonne Roman Monolith"
+      ],
+      "origin_or_realm": "Baalbek (ancient Heliopolis), Beqaa Valley, Lebanon (Roman Imperial era, 1st c. BCE–2nd c. CE)",
+      "role_and_alleged_intent": "Monumental Roman sanctuary podium incorporating three ~800-tonne limestone blocks and adjacent 1,000–1,650-tonne quarry monoliths; frequently invoked in alternative history as remnants of a pre-Roman lost civilization.",
+      "detailed_profile": "The Temple of Jupiter podium at Baalbek (Roman Heliopolis) rests on a retaining wall containing the famed Trilithon—three dressed limestone blocks each measuring roughly 19–20 m long and weighing ~800 tonnes. Less than a kilometer away in the uphill Roman quarry lies Hajjar al-Hibla ('Stone of the Pregnant Woman,' ~1,000 tonnes). In 2014–2015, joint German Archaeological Institute (DAI) and Lebanese University excavations led by Margarete van Ess and Jeanine Abdul Massih uncovered an even larger partially buried monolith adjacent to Hajjar al-Hibla measuring 19.6 m × 6.0 m × ≥5.5 m and weighing an estimated 1,650 tonnes—the largest hewn stone block known from antiquity. Stratigraphic excavations beneath the podium consistently yield Hellenistic and Roman ceramics and quarry tool marks, demonstrating Roman-era construction. Architectural engineer Jean-Pierre Adam (1977) modeled how Roman capstans, timber haulways, and coordinated draft teams could shift the 800-tonne Trilithon blocks downhill, while noting that the 1,000+ tonne quarry blocks were likely abandoned because they exceeded practical transport limits or fractured during extraction. Alternative-history authors continue to question whether Roman timber rollers could survive 800-tonne point loads, arguing instead for an undocumented pre-Roman megalithic substrate.",
+      "source_ids": [
+        "src-ma-baalbek-dai-2014",
+        "src-ma-baalbek-roman-engineering",
+        "src-ma-feder-frauds-myths"
+      ],
+      "related_entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-puma-punku",
+        "ent-ma-kenneth-feder"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Ancient-astronaut 'spaceport landing pad' claims (Sitchin / von Däniken)",
+        "08-modern-lore: Lost giant/Nephilim builder narratives"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-puma-punku",
+      "name": "Puma Punku & Tiwanaku",
+      "entity_type": "location",
+      "aliases": [
+        "Pumapunku",
+        "Tiahuanaco",
+        "Andesite H-Blocks"
+      ],
+      "origin_or_realm": "Altiplano near Lake Titicaca, western Bolivia (Tiwanaku polity, c. 500–1000 CE)",
+      "role_and_alleged_intent": "Terraced pre-Columbian ritual complex renowned for modular, precision-dressed andesite H-blocks and metal cramp sockets; contested between radiocarbon archaeology and ancient-astronaut lost-machinery lore.",
+      "detailed_profile": "Part of the ceremonial capital of Tiwanaku near Lake Titicaca, Puma Punku consists of a terraced earthen platform faced with massive red sandstone slabs (up to ~131 tonnes) and intricate grey andesite modular blocks—including iconic 'H-blocks' with recessed geometric niches, right-angle inner corners, and T-shaped sockets once secured with poured copper-arsenic-nickel alloy cramps. Early 20th-century engineer Arthur Posnansky (Tihuanacu, 1945) used contested obliquity-of-the-ecliptic alignments at the nearby Kalasasaya to propose an extreme 15,000 BCE date that became foundational to lost-civilization and ancient-astronaut media (e.g., claims of laser cutting or cast geopolymers). Modern stratigraphic excavations and radiocarbon dates firmly place monumental Tiwanaku and Puma Punku construction between c. 500 and 1000 CE. Jean-Pierre Protzen and Stella Nair (The Stones of Tiahuanaco, 2013) documented quarry-to-site reduction stages showing stone-on-stone pounding, abrasive grinding, and measurable variations between H-blocks (disproving identical factory casting), while Alexei Vranich (Heritage Science, 2018) used 3D scanning and scaled 3D-printed models of ~150 scattered blocks to reconstruct the temple's modular gateways and optical 'mirror-effect' ceremonial corridor.",
+      "source_ids": [
+        "src-ma-posnansky-tihuanacu",
+        "src-ma-vranich-puma-punku-2018",
+        "src-ma-protzen-nair-tiahuanaco"
+      ],
+      "related_entity_ids": [
+        "ent-ma-sacsayhuaman-ollantaytambo",
+        "ent-ma-baalbek-trilithon",
+        "ent-ma-christopher-dunn"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Viracocha creator-deity legends around Lake Titicaca",
+        "08-modern-lore: Ancient Aliens laser-cutting and geopolymer claims"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-sacsayhuaman-ollantaytambo",
+      "name": "Sacsayhuamán & Ollantaytambo",
+      "entity_type": "location",
+      "aliases": [
+        "Wall of the Six Monoliths",
+        "Cusco Megalithic Fortresses",
+        "Inca Polygonal Masonry"
+      ],
+      "origin_or_realm": "Cusco and Sacred Valley, Peru (Late Horizon Inca Empire, c. 15th century CE)",
+      "role_and_alleged_intent": "Inca ceremonial fortresses showcasing mortarless, multi-angled polygonal limestone and pink rhyolite masonry engineered for extreme Andean seismic resilience.",
+      "detailed_profile": "Overlooking Cusco, Sacsayhuamán's three-tiered zigzag retaining walls incorporate interlocking Yucay limestone megaliths weighing up to ~125 tonnes fitted so tightly without mortar that a knife blade cannot pass between joints; down the Sacred Valley at Ollantaytambo, the Wall of the Six Monoliths consists of ~50-tonne rose rhyolite slabs hauled across the Urubamba River from the Kachiqhata quarry. Popular alternative literature frequently claims such polygonal precision required vitrification, stone-softening plant extracts, or pre-Inca lost civilizations. However, architectural historian Jean-Pierre Protzen (Inca Architecture and Construction at Ollantaytambo, 1993) conducted field experiments at Inca quarries demonstrating that river-cobble quartzite and granite hammerstones efficiently dress, pit, and bevel hard rhyolite and andesite into tight-fitting concave bedding joints via trial-and-error scribing. Modern structural-engineering analyses (Cuadra et al.) further demonstrate that the battered wall inclination, rounded corners, and interlocking polygonal geometry dissipate earthquake shear forces, explaining why Inca foundations survived colonial earthquakes that toppled Spanish masonry.",
+      "source_ids": [
+        "src-ma-protzen-ollantaytambo",
+        "src-ma-sacsayhuaman-seismic",
+        "src-ma-protzen-nair-tiahuanaco"
+      ],
+      "related_entity_ids": [
+        "ent-ma-puma-punku",
+        "ent-ma-nazca-lines",
+        "ent-ma-great-pyramid-giza"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Andean Viracocha and pre-Inca builder folklore",
+        "08-modern-lore: Vitrified stone and ancient 'stone-softening' lore"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-barabar-caves",
+      "name": "Barabar & Nagarjuni Caves",
+      "entity_type": "location",
+      "aliases": [
+        "Lomas Rishi Cave",
+        "Sudama Cave",
+        "Karan Chaupar",
+        "Visvakarma Cave"
+      ],
+      "origin_or_realm": "Jehanabad district, Bihar, India (Mauryan Empire, 3rd century BCE)",
+      "role_and_alleged_intent": "Oldest surviving rock-cut granite chambers in India, dedicated by Emperor Ashoka and Dasaratha to Ajivika ascetics; celebrated for mirror-like Mauryan polish and acoustic resonance.",
+      "detailed_profile": "Carved deep into hard granite gneiss hills in Bihar, India, the Barabar and nearby Nagarjuni caves (including Lomas Rishi, Sudama, Karan Chaupar, and Visvakarma) preserve undisturbed Brahmi inscriptions of Mauryan Emperor Ashoka (r. c. 268–232 BCE) and his grandson Dasaratha dedicating the shelters to the Ajivika ascetic sect. Indologist Harry Falk and the Archaeological Survey of India (ASI) document the caves' extraordinary mirror-like 'Mauryan polish'—achieved through progressive abrasive grinding—and their strong acoustic reverberation within barrel-vaulted chambers. Between 2018 and 2023, independent metrology and documentary teams (such as Patrice Pouillard / BAM) performed 3D LiDAR laser scans claiming millimeter-scale wall flatness, symmetrical vaulted geometry, and tuned low-frequency standing waves indicative of pre-Mauryan lost machining technology. Mainstream Indian archaeologists reject lost-technology claims because unfinished chambers at Barabar and Nagarjuni (notably the unpolished interior of Lomas Rishi and rough-hewn walls of Visvakarma) directly preserve sequential hand-chiseling tool marks prior to final abrasive polishing.",
+      "source_ids": [
+        "src-ma-barabar-caves-falk",
+        "src-ma-barabar-laser-scan-claims"
+      ],
+      "related_entity_ids": [
+        "ent-ma-kailasa-temple",
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-christopher-dunn"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Ancient Indian architectural mastery & rock-cut temple acoustics",
+        "12-consciousness-physics: Acoustic resonance and altered-state chamber design"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-gobekli-karahan-tepe",
+      "name": "Göbekli Tepe & Karahan Tepe (Taş Tepeler)",
+      "entity_type": "location",
+      "aliases": [
+        "Taş Tepeler",
+        "Pre-Pottery Neolithic Anatolia",
+        "Potbelly Hill"
+      ],
+      "origin_or_realm": "Şanlıurfa Province, southeastern Anatolia, Turkey (Pre-Pottery Neolithic A–B, c. 9600–8200 BCE)",
+      "role_and_alleged_intent": "Regional network of Pre-Pottery Neolithic monumental T-shaped limestone-pillar settlements that overturned assumptions about hunter-gatherer social complexity; frequently cited in Ice Age civilization debates.",
+      "detailed_profile": "Excavated systematically by Klaus Schmidt (German Archaeological Institute) from 1995 until 2014 and subsequently led by Lee Clare alongside Necmi Karul's excavations at sister site Karahan Tepe (beginning 2019), the Taş Tepeler ('Stone Mounds') landscape spans over a dozen Pre-Pottery Neolithic sites dating c. 9600–8200 BCE. Göbekli Tepe's monumental circular enclosures (such as Enclosures C and D) feature carved T-shaped limestone pillars up to 5.5 m tall and 10–16 tonnes depicting foxes, vultures, boars, and stylized anthropomorphic arms, while Karahan Tepe revealed rock-cut subterranean 'special buildings' with eleven carved phallic pillars and a human head protruding from bedrock. While Schmidt initially proposed Göbekli Tepe was a pure hunter-gatherer pilgrimage sanctuary, post-2014 DAI fieldwork uncovered domestic buildings, cisterns, and massive cereal-grinding assemblages proving sedentary settlement. Alternative authors (e.g., Graham Hancock) argued Göbekli Tepe represented an abrupt 'technology transfer' from survivors of a Younger Dryas lost civilization, but the discovery of Karahan Tepe and numerous contemporaneous Taş Tepeler sites demonstrates an indigenous, regionally evolving Neolithic architectural tradition requiring no external super-civilization.",
+      "source_ids": [
+        "src-ma-schmidt-gobekli-tepe",
+        "src-ma-karul-karahan-tepe-2021",
+        "src-ma-clare-tas-tepeler",
+        "src-ma-flint-dibble-debate"
+      ],
+      "related_entity_ids": [
+        "ent-ma-gunung-padang",
+        "ent-ma-great-sphinx",
+        "ent-ma-channeled-scablands"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Younger Dryas Impact Hypothesis & Plato's 9,600 BCE Atlantis horizon",
+        "08-modern-lore: Pillar 43 comet-impact relief memes"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-gunung-padang",
+      "name": "Gunung Padang",
+      "entity_type": "location",
+      "aliases": [
+        "Gunung Padang Megalithic Site",
+        "Cianjur Punden Berundak"
+      ],
+      "origin_or_realm": "Cianjur Regency, West Java, Indonesia (Extinct volcanic hill with Holocene punden berundak terraces)",
+      "role_and_alleged_intent": "Genuine Indonesian megalithic terraced sanctuary built from natural columnar basalt atop an extinct volcano; center of a viral 2023 '27,000-year pyramid' claim formally retracted in March 2024.",
+      "detailed_profile": "Gunung Padang is a stepped megalithic terrace complex (punden berundak) built atop a steep hill of naturally fractured columnar andesite/basalt in West Java, recognized by Indonesian archaeologists (including Lutfi Yondri) as an authentic prehistoric/protohistoric ritual site dating to roughly 2,000–3,000 years ago or younger. In October 2023, geologist Danny Hilman Natawidjaja and colleagues published a paper in Wiley's Archaeological Prospection (31:2) claiming that ground-penetrating radar, electrical resistivity tomography, seismic tomography, and core-drill radiocarbon dates proved the entire 100 m hill was a multi-layered human-constructed pyramid dating back 25,000–27,000 years—a claim previously amplified in Netflix's Ancient Apocalypse. Following intense scrutiny from archaeologists and geophysicists (including Flint Dibble, Lutfi Yondri, Eileen Ernenwein, and Gregory Tsokas), Wiley and the journal editors formally RETRACTED the paper on March 18, 2024, concluding that the radiocarbon-dated organic soil samples were natural geological infill unassociated with human artifacts or anthropogenic construction. The episode stands as a landmark contemporary case study in peer-review breakdown, streaming-media amplification, and scientific self-correction.",
+      "source_ids": [
+        "src-ma-gunung-padang-2023-retracted",
+        "src-ma-gunung-padang-retraction-critique",
+        "src-ma-flint-dibble-debate"
+      ],
+      "related_entity_ids": [
+        "ent-ma-yonaguni",
+        "ent-ma-bosnian-pyramids",
+        "ent-ma-gobekli-karahan-tepe",
+        "ent-ma-kenneth-feder"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Sundaland / Ice Age lost-civilization narratives",
+        "09-interviews-social: Joe Rogan Experience #2136 Hancock–Dibble debate"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-yonaguni",
+      "name": "Yonaguni Monument",
+      "entity_type": "location",
+      "aliases": [
+        "Yonaguni Submarine Ruins",
+        "Yonaguni-jima Terraces"
+      ],
+      "origin_or_realm": "Submerged coastal shelf off Yonaguni-jima, Ryukyu Islands, Japan (Lower Miocene Yaeyama Group sandstone)",
+      "role_and_alleged_intent": "Submerged stepped sandstone bedrock formation hotly debated between marine geologist Masaaki Kimura's sunken-city hypothesis and mainstream/heterodox geological consensus identifying natural tectonic jointing.",
+      "detailed_profile": "Discovered by local diver Kihachiro Aratake in 1986 at depths of 5–25 m off the southern coast of Yonaguni-jima, the Yonaguni Monument features sharp, rectilinear stepped terraces, flat platforms, and narrow trenches cut into Lower Miocene Yaeyama Group sandstone and mudstone. Marine geologist Masaaki Kimura (University of the Ryukyus) conducted underwater surveys (1997–2007) arguing the formation represents a 5,000-to-10,000-year-old submerged ceremonial complex ('Mu' / ancient Ryukyu civilization) modified by human quarrying, citing alleged stairways, roads, and a carved turtle. Notably, even heterodox geologist Robert M. Schoch—famous for redating the Great Sphinx—dived the site in 1997 and concluded (with Wolf Wichmann, 1999/2003) that Yonaguni is overwhelmingly a natural geological formation produced by orthogonal tectonic jointing, bedding-plane parting, and strong Kuroshio ocean currents in a seismically active zone, matching identical stepped sandstone cliffs visible above water on Yonaguni Island itself. Neither Japan's Agency for Cultural Affairs nor mainstream marine archaeologists recognize Yonaguni as an artificial monument.",
+      "source_ids": [
+        "src-ma-kimura-yonaguni",
+        "src-ma-schoch-yonaguni"
+      ],
+      "related_entity_ids": [
+        "ent-ma-great-sphinx",
+        "ent-ma-gunung-padang",
+        "ent-ma-richat-structure",
+        "ent-ma-nan-madol"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Lemuria / Mu submerged Pacific continent lore",
+        "06-esotericism: Churchward's Lost Continent of Mu"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-stonehenge-newgrange",
+      "name": "Stonehenge, Avebury & Newgrange",
+      "entity_type": "location",
+      "aliases": [
+        "Salisbury Plain Megaliths",
+        "Brú na Bóinne",
+        "Stonehenge Altar Stone"
+      ],
+      "origin_or_realm": "Salisbury Plain, Wiltshire, England & Boyne Valley, County Meath, Ireland (Neolithic, c. 3200–2500 BCE)",
+      "role_and_alleged_intent": "Iconic British and Irish Neolithic solstice-aligned ceremonial monuments demonstrating extraordinary prehistoric long-distance maritime logistics and astronomical architecture.",
+      "detailed_profile": "Constructed centuries before the Great Pyramid, Ireland's Newgrange passage tomb (c. 3200 BCE, excavated by Michael J. O'Kelly) features an engineered roof-box above its entrance that channels a precise beam of winter-solstice sunrise light 19 m down the stone passage into the central cruciform chamber. On Salisbury Plain, Stonehenge (c. 3000–2500 BCE, synthesized by Mike Parker Pearson) combines 25-tonne local Wiltshire sarsens with 2–4-tonne Preseli Hills bluestones hauled ~225 km from southwest Wales, aligned along the summer-solstice sunrise / winter-solstice sunset axis. In August 2024, a landmark Nature study by Anthony J. I. Clarke et al. analyzed detrital zircon, apatite, and rutile U-Pb ages from Stonehenge's 6-tonne central Altar Stone, proving it originated in the Orcadian Basin of northeast Scotland—at least 750 km away—implying sophisticated Neolithic coastal maritime transport networks around 2600 BCE. Together with Alexander Thom's surveys and Clive Ruggles's statistical archaeoastronomy, these sites demonstrate that authentic Neolithic engineering was far more ambitious and interconnected than older models assumed, without requiring non-human intervention.",
+      "source_ids": [
+        "src-ma-stonehenge-altar-2024",
+        "src-ma-parker-pearson-stonehenge",
+        "src-ma-okelly-newgrange",
+        "src-ma-thom-megalithic-sites",
+        "src-ma-ruggles-prehistoric-astronomy"
+      ],
+      "related_entity_ids": [
+        "ent-ma-ley-lines-earth-grid",
+        "ent-ma-crop-circles",
+        "ent-ma-gobekli-karahan-tepe"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: Druidry, earth-mysteries, and solstice ritual traditions",
+        "08-modern-lore: Wiltshire crop-circle geography surrounding Avebury and Stonehenge"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-richat-structure",
+      "name": "Richat Structure (Eye of the Sahara)",
+      "entity_type": "location",
+      "aliases": [
+        "Guelb er Richat",
+        "Eye of the Sahara"
+      ],
+      "origin_or_realm": "Adrar Plateau, central Mauritania, Sahara Desert (Cretaceous alkaline dome, ~100 Ma)",
+      "role_and_alleged_intent": "40 km-wide concentric eroded geological dome formed by Cretaceous magmatism and hydrothermal karstification; popularized in 2018–present online media as a speculative candidate for Plato's Atlantis.",
+      "detailed_profile": "Visible from orbit as a bullseye of concentric sandstone and quartzite ridges spanning ~40 km across Mauritania's Adrar Plateau, the Richat Structure (Guelb er Richat) was initially suspected of being a meteorite impact crater until field petrology found no shock metamorphism. In a landmark 2005 Geology paper, Guillaume Matton, Michel Jébrak, and James K. W. Lee demonstrated that the structure is a deeply eroded ~100-million-year-old Cretaceous alkaline igneous dome formed by magmatic doming, ring-dike intrusions, hydrothermal karstification, and differential erosion of alternating hard and soft sedimentary strata. Beginning around 2018, YouTube creators (notably Jimmy Corsetti's Bright Insight) and alternative-geography authors (George S. Alexander) popularized the Richat Structure as the literal site of Plato's Atlantis, pointing to its concentric rings, ~23.5 km inner diameter comparison to Plato's ~127-stadia measurement, and ancient Saharan riverbeds. Geologists and archaeologists decisively reject the Atlantis identification: the formation sits ~400 m above sea level with zero evidence of catastrophic submergence, zero Bronze Age or Paleolithic monumental masonry, and only sparse Acheulean and Neolithic stone tools scattered on the desert surface.",
+      "source_ids": [
+        "src-ma-richat-matton-2005",
+        "src-ma-richat-atlantis-hypothesis",
+        "src-ma-feder-frauds-myths"
+      ],
+      "related_entity_ids": [
+        "ent-ma-bosnian-pyramids",
+        "ent-ma-gunung-padang",
+        "ent-ma-yonaguni",
+        "ent-ma-kenneth-feder"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Plato's Timaeus & Critias Atlantis geography",
+        "09-interviews-social: Viral YouTube alternative-geography ecosystem"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-bosnian-pyramids",
+      "name": "Bosnian Pyramids (Visočica Hill)",
+      "entity_type": "location",
+      "aliases": [
+        "Visoko Hills",
+        "Bosnian Pyramid of the Sun",
+        "Bosanska Piramida Sunca"
+      ],
+      "origin_or_realm": "Visoko, central Bosnia and Herzegovina (Miocene lacustrine sedimentary flatiron hill)",
+      "role_and_alleged_intent": "Natural triangular-faceted geological hill promoted since 2005 as Europe's oldest human-built pyramid and formally condemned by the European Association of Archaeologists as a hoax.",
+      "detailed_profile": "Rising 213 m above the town of Visoko, Visočica Hill is a natural geological landform known as a flatiron, composed of tilted Miocene breccia, conglomerate, and sandstone beds deposited in an ancient lake basin and capped by the genuine medieval Bosnian royal fortress of Visoki. In 2005–2006, businessman and amateur author Semir Osmanagić (Sam Osmanagich) declared Visočica to be the 'Bosnian Pyramid of the Sun,' claiming it was constructed over 12,000–34,000 years ago with synthetic ancient concrete and underground energy-beam tunnels. In December 2006, the European Association of Archaeologists (EAA), led by president Anthony Harding, issued a formal declaration calling the Bosnian Pyramid project a 'cruel hoax on an unsuspecting public' lacking any credible archaeological or geological basis, a verdict echoed by independent geologists and Colin Woodard's 2009 Smithsonian Magazine investigation. Despite unanimous scholarly refutation, the Visoko Archaeological Park Foundation continues to market the hill as a major esoteric tourism destination.",
+      "source_ids": [
+        "src-ma-osmanagic-bosnian-pyramids",
+        "src-ma-eaa-bosnian-pyramid-refutation",
+        "src-ma-feder-frauds-myths",
+        "src-ma-fagan-archaeological-fantasies"
+      ],
+      "related_entity_ids": [
+        "ent-ma-gunung-padang",
+        "ent-ma-richat-structure",
+        "ent-ma-kenneth-feder"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Modern esoteric tourism & pyramid energy-beam lore",
+        "05-ancient-myth: Global pyramid-diffusion narratives"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-ley-lines-earth-grid",
+      "name": "Ley Lines & Planetary Grid (UVG 120)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "World Energy Grid",
+        "Harmonic 33",
+        "Vile Vortices",
+        "UVG 120 Polyhedron",
+        "Becker-Hagens Grid"
+      ],
+      "origin_or_realm": "20th-century British antiquarianism, Soviet geomathematics, and Western esoteric Earth-mysteries (1925–present)",
+      "role_and_alleged_intent": "Lineage of landscape-alignment and spherical-polyhedron Earth-grid theories evolving from practical prehistoric trackways into planetary electromagnetic/sacred-geometry lattices.",
+      "detailed_profile": "The modern Earth-grid tradition traces a clear 60-year intellectual arc across five milestones. In 1925, Herefordshire antiquarian Alfred Watkins (The Old Straight Track) proposed 'leys' strictly as pragmatic prehistoric sighting trade paths connecting hilltops, mounds, and crossroads. In 1969, John Michell (The View Over Atlantis) fused Watkins's lines with Chinese feng shui 'dragon currents' and sacred metrology, transforming them into telluric energy conduits. Concurrently, New Zealand airline pilot Bruce L. Cathie (Harmonic 33, 1968) mapped UFO sightings onto a global harmonic grid, while anomalist Ivan T. Sanderson (1972) proposed twelve evenly spaced 'Vile Vortices' (including the Bermuda Triangle and Devil's Sea) forming an icosahedral pattern. Building on Sanderson and Soviet researchers Goncharov, Makarov, and Morozov's icosahedral-dodecahedral Earth crystal model, anthropologist Bethe Hagens and designer William S. Becker (Pursuit, 1984) synthesized the Unified Vector Geometry (UVG) 120 spherical polyhedron (62 primary vertices, 120 triangular faces), mapping megalithic monuments, tectonic ridges, and atmospheric anomalies onto its nodes. Mainstream archaeology and statistics—most decisively Tom Williamson and Liz Bellamy's Ley Lines in Question (1983)—demonstrate that dense networks of landmarks and 62–120 global vertices inevitably yield apparent alignments by random chance; geophysics likewise finds no icosahedral crustal lattice, while Paul Devereux (1992) reframed linear landscape paths as ethnographic shamanic 'spirit lines.'",
+      "source_ids": [
+        "src-ma-watkins-old-straight-track",
+        "src-ma-michell-view-over-atlantis",
+        "src-ma-michell-dimensions-paradise",
+        "src-ma-cathie-harmonic-33",
+        "src-ma-sanderson-vile-vortices",
+        "src-ma-hagens-becker-planetary-grid",
+        "src-ma-williamson-ley-lines-question",
+        "src-ma-devereux-mystery-lines"
+      ],
+      "related_entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-stonehenge-newgrange",
+        "ent-ma-crop-circles"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Planetary energy grids and crystal-node activation narratives",
+        "06-esotericism: Sacred geometry, Platonic solids, and geomancy",
+        "03-ufo-crashes: Cathie's UFO harmonic flight-path claims"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-cydonia-mars",
+      "name": "Cydonia Mensae (\"Face on Mars\")",
+      "entity_type": "location",
+      "aliases": [
+        "Face on Mars",
+        "Cydonia Complex",
+        "D&M Pyramid"
+      ],
+      "origin_or_realm": "Cydonia region, northern plains / southern highlands transition zone, Mars",
+      "role_and_alleged_intent": "Eroded Martian mesa whose 1976 Viking 1 low-resolution lighting created a humanoid facial illusion, launching decades of artificial-monument claims before high-resolution orbital imagery confirmed natural geology.",
+      "detailed_profile": "On July 25, 1976, NASA's Viking 1 orbiter captured Frame 35A72 of the Cydonia Mensae region at ~47 m/pixel resolution under a low ~10-degree solar illumination angle, casting shadows across a 2 km-long mesa that strikingly resembled a humanoid face. While NASA's Viking team immediately noted the optical illusion (pareidolia), computer engineers Vincent DiPietro and Gregory Molenaar rediscovered the frame in 1979, and author Richard C. Hoagland (The Monuments of Mars, 1987) expanded the claim into an entire ruined Martian city featuring tetrahedral 'hyperdimensional' geometry (the 'D&M Pyramid' and 'City') linked to Earth's Giza Plateau. Between 1998 and 2007, NASA's Mars Global Surveyor (MOC at 1.5–4.3 m/pixel), ESA's Mars Express (HRSC stereo topography), and NASA's Mars Reconnaissance Orbiter (HiRISE at ~0.3 m/pixel) re-imaged the mesa under overhead lighting, decisively demonstrating a completely natural, heavily weathered basaltic/sedimentary massif with no carved facial features, symmetrical walls, or artificial geometry.",
+      "source_ids": [
+        "src-ma-hoagland-monuments-mars",
+        "src-ma-nasa-cydonia-mgs-hirise"
+      ],
+      "related_entity_ids": [
+        "ent-ma-phobos-monolith",
+        "ent-ma-iapetus-ridge",
+        "ent-ma-hollow-moon",
+        "ent-ma-great-pyramid-giza"
+      ],
+      "cross_domain_parallels": [
+        "02-remote-viewing: CIA / Joe McMoneagle 1984 'Mars Exploration 1 Million B.C.' remote viewing session",
+        "08-modern-lore: Ancient Martian civilization & NASA cover-up lore"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-phobos-monolith",
+      "name": "Phobos Monolith",
+      "entity_type": "location",
+      "aliases": [
+        "Phobos Boulder",
+        "Stickney Crater Ejecta Block"
+      ],
+      "origin_or_realm": "Surface of Phobos (inner moon of Mars), near Stickney Crater",
+      "role_and_alleged_intent": "Prominent ~85-meter sunlit boulder on Phobos brought to viral fame by Buzz Aldrin's 2009 C-SPAN remark, identified by planetary geologists as impact ejecta.",
+      "detailed_profile": "First spotted in 1998 Mars Global Surveyor MOC frames (SPS252603 / SPS255103) and later imaged in detail by Mars Reconnaissance Orbiter's HiRISE camera and ESA's Mars Express HRSC, the 'Phobos Monolith' is a roughly 85 m-wide, 90 m-tall bright rock feature casting a sharp shadow across the smooth regolith of Mars's inner moon Phobos. The boulder leaped into mainstream cultural awareness in July 2009 when Apollo 11 astronaut Buzz Aldrin remarked on C-SPAN, 'There's a monolith there—a very unusual structure on this little potato-shaped object,' adding humorously that 'the universe put it there.' Planetary geologists at NASA and ESA identify the monolith as a large, intact impact-ejecta block—most likely excavated during the catastrophic formation of the 9 km-wide Stickney Crater—that rolled or settled onto the low-gravity surface, analogous to large ejecta boulders documented across the Moon and asteroids such as Bennu and Ryugu.",
+      "source_ids": [
+        "src-ma-aldrin-phobos-monolith-2009",
+        "src-ma-esa-mars-express-phobos"
+      ],
+      "related_entity_ids": [
+        "ent-ma-cydonia-mars",
+        "ent-ma-iapetus-ridge",
+        "ent-ma-hollow-moon"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Phobos 2 Soviet probe 1989 loss lore",
+        "08-modern-lore: 2001: A Space Odyssey monolith archetypes in space conspiracy culture"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-hollow-moon",
+      "name": "Artificial / Hollow Moon Hypothesis",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Spaceship Moon",
+        "Lunar Ringing Like a Bell",
+        "Vasin-Shcherbakov Hypothesis"
+      ],
+      "origin_or_realm": "Earth-Moon system / 1970 Soviet popular science speculation & Apollo geophysics",
+      "role_and_alleged_intent": "Speculative theory claiming the Moon is a hollowed-out artificial spacecraft or engineered satellite, fueled by misquoted Apollo seismic 'ringing' metaphors and refuted by lunar seismology and GRAIL gravity mapping.",
+      "detailed_profile": "The modern 'Hollow Moon' or 'Spaceship Moon' hypothesis entered global pop culture via a July 1970 article in the Soviet digest magazine Sputnik titled 'Is the Moon the Creation of Alien Intelligence?' by Mikhail Vasin and Alexander Shcherbakov, later expanded by George H. Leonard (Somebody Else Is on the Moon, 1976) and Christopher Knight and Alan Butler (Who Built the Moon?, 2005). Proponents cite the Moon's large size relative to Earth, its exact apparent solar-eclipse disk match, low bulk density (3.34 g/cm³), and NASA's famous metaphor that the Moon 'rang like a bell' for over an hour when the Apollo 12 Lunar Module ascent stage impacted the surface in November 1969. Peer-reviewed Apollo Passive Seismic Experiment (PSE) analyses (Gary Latham, Maurice Ewing, Frank Press, Yosio Nakamura, 1970–1982) demonstrate that prolonged lunar seismic reverberation is caused by intense wave scattering and ultra-low attenuation (high Q factor) in completely dry, fractured, vacuum-desiccated rock—precisely the opposite of a hollow metallic shell. The same Apollo seismic array, corroborated by NASA's 2012 GRAIL gravity mission, mapped a solid 40–60 km crust, silicate mantle, and ~330 km solid/fluid iron-rich core, while the Giant Impact Hypothesis naturally explains the Moon's iron-depleted bulk density.",
+      "source_ids": [
+        "src-ma-vasin-shcherbakov-hollow-moon",
+        "src-ma-knight-butler-who-built-moon",
+        "src-ma-apollo-seismic-bell",
+        "src-ma-leonard-somebody-else-moon",
+        "src-ma-middlehurst-nasa-r277",
+        "src-ma-crotts-tlp-2008"
+      ],
+      "related_entity_ids": [
+        "ent-ma-lunar-transient-phenomena",
+        "ent-ma-cydonia-mars",
+        "ent-ma-phobos-monolith",
+        "ent-ma-iapetus-ridge"
+      ],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Ingo Swann's Penetration (1998) lunar base claims",
+        "08-modern-lore: David Icke 'Saturn-Moon Matrix' & soul-trap broadcasting lore"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-oumuamua",
+      "name": "1I/'Oumuamua",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Interstellar Object 1I",
+        "A/2017 U1",
+        "Light Sail Hypothesis"
+      ],
+      "origin_or_realm": "Interstellar space / Solar System hyperbolic flyby (discovered October 19, 2017 by Pan-STARRS1, Hawaii)",
+      "role_and_alleged_intent": "First confirmed interstellar object detected traversing the Solar System, sparking an ongoing peer-reviewed astrophysical debate between an artificial solar light sail and natural radiolytic hydrogen outgassing.",
+      "detailed_profile": "Detected on October 19, 2017 by the Pan-STARRS1 telescope in Hawaii on a strongly hyperbolic trajectory, 1I/'Oumuamua displayed a puzzling suite of properties: extreme brightness variations (~10:1, implying a highly elongated cigar or pancake geometry), no detectable cometary dust coma or carbon-bearing gas tail in Spitzer infrared observations, and a statistically significant non-gravitational radial acceleration away from the Sun (~1/r²). In November 2018, Harvard astrophysicists Shmuel Bialy and Avi Loeb published a peer-reviewed Astrophysical Journal Letters paper proposing that solar radiation pressure acting on an ultra-thin (~0.3–0.9 mm) artificial light sail could explain the acceleration—an argument Loeb popularized in Extraterrestrial (2021). Conversely, the international 'Oumuamua ISSI Team (Nature Astronomy, 2019) concluded that all observations remain compatible with a natural interstellar body, and in March 2023 Jennifer Bergner and Darryl Seligman (Nature) demonstrated that cosmic-ray radiolysis of an ordinary water-ice comet during interstellar transit traps molecular hydrogen (H2) inside amorphous ice, whose solar-warmed release quantitatively reproduces 'Oumuamua's acceleration without visible dust—matching 'dark comets' subsequently identified inside our own Solar System.",
+      "source_ids": [
+        "src-ma-bialy-loeb-2018-apjl",
+        "src-ma-loeb-extraterrestrial-2021",
+        "src-ma-issi-oumuamua-2019",
+        "src-ma-bergner-seligman-2023-nature"
+      ],
+      "related_entity_ids": [
+        "ent-ma-avi-loeb",
+        "ent-ma-dyson-sphere-fermi",
+        "ent-ma-wow-signal",
+        "ent-ma-tabbys-star"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Avi Loeb's Galileo Project UAP & interstellar-meteor searches",
+        "12-consciousness-physics: SETI technosignature methodology"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-dyson-sphere-fermi",
+      "name": "Dyson Spheres, Fermi Paradox & Zoo Hypothesis",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Dyson Swarm",
+        "Fermi-Hart Paradox",
+        "Project Hephaistos",
+        "Galactic Quarantine"
+      ],
+      "origin_or_realm": "Theoretical astrophysics & SETI technosignature frameworks (1950–2024)",
+      "role_and_alleged_intent": "Foundational scientific frameworks modeling stellar-scale energy harvesting and the apparent cosmic silence despite high statistical estimates of habitable worlds.",
+      "detailed_profile": "Three interlocking 20th-century astrophysical frameworks anchor modern technosignature research. First, Enrico Fermi's Summer 1950 Los Alamos lunch question ('Where is everybody?', documented by Eric M. Jones in 1985) and Michael H. Hart's 1975 formalization ('Fact A': no extraterrestrials are currently on Earth) posed the Fermi-Hart Paradox: if technological civilizations arise frequently and expand even slowly, the galaxy should have been colonized within tens of millions of years. Second, physicist Freeman J. Dyson (Science, 1960) proposed that advanced civilizations would inevitably surround their host stars with energy-collecting swarms radiating waste heat as detectable mid-infrared excess—a search recently scaled to 5 million Gaia/2MASS/WISE stars by Project Hephaistos (Suazo et al., MNRAS 2024), which isolated 7 M-dwarf candidates later scrutinized for contamination by background dust-obscured galaxies. Third, MIT radio astronomer John A. Ball (Icarus, 1973) proposed the 'Zoo Hypothesis': advanced civilizations may intentionally observe Earth without overt interference, setting humanity aside as a protected preserve—providing a direct scientific counterpart to channeled 'Quarantine' cosmologies.",
+      "source_ids": [
+        "src-ma-dyson-1960-science",
+        "src-ma-suazo-hephaistos-2024",
+        "src-ma-ball-zoo-hypothesis-1973",
+        "src-ma-jones-fermi-paradox-1985",
+        "src-ma-hart-fermi-1975",
+        "src-ma-wright-megastructures-2016"
+      ],
+      "related_entity_ids": [
+        "ent-ma-tabbys-star",
+        "ent-ma-oumuamua",
+        "ent-ma-wow-signal",
+        "ent-ma-avi-loeb"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Law of One / Ra Material 'Quarantine' and Free Will non-interference rule",
+        "03-ufo-crashes: Covert UAP monitoring & disclosure-delay theories"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-crop-circles",
+      "name": "Crop Circles (Cereology)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Crop Formations",
+        "Circlemakers",
+        "Wiltshire Pictograms"
+      ],
+      "origin_or_realm": "Southern England (especially Wiltshire/Hampshire chalk downs) and global agricultural fields (late 1970s–present)",
+      "role_and_alleged_intent": "Geometric flattened-crop patterns encompassing both documented human plank-and-rope landscape art and contested biophysical claims of microwave/plasma energy anomalies.",
+      "detailed_profile": "Simple flattened circles in southern English wheat and barley fields escalated during the 1980s–1990s into elaborate fractal and sacred-geometry pictograms clustered around Wiltshire monuments like Avebury and Stonehenge. Researchers Pat Delgado and Colin Andrews (Circular Evidence, 1989) and esoteric author Freddy Silva (Secrets in the Fields, 2002) argued that intricate weave patterns, soil magnetism, and 'balls of light' indicated non-human intelligence or earth-energy vortices. In September 1991, British landscape artists Doug Bower and Dave Chorley publicly confessed in Today newspaper (chronicled in Jim Schnabel's Round in Circles, 1993) to initiating the modern English crop-circle wave in 1978 using wooden planks, ropes, and baseball-cap sighting wires, demonstrating their technique live for journalists and successfully fooling Delgado. Uniquely among modern anomaly domains, however, biophysicist W. C. Levengood (Physiologia Plantarum, 1994) and physicist Eltjo H. Haselhoff (Physiologia Plantarum, 2001) published peer-reviewed studies reporting statistically elongated stem nodes and 'expulsion cavities' in certain formations consistent with rapid thermal/microwave heating—though skeptics critique sample-selection bias, lack of blind controls, and natural gravitropic stem bending.",
+      "source_ids": [
+        "src-ma-andrews-delgado-circular-evidence",
+        "src-ma-silva-secrets-fields",
+        "src-ma-levengood-1994-physiol-plant",
+        "src-ma-haselhoff-2001-physiol-plant",
+        "src-ma-bower-chorley-1991-confession"
+      ],
+      "related_entity_ids": [
+        "ent-ma-stonehenge-newgrange",
+        "ent-ma-ley-lines-earth-grid",
+        "ent-ma-nazca-lines"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Orbs / 'balls of light' associated with Wiltshire formations",
+        "01-channeling: Alleged ET binary-coded crop-circle messages (e.g., Chilbolton 2001–2002)"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-nazca-lines",
+      "name": "Nazca Lines & Geoglyphs",
+      "entity_type": "location",
+      "aliases": [
+        "Pampa de Jumana Geoglyphs",
+        "Nazca Tridactyl Mummies Dispute"
+      ],
+      "origin_or_realm": "Nazca Desert, southern Peru (Paracas and Nazca cultures, c. 500 BCE–500 CE)",
+      "role_and_alleged_intent": "Pre-Columbian desert geoglyphs constructed by removing iron-oxide desert varnish for ground-level ritual processions; distinct from the unrelated 2023–2024 forensic controversy over alleged 'tridactyl alien mummies.'",
+      "detailed_profile": "Created by Paracas and Nazca peoples (c. 500 BCE–500 CE) by scraping away dark iron-oxide-coated pebbles to expose lighter gypsum-rich subsoil across the arid Pampa de Jumana, the Nazca geoglyphs were pioneered for scholarship by mathematician Maria Reiche (Mystery on the Desert, 1949), who proposed astronomical alignments, and contextualized by Anthony F. Aveni (The Lines of Nazca, 1990) as ritual pilgrimage pathways linked to water fertility and Andean mountain cosmology. In September 2024, Masato Sakai (Yamagata University) and IBM Research published a landmark PNAS study using AI-assisted aerial imagery and field verification to identify 303 previously unknown figurative geoglyphs—nearly doubling the known corpus—demonstrating that smaller relief-type figures lined winding footpaths for pedestrian viewing while larger line-type figures anchored formal pilgrimage circuits, decisively refuting ancient-astronaut 'alien runway' claims. Separately, in September and November 2023, journalist Jaime Maussan presented small alleged 'tridactyl non-human mummies' reportedly from Nazca before the Mexican Congress. On January 12, 2024, Peruvian forensic archaeologist Flavio Estrada and Peru's Institute of Legal Medicine formally ruled that confiscated tridactyl dolls were modern fabrications assembled from terrestrial animal/human bones, paper, plant fibers, and synthetic glue, while bioarchaeologists flagged anatomical impossibilities and looted human remains in the larger Ica specimens.",
+      "source_ids": [
+        "src-ma-reiche-nazca-mystery",
+        "src-ma-aveni-nazca-lines",
+        "src-ma-sakai-nazca-2024-pnas",
+        "src-ma-maussan-nazca-mummies-2023",
+        "src-ma-peru-forensic-nazca-2024"
+      ],
+      "related_entity_ids": [
+        "ent-ma-sacsayhuaman-ollantaytambo",
+        "ent-ma-puma-punku",
+        "ent-ma-crop-circles",
+        "ent-ma-crystal-skulls"
+      ],
+      "cross_domain_parallels": [
+        "03-ufo-crashes: Mexican Congressional UAP hearings (2023) & alleged non-human biologics",
+        "05-ancient-myth: Erich von Däniken's Chariots of the Gods 'airstrip' trope"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-antikythera-mechanism",
+      "name": "Antikythera Mechanism",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Ancient Greek Analog Computer",
+        "Antikythera Shipwreck Gearwork"
+      ],
+      "origin_or_realm": "Hellenistic Greece (c. 150–100 BCE; recovered 1901 from a Roman-era shipwreck off Antikythera)",
+      "role_and_alleged_intent": "Genuine Hellenistic bronze geared astronomical computer predicting solar/lunar eclipses, planetary cycles, and Panhellenic games—proving sophisticated ancient mechanical engineering within documented Greek science.",
+      "detailed_profile": "Recovered in 1901 from a c. 60 BCE cargo shipwreck off the Greek island of Antikythera, the corroded bronze fragments of the Antikythera Mechanism remained enigmatic until historian of science Derek J. de Solla Price (Scientific American, 1959; Gears from the Greeks, 1974) used gamma-radiography to identify an intricate differential gear train. High-resolution micro-focus X-ray computed tomography and polynomial texture mapping by Tony Freeth and the Antikythera Mechanism Research Project (Nature, 2006; Scientific Reports, 2021) decoded over 30 surviving precision-cut triangular-toothed bronze gears and thousands of microscopic Greek inscription characters. The hand-cranked device modeled the Metonic 19-year calendar, the Saros 223-month eclipse cycle (including eclipse color and direction), the 4-year Olympic cycle, Hipparchus's epicyclic lunar anomaly via a pin-and-slot gear mechanism, and the synodic cycles of the five classical planets. While pop culture frequently mislabels the mechanism an 'out-of-place artifact' (OOPArt), historians emphasize that it fits seamlessly within documented Hellenistic astronomy (Archimedes, Hipparchus, Posidonius) and demonstrates how much real ancient bronze technology was simply melted down and lost to the archaeological record.",
+      "source_ids": [
+        "src-ma-price-antikythera-1959",
+        "src-ma-freeth-antikythera-2006",
+        "src-ma-freeth-antikythera-2021"
+      ],
+      "related_entity_ids": [
+        "ent-ma-baghdad-battery",
+        "ent-ma-piri-reis-map",
+        "ent-ma-crystal-skulls"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Classical Greek cosmology and Archimedean planetaria",
+        "08-modern-lore: OOPArt lists contrasting authentic ancient tech with modern hoaxes"
+      ]
+    },
+    {
+      "entity_id": "ent-ma-crystal-skulls",
+      "name": "Crystal Skulls",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "British Museum Crystal Skull",
+        "Smithsonian Crystal Skull",
+        "Mitchell-Hedges Skull of Doom"
+      ],
+      "origin_or_realm": "19th–20th century European/Mexican lapidary workshops (falsely attributed to pre-Columbian Mesoamerica or Atlantis)",
+      "role_and_alleged_intent": "Quartz crystal skulls marketed as ancient Maya, Aztec, or Atlantean consciousness relics; definitively proven by 2008 SEM microscopy to be modern rotary-wheel fabrications.",
+      "detailed_profile": "Several life-sized quartz crystal skulls entered major museums and private collections in the late 19th and early 20th centuries—most famously the British Museum skull (acquired 1897 via antiquities dealer Eugène Boban), the Smithsonian skull (donated 1992), and the privately held Mitchell-Hedges 'Skull of Doom' (purchased at a 1943 Sotheby's London auction). New Age and fringe-archaeology lore attributed the skulls to ancient Maya/Aztec priests, Atlantis, or extraterrestrial computers encoding hidden frequencies. In 2008, Margaret Sax, Jane MacLaren Walsh, and colleagues (Journal of Archaeological Science 35:10; Archaeology 61:3) published definitive scanning electron microscopy (SEM), X-ray diffraction, and quartz fluid-inclusion analyses of the British Museum and Smithsonian skulls. Both exhibited uniform, parallel wheel-cut striations produced by 19th-century motorized rotary lapidary wheels and hard abrasives (corundum and synthetic silicon carbide/carborundum, invented in the 1890s) unknown in pre-Columbian Mesoamerica; 2007 Smithsonian microscopy similarly identified rotary-wheel tool marks on the Mitchell-Hedges skull. Not a single crystal skull has ever been recovered from a documented archaeological excavation.",
+      "source_ids": [
+        "src-ma-sax-walsh-crystal-skulls-2008",
+        "src-ma-walsh-legend-crystal-skulls-2008",
+        "src-ma-feder-frauds-myths",
+        "src-ma-bad-archaeology-ooparts"
+      ],
+      "related_entity_ids": [
+        "ent-ma-antikythera-mechanism",
+        "ent-ma-piri-reis-map",
+        "ent-ma-nazca-lines",
+        "ent-ma-kenneth-feder"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: New Age crystal-skull channeling & 13-skull Atlantean activation myths",
+        "06-esotericism: Modern metaphysical crystal lore"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ma-001",
+      "core_question": "human-history",
+      "topic_cluster": "giza-metrology-and-core-drilling",
+      "claim_title": "Flinders Petrie's 1883 survey established Giza precision while refuting pyramid-inch numerology",
+      "claim_text": "W. M. Flinders Petrie's 1883 trigonometrical survey of Giza documented extraordinary Old Kingdom engineering—including base leveling within ~2.1 cm across 230 m and spiral striations on granite drill Core #7—while decisively refuting Charles Piazzi Smyth's biblical 'pyramid inch' numerology through direct physical measurement.",
+      "source_ids": [
+        "src-ma-petrie-pyramids-gizeh",
+        "src-ma-lehner-complete-pyramids"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Petrie, The Pyramids and Temples of Gizeh (1883/1885), Ch. 6 & Ch. 14",
+      "agrees_with_hints": [
+        "clm-ma-002",
+        "clm-ma-005"
+      ],
+      "contradicts_hints": [
+        "clm-ma-004"
+      ]
+    },
+    {
+      "id": "clm-ma-002",
+      "core_question": "civilization-management",
+      "topic_cluster": "giza-epigraphic-logistics",
+      "claim_title": "Diary of Merer papyri provide contemporaneous proof of Khufu's pyramid logistics",
+      "claim_text": "Discovered in 2013 at the Red Sea port of Wadi al-Jarf and published by Pierre Tallet in 2017, the papyrus logbooks of Inspector Merer (c. 2560 BCE, Year 27 of Khufu) record 40-man crews transporting fine Tura limestone casing blocks by boat along Nile canals directly to 'Akhet-Khufu' (the Great Pyramid) under vizier Ankhhaf, anchoring the monument firmly within Fourth Dynasty state administration.",
+      "source_ids": [
+        "src-ma-tallet-diary-of-merer",
+        "src-ma-hawass-lehner-giza"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Tallet, Les Papyrus de la Mer Rouge I: Le Journal de Merer (2017), Papyrus Jarf A & B",
+      "agrees_with_hints": [
+        "clm-ma-001",
+        "clm-ma-005"
+      ],
+      "contradicts_hints": [
+        "clm-ma-004",
+        "clm-ma-007"
+      ]
+    },
+    {
+      "id": "clm-ma-003",
+      "core_question": "human-history",
+      "topic_cluster": "giza-muon-tomography",
+      "claim_title": "ScanPyramids cosmic-ray muon tomography confirmed the Big Void and North Face Corridor",
+      "claim_text": "Using three independent cosmic-ray muon detector technologies, the ScanPyramids Collaboration confirmed a previously unknown >30 m cavity ('Big Void') above Khufu's Grand Gallery at >5-sigma significance (Nature, 2017), and characterized the ~9 m × 2 m × 2 m gabled North Face Corridor behind the entrance chevrons (Nature Communications, 2023), subsequently verified visually by a 6 mm endoscopic camera.",
+      "source_ids": [
+        "src-ma-scanpyramids-2017-nature",
+        "src-ma-scanpyramids-2023-natcomm"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Morishima et al., Nature 552 (2017), pp. 386–390; Procureur et al., Nature Communications 14 (2023), 1144",
+      "agrees_with_hints": [
+        "clm-ma-001",
+        "clm-ma-002"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-004",
+      "core_question": "other-civilizations",
+      "topic_cluster": "giza-lost-technology-hypothesis",
+      "claim_title": "Christopher Dunn proposes the Great Pyramid was a piezoelectric-acoustic power plant",
+      "claim_text": "Aerospace machinist Christopher Dunn argued in The Giza Power Plant (1998) and Lost Technologies of Ancient Egypt (2010) that Khufu's Pyramid functioned as a coupled acoustic-piezoelectric resonator and hydrogen-maser generator, and that granite flatness in the Serapeum of Saqqara and Luxor statues reflects lost machine-tool precision—claims rejected by Egyptologists and physicists for lacking chemical residues, electrical infrastructure, or compatibility with Fourth Dynasty funerary evidence.",
+      "source_ids": [
+        "src-ma-dunn-giza-power-plant",
+        "src-ma-dunn-lost-technologies"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-christopher-dunn"
+      ],
+      "epistemic_category": "archaeological_anomaly",
+      "citation_reference": "Dunn, The Giza Power Plant (1998), Ch. 8–12; Lost Technologies of Ancient Egypt (2010)",
+      "agrees_with_hints": [
+        "clm-ma-006"
+      ],
+      "contradicts_hints": [
+        "clm-ma-002",
+        "clm-ma-005"
+      ]
+    },
+    {
+      "id": "clm-ma-005",
+      "core_question": "human-history",
+      "topic_cluster": "egyptian-experimental-archaeology",
+      "claim_title": "Experimental copper tubular drills and civil logistics explain Egyptian granite stonework",
+      "claim_text": "Denys Stocks's experimental archaeology (2003/2022) proved that bow-driven copper tubular drills and saws fed with quartz-sand abrasive slurry cut Aswan rose granite and reproduce the exact spiral striations documented by Petrie, while civil engineer Craig B. Smith (2004/2018) modeled Khufu's Pyramid within a 20-year Bronze Age schedule requiring ~20,000–25,000 workers without lost machinery.",
+      "source_ids": [
+        "src-ma-stocks-stoneworking",
+        "src-ma-smith-how-great-pyramid-built",
+        "src-ma-lehner-complete-pyramids"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Stocks, Experiments in Egyptian Archaeology (2003/2022); Smith, How the Great Pyramid Was Built (2004/2018)",
+      "agrees_with_hints": [
+        "clm-ma-001",
+        "clm-ma-002"
+      ],
+      "contradicts_hints": [
+        "clm-ma-004",
+        "clm-ma-006"
+      ]
+    },
+    {
+      "id": "clm-ma-006",
+      "core_question": "human-history",
+      "topic_cluster": "predynastic-granite-vase-metrology",
+      "claim_title": "2023 structured-light vase scans spark lathe-machining claims vs. provenance critiques",
+      "claim_text": "In 2023, Ben van Kerkwyk's UnchartedX channel released open-source structured-light 3D scan data of a privately held predynastic-style granite vase showing sub-thousandth-of-an-inch rotational circularity, arguing for ancient lathe machining; archaeologists and metrologists countered that the unprovenanced private object could be a modern reproduction and that slow turntable abrasive lapping produces high rotational symmetry.",
+      "source_ids": [
+        "src-ma-unchartedx-channel",
+        "src-ma-stocks-stoneworking",
+        "src-ma-flint-dibble-debate"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-christopher-dunn"
+      ],
+      "epistemic_category": "archaeological_anomaly",
+      "citation_reference": "UnchartedX 2023 Structured-Light Vase Scan Release; Dibble & Stocks provenance/stoneworking critiques",
+      "agrees_with_hints": [
+        "clm-ma-004"
+      ],
+      "contradicts_hints": [
+        "clm-ma-005",
+        "clm-ma-025"
+      ]
+    },
+    {
+      "id": "clm-ma-007",
+      "core_question": "earth-history",
+      "topic_cluster": "orion-correlation-debate",
+      "claim_title": "Orion Correlation Theory's 10,500 BCE Giza-sky match fails north-south orientation check",
+      "claim_text": "Robert Bauval and Adrian Gilbert (The Orion Mystery, 1994) proposed that the three Giza pyramids mirror Orion's Belt around a symbolic 'Zep Tepi' epoch of 10,500 BCE; however, archaeoastronomer E. C. Krupp (Sky & Telescope, 1997) demonstrated that matching the Giza ground plan to Orion's Belt requires inverting north and south upside down, contradicting the actual orientation of the pyramid star shafts.",
+      "source_ids": [
+        "src-ma-bauval-orion-mystery",
+        "src-ma-krupp-orion-critique"
+      ],
+      "entity_ids": [
+        "ent-ma-orion-correlation",
+        "ent-ma-great-pyramid-giza"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Bauval & Gilbert, The Orion Mystery (1994); Krupp, Sky & Telescope (Feb 1997)",
+      "agrees_with_hints": [
+        "clm-ma-002"
+      ],
+      "contradicts_hints": [
+        "clm-ma-008"
+      ]
+    },
+    {
+      "id": "clm-ma-008",
+      "core_question": "earth-history",
+      "topic_cluster": "sphinx-weathering-geology",
+      "claim_title": "Great Sphinx weathering splits Fourth Dynasty haloclasty, Early Dynastic drainage, and pre-dynastic rainfall",
+      "claim_text": "Geologist Robert Schoch and Thomas Dobecki (1991–1992) interpreted vertical fissures and seismic subsurface weathering in the Sphinx enclosure as precipitation runoff from 5000–7000 BCE or earlier; Colin Reader (Archaeometry, 2001) argued Giza drainage points only to an Early Dynastic date a few centuries before Khafre, while mainstream geologists and Egyptologists attribute the erosion to haloclasty (salt exfoliation), marl-bed weakness, and Old Kingdom flash floods.",
+      "source_ids": [
+        "src-ma-schoch-sphinx-erosion",
+        "src-ma-reader-giza-geomorphology",
+        "src-ma-hawass-lehner-giza"
+      ],
+      "entity_ids": [
+        "ent-ma-great-sphinx"
+      ],
+      "epistemic_category": "archaeological_anomaly",
+      "citation_reference": "Schoch & Dobecki, Geoarchaeology 7:6 (1992); Reader, Archaeometry 43:1 (2001), pp. 149–165",
+      "agrees_with_hints": [],
+      "contradicts_hints": [
+        "clm-ma-002",
+        "clm-ma-017"
+      ]
+    },
+    {
+      "id": "clm-ma-009",
+      "core_question": "civilization-management",
+      "topic_cluster": "baalbek-roman-monoliths",
+      "claim_title": "DAI excavations date Baalbek's 800-tonne Trilithon and 1,650-tonne monolith to Roman engineering",
+      "claim_text": "German Archaeological Institute (DAI) and Lebanese University excavations at Baalbek (2014–2015) uncovered a partially buried 1,650-tonne limestone monolith (19.6 m × 6.0 m × ≥5.5 m) beside Hajjar al-Hibla and confirmed Hellenistic/Roman stratigraphy beneath the Temple of Jupiter podium, supporting Jean-Pierre Adam's (1977) model of Roman capstan-and-haulway transport for the 800-tonne Trilithon rather than pre-Roman lost civilizations.",
+      "source_ids": [
+        "src-ma-baalbek-dai-2014",
+        "src-ma-baalbek-roman-engineering"
+      ],
+      "entity_ids": [
+        "ent-ma-baalbek-trilithon"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Abdul Massih & van Ess, DAI Baalbek Quarry Reports (2014–2015); Adam, Berytus 25 (1977)",
+      "agrees_with_hints": [
+        "clm-ma-005",
+        "clm-ma-011"
+      ],
+      "contradicts_hints": [
+        "clm-ma-004"
+      ]
+    },
+    {
+      "id": "clm-ma-010",
+      "core_question": "human-history",
+      "topic_cluster": "puma-punku-andesite-reconstruction",
+      "claim_title": "3D reconstruction and quarry studies refute 15,000 BCE and laser-cut claims at Puma Punku",
+      "claim_text": "Countering Arthur Posnansky's 1945 claim of a 15,000 BCE Tiwanaku date and modern ancient-astronaut claims of laser cutting or cast geopolymer, radiocarbon dates place Puma Punku at c. 500–1000 CE; Protzen and Nair (2013) documented stone-pounding and grinding stages with measurable variations across H-blocks, while Alexei Vranich (Heritage Science, 2018) 3D-printed ~150 blocks to reconstruct its modular Tiwanaku gateways.",
+      "source_ids": [
+        "src-ma-posnansky-tihuanacu",
+        "src-ma-vranich-puma-punku-2018",
+        "src-ma-protzen-nair-tiahuanaco"
+      ],
+      "entity_ids": [
+        "ent-ma-puma-punku"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Vranich, Heritage Science 6:65 (2018); Protzen & Nair, The Stones of Tiahuanaco (2013)",
+      "agrees_with_hints": [
+        "clm-ma-011",
+        "clm-ma-024"
+      ],
+      "contradicts_hints": [
+        "clm-ma-004"
+      ]
+    },
+    {
+      "id": "clm-ma-011",
+      "core_question": "human-history",
+      "topic_cluster": "inca-seismic-polygonal-masonry",
+      "claim_title": "Inca hammerstone dressing created seismic-resistant polygonal walls at Sacsayhuamán and Ollantaytambo",
+      "claim_text": "Field replication by Jean-Pierre Protzen (1993) and structural-engineering studies (Cuadra et al.) prove that Inca masons shaped and fitted mortarless polygonal limestone and rhyolite blocks up to ~125 tonnes at Sacsayhuamán and Ollantaytambo using quartzite and granite hammerstones and trial-and-error scribing, deliberately creating battered interlocking joints that resist Andean earthquakes.",
+      "source_ids": [
+        "src-ma-protzen-ollantaytambo",
+        "src-ma-sacsayhuaman-seismic"
+      ],
+      "entity_ids": [
+        "ent-ma-sacsayhuaman-ollantaytambo"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Protzen, Inca Architecture and Construction at Ollantaytambo (1993); Cuadra et al. seismic studies",
+      "agrees_with_hints": [
+        "clm-ma-005",
+        "clm-ma-010"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-012",
+      "core_question": "human-history",
+      "topic_cluster": "barabar-caves-mauryan-polish",
+      "claim_title": "Ashokan epigraphy and unfinished chambers ground Barabar Caves in 3rd-century BCE Mauryan craft",
+      "claim_text": "Although independent 2018–2023 laser-scan projects cite millimeter-scale flatness and acoustic standing waves in Bihar's granite Barabar Caves as evidence of lost machining, Harry Falk and ASI surveys demonstrate undisturbed 3rd-century BCE Ashokan Brahmi dedications to Ajivika ascetics alongside unfinished chambers (Lomas Rishi, Visvakarma) preserving hand-chiseling stages prior to abrasive Mauryan polishing.",
+      "source_ids": [
+        "src-ma-barabar-caves-falk",
+        "src-ma-barabar-laser-scan-claims"
+      ],
+      "entity_ids": [
+        "ent-ma-barabar-caves"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Falk & ASI Barabar/Nagarjuni Epigraphic Studies (2006–2013); BAM Independent Scans (2018–2023)",
+      "agrees_with_hints": [
+        "clm-ma-013"
+      ],
+      "contradicts_hints": [
+        "clm-ma-004"
+      ]
+    },
+    {
+      "id": "clm-ma-013",
+      "core_question": "civilization-management",
+      "topic_cluster": "kailasa-monolithic-excavation",
+      "claim_title": "Kailasa Temple at Ellora was carved top-down from Deccan basalt under Rashtrakuta patronage",
+      "claim_text": "Carved top-down from a single Deccan basalt cliffside at Ellora (Cave 16) under 8th-century CE Rashtrakuta king Krishna I (c. 756–773 CE), the Kailasa Temple represents the world's largest monolithic rock-cut excavation, removing an estimated 200,000+ tonnes of rock using iron chisels, hammers, and coordinated dynastic guild labor documented in historical copper-plate charters.",
+      "source_ids": [
+        "src-ma-kailasa-ellora"
+      ],
+      "entity_ids": [
+        "ent-ma-kailasa-temple"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Dhavalikar, Ellora (ASI / Oxford University Press, 2003)",
+      "agrees_with_hints": [
+        "clm-ma-012",
+        "clm-ma-015"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-014",
+      "core_question": "human-history",
+      "topic_cluster": "tas-tepeler-neolithic-revolution",
+      "claim_title": "Karahan Tepe and Taş Tepeler prove Göbekli Tepe belonged to an indigenous Pre-Pottery Neolithic network",
+      "claim_text": "Following Klaus Schmidt's excavations at Göbekli Tepe (c. 9600–8200 BCE), post-2014 DAI fieldwork (Lee Clare) and Necmi Karul's excavations at sister site Karahan Tepe (2021) uncovered domestic architecture, cisterns, grain-grinding tools, and over a dozen contemporaneous Taş Tepeler settlements—overturning the idea that Göbekli Tepe was an anomalous lost-civilization technology transfer.",
+      "source_ids": [
+        "src-ma-schmidt-gobekli-tepe",
+        "src-ma-karul-karahan-tepe-2021",
+        "src-ma-clare-tas-tepeler"
+      ],
+      "entity_ids": [
+        "ent-ma-gobekli-karahan-tepe"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Schmidt (2012); Karul, Türk Arkeoloji ve Etnografya Dergisi 82 (2021); Clare / DAI Taş Tepeler Reports",
+      "agrees_with_hints": [
+        "clm-ma-019",
+        "clm-ma-025"
+      ],
+      "contradicts_hints": [
+        "clm-ma-016"
+      ]
+    },
+    {
+      "id": "clm-ma-015",
+      "core_question": "civilization-management",
+      "topic_cluster": "derinkuyu-subterranean-refuge",
+      "claim_title": "Derinkuyu's multi-level volcanic-tuff city sheltered up to 20,000 Iron Age and Byzantine refugees",
+      "claim_text": "Speleological and archaeological surveys by Roberto Bixio and colleagues (2002) document that Derinkuyu and Kaymaklı in Cappadocia were excavated incrementally into soft ignimbrite volcanic tuff from Phrygian/Iron Age beginnings through the Byzantine era (c. 7th–11th centuries CE), using rolling stone doors, ventilation shafts, and wells to shelter up to ~20,000 people during military raids—not Ice Age cataclysms.",
+      "source_ids": [
+        "src-ma-derinkuyu-bixio"
+      ],
+      "entity_ids": [
+        "ent-ma-derinkuyu"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Bixio, Castellani & Succhiarelli, Cappadocia: Records of the Underground Sites (BAR S1076, 2002)",
+      "agrees_with_hints": [
+        "clm-ma-013"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-016",
+      "core_question": "earth-history",
+      "topic_cluster": "gunung-padang-retraction",
+      "claim_title": "Wiley formally retracted the 2023 Gunung Padang '27,000-year buried pyramid' paper in March 2024",
+      "claim_text": "On March 18, 2024, Archaeological Prospection (Wiley) formally retracted Natawidjaja et al.'s October 2023 paper claiming Gunung Padang in West Java was a 25,000–27,000-year-old buried pyramid, concluding that radiocarbon-dated soil cores came from natural volcanic infill unassociated with human artifacts; archaeologists recognize only the surface punden berundak terraces (~2,000–3,000 years old) atop a natural columnar-basalt hill.",
+      "source_ids": [
+        "src-ma-gunung-padang-2023-retracted",
+        "src-ma-gunung-padang-retraction-critique"
+      ],
+      "entity_ids": [
+        "ent-ma-gunung-padang"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Archaeological Prospection 31:2 Retraction Notice (March 18, 2024); Dibble, Yondri & Ernenwein critiques",
+      "agrees_with_hints": [
+        "clm-ma-021",
+        "clm-ma-025"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-017",
+      "core_question": "earth-history",
+      "topic_cluster": "yonaguni-geological-dispute",
+      "claim_title": "Yonaguni splits heterodox geology: Masaaki Kimura sees sunken ruins while Robert Schoch sees natural sandstone",
+      "claim_text": "While marine geologist Masaaki Kimura (1997–2007) interpreted the submerged stepped terraces off Yonaguni-jima as 5,000–10,000-year-old human-quarried ruins, geologist Robert M. Schoch—despite championing pre-dynastic redating of the Great Sphinx—examined Yonaguni underwater with Wolf Wichmann (1999/2003) and concluded its rectilinear steps result from natural tectonic jointing and bedding-plane erosion matching onshore cliffs.",
+      "source_ids": [
+        "src-ma-kimura-yonaguni",
+        "src-ma-schoch-yonaguni"
+      ],
+      "entity_ids": [
+        "ent-ma-yonaguni"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Kimura (1997–2007); Schoch & Wichmann, Yonaguni Assessment (1999/2003)",
+      "agrees_with_hints": [
+        "clm-ma-016",
+        "clm-ma-021"
+      ],
+      "contradicts_hints": [
+        "clm-ma-008"
+      ]
+    },
+    {
+      "id": "clm-ma-018",
+      "core_question": "human-history",
+      "topic_cluster": "pacific-megalithic-engineering",
+      "claim_title": "Coral U-series dating at Nan Madol and 'walking' moai experiments demystify Pacific megaliths",
+      "claim_text": "Mark McCoy et al. (Quaternary Research, 2016) used 230Th/U coral dating to date monumental prismatic-basalt islet construction at Nan Madol (Pohnpei) to c. 1180–1200 CE under the Saudeleur dynasty, while Terry Hunt and Carl Lipo (2011), building on Jo Anne Van Tilburg's Rapa Nui corpus, experimentally demonstrated that teams using ropes could 'walk' upright multi-tonne moai statues along prepared roads.",
+      "source_ids": [
+        "src-ma-mccoy-nan-madol-2016",
+        "src-ma-hunt-lipo-rapa-nui",
+        "src-ma-van-tilburg-easter-island"
+      ],
+      "entity_ids": [
+        "ent-ma-nan-madol",
+        "ent-ma-rapa-nui"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "McCoy et al., Quaternary Research 86:3 (2016), pp. 295–303; Hunt & Lipo, The Statues That Walked (2011)",
+      "agrees_with_hints": [
+        "clm-ma-005",
+        "clm-ma-019"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-019",
+      "core_question": "human-history",
+      "topic_cluster": "british-irish-neolithic-logistics",
+      "claim_title": "2024 Nature radiometric fingerprinting proves Stonehenge's 6-tonne Altar Stone traveled ≥750 km from Scotland",
+      "claim_text": "Detrital zircon, apatite, and rutile U-Pb dating published in Nature (Clarke et al., 2024) proved that Stonehenge's 6-tonne Altar Stone originated in the Orcadian Basin of northeast Scotland—at least 750 km from Salisbury Plain—demonstrating sophisticated Neolithic coastal maritime transport around 2600 BCE alongside Newgrange's c. 3200 BCE winter-solstice roof-box engineering without invoking non-human builders.",
+      "source_ids": [
+        "src-ma-stonehenge-altar-2024",
+        "src-ma-parker-pearson-stonehenge",
+        "src-ma-okelly-newgrange"
+      ],
+      "entity_ids": [
+        "ent-ma-stonehenge-newgrange"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Clarke et al., Nature 632 (2024), pp. 570–575; O'Kelly, Newgrange (1982)",
+      "agrees_with_hints": [
+        "clm-ma-014",
+        "clm-ma-018"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-020",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "teotihuacan-underworld-mercury",
+      "claim_title": "Liquid mercury beneath Teotihuacan's Feathered Serpent Temple symbolizes a ritual underworld river",
+      "claim_text": "INAH archaeologist Sergio Gómez Chávez's excavation of a sealed 103-meter tunnel ~18 m beneath Teotihuacan's Temple of the Feathered Serpent (announced 2015) uncovered pyrite-dusted 'starry' walls, tens of thousands of offerings, and pools of liquid mercury; rather than an ancient propulsion device as claimed online, INAH contextualizes the mercury within documented Mesoamerican cinnabar extraction and elite funerary underworld symbolism.",
+      "source_ids": [
+        "src-ma-teotihuacan-mercury-2015"
+      ],
+      "entity_ids": [
+        "ent-ma-teotihuacan-tunnel"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Gómez Chávez / INAH Teotihuacan Tlalocan Project Reports (2015)",
+      "agrees_with_hints": [
+        "clm-ma-044"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-021",
+      "core_question": "earth-history",
+      "topic_cluster": "bosnian-pyramid-refutation",
+      "claim_title": "European Association of Archaeologists formally refuted the 'Bosnian Pyramid' as a natural flatiron hill",
+      "claim_text": "Semir Osmanagić's 2005–2006 claim that Visočica Hill near Visoko is a >12,000-year-old human-built 'Bosnian Pyramid of the Sun' was formally condemned in December 2006 by the European Association of Archaeologists (EAA) and independent geologists as a natural Miocene sedimentary flatiron hill topped by a medieval Bosnian fortress.",
+      "source_ids": [
+        "src-ma-osmanagic-bosnian-pyramids",
+        "src-ma-eaa-bosnian-pyramid-refutation"
+      ],
+      "entity_ids": [
+        "ent-ma-bosnian-pyramids"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "EAA Declaration (Dec 2006); Woodard, Smithsonian Magazine (Dec 2009)",
+      "agrees_with_hints": [
+        "clm-ma-016",
+        "clm-ma-022",
+        "clm-ma-024"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-022",
+      "core_question": "earth-history",
+      "topic_cluster": "richat-structure-geology-vs-atlantis",
+      "claim_title": "Richat Structure is a ~100 Ma Cretaceous alkaline dome, not submerged Plato's Atlantis",
+      "claim_text": "While Bright Insight and alternative-geography media (2018–present) promote Mauritania's 40 km concentric Richat Structure as Plato's Atlantis, Matton, Jébrak, and Lee (Geology, 2005) proved it formed ~100 million years ago via Cretaceous alkaline magmatic doming and hydrothermal karstification; sitting ~400 m above sea level, it lacks any monumental architecture or evidence of submergence.",
+      "source_ids": [
+        "src-ma-richat-matton-2005",
+        "src-ma-richat-atlantis-hypothesis"
+      ],
+      "entity_ids": [
+        "ent-ma-richat-structure"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Matton, Jébrak & Lee, Geology 33:8 (2005), pp. 665–668",
+      "agrees_with_hints": [
+        "clm-ma-016",
+        "clm-ma-021"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-023",
+      "core_question": "human-history",
+      "topic_cluster": "forbidden-archeology-critique",
+      "claim_title": "Paleoanthropologists refute Forbidden Archeology's multi-million-year anatomically modern human claims",
+      "claim_text": "Michael Cremo and Richard Thompson's Forbidden Archeology (1993) compiled 19th- and early-20th-century reports of allegedly anomalous tools and bones to argue for Vedic deep-antiquity human origins suppressed by a 'knowledge filter'; archaeologists Bradley Lepper, Wade Tarzia, and Kenneth Feder (1994–1996) demonstrated that the cited cases rely on discredited Victorian stratigraphic errors, natural geofacts (eoliths), and unverified intrusions.",
+      "source_ids": [
+        "src-ma-cremo-forbidden-archeology",
+        "src-ma-cremo-critiques-lepper",
+        "src-ma-feder-frauds-myths"
+      ],
+      "entity_ids": [
+        "ent-ma-kenneth-feder"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Cremo & Thompson (1993); Lepper, Tarzia & Feder critiques (Skeptic / Geoarchaeology, 1994–1996)",
+      "agrees_with_hints": [
+        "clm-ma-024",
+        "clm-ma-050"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-024",
+      "core_question": "civilization-management",
+      "topic_cluster": "pseudoarchaeology-historiography",
+      "claim_title": "Academic critiques trace pseudoarchaeology to 19th-century diffusionism and methodological cherry-picking",
+      "claim_text": "Kenneth L. Feder (Frauds, Myths, and Mysteries, 1990–2020), Garrett G. Fagan (Archaeological Fantasies, 2006), and Jason Colavito (2005–present) demonstrate that recurring lost-civilization and ancient-astronaut narratives systematically recycle 19th-century Atlantean diffusionism, rely on selective anomaly mining while ignoring stratigraphic context, and frequently diminish documented Indigenous engineering achievements.",
+      "source_ids": [
+        "src-ma-feder-frauds-myths",
+        "src-ma-fagan-archaeological-fantasies",
+        "src-ma-colavito-archive"
+      ],
+      "entity_ids": [
+        "ent-ma-kenneth-feder"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Feder (10th ed., 2020); Fagan (2006); Colavito, The Cult of Alien Gods (2005)",
+      "agrees_with_hints": [
+        "clm-ma-010",
+        "clm-ma-021",
+        "clm-ma-025"
+      ],
+      "contradicts_hints": [
+        "clm-ma-004"
+      ]
+    },
+    {
+      "id": "clm-ma-025",
+      "core_question": "earth-history",
+      "topic_cluster": "ice-age-civilization-empirical-test",
+      "claim_title": "Ice cores, domesticated seeds, and shipwreck records contradict an Ice Age global civilization",
+      "claim_text": "In the April 2024 Joe Rogan Experience #2136 debate with Graham Hancock, archaeologist Flint Dibble summarized convergent empirical lines against a lost Ice Age advanced civilization: Greenland and Antarctic ice cores show zero pre-Holocene metallurgical lead/copper pollution spikes, archaeobotanical records show gradual Holocene plant domestication rather than inherited Ice Age agriculture, and hundreds of thousands of surveyed shipwrecks include zero pre-Holocene advanced vessels.",
+      "source_ids": [
+        "src-ma-flint-dibble-debate",
+        "src-ma-gunung-padang-retraction-critique"
+      ],
+      "entity_ids": [
+        "ent-ma-gobekli-karahan-tepe",
+        "ent-ma-gunung-padang"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Flint Dibble vs. Graham Hancock, Joe Rogan Experience #2136 (April 2024)",
+      "agrees_with_hints": [
+        "clm-ma-014",
+        "clm-ma-016",
+        "clm-ma-024"
+      ],
+      "contradicts_hints": [
+        "clm-ma-006",
+        "clm-ma-030"
+      ]
+    },
+    {
+      "id": "clm-ma-026",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "ley-lines-evolution",
+      "claim_title": "Ley lines evolved from Watkins's 1925 practical trade tracks into Michell's mystical dragon currents",
+      "claim_text": "Alfred Watkins's The Old Straight Track (1925) proposed English 'leys' purely as pragmatic prehistoric sighting paths for trade and navigation; four decades later, John Michell's The View Over Atlantis (1969) fused Watkins's alignments with Chinese feng shui 'dragon currents' and sacred geometry, inaugurating modern Western earth-mysteries and telluric-energy lore.",
+      "source_ids": [
+        "src-ma-watkins-old-straight-track",
+        "src-ma-michell-view-over-atlantis",
+        "src-ma-michell-dimensions-paradise"
+      ],
+      "entity_ids": [
+        "ent-ma-ley-lines-earth-grid"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Watkins (1925); Michell, The View Over Atlantis (1969/1983)",
+      "agrees_with_hints": [
+        "clm-ma-027"
+      ],
+      "contradicts_hints": [
+        "clm-ma-028"
+      ]
+    },
+    {
+      "id": "clm-ma-027",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "becker-hagens-planetary-grid",
+      "claim_title": "Becker-Hagens UVG 120 Planetary Grid synthesizes Vile Vortices, Harmonic 33, and Soviet Earth crystals",
+      "claim_text": "Building on Bruce Cathie's Harmonic 33 (1968), Ivan Sanderson's 12 icosahedral 'Vile Vortices' (1972), and Soviet geologists Goncharov, Makarov, and Morozov's polyhedral Earth crystal model, Bethe Hagens and William Becker (Pursuit, 1984) proposed the Unified Vector Geometry (UVG) 120 spherical polyhedron mapping megaliths, tectonic ridges, and geomagnetic anomalies onto 62 primary planetary vertices—a geometric model unsupported by plate tectonics and vulnerable to statistical look-elsewhere effects.",
+      "source_ids": [
+        "src-ma-hagens-becker-planetary-grid",
+        "src-ma-cathie-harmonic-33",
+        "src-ma-sanderson-vile-vortices"
+      ],
+      "entity_ids": [
+        "ent-ma-ley-lines-earth-grid"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Hagens & Becker, Pursuit 17:4 (1984); Cathie (1968); Sanderson (1972)",
+      "agrees_with_hints": [
+        "clm-ma-026",
+        "clm-ma-029"
+      ],
+      "contradicts_hints": [
+        "clm-ma-028"
+      ]
+    },
+    {
+      "id": "clm-ma-028",
+      "core_question": "human-history",
+      "topic_cluster": "ley-lines-statistical-refutation",
+      "claim_title": "Statistical archaeology refutes random ley alignments while reframing linear tracks as shamanic spirit paths",
+      "claim_text": "In Ley Lines in Question (1983), Tom Williamson and Liz Bellamy demonstrated statistically that the dense distribution of British churches, mounds, and crossroads inevitably produces straight-line alignments by chance—even when substituting telephone booths—while researcher Paul Devereux (1992) shifted focus to documented ethnographic linear 'spirit paths' (such as Andean ceques and European corpse roads) rooted in ritual cosmology rather than physical earth-energy beams.",
+      "source_ids": [
+        "src-ma-williamson-ley-lines-question",
+        "src-ma-devereux-mystery-lines"
+      ],
+      "entity_ids": [
+        "ent-ma-ley-lines-earth-grid"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Williamson & Bellamy, Ley Lines in Question (1983); Devereux, Shamanism and the Mystery Lines (1992)",
+      "agrees_with_hints": [
+        "clm-ma-029"
+      ],
+      "contradicts_hints": [
+        "clm-ma-026",
+        "clm-ma-027"
+      ]
+    },
+    {
+      "id": "clm-ma-029",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "megalithic-metrology-and-sacred-geometry",
+      "claim_title": "Clive Ruggles's statistical archaeoastronomy tempers Alexander Thom's Megalithic Yard and sacred-geometry models",
+      "claim_text": "Engineer Alexander Thom (Megalithic Sites in Britain, 1967) proposed a standardized 0.829 m 'Megalithic Yard' and high-precision lunar sightlines—inspiring sacred-geometry syntheses by Keith Critchlow (1979) and Robert Lawlor (1982)—whereas Clive Ruggles (Astronomy in Prehistoric Britain and Ireland, 1999) showed through rigorous statistical re-evaluation that British/Irish monuments encode broad symbolic solstice and lunar-standstill orientations rather than sub-arcminute observatories or a uniform pan-British metric unit.",
+      "source_ids": [
+        "src-ma-thom-megalithic-sites",
+        "src-ma-ruggles-prehistoric-astronomy",
+        "src-ma-critchlow-time-stands-still",
+        "src-ma-lawlor-sacred-geometry"
+      ],
+      "entity_ids": [
+        "ent-ma-stonehenge-newgrange",
+        "ent-ma-ley-lines-earth-grid"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Thom (1967); Ruggles, Astronomy in Prehistoric Britain and Ireland (1999); Lawlor (1982)",
+      "agrees_with_hints": [
+        "clm-ma-019",
+        "clm-ma-028"
+      ],
+      "contradicts_hints": [
+        "clm-ma-027"
+      ]
+    },
+    {
+      "id": "clm-ma-030",
+      "core_question": "earth-history",
+      "topic_cluster": "channeled-scablands-megafloods",
+      "claim_title": "J Harlen Bretz's 1923 Channeled Scablands megaflood vindication anchors modern catastrophist debates",
+      "claim_text": "Initially resisted by strict uniformitarian geologists, J Harlen Bretz's 1923 proposal that eastern Washington's Channeled Scablands were carved by catastrophic Pleistocene glacial-lake outburst floods (Glacial Lake Missoula) became fully vindicated mainstream geomorphology; contemporary catastrophist commentator Randall Carlson draws on Bretz's megaflood legacy to argue for Younger Dryas global cataclysms, though mainstream geologists distinguish regional ice-dam megafloods from unproven global civilization-destroying impacts.",
+      "source_ids": [
+        "src-ma-bretz-channeled-scablands-1923",
+        "src-ma-carlson-sacred-geometry"
+      ],
+      "entity_ids": [
+        "ent-ma-channeled-scablands"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Bretz, Journal of Geology 31:8 (1923), pp. 617–649; Carlson, Kosmographia / Sacred Geometry International",
+      "agrees_with_hints": [],
+      "contradicts_hints": [
+        "clm-ma-025"
+      ]
+    },
+    {
+      "id": "clm-ma-031",
+      "core_question": "other-civilizations",
+      "topic_cluster": "cydonia-face-on-mars",
+      "claim_title": "NASA MGS and HiRISE high-resolution imagery decisively resolved the 'Face on Mars' as a natural mesa",
+      "claim_text": "Richard C. Hoagland (The Monuments of Mars, 1987) interpreted NASA's low-resolution 1976 Viking 1 Frame 35A72 of Cydonia Mensae as an artificial Martian monument complex aligned by tetrahedral geometry; high-resolution re-imaging by Mars Global Surveyor (1998–2001) and Mars Reconnaissance Orbiter's HiRISE camera (2007, ~0.3 m/pixel) conclusively revealed a heavily eroded natural mesa whose facial appearance was purely low-angle shadow pareidolia.",
+      "source_ids": [
+        "src-ma-hoagland-monuments-mars",
+        "src-ma-nasa-cydonia-mgs-hirise"
+      ],
+      "entity_ids": [
+        "ent-ma-cydonia-mars"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Hoagland (1987/2001); NASA / MSSS MGS MOC (1998, 2001) & MRO HiRISE (2007) Cydonia Releases",
+      "agrees_with_hints": [
+        "clm-ma-032",
+        "clm-ma-033"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-032",
+      "core_question": "other-civilizations",
+      "topic_cluster": "phobos-monolith-geology",
+      "claim_title": "ESA Mars Express and HiRISE identify Buzz Aldrin's 'Phobos Monolith' as an impact-ejecta boulder",
+      "claim_text": "Apollo 11 astronaut Buzz Aldrin sparked widespread speculation in a July 2009 C-SPAN interview by remarking on the ~85-meter 'monolith' visible on Mars's moon Phobos; however, planetary geologists analyzing Mars Global Surveyor, HiRISE, and ESA Mars Express HRSC imagery classify the feature as a natural large impact-ejecta boulder likely excavated during the formation of Stickney Crater.",
+      "source_ids": [
+        "src-ma-aldrin-phobos-monolith-2009",
+        "src-ma-esa-mars-express-phobos"
+      ],
+      "entity_ids": [
+        "ent-ma-phobos-monolith"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Aldrin C-SPAN Interview (July 2009); ESA Mars Express HRSC & NASA HiRISE Phobos Surveys",
+      "agrees_with_hints": [
+        "clm-ma-031",
+        "clm-ma-033"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-033",
+      "core_question": "earth-history",
+      "topic_cluster": "iapetus-equatorial-ridge",
+      "claim_title": "Cassini's 20 km-high Iapetus equatorial ridge is modeled as a collapsed subsatellite debris ring",
+      "claim_text": "Discovered by Carolyn Porco and the Cassini Imaging Team (Science, 2005), Saturn's moon Iapetus possesses a 1,300 km-long, up to 20 km-high equatorial mountain ridge that inspired 'Death Star' artificial-construction memes online; Harold Levison et al. (Icarus, 2011) demonstrated that an impact-generated subsatellite around Iapetus would tidally disrupt and collapse onto the equator, naturally building the massive ridge.",
+      "source_ids": [
+        "src-ma-porco-iapetus-2005",
+        "src-ma-levison-iapetus-2011"
+      ],
+      "entity_ids": [
+        "ent-ma-iapetus-ridge"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Porco et al., Science 307 (2005), pp. 1237–1242; Levison et al., Icarus 214:2 (2011), pp. 773–778",
+      "agrees_with_hints": [
+        "clm-ma-031",
+        "clm-ma-032"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-034",
+      "core_question": "other-civilizations",
+      "topic_cluster": "hollow-moon-vs-apollo-seismology",
+      "claim_title": "Apollo seismic 'ringing like a bell' reflects bone-dry regolith physics, refuting the Hollow Moon hypothesis",
+      "claim_text": "Mikhail Vasin and Alexander Shcherbakov's 1970 Soviet Sputnik article and Christopher Knight and Alan Butler's Who Built the Moon? (2005) cited NASA's metaphor that the Moon 'rang like a bell' after Apollo impacts as evidence of a hollow artificial spacecraft; in reality, Apollo Passive Seismic Experiment studies (Latham, Ewing, Press, Nakamura, 1970–1982) proved prolonged reverberation arises from ultra-low attenuation in vacuum-dry fractured rock and mapped a solid crust, mantle, and ~330 km iron core.",
+      "source_ids": [
+        "src-ma-vasin-shcherbakov-hollow-moon",
+        "src-ma-knight-butler-who-built-moon",
+        "src-ma-apollo-seismic-bell",
+        "src-ma-leonard-somebody-else-moon"
+      ],
+      "entity_ids": [
+        "ent-ma-hollow-moon"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Vasin & Shcherbakov, Sputnik (July 1970); Latham et al. / Nakamura, Apollo PSE (Science / JGR, 1970–1982)",
+      "agrees_with_hints": [
+        "clm-ma-035"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-035",
+      "core_question": "earth-history",
+      "topic_cluster": "lunar-transient-phenomena-outgassing",
+      "claim_title": "NASA R-277 Lunar Transient Phenomena correlate with episodic radon-222 outgassing at Aristarchus",
+      "claim_text": "NASA Technical Report R-277 (Middlehurst et al., 1968) cataloged centuries of localized flashes, glows, and obscurations on the Moon ('Lunar Transient Phenomena'), often cited in lunar-base lore; Arlin Crotts (Astrophysical Journal, 2008) demonstrated a statistically robust spatial correlation between historical LTP clusters (notably Aristarchus crater) and Apollo / Lunar Prospector detections of episodic radioactive radon-222 gas venting.",
+      "source_ids": [
+        "src-ma-middlehurst-nasa-r277",
+        "src-ma-crotts-tlp-2008"
+      ],
+      "entity_ids": [
+        "ent-ma-lunar-transient-phenomena",
+        "ent-ma-hollow-moon"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Middlehurst et al., NASA TR R-277 (1968); Crotts, ApJ 687:1 (2008), pp. 692–705",
+      "agrees_with_hints": [
+        "clm-ma-034"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-036",
+      "core_question": "other-civilizations",
+      "topic_cluster": "black-knight-satellite-debunk",
+      "claim_title": "Space historian James Oberg traced the 'Black Knight Satellite' to a lost 1998 STS-88 thermal blanket",
+      "claim_text": "Internet lore alleging a 13,000-year-old alien satellite in polar orbit ('Black Knight') was traced by former NASA engineer James Oberg to a 2000s conflation of unrelated historical stories (Tesla's 1899 radio signals, Long Delayed Echoes, 1960 Discoverer debris) grafted onto 70 mm photographs of a lost Node 1 thermal insulation cover (NORAD 25570) dropped during Space Shuttle STS-88 in December 1998 and destroyed on reentry days later.",
+      "source_ids": [
+        "src-ma-black-knight-sts88-oberg"
+      ],
+      "entity_ids": [
+        "ent-ma-black-knight"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Oberg, STS-88 Thermal Blanket Analysis & NASA Mission Archive (1998 / 2014–2017)",
+      "agrees_with_hints": [
+        "clm-ma-031",
+        "clm-ma-032"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-037",
+      "core_question": "other-civilizations",
+      "topic_cluster": "oumuamua-light-sail-hypothesis",
+      "claim_title": "Bialy and Loeb proposed an artificial solar light sail to explain 1I/'Oumuamua's non-gravitational acceleration",
+      "claim_text": "Observing that interstellar object 1I/'Oumuamua exhibited an elongated geometry, no detectable dust coma, and a ~1/r² non-gravitational radial acceleration away from the Sun, Harvard astrophysicists Shmuel Bialy and Avi Loeb (ApJL, 2018; Loeb, Extraterrestrial, 2021) argued that solar radiation pressure acting on an ultra-thin (~0.3–0.9 mm) artificial light sail or technological debris offers a physically viable explanation.",
+      "source_ids": [
+        "src-ma-bialy-loeb-2018-apjl",
+        "src-ma-loeb-extraterrestrial-2021"
+      ],
+      "entity_ids": [
+        "ent-ma-oumuamua",
+        "ent-ma-avi-loeb"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Bialy & Loeb, ApJL 868:1 (2018), L1; Loeb, Extraterrestrial (2021)",
+      "agrees_with_hints": [
+        "clm-ma-041"
+      ],
+      "contradicts_hints": [
+        "clm-ma-038"
+      ]
+    },
+    {
+      "id": "clm-ma-038",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "oumuamua-natural-astrophysics",
+      "claim_title": "ISSI consensus and Bergner-Seligman (2023) explain 'Oumuamua via radiolytic H2 outgassing",
+      "claim_text": "The international 'Oumuamua ISSI Team (Nature Astronomy, 2019) found no compelling need for an artificial origin, and Jennifer Bergner and Darryl Seligman (Nature, 2023) demonstrated that cosmic-ray radiolysis of an ordinary water-ice comet during interstellar transit traps molecular hydrogen (H2) inside amorphous ice, whose solar-warmed outgassing quantitatively reproduces 'Oumuamua's acceleration without a visible dust coma—matching Solar System 'dark comets.'",
+      "source_ids": [
+        "src-ma-issi-oumuamua-2019",
+        "src-ma-bergner-seligman-2023-nature"
+      ],
+      "entity_ids": [
+        "ent-ma-oumuamua"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "ISSI Team, Nature Astronomy 3 (2019), pp. 594–602; Bergner & Seligman, Nature 615 (2023), pp. 610–613",
+      "agrees_with_hints": [
+        "clm-ma-039",
+        "clm-ma-040"
+      ],
+      "contradicts_hints": [
+        "clm-ma-037"
+      ]
+    },
+    {
+      "id": "clm-ma-039",
+      "core_question": "other-civilizations",
+      "topic_cluster": "wow-signal-astrophysical-model",
+      "claim_title": "2024 Arecibo Wow! study models the 1977 Wow! Signal as a magnetar-triggered hydrogen maser flare",
+      "claim_text": "Detected on August 15, 1977 by Jerry Ehman at Ohio State's Big Ear Radio Observatory, the intense 72-second narrowband 1420 MHz 'Wow!' Signal ('6EQUJ5') never repeated despite decades of follow-up; in August 2024, Abel Méndez and colleagues (Arecibo Wow! I) analyzed archival Arecibo observations to propose a natural astrophysical mechanism—sudden stimulated maser brightening of a cold interstellar neutral hydrogen (HI) cloud triggered by a transient magnetar flare.",
+      "source_ids": [
+        "src-ma-ehman-wow-signal",
+        "src-ma-mendez-arecibo-wow-2024"
+      ],
+      "entity_ids": [
+        "ent-ma-wow-signal"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Ehman, Big Ear 30th Anniversary Report (2007); Méndez et al., Arecibo Wow! I (arXiv:2408.08513, Aug 2024)",
+      "agrees_with_hints": [
+        "clm-ma-038",
+        "clm-ma-040"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-040",
+      "core_question": "other-civilizations",
+      "topic_cluster": "tabbys-star-dust-vs-megastructure",
+      "claim_title": "Multi-wavelength photometry resolved Tabby's Star's 22% flux dips as chromatic dust rather than a Dyson swarm",
+      "claim_text": "When Tabetha Boyajian et al. (MNRAS, 2016) reported dramatic aperiodic up-to-22% brightness dips at F-type star KIC 8462852 ('Tabby's Star'), Jason Wright et al. (ApJ, 2016) outlined how an alien megastructure swarm could produce anomalous transit profiles; however, Boyajian et al.'s 2018 multi-wavelength post-Kepler campaign (ApJL) revealed strongly wavelength-dependent (chromatic) dimming, ruling out opaque solid megastructures in favor of fine circumstellar dust.",
+      "source_ids": [
+        "src-ma-boyajian-2016-mnras",
+        "src-ma-boyajian-2018-apjl",
+        "src-ma-wright-megastructures-2016"
+      ],
+      "entity_ids": [
+        "ent-ma-tabbys-star",
+        "ent-ma-dyson-sphere-fermi"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Boyajian et al., MNRAS 457 (2016) & ApJL 853 (2018), L8; Wright et al., ApJ 816 (2016), 17",
+      "agrees_with_hints": [
+        "clm-ma-038",
+        "clm-ma-039"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-041",
+      "core_question": "civilization-management",
+      "topic_cluster": "dyson-fermi-zoo-hypothesis",
+      "claim_title": "Dyson infrared searches, Fermi-Hart Paradox, and Ball's Zoo Hypothesis frame galactic non-interference",
+      "claim_text": "Freeman Dyson (Science, 1960) proposed detecting advanced civilizations via stellar waste-heat infrared excess—recently applied to 5 million stars by Project Hephaistos (Suazo et al., MNRAS 2024, isolating 7 M-dwarf candidates later scrutinized for background dust-obscured galaxy contamination)—while Enrico Fermi (1950/Jones 1985) and Michael Hart (1975) framed the absence of overt contact, to which MIT radio astronomer John A. Ball (Icarus, 1973) proposed the 'Zoo Hypothesis' of intentional galactic non-interference.",
+      "source_ids": [
+        "src-ma-dyson-1960-science",
+        "src-ma-suazo-hephaistos-2024",
+        "src-ma-ball-zoo-hypothesis-1973",
+        "src-ma-jones-fermi-paradox-1985",
+        "src-ma-hart-fermi-1975"
+      ],
+      "entity_ids": [
+        "ent-ma-dyson-sphere-fermi"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Dyson, Science 131 (1960); Ball, Icarus 19:3 (1973); Hart (1975); Suazo et al., MNRAS 531 (2024)",
+      "agrees_with_hints": [
+        "clm-ma-037"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-042",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "crop-circle-biophysics",
+      "claim_title": "Levengood and Haselhoff reported peer-reviewed plant-node elongation in contested crop formations",
+      "claim_text": "Alongside cereology lore by Pat Delgado, Colin Andrews (1989), and Freddy Silva (2002), biophysicist W. C. Levengood (Physiologia Plantarum, 1994) and physicist Eltjo Haselhoff (Physiologia Plantarum, 2001) published peer-reviewed studies reporting statistically elongated stem nodes and expulsion cavities inside selected crop formations consistent with rapid thermal/electromagnetic heating—though critics highlight sampling bias, non-blind protocols, and natural gravitropic stem bending.",
+      "source_ids": [
+        "src-ma-levengood-1994-physiol-plant",
+        "src-ma-haselhoff-2001-physiol-plant",
+        "src-ma-andrews-delgado-circular-evidence",
+        "src-ma-silva-secrets-fields"
+      ],
+      "entity_ids": [
+        "ent-ma-crop-circles"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Levengood, Physiologia Plantarum 92:2 (1994); Haselhoff, Physiologia Plantarum 111:1 (2001)",
+      "agrees_with_hints": [
+        "clm-ma-026"
+      ],
+      "contradicts_hints": [
+        "clm-ma-043"
+      ]
+    },
+    {
+      "id": "clm-ma-043",
+      "core_question": "human-history",
+      "topic_cluster": "crop-circle-hoax-confession",
+      "claim_title": "Doug Bower and Dave Chorley's 1991 confession proved human plank-and-rope crop-circle creation",
+      "claim_text": "In September 1991, English artists Doug Bower and Dave Chorley confessed in Today newspaper (documented in Jim Schnabel's Round in Circles, 1993) to initiating the modern southern-England crop-circle wave in 1978 using wooden planks, ropes, and simple sighting wires—demonstrating their method on camera and successfully fooling leading cereologist Pat Delgado into certifying a newly stomped formation as genuine.",
+      "source_ids": [
+        "src-ma-bower-chorley-1991-confession",
+        "src-ma-andrews-delgado-circular-evidence"
+      ],
+      "entity_ids": [
+        "ent-ma-crop-circles"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Today Newspaper Confession (Sept 1991); Schnabel, Round in Circles (1993)",
+      "agrees_with_hints": [
+        "clm-ma-024"
+      ],
+      "contradicts_hints": [
+        "clm-ma-042"
+      ]
+    },
+    {
+      "id": "clm-ma-044",
+      "core_question": "human-history",
+      "topic_cluster": "nazca-ai-geoglyph-breakthrough",
+      "claim_title": "2024 PNAS AI survey nearly doubles known Nazca figurative geoglyphs and confirms ground-level pilgrimage use",
+      "claim_text": "Building on Maria Reiche's (1949) preservation work and Anthony Aveni's (1990) ritual-pathway archaeology, Masato Sakai and IBM Research (PNAS, 2024) used AI-assisted aerial detection and fieldwork to discover 303 new figurative Nazca geoglyphs, demonstrating a clear functional division between smaller relief-type figures lining winding footpaths for pedestrian viewers and larger line-type geoglyphs anchoring formal pilgrimage circuits—refuting 'alien airstrip' claims.",
+      "source_ids": [
+        "src-ma-sakai-nazca-2024-pnas",
+        "src-ma-aveni-nazca-lines",
+        "src-ma-reiche-nazca-mystery"
+      ],
+      "entity_ids": [
+        "ent-ma-nazca-lines"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Sakai et al., PNAS 121:40 (2024), e2407652121; Aveni, The Lines of Nazca (1990)",
+      "agrees_with_hints": [
+        "clm-ma-020",
+        "clm-ma-045"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-045",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nazca-tridactyl-forensics",
+      "claim_title": "Peruvian forensic ruling exposed confiscated 'tridactyl alien mummies' as modern bone-and-glue composites",
+      "claim_text": "Following Jaime Maussan's September and November 2023 presentations of alleged 'tridactyl non-human mummies' before the Mexican Congress, Peruvian forensic archaeologist Flavio Estrada and Peru's Institute of Legal Medicine reported on January 12, 2024 that confiscated humanoid dolls and a three-fingered hand were modern fabrications assembled from terrestrial animal/human bones, paper, metal, plant fibers, and modern synthetic glues, while bioarchaeologists flagged anatomical impossibilities in the larger Ica specimens.",
+      "source_ids": [
+        "src-ma-maussan-nazca-mummies-2023",
+        "src-ma-peru-forensic-nazca-2024"
+      ],
+      "entity_ids": [
+        "ent-ma-nazca-lines"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Maussan Mexican Congress Hearings (Sept/Nov 2023); Peru Institute of Legal Medicine Report (Jan 12, 2024)",
+      "agrees_with_hints": [
+        "clm-ma-049",
+        "clm-ma-050"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-046",
+      "core_question": "time-travel-future",
+      "topic_cluster": "antikythera-predictive-astronomy",
+      "claim_title": "X-ray CT proves the c. 100 BCE Antikythera Mechanism was a genuine Hellenistic predictive astronomical computer",
+      "claim_text": "Pioneered by Derek J. de Solla Price (1959/1974) and decoded via micro-focus X-ray CT by Tony Freeth and colleagues (Nature, 2006; Scientific Reports, 2021), the bronze Antikythera Mechanism used >30 precision triangular-toothed gears and a pin-and-slot epicyclic drive to compute future Metonic calendars, Saros solar/lunar eclipses, Olympiad cycles, and planetary synodic positions—proving extraordinary ancient predictive engineering firmly within documented Hellenistic Greek science rather than time-travel or alien OOPArt lore.",
+      "source_ids": [
+        "src-ma-price-antikythera-1959",
+        "src-ma-freeth-antikythera-2006",
+        "src-ma-freeth-antikythera-2021"
+      ],
+      "entity_ids": [
+        "ent-ma-antikythera-mechanism"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Price (1974); Freeth et al., Nature 444 (2006), pp. 587–591; Scientific Reports 11 (2021), 5821",
+      "agrees_with_hints": [
+        "clm-ma-019"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-047",
+      "core_question": "human-history",
+      "topic_cluster": "baghdad-battery-debate",
+      "claim_title": "Archaeologists interpret the 'Baghdad Battery' as a Parthian scroll jar rather than an electroplating cell",
+      "claim_text": "Discovered at Khujut Rabu near Baghdad, a Parthian/Sasanian terracotta jar enclosing a copper cylinder and iron rod was proposed by Wilhelm König (1938) as an ancient galvanic cell for electroplating and by Paul Keyser (JNES, 1993) for weak-current medical analgesia; however, mainstream archaeologists note the jar lacks external wire leads, seal-breaking terminal access, or electroplated artifacts from the period, matching nearby Seleucid/Parthian ritual scroll-container jars.",
+      "source_ids": [
+        "src-ma-konig-baghdad-battery-1938",
+        "src-ma-keyser-baghdad-battery-1993",
+        "src-ma-bad-archaeology-ooparts"
+      ],
+      "entity_ids": [
+        "ent-ma-baghdad-battery"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "König (1938); Keyser, JNES 52:2 (1993), pp. 81–98; Bad Archaeology OOPArts Archive",
+      "agrees_with_hints": [
+        "clm-ma-048",
+        "clm-ma-050"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-048",
+      "core_question": "earth-history",
+      "topic_cluster": "piri-reis-map-cartography",
+      "claim_title": "Cartographic scholarship shows the 1513 Piri Reis Map depicts South America and Terra Australis, not ice-free Antarctica",
+      "claim_text": "Charles Hapgood (Maps of the Ancient Sea Kings, 1966) claimed the southern landmass on Ottoman admiral Piri Reis's 1513 world portolan map preserved an Ice Age survey of Antarctica's ice-free Queen Maud Land; historian Gregory McIntosh (The Piri Reis Map of 1513, 2000) demonstrated via Piri Reis's own marginal notes and contemporary Portuguese charts that the southern coast bends eastward to depict Argentina/Patagonia merged with the hypothetical Renaissance continent Terra Australis.",
+      "source_ids": [
+        "src-ma-piri-reis-map-1513",
+        "src-ma-hapgood-ancient-sea-kings",
+        "src-ma-mcintosh-piri-reis-2000"
+      ],
+      "entity_ids": [
+        "ent-ma-piri-reis-map"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Piri Reis Map (1513); Hapgood (1966); McIntosh, The Piri Reis Map of 1513 (2000)",
+      "agrees_with_hints": [
+        "clm-ma-047",
+        "clm-ma-049"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-049",
+      "core_question": "human-history",
+      "topic_cluster": "crystal-skulls-sem-refutation",
+      "claim_title": "2008 British Museum and Smithsonian SEM microscopy proved crystal skulls are 19th-century fakes",
+      "claim_text": "Margaret Sax, Jane MacLaren Walsh, and colleagues (Journal of Archaeological Science, 2008; Archaeology, 2008) used scanning electron microscopy and fluid-inclusion analysis on the British Museum and Smithsonian crystal skulls to identify uniform motorized rotary-wheel tool marks and modern corundum/silicon-carbide abrasives, conclusively proving they were fabricated in the 19th–20th centuries rather than in pre-Columbian Mesoamerica or Atlantis.",
+      "source_ids": [
+        "src-ma-sax-walsh-crystal-skulls-2008",
+        "src-ma-walsh-legend-crystal-skulls-2008"
+      ],
+      "entity_ids": [
+        "ent-ma-crystal-skulls"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Sax, Walsh et al., Journal of Archaeological Science 35:10 (2008), pp. 2751–2760; Walsh, Archaeology 61:3 (2008)",
+      "agrees_with_hints": [
+        "clm-ma-045",
+        "clm-ma-050"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ma-050",
+      "core_question": "human-history",
+      "topic_cluster": "ooparts-critical-audits",
+      "claim_title": "Archaeological audits resolve Dogū figurines, Diquís spheres, Baigong Pipes, and Abydos 'helicopters'",
+      "claim_text": "Peer-reviewed and critical archaeological analyses resolve iconic OOPArt tropes into documented cultural or natural phenomena: Jōmon shakōki-dogū figurines are prehistoric Japanese ritual effigies wearing stylized snow-goggle motifs (Kaner, British Museum 2009), Costa Rica's Diquís stone spheres were pecked and polished by pre-Columbian chiefdoms (Hoopes & Quintanilla), China's Baigong Pipes are iron-rich fossilized tree roots/concretions, the Coso Artifact is a 1920s Champion spark plug, and Abydos's 'helicopter' is a Seti I / Ramesses II palimpsest.",
+      "source_ids": [
+        "src-ma-kaner-power-of-dogu-2009",
+        "src-ma-hoopes-diquis-spheres",
+        "src-ma-bad-archaeology-ooparts",
+        "src-ma-feder-frauds-myths"
+      ],
+      "entity_ids": [
+        "ent-ma-dogu-figurines",
+        "ent-ma-kenneth-feder"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Kaner (British Museum, 2009); Hoopes & Quintanilla UNESCO Dossier; Fitzpatrick-Matthews & Doeser, Bad Archaeology",
+      "agrees_with_hints": [
+        "clm-ma-023",
+        "clm-ma-024",
+        "clm-ma-049"
+      ],
+      "contradicts_hints": []
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-ma-planetary-grid-sacred-geometry",
+      "tradition_name": "Becker-Hagens Planetary Grid & Sacred Geometry Harmonic Model",
+      "source_ids": [
+        "src-ma-watkins-old-straight-track",
+        "src-ma-michell-view-over-atlantis",
+        "src-ma-cathie-harmonic-33",
+        "src-ma-sanderson-vile-vortices",
+        "src-ma-hagens-becker-planetary-grid",
+        "src-ma-lawlor-sacred-geometry",
+        "src-ma-williamson-ley-lines-question"
+      ],
+      "spacetime_framework": "Nested geometric resonance model proposing that terrestrial topography, megalithic monuments, tectonic boundaries, and anomalous vortices align along spherical Platonic-solid polyhedra (icosahedron-dodecahedron / UVG 120) reflecting harmonic cosmic ratios—contrasted with statistical archaeology demonstrating chance alignment in dense point sets.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Local Landscape Sighting & Ley Alignments",
+          "description": "Straight-line alignments connecting mounds, standing stones, churches, and hilltops—originally framed by Alfred Watkins (1925) as pragmatic prehistoric trade tracks and later reframed by Paul Devereux (1992) as ritual spirit paths, while statistically critiqued by Williamson & Bellamy (1983).",
+          "comparable_to": [
+            "Andean ceque lines",
+            "Chinese feng shui lung-mei (dragon currents)",
+            "European corpse roads"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Megalithic Metrology & Archaeoastronomy",
+          "description": "Geometric site layouts encoding solstice/lunar standstills and proposed proportional units (Alexander Thom's Megalithic Yard, John Michell's sacred canons, Keith Critchlow's neolithic polygons), tempered by Clive Ruggles's statistical archaeoastronomy.",
+          "comparable_to": [
+            "Pythagorean harmonic ratios",
+            "Vedic Vastu Shastra proportions",
+            "Newgrange & Stonehenge solstice axes"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Harmonic 33 & Vile Vortices",
+          "description": "Mid-20th-century global anomaly lattices proposed by Bruce Cathie (UFO harmonic flight grids) and Ivan Sanderson (12 icosahedral 'Vile Vortices' spaced along ±30° latitudes including Bermuda and the Devil's Sea).",
+          "comparable_to": [
+            "Geomagnetic anomaly zones",
+            "Esoteric planetary chakra maps"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "UVG 120 Spherical Polyhedral Earth Grid",
+          "description": "Bethe Hagens and William Becker's (1984) Unified Vector Geometry 120 polyhedron (62 primary vertices, 120 triangular faces), synthesizing Soviet icosahedral-dodecahedral Earth crystal models to map Giza, Easter Island, Mohenjo-daro, and mid-ocean ridges onto geometric nodes.",
+          "comparable_to": [
+            "Plato's Timaeus dodecahedral cosmos",
+            "Buckminster Fuller geodesic synergetics",
+            "01-channeling planetary crystal-grid models"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Universal Sacred Geometry Archetype",
+          "description": "Philosophical substratum (Robert Lawlor, John Michell) holding that golden-ratio (phi), square-root, and Platonic-solid symmetries bridge physical planetary form and human consciousness.",
+          "comparable_to": [
+            "Neoplatonic intelligible forms",
+            "06-esotericism Hermetic 'as above, so below'",
+            "12-consciousness-physics Mathematical Universe Hypothesis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ma-lost-civilization-vs-neolithic",
+      "tradition_name": "Lost Pre-Cataclysmic Civilization vs. Mainstream Neolithic Consensus Model",
+      "source_ids": [
+        "src-ma-schmidt-gobekli-tepe",
+        "src-ma-karul-karahan-tepe-2021",
+        "src-ma-clare-tas-tepeler",
+        "src-ma-tallet-diary-of-merer",
+        "src-ma-stonehenge-altar-2024",
+        "src-ma-gunung-padang-retraction-critique",
+        "src-ma-flint-dibble-debate",
+        "src-ma-feder-frauds-myths",
+        "src-ma-bretz-channeled-scablands-1923"
+      ],
+      "spacetime_framework": "Dialectical historical-epistemic model contrasting the heterodox hypothesis of an advanced Ice Age global civilization erased by Younger Dryas cataclysms against the peer-reviewed archaeological consensus of indigenous, regionally evolving Neolithic and Bronze Age human engineering.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Pleistocene Cataclysmic Horizon (~12,800–9,700 BCE)",
+          "description": "Real late-Pleistocene megafloods (J Harlen Bretz's Channeled Scablands) and Younger Dryas abrupt cooling serve as the physical backdrop onto which alternative authors project a vanished Ice Age super-civilization—a projection contradicted by ice-core pollution records, archaeobotany, and marine shipwreck surveys (Flint Dibble, 2024).",
+          "comparable_to": [
+            "05-ancient-myth Younger Dryas Impact Hypothesis debate",
+            "Plato's 9,600 BCE Atlantis destruction horizon"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Indigenous Pre-Pottery Neolithic Monumentality (c. 9,600–8,200 BCE)",
+          "description": "Göbekli Tepe, Karahan Tepe, and the broader Taş Tepeler network demonstrate that sedentary hunter-gatherers in southeastern Anatolia independently developed monumental T-shaped limestone architecture without external technological transfer.",
+          "comparable_to": [
+            "Early Holocene agricultural transition",
+            "Regional Neolithic ceremonial landscapes"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Bronze, Iron & Pre-Columbian Megalithic Engineering (c. 3,200 BCE–1,500 CE)",
+          "description": "Empirically documented human engineering achievements—Newgrange solstice tombs, Stonehenge's 750 km Scottish Altar Stone (2024), Khufu's Great Pyramid (Diary of Merer, experimental copper drills), Baalbek's Roman monoliths, Tiwanaku/Puma Punku andesite blocks, Inca seismic walls, Barabar granite caves, and the Hellenistic Antikythera Mechanism.",
+          "comparable_to": [
+            "Experimental archaeology (Stocks, Protzen, Hunt & Lipo)",
+            "State-level labor and maritime logistics"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Epistemic & Forensic Verification Filter",
+          "description": "Scientific self-correction separating genuine archaeological surprises (ScanPyramids Big Void, 303 AI-discovered Nazca geoglyphs, Antikythera CT) from misidentified geology and modern fakes (Gunung Padang 2024 retraction, Bosnian Pyramids EAA refutation, Richat Cretaceous dome, Crystal Skulls SEM proof, Nazca tridactyl doll ruling).",
+          "comparable_to": [
+            "Peer-reviewed stratigraphic archaeology",
+            "Materials-science provenance testing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ma-fermi-zoo-solar-anomaly",
+      "tradition_name": "Fermi Paradox, Zoo Hypothesis & Solar-System Anomaly Typology",
+      "source_ids": [
+        "src-ma-nasa-cydonia-mgs-hirise",
+        "src-ma-apollo-seismic-bell",
+        "src-ma-crotts-tlp-2008",
+        "src-ma-black-knight-sts88-oberg",
+        "src-ma-bialy-loeb-2018-apjl",
+        "src-ma-bergner-seligman-2023-nature",
+        "src-ma-mendez-arecibo-wow-2024",
+        "src-ma-suazo-hephaistos-2024",
+        "src-ma-dyson-1960-science",
+        "src-ma-ball-zoo-hypothesis-1973",
+        "src-ma-hart-fermi-1975"
+      ],
+      "spacetime_framework": "Five-tier astrophysical and epistemic taxonomy sorting purported Solar-System and interstellar anomalies from resolved terrestrial/orbital illusions up to theoretical galactic-scale technosignatures and non-interference sociology.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Surface Pareidolia & Orbital Space Debris",
+          "description": "Low-resolution lighting illusions and misidentified spacecraft hardware definitively resolved by high-resolution imagery and mission archives: Cydonia 'Face on Mars' (MGS/HiRISE natural mesa), Phobos Monolith (Stickney ejecta boulder), and Black Knight Satellite (1998 STS-88 lost thermal blanket).",
+          "comparable_to": [
+            "03-ufo-crashes prosaic misidentification baseline",
+            "Human visual pareidolia"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Exotic Natural Planetary Geophysics",
+          "description": "Genuine but counterintuitive planetary physics often misquoted as artificial engineering: Apollo seismic reverberation in vacuum-dry lunar regolith ('rang like a bell'), radon-222 outgassing behind Lunar Transient Phenomena (Crotts 2008), and Iapetus's 20 km equatorial ridge from a collapsed subsatellite ring (Levison 2011).",
+          "comparable_to": [
+            "Planetary seismology & tidal dynamics",
+            "Hollow Moon & Death Star mythogenesis"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Interstellar & Transient Astrophysical Candidates",
+          "description": "Active scientific frontier where technosignature hypotheses are stress-tested against novel natural astrophysics: 1I/'Oumuamua (Bialy-Loeb light sail vs. Bergner-Seligman radiolytic H2 dark comet), the 1977 Wow! Signal (1420 MHz beacon vs. 2024 Arecibo magnetar-triggered HI maser), and Tabby's Star (Dyson swarm vs. 2018 chromatic dust dimming).",
+          "comparable_to": [
+            "Galileo Project & Breakthrough Listen",
+            "Anomalous transit and radio SETI"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Stellar-Scale Technosignatures (Kardashev Type II–III)",
+          "description": "Thermodynamic signatures of advanced energy harvesting proposed by Freeman Dyson (1960) and searched across 5 million Gaia/2MASS/WISE stars by Project Hephaistos (Suazo et al., 2024), subject to rigorous vetting against background dust-obscured galaxies.",
+          "comparable_to": [
+            "Kardashev civilizational scale",
+            "Infrared excess astrophysics"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Galactic Sociology & Non-Interference (Fermi–Zoo Layer)",
+          "description": "Macro-level explanations for the Fermi-Hart Paradox ('Where is everybody?'), notably MIT radio astronomer John A. Ball's 1973 Zoo Hypothesis proposing deliberate galactic quarantine or covert observation of emerging biospheres.",
+          "comparable_to": [
+            "01-channeling Law of One Earth Quarantine",
+            "04-contact-abduction covert-monitoring theories",
+            "12-consciousness-physics cosmic-horizon limits"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-ma-001",
+      "era_bucket": "lost-earth-epochs",
+      "date_label": "c. 9,600–8,200 BCE",
+      "sort_order": -9600,
+      "title": "Göbekli Tepe & Karahan Tepe (Taş Tepeler) Pre-Pottery Neolithic Enclosures",
+      "description": "Pre-Pottery Neolithic communities across southeastern Anatolia construct monumental T-shaped limestone pillar enclosures and rock-cut special buildings at Göbekli Tepe, Karahan Tepe, and sister Taş Tepeler sites, redefining early hunter-gatherer monumentality.",
+      "tradition": "Pre-Pottery Neolithic Archaeology",
+      "source_ids": [
+        "src-ma-schmidt-gobekli-tepe",
+        "src-ma-karul-karahan-tepe-2021",
+        "src-ma-clare-tas-tepeler"
+      ],
+      "entity_ids": [
+        "ent-ma-gobekli-karahan-tepe"
+      ]
+    },
+    {
+      "id": "tl-ma-002",
+      "era_bucket": "ancient-contact",
+      "date_label": "c. 3,200–2,500 BCE",
+      "sort_order": -3200,
+      "title": "Newgrange Solstice Passage Tomb & Stonehenge Scottish Altar Stone Transport",
+      "description": "Neolithic builders in Ireland engineer Newgrange's winter-solstice roof-box (~3200 BCE), while British Neolithic communities transport Stonehenge's 6-tonne Altar Stone ≥750 km from northeast Scotland (~2600 BCE, proven by 2024 Nature U-Pb dating) alongside Welsh bluestones and Wiltshire sarsens.",
+      "tradition": "European Neolithic Megalithic",
+      "source_ids": [
+        "src-ma-okelly-newgrange",
+        "src-ma-parker-pearson-stonehenge",
+        "src-ma-stonehenge-altar-2024"
+      ],
+      "entity_ids": [
+        "ent-ma-stonehenge-newgrange"
+      ]
+    },
+    {
+      "id": "tl-ma-003",
+      "era_bucket": "ancient-contact",
+      "date_label": "c. 2,560 BCE",
+      "sort_order": -2560,
+      "title": "Construction of Khufu's Great Pyramid & Diary of Merer Logbooks",
+      "description": "Fourth Dynasty Egypt constructs the Great Pyramid of Giza ('Akhet-Khufu') and Great Sphinx; contemporaneous Wadi al-Jarf papyri written by Inspector Merer record teams hauling Tura limestone casing blocks by Nile canal directly to the Giza construction site.",
+      "tradition": "Old Kingdom Egypt",
+      "source_ids": [
+        "src-ma-tallet-diary-of-merer",
+        "src-ma-lehner-complete-pyramids",
+        "src-ma-hawass-lehner-giza"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-great-sphinx"
+      ]
+    },
+    {
+      "id": "tl-ma-004",
+      "era_bucket": "historical-esoteric",
+      "date_label": "c. 260–230 BCE",
+      "sort_order": -250,
+      "title": "Mauryan Rock-Cut Barabar Caves & Ashokan Dedications",
+      "description": "Mauryan artisans carve the granite Barabar and Nagarjuni caves in Bihar, India with mirror-like Mauryan polish and resonant vaulted chambers, inscribed by Emperor Ashoka and Dasaratha for Ajivika ascetics.",
+      "tradition": "Mauryan India",
+      "source_ids": [
+        "src-ma-barabar-caves-falk"
+      ],
+      "entity_ids": [
+        "ent-ma-barabar-caves"
+      ]
+    },
+    {
+      "id": "tl-ma-005",
+      "era_bucket": "historical-esoteric",
+      "date_label": "c. 150–60 BCE",
+      "sort_order": -100,
+      "title": "Antikythera Mechanism Constructed & Lost in Aegean Shipwreck",
+      "description": "Hellenistic Greek astronomers and metalworkers fabricate a >30-gear bronze analog astronomical computer tracking eclipses, lunar anomalies, planetary cycles, and Olympic intervals, lost off Antikythera c. 60 BCE and recovered in 1901.",
+      "tradition": "Hellenistic Science",
+      "source_ids": [
+        "src-ma-price-antikythera-1959",
+        "src-ma-freeth-antikythera-2006",
+        "src-ma-freeth-antikythera-2021"
+      ],
+      "entity_ids": [
+        "ent-ma-antikythera-mechanism"
+      ]
+    },
+    {
+      "id": "tl-ma-006",
+      "era_bucket": "historical-esoteric",
+      "date_label": "c. 1st Century CE",
+      "sort_order": 50,
+      "title": "Baalbek Temple of Jupiter Podium & 800–1,650-Tonne Limestone Monoliths",
+      "description": "Roman imperial engineers erect the Temple of Jupiter podium at Heliopolis (Baalbek) atop three ~800-tonne Trilithon blocks while quarrying the abandoned 1,000-tonne Hajjar al-Hibla and 1,650-tonne DAI monolith nearby.",
+      "tradition": "Roman Imperial Engineering",
+      "source_ids": [
+        "src-ma-baalbek-dai-2014",
+        "src-ma-baalbek-roman-engineering"
+      ],
+      "entity_ids": [
+        "ent-ma-baalbek-trilithon"
+      ]
+    },
+    {
+      "id": "tl-ma-007",
+      "era_bucket": "historical-esoteric",
+      "date_label": "c. 500–1,200 CE",
+      "sort_order": 750,
+      "title": "Puma Punku (Tiwanaku), Kailasa Temple (Ellora) & Nan Madol Constructions",
+      "description": "Major global megalithic peaks unfold independently: Tiwanaku's precision andesite H-blocks at Puma Punku (c. 500–1000 CE), Rashtrakuta top-down basalt excavation of Kailasa Temple at Ellora (c. 756–773 CE), and Pohnpei's prismatic-basalt lagoon city of Nan Madol (c. 1180–1200 CE).",
+      "tradition": "Comparative Global Megalithic",
+      "source_ids": [
+        "src-ma-vranich-puma-punku-2018",
+        "src-ma-kailasa-ellora",
+        "src-ma-mccoy-nan-madol-2016"
+      ],
+      "entity_ids": [
+        "ent-ma-puma-punku",
+        "ent-ma-kailasa-temple",
+        "ent-ma-nan-madol"
+      ]
+    },
+    {
+      "id": "tl-ma-008",
+      "era_bucket": "historical-esoteric",
+      "date_label": "1513",
+      "sort_order": 1513,
+      "title": "Piri Reis Compiles Ottoman World Portolan Map in Gallipoli",
+      "description": "Ottoman admiral Ahmed Muhiddin Piri compiles a portolan world map synthesizing ~20 contemporary European and Arab charts; rediscovered in 1929, its bent South American / Terra Australis coastline later fuels Charles Hapgood's 1966 Ice Age Antarctica claim.",
+      "tradition": "Ottoman Cartography",
+      "source_ids": [
+        "src-ma-piri-reis-map-1513",
+        "src-ma-hapgood-ancient-sea-kings",
+        "src-ma-mcintosh-piri-reis-2000"
+      ],
+      "entity_ids": [
+        "ent-ma-piri-reis-map"
+      ]
+    },
+    {
+      "id": "tl-ma-009",
+      "era_bucket": "modern-era",
+      "date_label": "1883",
+      "sort_order": 1883,
+      "title": "W. M. Flinders Petrie Publishes The Pyramids and Temples of Gizeh",
+      "description": "Petrie completes the first modern trigonometrical survey of Giza, refuting Piazzi Smyth's 'pyramid inch' while documenting base-leveling precision and Core #7 granite drill striations that anchor modern stonework debates.",
+      "tradition": "Egyptology / Metrology",
+      "source_ids": [
+        "src-ma-petrie-pyramids-gizeh"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza"
+      ]
+    },
+    {
+      "id": "tl-ma-010",
+      "era_bucket": "modern-era",
+      "date_label": "1923–1925",
+      "sort_order": 1925,
+      "title": "Bretz's Channeled Scablands Megafloods (1923) & Watkins's The Old Straight Track (1925)",
+      "description": "J Harlen Bretz proposes catastrophic glacial-lake megafloods to explain Washington's Channeled Scablands (1923), and Alfred Watkins publishes The Old Straight Track (1925), launching the ley-line concept later transformed into global Earth-grid esotericism.",
+      "tradition": "Geomorphology & Landscape Antiquarianism",
+      "source_ids": [
+        "src-ma-bretz-channeled-scablands-1923",
+        "src-ma-watkins-old-straight-track"
+      ],
+      "entity_ids": [
+        "ent-ma-channeled-scablands",
+        "ent-ma-ley-lines-earth-grid"
+      ]
+    },
+    {
+      "id": "tl-ma-011",
+      "era_bucket": "modern-era",
+      "date_label": "1960–1973",
+      "sort_order": 1968,
+      "title": "Dyson Spheres (1960), Earth-Grid Synthesis (1968–1972) & Zoo Hypothesis (1973)",
+      "description": "Freeman Dyson proposes infrared technosignature searches (1960), John Michell, Bruce Cathie, and Ivan Sanderson expand ley lines into planetary grids and Vile Vortices (1968–1972), and John A. Ball publishes the Zoo Hypothesis in Icarus (1973).",
+      "tradition": "SETI & Earth-Mysteries",
+      "source_ids": [
+        "src-ma-dyson-1960-science",
+        "src-ma-michell-view-over-atlantis",
+        "src-ma-cathie-harmonic-33",
+        "src-ma-sanderson-vile-vortices",
+        "src-ma-ball-zoo-hypothesis-1973"
+      ],
+      "entity_ids": [
+        "ent-ma-dyson-sphere-fermi",
+        "ent-ma-ley-lines-earth-grid"
+      ]
+    },
+    {
+      "id": "tl-ma-012",
+      "era_bucket": "modern-era",
+      "date_label": "1969–1970",
+      "sort_order": 1970,
+      "title": "Apollo Passive Seismic 'Ringing Bell' Physics & Soviet Sputnik Hollow Moon Article",
+      "description": "Apollo 12's November 1969 lunar-module impact produces hour-long seismic reverberations in bone-dry lunar regolith ('rang like a bell'), followed in July 1970 by Vasin and Shcherbakov's Sputnik article launching the Hollow/Spaceship Moon hypothesis.",
+      "tradition": "Lunar Geophysics & Popular Speculation",
+      "source_ids": [
+        "src-ma-apollo-seismic-bell",
+        "src-ma-vasin-shcherbakov-hollow-moon"
+      ],
+      "entity_ids": [
+        "ent-ma-hollow-moon"
+      ]
+    },
+    {
+      "id": "tl-ma-013",
+      "era_bucket": "modern-era",
+      "date_label": "July 25, 1976",
+      "sort_order": 1976,
+      "title": "Viking 1 Images Cydonia Mensae ('Face on Mars')",
+      "description": "NASA's Viking 1 orbiter captures Frame 35A72 of Cydonia Mensae under low-angle sunlight, creating a facial shadow illusion later popularized by Richard C. Hoagland (1987) before high-resolution MGS/HiRISE imagery confirms a natural eroded mesa.",
+      "tradition": "Planetary Exploration & Anomaly Lore",
+      "source_ids": [
+        "src-ma-hoagland-monuments-mars",
+        "src-ma-nasa-cydonia-mgs-hirise"
+      ],
+      "entity_ids": [
+        "ent-ma-cydonia-mars"
+      ]
+    },
+    {
+      "id": "tl-ma-014",
+      "era_bucket": "modern-era",
+      "date_label": "August 15, 1977",
+      "sort_order": 1977,
+      "title": "Big Ear Radio Observatory Detects the 72-Second 'Wow!' Signal",
+      "description": "Astronomer Jerry R. Ehman circles the alphanumeric sequence '6EQUJ5' on Ohio State's Big Ear printout—an intense narrowband 1420 MHz radio signal that never repeated and was modeled in 2024 as a magnetar-triggered hydrogen maser flare.",
+      "tradition": "Radio SETI",
+      "source_ids": [
+        "src-ma-ehman-wow-signal",
+        "src-ma-mendez-arecibo-wow-2024"
+      ],
+      "entity_ids": [
+        "ent-ma-wow-signal"
+      ]
+    },
+    {
+      "id": "tl-ma-015",
+      "era_bucket": "modern-era",
+      "date_label": "1991–1998",
+      "sort_order": 1998,
+      "title": "Bower & Chorley Confession (1991), Schoch Sphinx Proposal (1991) & MGS Cydonia / STS-88 Blanket (1998)",
+      "description": "A pivotal decade of anomaly testing: Bower & Chorley confess to plank-and-rope crop circles (1991), Robert Schoch proposes pre-dynastic Sphinx water erosion (1991), and in 1998 NASA's Mars Global Surveyor resolves Cydonia as natural terrain while STS-88 drops the thermal blanket later mythologized as the Black Knight Satellite.",
+      "tradition": "Modern Anomaly Investigation",
+      "source_ids": [
+        "src-ma-bower-chorley-1991-confession",
+        "src-ma-schoch-sphinx-erosion",
+        "src-ma-nasa-cydonia-mgs-hirise",
+        "src-ma-black-knight-sts88-oberg"
+      ],
+      "entity_ids": [
+        "ent-ma-crop-circles",
+        "ent-ma-great-sphinx",
+        "ent-ma-cydonia-mars",
+        "ent-ma-black-knight"
+      ]
+    },
+    {
+      "id": "tl-ma-016",
+      "era_bucket": "modern-era",
+      "date_label": "2017",
+      "sort_order": 2017,
+      "title": "Discovery of Interstellar Object 1I/'Oumuamua & ScanPyramids Big Void",
+      "description": "In autumn 2017, Pan-STARRS1 detects the first known interstellar object 1I/'Oumuamua (sparking the Loeb light-sail vs. radiolytic H2 debate), while ScanPyramids publishes the cosmic-ray muon discovery of Khufu's >30 m Big Void in Nature and Pierre Tallet publishes the Diary of Merer.",
+      "tradition": "Contemporary Astrophysics & Archaeometry",
+      "source_ids": [
+        "src-ma-bialy-loeb-2018-apjl",
+        "src-ma-bergner-seligman-2023-nature",
+        "src-ma-scanpyramids-2017-nature",
+        "src-ma-tallet-diary-of-merer"
+      ],
+      "entity_ids": [
+        "ent-ma-oumuamua",
+        "ent-ma-great-pyramid-giza"
+      ]
+    },
+    {
+      "id": "tl-ma-017",
+      "era_bucket": "modern-era",
+      "date_label": "2023–2024",
+      "sort_order": 2024,
+      "title": "Gunung Padang Retraction, Nazca AI Surge vs. Tridactyl Forensics & Stonehenge Altar Stone",
+      "description": "A watershed scientific year: ScanPyramids confirms Khufu's North Face Corridor (2023), Peru's Institute of Legal Medicine rules confiscated 'tridactyl mummies' are synthetic-glue composites (Jan 2024), Wiley formally retracts the Gunung Padang '27,000-year pyramid' paper (March 18, 2024), Clarke et al. trace Stonehenge's Altar Stone to Scotland (Aug 2024), and Sakai et al. publish 303 AI-discovered Nazca geoglyphs in PNAS (Sept 2024).",
+      "tradition": "Contemporary Archaeometry & Scientific Self-Correction",
+      "source_ids": [
+        "src-ma-scanpyramids-2023-natcomm",
+        "src-ma-peru-forensic-nazca-2024",
+        "src-ma-gunung-padang-2023-retracted",
+        "src-ma-stonehenge-altar-2024",
+        "src-ma-sakai-nazca-2024-pnas"
+      ],
+      "entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-gunung-padang",
+        "ent-ma-nazca-lines",
+        "ent-ma-stonehenge-newgrange"
+      ]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-ma-001",
+      "title": "ScanPyramids Muon Tomography, Diary of Merer & the Precision Stonework Face-Off",
+      "level": 5,
+      "summary": "Khufu's Great Pyramid sits at the intersection of hard particle physics, contemporaneous Fourth Dynasty epigraphy, and modern precision-metrology disputes. While ScanPyramids cosmic-ray muon tomography confirmed genuine hidden internal architecture—the >30 m Big Void (Nature, 2017) and the endoscopically verified North Face Corridor (Nature Communications, 2023)—Pierre Tallet's 2017 publication of the Wadi al-Jarf papyri (Diary of Merer) anchored construction logistics directly to Khufu's Year 27 administration. Simultaneously, the stonework precision debate pits Flinders Petrie's 1883 Core #7 observations, Christopher Dunn's acoustic power-plant/machining claims, and UnchartedX's 2023 structured-light scan of an unprovenanced granite vase against Denys Stocks's experimental copper-and-quartz-sand replications and Jean-Pierre Protzen's Andean hammerstone trials. Comparing these datasets shows that genuine ancient craftsmanship and undiscovered internal chambers coexist without requiring lost industrial machinery.",
+      "newly_discovered_sources": [
+        "Pierre Tallet & Mark Lehner, The Red Sea Scrolls: How Ancient Papyri Reveal the Secrets of the Pyramids (Thames & Hudson, 2021)",
+        "Sébastien Procureur et al., 'Muon imaging of Khufu's Pyramid,' Journal of Applied Physics (2023)",
+        "Denys A. Stocks, 'Testing Ancient Egyptian Granite-Working Methods in Aswan,' Antiquity 75 (2001)"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "05-ancient-myth",
+        "08-modern-lore",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-great-pyramid-giza",
+        "ent-ma-great-sphinx",
+        "ent-ma-christopher-dunn",
+        "ent-ma-puma-punku"
+      ]
+    },
+    {
+      "id": "rh-ma-002",
+      "title": "The Gunung Padang 2024 Retraction & the Taş Tepeler Neolithic Paradigm Shift",
+      "level": 5,
+      "summary": "Two 2021–2024 developments reshaped the 'lost Ice Age civilization' debate from opposite directions. In Indonesia, Natawidjaja et al.'s October 2023 Archaeological Prospection paper claiming a 27,000-year-old buried pyramid at Gunung Padang went viral through streaming media before Wiley formally retracted it on March 18, 2024 because dated soil cores were natural volcanic infill rather than human construction—paralleling earlier geological refutations of the Bosnian Pyramids (EAA 2006), the Richat Structure (Matton et al. 2005), and Yonaguni (Schoch 1999). Meanwhile, in southeastern Anatolia, Necmi Karul's excavations at Karahan Tepe and DAI's Taş Tepeler project proved that Göbekli Tepe (c. 9600–8200 BCE) was not an isolated technology transfer from lost survivors, but part of a thriving, indigenous Pre-Pottery Neolithic regional network—reinforced by Flint Dibble's 2024 synthesis of ice-core metallurgy, archaeobotany, and shipwreck records.",
+      "newly_discovered_sources": [
+        "Wiley Archaeological Prospection Editorial Retraction Notice for Natawidjaja et al. (March 18, 2024)",
+        "Lee Clare, 'Göbekli Tepe, Turkey: A Brief Summary of Research at a New World Heritage Site (2015–2019),' e-Forschungsberichte des DAI (2020)",
+        "Lutfi Yondri, Punden Berundak Gunung Padang (Balai Arkeologi Bandung, 2017)"
+      ],
+      "linked_domains": [
+        "05-ancient-myth",
+        "09-interviews-social",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-gunung-padang",
+        "ent-ma-gobekli-karahan-tepe",
+        "ent-ma-bosnian-pyramids",
+        "ent-ma-richat-structure",
+        "ent-ma-yonaguni"
+      ]
+    },
+    {
+      "id": "rh-ma-003",
+      "title": "From Watkins's 1925 Sighting Tracks to the Becker-Hagens UVG 120 Planetary Grid",
+      "level": 5,
+      "summary": "Tracing the Earth-grid concept across sixty years reveals a textbook cultural evolution from empirical antiquarianism to global esoteric geometry. Alfred Watkins's The Old Straight Track (1925) proposed purely practical prehistoric sighting roads across Herefordshire; John Michell (The View Over Atlantis, 1969) fused them with feng shui dragon currents and sacred metrology; Bruce Cathie (Harmonic 33, 1968) and Ivan Sanderson (Vile Vortices, 1972) projected them globally onto UFO harmonics and icosahedral anomaly nodes; and Bethe Hagens and William Becker (Pursuit, 1984) synthesized Soviet Earth-crystal theories into the 62-vertex UVG 120 spherical polyhedron. Statistical archaeology (Williamson & Bellamy 1983; Ruggles 1999) demonstrates that dense landmark sets and 62-node grids inevitably generate apparent alignments by random chance, while Paul Devereux (1992) salvaged genuine ethnographic value by studying linear ritual 'spirit paths.'",
+      "newly_discovered_sources": [
+        "N. F. Goncharov, V. A. Makarov & V. S. Morozov, 'Is the Earth a Large Crystal?', Khimiya i Zhizn (1973)",
+        "R. Buckminster Fuller, Synergetics: Explorations in the Geometry of Thinking (Macmillan, 1975)",
+        "Ronald Hutton, The Triumph of the Moon (Oxford University Press, 1999) — chapter on Earth Mysteries"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "03-ufo-crashes",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-ley-lines-earth-grid",
+        "ent-ma-stonehenge-newgrange",
+        "ent-ma-great-pyramid-giza"
+      ]
+    },
+    {
+      "id": "rh-ma-004",
+      "title": "Planetary Pareidolia vs. Spacecraft Geophysics: Cydonia, Phobos, Iapetus & the Hollow Moon",
+      "level": 5,
+      "summary": "Four iconic Solar-System anomaly narratives demonstrate how low-resolution imaging, vivid NASA metaphors, and counterintuitive planetary dynamics fuel artificial-structure lore—and how follow-up missions resolve them. Viking 1's 1976 Cydonia 'Face on Mars' dissolved into an ordinary weathered mesa under MGS (1998–2001) and HiRISE (2007) imaging; Buzz Aldrin's 2009 'Phobos Monolith' proved to be an impact-ejecta boulder from Stickney Crater; Cassini's 20 km-high equatorial ridge on Iapetus (2005) was modeled as a collapsed subsatellite debris ring (Levison et al. 2011); and the 1970 Soviet Hollow Moon theory misread both Apollo's bone-dry seismic reverberation ('rang like a bell') and NASA R-277 Lunar Transient Phenomena, which Arlin Crotts (2008) linked to episodic radon-222 outgassing. Alongside James Oberg's identification of the Black Knight Satellite as a 1998 STS-88 thermal blanket, these cases map the exact boundary between genuine geophysical wonder and pareidolia.",
+      "newly_discovered_sources": [
+        "Maria T. Zuber et al., 'Gravity Field of the Moon from the Gravity Recovery and Interior Laboratory (GRAIL) Mission,' Science 339 (2013)",
+        "Yosio Nakamura, 'Seismic Velocity Structure of the Lunar Mantle,' Journal of Geophysical Research 88 (1983)",
+        "Phil Plait, Bad Astronomy: Misconceptions and Misuses Revealed (Wiley, 2002)"
+      ],
+      "linked_domains": [
+        "02-remote-viewing",
+        "03-ufo-crashes",
+        "08-modern-lore",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-cydonia-mars",
+        "ent-ma-phobos-monolith",
+        "ent-ma-iapetus-ridge",
+        "ent-ma-hollow-moon",
+        "ent-ma-lunar-transient-phenomena",
+        "ent-ma-black-knight"
+      ]
+    },
+    {
+      "id": "rh-ma-005",
+      "title": "Modern SETI Technosignatures Under Stress-Test: 'Oumuamua, Wow! Signal, Tabby's Star & the Zoo Hypothesis",
+      "level": 5,
+      "summary": "Unlike debunked surface pareidolia, contemporary SETI technosignature research operates as a rigorous, active scientific dialectic. Between 2016 and 2024, four major astrophysical anomalies underwent structured technosignature vs. natural-physics testing: Tabby's Star's 22% flux dips shifted from Dyson-swarm speculation (Wright 2016) to chromatic dust dimming (Boyajian 2018); 1I/'Oumuamua's non-gravitational acceleration spurred Bialy & Loeb's (2018) light-sail paper and Bergner & Seligman's (2023 Nature) radiolytic H2 dark-comet model; the 1977 Wow! Signal received a 2024 magnetar-triggered HI maser hypothesis (Arecibo Wow!); and Project Hephaistos (Suazo et al. 2024) isolated 7 M-dwarf infrared Dyson-sphere candidates now being vetted for background dust-obscured galaxies. At the philosophical apex, John A. Ball's 1973 Zoo Hypothesis provides a direct academic bridge to channeled 'Earth Quarantine' cosmologies in Domain 01.",
+      "newly_discovered_sources": [
+        "Tongtian Ren et al., 'Background Contamination of Project Hephaistos Dyson Sphere Candidates,' arXiv:2405.13103 (2024)",
+        "Darryl Z. Seligman et al., 'Dark Comets? Unexpectedly Large Nongravitational Accelerations on a Sample of Small Asteroids,' Planetary Science Journal 4 (2023)",
+        "Jason T. Wright, 'Searches for Technosignatures: The State of the Profession,' Acta Astronautica (2022)"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "03-ufo-crashes",
+        "11-megaliths-anomalies",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-oumuamua",
+        "ent-ma-wow-signal",
+        "ent-ma-tabbys-star",
+        "ent-ma-dyson-sphere-fermi",
+        "ent-ma-avi-loeb"
+      ]
+    },
+    {
+      "id": "rh-ma-006",
+      "title": "Laboratory Provenance as Epistemic Filter: Antikythera Mechanism, Crystal Skulls, Crop Circles & the 2024 Nazca Split",
+      "level": 5,
+      "summary": "Applying materials-science and forensic provenance across classic OOPArt and geoglyph mysteries produces a striking bifurcation rather than blanket skepticism. Micro-focus X-ray CT (Freeth et al., 2006/2021) proved the c. 100 BCE Antikythera Mechanism to be an astonishingly real Hellenistic bronze astronomical computer, while AI-assisted aerial archaeology (Sakai et al., PNAS 2024) nearly doubled known figurative Nazca geoglyphs and proved their ground-level pilgrimage function. By exact contrast, 2008 British Museum and Smithsonian SEM microscopy exposed iconic quartz crystal skulls as 19th-century rotary-wheel fakes, Gregory McIntosh (2000) resolved Piri Reis's 'Antarctica' as South America, Doug Bower and Dave Chorley (1991) demonstrated plank-and-rope crop-circle creation alongside contested Levengood/Haselhoff plant-node studies, and Peru's Institute of Legal Medicine (Jan 2024) ruled confiscated 'tridactyl alien mummies' to be modern bone-and-synthetic-glue dolls.",
+      "newly_discovered_sources": [
+        "Alexander Jones, A Portable Cosmos: Revealing the Antikythera Mechanism, Scientific Wonder of the Ancient World (Oxford University Press, 2017)",
+        "Jane MacLaren Walsh, 'What Is Real? A New Look at PreColumbian Mesoamerican Collections,' AnthroNotes 26:1 (2005)",
+        "Masato Sakai et al., 'Accelerated Discovery of Nazca Geoglyphs Using Deep Learning,' Journal of Archaeological Science (2023)"
+      ],
+      "linked_domains": [
+        "03-ufo-crashes",
+        "05-ancient-myth",
+        "08-modern-lore",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ma-antikythera-mechanism",
+        "ent-ma-crystal-skulls",
+        "ent-ma-piri-reis-map",
+        "ent-ma-crop-circles",
+        "ent-ma-nazca-lines",
+        "ent-ma-baghdad-battery"
+      ]
+    }
+  ]
+}

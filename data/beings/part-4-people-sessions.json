@@ -1,0 +1,3402 @@
+{
+  "section": "people_and_sessions",
+  "people": [
+    {
+      "id": "bg-ppl-carla-rueckert",
+      "name": "Carla L. Rueckert",
+      "role": "channeler",
+      "lifespan_or_active": "1943–2015",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Ra (Social Memory Complex)",
+        "Q'uo",
+        "Hatonn",
+        "Latwii",
+        "Oxal",
+        "Laitos",
+        "Nona"
+      ],
+      "key_works": [
+        "The Ra Material / The Law of One (1981–1984)",
+        "Living the Law of One",
+        "A Channeling Handbook"
+      ],
+      "bio_summary": "American librarian, author, and co-founder of L/L Research in Louisville, Kentucky. As the vocal trance instrument for 106 recorded sessions between 1981 and 1984, she channeled the purportedly sixth-density social memory complex known as Ra. Following Don Elkins's death, she continued conscious channeling of the Confederation collective Q'uo for decades.",
+      "source_ids": [
+        "src-ch-ra-contact-2018",
+        "src-ch-ra-material-book-1",
+        "src-ch-llresearch-org",
+        "src-ch-exp-living-law-of-one"
+      ],
+      "entity_id": "ent-ch-carla-rueckert"
+    },
+    {
+      "id": "bg-ppl-don-elkins",
+      "name": "Don Elkins",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1930–1984",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Ra (Social Memory Complex)",
+        "Confederation of Planets",
+        "Hatonn",
+        "UFO contact research"
+      ],
+      "key_works": [
+        "The Ra Material / The Law of One (questioner)",
+        "Secrets of the UFO (with Carla Rueckert)",
+        "The Crucifixion of the Esoteric"
+      ],
+      "bio_summary": "American physicist, professor of engineering, commercial airline pilot, and co-founder of L/L Research. After years of investigating UFO contactees and experimental channeling groups, he formulated and asked nearly all the questions during the 106 Ra Contact sessions. His line of inquiry bridged cosmology, polarity, physics, and spiritual evolution.",
+      "source_ids": [
+        "src-ch-ra-contact-2018",
+        "src-ch-lawofone-info",
+        "src-ch-llresearch-org"
+      ],
+      "entity_id": "ent-ch-don-elkins"
+    },
+    {
+      "id": "bg-ppl-jim-mccarty",
+      "name": "Jim McCarty",
+      "role": "channeler",
+      "lifespan_or_active": "1947–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Ra (Social Memory Complex)",
+        "Q'uo",
+        "Hatonn",
+        "Latwii",
+        "L/L Research"
+      ],
+      "key_works": [
+        "The Ra Contact: Teaching the Law of One (scribe/co-author)",
+        "The Law of One Books I–V",
+        "Living the Law of One"
+      ],
+      "bio_summary": "American writer, researcher, and longtime member and president of L/L Research who joined Carla Rueckert and Don Elkins in late 1980. During the Ra Contact sessions he served as scribe, recording engineer, and energetic support, and later became a conscious vocal channel for Q'uo and other Confederation sources. He has maintained the public archive of L/L Research transcripts.",
+      "source_ids": [
+        "src-ch-ra-contact-2018",
+        "src-ch-ll-quo-transcripts",
+        "src-ch-llresearch-org"
+      ],
+      "entity_id": "ent-ch-jim-mccarty"
+    },
+    {
+      "id": "bg-ppl-jane-roberts",
+      "name": "Jane Roberts",
+      "role": "channeler",
+      "lifespan_or_active": "1929–1984",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Seth",
+        "Oversoul Seven",
+        "Probable Realities",
+        "Framework 1 & 2"
+      ],
+      "key_works": [
+        "Seth Speaks (1972)",
+        "The Nature of Personal Reality (1974)",
+        "The Seth Material (1970)",
+        "The Oversoul Seven Trilogy"
+      ],
+      "bio_summary": "American author, poet, and trance medium from Elmira, New York, who became one of the foundational figures of modern channeling. Beginning in December 1963, she dictated thousands of pages attributed to Seth, an entity described as an 'energy personality essence no longer focused in physical reality.' Her work strongly influenced subsequent channeled literature on subjective reality creation and multidimensional identity.",
+      "source_ids": [
+        "src-ch-seth-speaks",
+        "src-ch-seth-material-1970",
+        "src-ch-nature-of-personal-reality",
+        "src-ch-seth-early-sessions"
+      ],
+      "entity_id": "ent-ch-jane-roberts"
+    },
+    {
+      "id": "bg-ppl-robert-butts",
+      "name": "Robert F. Butts",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1919–2008",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Seth",
+        "Jane Roberts",
+        "The Seth Sessions"
+      ],
+      "key_works": [
+        "The Early Sessions: Books 1–9 (editor/annotator)",
+        "The Personal Sessions (editor)",
+        "Seth Speaks (transcriber)"
+      ],
+      "bio_summary": "American artist and husband of Jane Roberts who transcribed nearly every Seth session verbatim in shorthand from 1963 until Roberts's death in 1984. He added extensive contextual notes documenting dreams, health events, and household occurrences surrounding each session. After 1984 he oversaw publication of the Early Sessions and Personal Sessions archives.",
+      "source_ids": [
+        "src-ch-seth-early-sessions",
+        "src-ch-exp-seth-personal-sessions",
+        "src-ch-seth-center"
+      ],
+      "entity_id": "ent-ch-robert-butts"
+    },
+    {
+      "id": "bg-ppl-darryl-anka",
+      "name": "Darryl Anka",
+      "role": "channeler",
+      "lifespan_or_active": "1951–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Bashar",
+        "Essassani",
+        "Parallel Realities",
+        "The Formula"
+      ],
+      "key_works": [
+        "Bashar: Blueprint for Change",
+        "Shards of a Shattered Mirror",
+        "Bashar Live Seminar Series"
+      ],
+      "bio_summary": "American former visual effects designer and filmmaker who has publicly channeled an entity named Bashar since 1983. Bashar is presented as a fifth-density extraterrestrial from the parallel civilization of Essassani, located roughly 500 light-years away in the Orion direction. His transmissions emphasize 'the Formula'—acting on one's highest excitement with no insistence on outcome—alongside shifting between parallel Earth realities.",
+      "source_ids": [
+        "src-ch-bashar-org",
+        "src-ch-bashar-blueprint",
+        "src-ch-bashar-formula-seminars"
+      ],
+      "entity_id": "ent-ch-darryl-anka"
+    },
+    {
+      "id": "bg-ppl-esther-hicks",
+      "name": "Esther Hicks",
+      "role": "channeler",
+      "lifespan_or_active": "1948–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Abraham",
+        "Law of Attraction",
+        "Emotional Guidance Scale",
+        "Vortex"
+      ],
+      "key_works": [
+        "Ask and It Is Given (2004)",
+        "The Law of Attraction (2006)",
+        "The Amazing Power of Deliberate Intent"
+      ],
+      "bio_summary": "American inspirational speaker and channel who, together with her late husband Jerry Hicks (1927–2011), founded Abraham-Hicks Publications. Since 1985 she has channeled a collective non-physical consciousness referred to as Abraham in live seminars, cruises, and books. Their teachings popularized the modern phrasing of the Law of Attraction and vibrational alignment.",
+      "source_ids": [
+        "src-ch-abraham-hicks-site",
+        "src-ch-hicks-law-of-attraction"
+      ],
+      "entity_id": "ent-ch-esther-jerry-hicks"
+    },
+    {
+      "id": "bg-ppl-lee-carroll",
+      "name": "Lee Carroll",
+      "role": "channeler",
+      "lifespan_or_active": "1944–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Kryon",
+        "Magnetic Grid",
+        "Twelve Layers of DNA",
+        "Indigo Children"
+      ],
+      "key_works": [
+        "Kryon Book 1: The End Times (1993)",
+        "Kryon Book 12: The Twelve Layers of DNA",
+        "The Indigo Children (with Jan Tober)"
+      ],
+      "bio_summary": "American audio engineer and author who began channeling an angelic-magnetic entity named Kryon in 1989. He has published over a dozen books and delivered international live channelings, including appearances before New Age groups at the United Nations building. Kryon's material focuses on planetary magnetic grid shifts, human DNA layers, and post-2012 consciousness evolution.",
+      "source_ids": [
+        "src-ch-kryon-com",
+        "src-ch-kryon-end-times",
+        "src-ch-kryon-twelve-layers-dna"
+      ],
+      "entity_id": "ent-ch-lee-carroll"
+    },
+    {
+      "id": "bg-ppl-barbara-marciniak",
+      "name": "Barbara Marciniak",
+      "role": "channeler",
+      "lifespan_or_active": "1948–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Pleiadians",
+        "Bringers of the Dawn",
+        "Living Library",
+        "12-Strand DNA"
+      ],
+      "key_works": [
+        "Bringers of the Dawn (1992)",
+        "Earth: Pleiadian Keys to the Living Library",
+        "Family of Light"
+      ],
+      "bio_summary": "American trance channel and author whose 1992 book Bringers of the Dawn became a widely circulated text in modern Pleiadian cosmology. She claims to channel a collective of multidimensional beings from the Pleiades who describe Earth as a 'Living Library' manipulated by ancient genetic engineers. Her lectures integrate themes of sovereign consciousness, frequency control, and cosmic cycles.",
+      "source_ids": [
+        "src-ch-bringers-of-the-dawn"
+      ],
+      "entity_id": "ent-ch-barbara-marciniak"
+    },
+    {
+      "id": "bg-ppl-barbara-hand-clow",
+      "name": "Barbara Hand Clow",
+      "role": "channeler",
+      "lifespan_or_active": "1943–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Pleiadians",
+        "Nine Dimensions",
+        "Photon Belt",
+        "Mayan Calendar"
+      ],
+      "key_works": [
+        "The Pleiadian Agenda (1995)",
+        "Alchemy of Nine Dimensions (2004)"
+      ],
+      "bio_summary": "American astrologer, author, and former publisher at Bear & Company who became a prominent voice in 1990s channeled cosmology. Her works blend claimed Pleiadian transmissions with astrology, indigenous calendars, and a nine-dimensional vertical model of reality. She is widely associated with popularizing the Photon Belt and dimensional-shift narratives.",
+      "source_ids": [
+        "src-ch-pleiadian-agenda",
+        "src-ch-alchemy-nine-dimensions"
+      ],
+      "entity_id": "ent-ch-barbara-hand-clow"
+    },
+    {
+      "id": "bg-ppl-laura-knight-jadczyk",
+      "name": "Laura Knight-Jadczyk",
+      "role": "channeler",
+      "lifespan_or_active": "1952–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Cassiopaeans",
+        "The Wave",
+        "4th Density STS",
+        "Hyperdimensional Control"
+      ],
+      "key_works": [
+        "The Wave series",
+        "Cassiopaea Transcripts Archive (1994–present)",
+        "The Secret History of the World"
+      ],
+      "bio_summary": "American author and researcher who, with her husband Arkadiusz Jadczyk and associates, established the Quantum Future Group and the Cassiopaea Project. Beginning in July 1994 via a Ouija-style spirit board experiment, she has compiled a massive archive of transcripts purportedly from 'us in the future'—sixth-density beings called the Cassiopaeans. The material reinterprets UFOs, ancient history, and geopolitics through a hyperdimensional STO/STS lens.",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series",
+        "src-ch-transcript-reader-c"
+      ],
+      "entity_id": "ent-ch-laura-knight-jadczyk"
+    },
+    {
+      "id": "bg-ppl-jz-knight",
+      "name": "JZ Knight",
+      "role": "channeler",
+      "lifespan_or_active": "1946–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Ramtha",
+        "Lemuria",
+        "Ramtha's School of Enlightenment"
+      ],
+      "key_works": [
+        "Ramtha: The White Book (1986)",
+        "A State of Mind: My Story"
+      ],
+      "bio_summary": "American spiritual teacher and founder of Ramtha's School of Enlightenment in Yelm, Washington. Since 1977 she has claimed to channel Ramtha, a purportedly 35,000-year-old warrior and ascended master from the lost continent of Lemuria. Knight became one of the most commercially prominent and controversial trance channels of the late 20th-century New Age movement.",
+      "source_ids": [
+        "src-ch-ramtha-site",
+        "src-ch-ramtha-white-book"
+      ],
+      "entity_id": "ent-ch-jz-knight"
+    },
+    {
+      "id": "bg-ppl-helen-schucman",
+      "name": "Helen Schucman",
+      "role": "channeler",
+      "lifespan_or_active": "1909–1981",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Jeshua / Voice of Jesus",
+        "A Course in Miracles",
+        "Non-duality & Forgiveness"
+      ],
+      "key_works": [
+        "A Course in Miracles (1976)"
+      ],
+      "bio_summary": "American clinical psychologist and professor of medical psychology at Columbia University who scribed A Course in Miracles between 1965 and 1972. Working with colleague William Thetford, she reported taking down inner dictation from a voice she identified as Jesus. Although she remained reluctant to be publicized as a channel, the text became one of the most influential channeled spiritual works worldwide.",
+      "source_ids": [
+        "src-ch-acim-1976"
+      ],
+      "entity_id": "ent-ch-helen-schucman"
+    },
+    {
+      "id": "bg-ppl-paul-selig",
+      "name": "Paul Selig",
+      "role": "channeler",
+      "lifespan_or_active": "1961–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "The Guides",
+        "True Self",
+        "Upper Room",
+        "Word Attunement"
+      ],
+      "key_works": [
+        "I Am the Word (2010)",
+        "The Book of Love and Creation",
+        "Beyond the Known"
+      ],
+      "bio_summary": "American playwright, former NYU professor, and conscious channel who gained widespread attention after a 1987 spiritual awakening. In his books and live workshops he channels a collective referred to simply as 'the Guides,' speaking in rapid rhythmic dictation. His teachings focus on 'attunement' to the True Self and moving beyond fear-based historical conditioning.",
+      "source_ids": [
+        "src-ch-paul-selig-guides"
+      ],
+      "entity_id": "ent-ch-the-guides-selig"
+    },
+    {
+      "id": "bg-ppl-tom-kenyon",
+      "name": "Tom Kenyon",
+      "role": "channeler",
+      "lifespan_or_active": "1948–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "The Hathors",
+        "Arcturians",
+        "Sound Healing",
+        "Sacred Acoustics"
+      ],
+      "key_works": [
+        "The Hathor Material (1996)",
+        "The Arcturian Anthology",
+        "Tom Kenyon Official Archive"
+      ],
+      "bio_summary": "American psychotherapist, brain researcher, and sound healer who has channeled the Hathors—described as an interdimensional ascended civilization linked to ancient Egypt—since 1987. Combining vocal sound codes with contemplative teachings, he distributes 'Hathor Planetary Messages' and psychoacoustic recordings. He has also published collaborative material attributed to the Arcturians.",
+      "source_ids": [
+        "src-ch-hathor-material",
+        "src-ch-exp-kenyon-official-site",
+        "src-ch-exp-kenyon-arcturian-anthology"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-ken-carey",
+      "name": "Ken Carey",
+      "role": "channeler",
+      "lifespan_or_active": "1951–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Starseed Transmissions",
+        "Angelic/Solar Intelligence",
+        "Posthistoric Awakening"
+      ],
+      "key_works": [
+        "The Starseed Transmissions (1982)",
+        "The Return of the Bird Tribes",
+        "The Third Millennium"
+      ],
+      "bio_summary": "American farmer and author whose 1982 book The Starseed Transmissions emerged from a series of spontaneous dictations received in the Ozarks. The prose describes humanity awakening from historical amnesia into a 'planetary consciousness' connected to an interstellar angelic network. His poetic style became a classic of early 1980s channeling literature.",
+      "source_ids": [
+        "src-ch-starseed-transmissions",
+        "src-ch-exp-carey-third-millennium"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-phyllis-schlemmer",
+      "name": "Phyllis V. Schlemmer",
+      "role": "channeler",
+      "lifespan_or_active": "1929–2013",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Council of Nine",
+        "Tom",
+        "Andrija Puharich",
+        "Sir John Whitmore"
+      ],
+      "key_works": [
+        "The Only Planet of Choice (1993)"
+      ],
+      "bio_summary": "American medium who served as the primary trance channel for the Council of Nine sessions organized in the 1970s by Andrija Puharich, Sir John Whitmore, and associates at Lab-9 in Ossining, New York. Through Schlemmer, an entity named 'Tom' claimed to speak for nine universal beings overseeing Earth's evolution. The sessions later influenced Gene Roddenberry's Star Trek lore and numerous New Age cosmology groups.",
+      "source_ids": [
+        "src-ch-only-planet-of-choice",
+        "src-ch-exp-puharich-uri-nine",
+        "src-ch-exp-holroyd-briefing-nine"
+      ],
+      "entity_id": "ent-ch-council-of-nine"
+    },
+    {
+      "id": "bg-ppl-ashayana-deane",
+      "name": "Ashayana Deane (Anna Hayes)",
+      "role": "channeler",
+      "lifespan_or_active": "1964–present",
+      "primary_domain": "01-channeling",
+      "associated_beings_or_topics": [
+        "Guardian Alliance",
+        "Keylontic Science",
+        "Halls of Amenti",
+        "Melchizedek Cloister"
+      ],
+      "key_works": [
+        "Voyagers, Volume I: The Sleeping Abductees",
+        "Voyagers, Volume II: The Secrets of Amenti"
+      ],
+      "bio_summary": "American author and speaker (formerly publishing as Anna Hayes) who presents an extraordinarily intricate cosmology called Keylontic Science. She claims ongoing contact and translation rights from the 'Guardian Alliance' and Emerald Covenant races detailing 15-dimensional time matrices, stargates, and multi-million-year galactic wars. Critics note its extreme complexity and unverifiable historical claims.",
+      "source_ids": [
+        "src-ch-exp-deane-voyagers-1",
+        "src-ch-exp-deane-voyagers-2"
+      ],
+      "entity_id": "ent-ch-exp-ashayana-deane"
+    },
+    {
+      "id": "bg-ppl-lisa-renee",
+      "name": "Lisa Renee",
+      "role": "channeler",
+      "lifespan_or_active": "active 2000s–present",
+      "primary_domain": "08-modern-lore",
+      "associated_beings_or_topics": [
+        "Energetic Synthesis",
+        "Ascension Glossary",
+        "Guardian Host",
+        "NAA"
+      ],
+      "key_works": [
+        "Energetic Synthesis Website & Monthly Newsletters",
+        "Ascension Glossary"
+      ],
+      "bio_summary": "American spiritual teacher, energy healer, and creator of Energetic Synthesis and the widely browsed Ascension Glossary. Drawing partly on Keylontic-adjacent terminology, she writes about planetary gridwork, 'Ascension Mechanics,' and conflicts between the 'Guardian Host' and purported 'Negative Alien Agenda' (NAA) forces. Her site acts as a major online lexicon for contemporary esoteric and starseed communities.",
+      "source_ids": [
+        "src-ml-r3-energetic-synthesis",
+        "src-cp-r3-energetic-synthesis-renee"
+      ],
+      "entity_id": "ent-ml-r3-energetic-synthesis-lisa-renee"
+    },
+    {
+      "id": "bg-ppl-judith-lynn-kabamur",
+      "name": "Judith Lynn & Kabamur (Family of Taygeta)",
+      "role": "channeler",
+      "lifespan_or_active": "active 2010s–present",
+      "primary_domain": "09-interviews-social",
+      "associated_beings_or_topics": [
+        "Pleiadians (Taygeta)",
+        "Galactic Federation",
+        "The Shift",
+        "Neioh"
+      ],
+      "key_works": [
+        "Family of Taygeta Archive & X/Twitter Threads"
+      ],
+      "bio_summary": "Mother-and-son online channeling duo (Judith Lynn as receiver and Kabamur as curator/interpreter) who built a large social media following under the banner Family of Taygeta. They share purported Pleiadian messages from entities such as Neioh and Akatu regarding the Galactic Federation, soul origins, and an anticipated planetary ascension event known as 'The Shift.' Skeptics categorize their output as unverifiable contemporary online channeling lore.",
+      "source_ids": [
+        "src-ml-r3-family-of-taygeta"
+      ],
+      "entity_id": "ent-ml-r3-family-of-taygeta"
+    },
+    {
+      "id": "bg-ppl-captain-bill-mythi",
+      "name": "Captain Bill (Atlanticobr / Mythi)",
+      "role": "contactee",
+      "lifespan_or_active": "active 2010–present",
+      "primary_domain": "08-modern-lore",
+      "associated_beings_or_topics": [
+        "Mythi",
+        "Andromeda / Galactic Community",
+        "Reptilians",
+        "Antarctica Bases"
+      ],
+      "key_works": [
+        "Answers of an Alien from Andromeda (2010–present)"
+      ],
+      "bio_summary": "Pseudonymous Brazilian-born blogger known as 'Captain Bill' (Atlanticobr) who publishes ongoing Q&A transcripts purportedly relayed from an extraterrestrial named Mythi from the Andromeda galaxy. The archive addresses solar system history, subterranean bases, soul evolution, and geopolitical events with an engineering-style tone. The project has attracted a dedicated international online community despite lacking independent verification.",
+      "source_ids": [
+        "src-ch-mythi-captain-bill",
+        "src-ch-mythi-archive-mirrors"
+      ],
+      "entity_id": "ent-ch-captain-bill"
+    },
+    {
+      "id": "bg-ppl-helena-blavatsky",
+      "name": "Helena P. Blavatsky",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1831–1891",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Mahatmas (Morya & Koot Hoomi)",
+        "Book of Dzyan",
+        "Root Races",
+        "Theosophical Society"
+      ],
+      "key_works": [
+        "Isis Unveiled (1877)",
+        "The Secret Doctrine (1888)",
+        "The Key to Theosophy (1889)"
+      ],
+      "bio_summary": "Russian-born occultist, philosopher, and co-founder of the Theosophical Society in New York in 1875. Her monumental Secret Doctrine synthesized Eastern traditions, Western occultism, and purported teachings from Tibetan Mahatmas, introducing concepts like Root Races, Lemuria, and Fohat to modern audiences. Though repeatedly accused of fraud and plagiarism by critics, her influence pervades modern esotericism and channeled lore.",
+      "source_ids": [
+        "src-es-blavatsky-secret-doctrine",
+        "src-es-blavatsky-isis-unveiled",
+        "src-es-blavatsky-key-to-theosophy",
+        "src-am-r3-blavatsky-lucifer-magazine"
+      ],
+      "entity_id": "ent-es-helena-blavatsky"
+    },
+    {
+      "id": "bg-ppl-alice-bailey",
+      "name": "Alice A. Bailey",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1880–1949",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Djwhal Khul (The Tibetan)",
+        "Seven Rays",
+        "Ascended Masters",
+        "Lucis Trust"
+      ],
+      "key_works": [
+        "A Treatise on Cosmic Fire (1925)",
+        "Esoteric Psychology",
+        "The Externalisation of the Hierarchy",
+        "A Treatise on White Magic"
+      ],
+      "bio_summary": "British-born esotericist and founder of the Lucis Trust (originally Lucifer Publishing Company) and the Arcane School. Between 1919 and 1949 she produced 19 books through claimed telepathic dictation from 'The Tibetan,' identified as Master Djwhal Khul. Her writings popularized the 'New Age' phrase, the Seven Rays system, and the idea of an eventual 'Externalisation of the Hierarchy.'",
+      "source_ids": [
+        "src-es-bailey-treatise-cosmic-fire",
+        "src-es-bailey-esoteric-psychology",
+        "src-es-bailey-externalisation-hierarchy",
+        "src-es-bailey-treatise-white-magic"
+      ],
+      "entity_id": "ent-es-alice-bailey"
+    },
+    {
+      "id": "bg-ppl-rudolf-steiner",
+      "name": "Rudolf Steiner",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1861–1925",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Anthroposophy",
+        "Akashic Records",
+        "Lucifer & Ahriman",
+        "Etheric & Astral Bodies"
+      ],
+      "key_works": [
+        "Knowledge of the Higher Worlds (1904)",
+        "An Outline of Esoteric Science (1910)",
+        "The Influences of Lucifer and Ahriman"
+      ],
+      "bio_summary": "Austrian occultist, philosopher, and founder of Anthroposophy, Waldorf education, and biodynamic agriculture. Initially a leader in the German Theosophical Society, he broke away to establish a Christian-centered 'spiritual science' grounded in claimed clairvoyant perception of the Akashic Chronicle. His cosmology balances the polar forces of Lucifer and Ahriman around the Christ impulse.",
+      "source_ids": [
+        "src-es-steiner-knowledge-higher-worlds",
+        "src-es-steiner-outline-esoteric-science",
+        "src-am-r3-steiner-lucifer-ahriman",
+        "src-es-steiner-archive-rsarchive"
+      ],
+      "entity_id": "ent-es-rudolf-steiner"
+    },
+    {
+      "id": "bg-ppl-edgar-cayce",
+      "name": "Edgar Cayce",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1877–1945",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Akashic Records",
+        "Atlantis",
+        "Hall of Records",
+        "Reincarnation"
+      ],
+      "key_works": [
+        "Over 14,000 stenographically recorded trance readings (A.R.E. Archive)"
+      ],
+      "bio_summary": "American clairvoyant known as the 'Sleeping Prophet' who entered self-induced hypnotic trances to answer questions on health, reincarnation, and ancient history. Preserved by the Association for Research and Enlightenment (A.R.E.) in Virginia Beach, his archive includes over 14,000 readings—most famously health diagnoses plus detailed narratives on Atlantis, the Great Pyramid, and the Hall of Records. Mainstream historians and scientists view his historical and prophetic readings as unverified or disproven.",
+      "source_ids": [
+        "src-es-cayce-are-readings-archive",
+        "src-es-stearn-sleeping-prophet",
+        "src-es-edgar-evans-cayce-atlantis",
+        "src-es-cerminara-many-mansions"
+      ],
+      "entity_id": "ent-es-edgar-cayce"
+    },
+    {
+      "id": "bg-ppl-gi-gurdjieff",
+      "name": "G.I. Gurdjieff",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "c. 1866–1949",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "The Fourth Way",
+        "Enneagram",
+        "Ray of Creation",
+        "Law of Three & Seven"
+      ],
+      "key_works": [
+        "Beelzebub's Tales to His Grandson (1950)",
+        "Meetings with Remarkable Men",
+        "Views from the Real World"
+      ],
+      "bio_summary": "Greek-Armenian spiritual teacher, composer, and esotericist who introduced 'The Work' (The Fourth Way) to Europe and America. Drawing on alleged Central Asian and Sufi encounters, he taught that humans live in a state of waking sleep and must cultivate a higher 'kesdjan' body through conscious labor. He also introduced the esoteric Enneagram and the cosmological Ray of Creation.",
+      "source_ids": [
+        "src-es-gurdjieff-beelzebubs-tales",
+        "src-es-gurdjieff-meetings-remarkable-men",
+        "src-es-gurdjieff-views-real-world"
+      ],
+      "entity_id": "ent-es-gi-gurdjieff"
+    },
+    {
+      "id": "bg-ppl-pd-ouspensky",
+      "name": "P.D. Ouspensky",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1878–1947",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "The Fourth Way",
+        "Higher Dimensions",
+        "Eternal Recurrence",
+        "G.I. Gurdjieff"
+      ],
+      "key_works": [
+        "Tertium Organum (1912)",
+        "In Search of the Miraculous (1949)",
+        "A New Model of the Universe"
+      ],
+      "bio_summary": "Russian mathematician, journalist, and esoteric philosopher best known for his lucid exposition of G.I. Gurdjieff's teachings in In Search of the Miraculous. Earlier, his book Tertium Organum explored higher spatial dimensions and cosmic consciousness as extensions of human perception. His systematic framing made Fourth Way cosmology accessible to generations of Western seekers.",
+      "source_ids": [
+        "src-es-ouspensky-in-search-miraculous",
+        "src-es-ouspensky-tertium-organum",
+        "src-es-ouspensky-new-model-universe"
+      ],
+      "entity_id": "ent-es-pd-ouspensky"
+    },
+    {
+      "id": "bg-ppl-manly-p-hall",
+      "name": "Manly P. Hall",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1901–1990",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Mystery Schools",
+        "Hermeticism",
+        "Freemasonry",
+        "Comparative Esotericism"
+      ],
+      "key_works": [
+        "The Secret Teachings of All Ages (1928)"
+      ],
+      "bio_summary": "Canadian-born author, lecturer, and founder of the Philosophical Research Society in Los Angeles. Published when he was only 27, his encyclopedic The Secret Teachings of All Ages compiled symbols and doctrines from Hermeticism, Kabbalah, alchemy, Rosicrucianism, and Eastern mysticism. His work served as a primary gateway to Western esoteric traditions throughout the 20th century.",
+      "source_ids": [
+        "src-es-hall-secret-teachings"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-aleister-crowley",
+      "name": "Aleister Crowley",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1875–1947",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Aiwass",
+        "Lam",
+        "Thelema",
+        "Golden Dawn",
+        "O.T.O."
+      ],
+      "key_works": [
+        "The Book of the Law (Liber AL vel Legis, 1904)",
+        "Magick in Theory and Practice",
+        "777 and Other Qabalistic Writings"
+      ],
+      "bio_summary": "English occultist, ceremonial magician, and founder of the religious philosophy of Thelema. During a 1904 stay in Cairo, he claimed to receive The Book of the Law via direct dictation from a praeterhuman intelligence named Aiwass; later, in 1918, he drew 'Lam,' a bulbous-headed figure often compared by modern ufologists to Grey aliens. Crowley profoundly reshaped modern Western ritual magic and occult literature.",
+      "source_ids": [
+        "src-es-crowley-book-of-the-law",
+        "src-es-crowley-magick-theory-practice",
+        "src-es-crowley-777"
+      ],
+      "entity_id": "ent-es-aleister-crowley"
+    },
+    {
+      "id": "bg-ppl-dion-fortune",
+      "name": "Dion Fortune",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1890–1946",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Hermetic Qabalah",
+        "Cosmic Doctrine",
+        "Society of the Inner Light",
+        "Psychic Self-Defense"
+      ],
+      "key_works": [
+        "The Mystical Qabalah (1935)",
+        "The Cosmic Doctrine (1949)",
+        "Psychic Self-Defense"
+      ],
+      "bio_summary": "British occultist, lay psychoanalyst, and founder of the Fraternity (later Society) of the Inner Light. Her Mystical Qabalah became one of the clearest modern introductions to the Hermetic Tree of Life, while The Cosmic Doctrine was presented as channeled cosmogenesis received in trance between 1923 and 1925. She bridged ceremonial magic with Jungian-adjacent psychological concepts.",
+      "source_ids": [
+        "src-es-fortune-mystical-qabalah",
+        "src-es-fortune-cosmic-doctrine"
+      ],
+      "entity_id": "ent-es-dion-fortune"
+    },
+    {
+      "id": "bg-ppl-emanuel-swedenborg",
+      "name": "Emanuel Swedenborg",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1688–1772",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Correspondences",
+        "Heaven & Hell",
+        "Extraterrestrial Life",
+        "Spiritual World"
+      ],
+      "key_works": [
+        "Heaven and Hell (1758)",
+        "Arcana Coelestia (1749–1756)"
+      ],
+      "bio_summary": "Swedish polymath, scientist, and theologian who experienced a midlife spiritual awakening in 1744–1745 and claimed open converse with angels, spirits, and inhabitants of other planets. His doctrine of 'correspondences' posits that the physical world mirrors a layered spiritual reality populated according to inner affinity. Swedenborg's writings deeply influenced William Blake, Ralph Waldo Emerson, Spiritualism, and modern NDE literature.",
+      "source_ids": [
+        "src-es-swedenborg-heaven-and-hell",
+        "src-es-swedenborg-arcana-coelestia"
+      ],
+      "entity_id": "ent-es-emanuel-swedenborg"
+    },
+    {
+      "id": "bg-ppl-allan-kardec",
+      "name": "Allan Kardec",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1804–1869",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Spiritism",
+        "Reincarnation",
+        "Perispirit",
+        "Mediumship"
+      ],
+      "key_works": [
+        "The Spirits' Book (1857)",
+        "The Book on Mediums (1861)",
+        "Genesis (1868)"
+      ],
+      "bio_summary": "French educator Hippolyte Léon Denizard Rivail, who codified the philosophy of Spiritism under the pen name Allan Kardec. Using structured questionnaires posed to dozens of mediums across Europe, he synthesized alleged spirit responses into a rationalized system combining reincarnation, moral evolution, and plural inhabited worlds. Spiritism became enormously influential in Brazil and Latin America.",
+      "source_ids": [
+        "src-es-kardec-spirits-book",
+        "src-es-kardec-book-on-mediums",
+        "src-es-kardec-genesis"
+      ],
+      "entity_id": "ent-es-allan-kardec"
+    },
+    {
+      "id": "bg-ppl-itzhak-bentov",
+      "name": "Itzhak Bentov",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1923–1979",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Gateway Process",
+        "Physio-Kundalini",
+        "Holographic Universe",
+        "Torus Cosmology"
+      ],
+      "key_works": [
+        "Stalking the Wild Pendulum (1977)"
+      ],
+      "bio_summary": "Israeli-American biomedical inventor (pioneer of the steerable cardiac catheter) and consciousness theorist. In Stalking the Wild Pendulum, he modeled human physiology—heartbeat resonance, aortic micromotion, and brainwave entrainment—as a biological oscillator capable of coupling with larger holographic cosmic fields. His model directly underpinned the 1983 U.S. Army Gateway Process analysis.",
+      "source_ids": [
+        "src-es-bentov-stalking-wild-pendulum",
+        "src-rv-cia-gateway-1983"
+      ],
+      "entity_id": "ent-es-itzhak-bentov"
+    },
+    {
+      "id": "bg-ppl-walter-russell",
+      "name": "Walter Russell",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1871–1963",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Cosmic Illumination",
+        "Wave-Field Cosmology",
+        "Periodic Table of Light"
+      ],
+      "key_works": [
+        "The Universal One (1926)",
+        "The Secret of Light (1947)"
+      ],
+      "bio_summary": "American sculptor, architect, and self-taught natural philosopher who experienced a 39-day 'illumination' state in 1921. He proposed an alternative unified cosmology describing matter as slowed, rhythmic waves of polarized light emanating from a single Mind-Source. Though rejected by mainstream physics, his writings attracted praise from figures like Nikola Tesla's circles and remain popular among sacred-geometry enthusiasts.",
+      "source_ids": [
+        "src-es-russell-universal-one",
+        "src-es-russell-secret-of-light"
+      ],
+      "entity_id": "ent-es-walter-russell"
+    },
+    {
+      "id": "bg-ppl-terence-mckenna",
+      "name": "Terence McKenna",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1946–2000",
+      "primary_domain": "10-psychedelics-shamanism",
+      "associated_beings_or_topics": [
+        "DMT Machine Elves",
+        "Stoned Ape Hypothesis",
+        "Novelty Theory",
+        "Timewave Zero"
+      ],
+      "key_works": [
+        "Food of the Gods (1992)",
+        "True Hallucinations (1993)",
+        "The Archaic Revival (1991)"
+      ],
+      "bio_summary": "American ethnobotanist, mystic, and eloquent countercultural lecturer who popularized the phenomenology of DMT hyperspace and 'self-transforming machine elves.' Alongside his brother Dennis, he developed speculative theories including the Stoned Ape hypothesis of human evolution and the eschatological Timewave Zero graph. His recorded talks remain foundational to modern psychedelic entity-encounter discourse.",
+      "source_ids": [
+        "src-ps-mckenna-food-of-the-gods",
+        "src-ps-mckenna-true-hallucinations",
+        "src-ps-mckenna-archaic-revival"
+      ],
+      "entity_id": "ent-ps-terence-mckenna"
+    },
+    {
+      "id": "bg-ppl-aldous-huxley",
+      "name": "Aldous Huxley",
+      "role": "mystic_or_esotericist",
+      "lifespan_or_active": "1894–1963",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Perennial Philosophy",
+        "Mind at Large",
+        "Reducing Valve",
+        "Mescaline"
+      ],
+      "key_works": [
+        "The Perennial Philosophy (1945)",
+        "The Doors of Perception (1954)"
+      ],
+      "bio_summary": "English writer and philosopher whose comparative synthesis of mystical traditions helped popularize the phrase 'Perennial Philosophy' in the West. In The Doors of Perception, reporting on a supervised mescaline session, he adapted C.D. Broad's 'reducing valve' metaphor to suggest the brain filters a vast 'Mind at Large.' That filter hypothesis remains central to non-materialist consciousness and psychedelic theory.",
+      "source_ids": [
+        "src-es-r4-huxley-perennial-philosophy",
+        "src-ps-huxley-doors-of-perception"
+      ],
+      "entity_id": "ent-es-r4-aldous-huxley"
+    },
+    {
+      "id": "bg-ppl-carl-jung",
+      "name": "Carl Gustav Jung",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1875–1961",
+      "primary_domain": "06-esotericism",
+      "associated_beings_or_topics": [
+        "Collective Unconscious",
+        "Archetypes",
+        "Synchronicity",
+        "Active Imagination",
+        "UFOs"
+      ],
+      "key_works": [
+        "The Red Book (Liber Novus)",
+        "Flying Saucers: A Modern Myth of Things Seen in the Skies (1958)",
+        "Synchronicity (with Wolfgang Pauli)",
+        "Psychology and Alchemy"
+      ],
+      "bio_summary": "Swiss psychiatrist and founder of analytical psychology whose concepts of the collective unconscious, archetypes, and synchronicity reshaped modern approaches to mysticism and anomalous experience. In his private Red Book he documented intense visionary encounters with inner figures like Philemon. His 1958 monograph on flying saucers analyzed UFOs as both archetypal psychic projections and potentially physical phenomena.",
+      "source_ids": [
+        "src-es-exp-jung-red-book",
+        "src-ca-exp-jung-flying-saucers-1958",
+        "src-es-r4-jung-synchronicity",
+        "src-es-exp-jung-psychology-alchemy"
+      ],
+      "entity_id": "ent-ca-exp-carl-jung"
+    },
+    {
+      "id": "bg-ppl-ingo-swann",
+      "name": "Ingo Swann",
+      "role": "remote_viewer",
+      "lifespan_or_active": "1933–2013",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "CRV",
+        "Jupiter Probe (1973)",
+        "Lunar Anomalies",
+        "Star Gate Project"
+      ],
+      "key_works": [
+        "Penetration (1998)",
+        "Everybody's Guide to Natural ESP",
+        "CRV Manuals (1983–1985)"
+      ],
+      "bio_summary": "American artist, parapsychological researcher, and co-creator of the term 'remote viewing' and the six-stage Coordinate (later Controlled) Remote Viewing (CRV) protocol at SRI International. His 1973 remote viewing of Jupiter reportedly described rings before Voyager 1 photographed them in 1979. In his later book Penetration, he made controversial claims about structures and non-human presence on the Moon.",
+      "source_ids": [
+        "src-rv-swann-jupiter-1973",
+        "src-rv-crv-manual-1985",
+        "src-rv-crv-three-year-1983",
+        "src-rv-exp-swann-ingoswann-com"
+      ],
+      "entity_id": "ent-rv-ingo-swann"
+    },
+    {
+      "id": "bg-ppl-pat-price",
+      "name": "Pat Price",
+      "role": "remote_viewer",
+      "lifespan_or_active": "1918–1975",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "SCANATE",
+        "Mount Hayes",
+        "Four Bases / Project 8200",
+        "SRI International"
+      ],
+      "key_works": [
+        "SRI SCANATE Transcripts (1973)",
+        "Project 8200 / Four Underground Bases Notes"
+      ],
+      "bio_summary": "American former police commissioner of Burbank, California, and one of the earliest and most renowned remote viewers tested at SRI International. His 1973 SCANATE viewing of the Sugar Grove facility and Soviet Semipalatinsk site impressed intelligence sponsors. Before his sudden death in 1975, he left notes alleging four active extraterrestrial underground bases at Mount Hayes (Alaska), Mount Perdido, Mount Inyangani, and Mount Ziel.",
+      "source_ids": [
+        "src-rv-exp-cia-scanate-1973",
+        "src-rv-price-four-bases-project-8200",
+        "src-is-targ-third-eye-spies-2019"
+      ],
+      "entity_id": "ent-rv-pat-price"
+    },
+    {
+      "id": "bg-ppl-joseph-mcmoneagle",
+      "name": "Joseph W. McMoneagle",
+      "role": "remote_viewer",
+      "lifespan_or_active": "1946–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "Star Gate Project",
+        "Mars 1 Million B.C.",
+        "Remote Viewer #001",
+        "Monroe Institute"
+      ],
+      "key_works": [
+        "The Stargate Chronicles (2002)",
+        "Memoirs of a Psychic Spy (2006)",
+        "Mind Trek"
+      ],
+      "bio_summary": "Retired U.S. Army Chief Warrant Officer, Legion of Merit recipient, and Remote Viewer #001 for the U.S. military's Star Gate program from 1978 to 1984. He famously performed the declassified May 22, 1984 'Mars Exploration' session describing towering pyramids and ancient inhabitants from roughly 1 million B.C. McMoneagle has continued civilian research and consulting closely with the Monroe Institute.",
+      "source_ids": [
+        "src-rv-cia-mars-1984",
+        "src-rv-mcmoneagle-stargate-chronicles",
+        "src-rv-exp-mcmoneagle-memoirs-2006"
+      ],
+      "entity_id": "ent-rv-joseph-mcmoneagle"
+    },
+    {
+      "id": "bg-ppl-russell-targ",
+      "name": "Russell Targ",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1934–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "SRI International",
+        "Remote Viewing",
+        "Star Gate Project",
+        "Nonlocal Mind"
+      ],
+      "key_works": [
+        "Mind-Reach (1977, with Harold Puthoff)",
+        "A Perceptual Channel for Information Transfer (IEEE, 1976)",
+        "Third Eye Spies (2019)"
+      ],
+      "bio_summary": "American laser physicist and co-founder of the remote viewing research program at Stanford Research Institute (SRI) alongside Harold Puthoff in 1972. Their 1974 Nature and 1976 IEEE papers brought controlled psi experiments into major peer-reviewed venues, sparking intense methodological debate with skeptics. Targ later became an outspoken proponent of nonlocal awareness and remote viewing training.",
+      "source_ids": [
+        "src-rv-puthoff-targ-ieee-1976",
+        "src-rv-targ-puthoff-mind-reach",
+        "src-is-targ-third-eye-spies-2019"
+      ],
+      "entity_id": "ent-rv-russell-targ"
+    },
+    {
+      "id": "bg-ppl-hal-puthoff",
+      "name": "Harold E. (Hal) Puthoff",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1936–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "SRI International",
+        "Star Gate",
+        "Zero-Point Energy",
+        "AAWSAP / UAPs"
+      ],
+      "key_works": [
+        "Mind-Reach (with Russell Targ)",
+        "IEEE Remote Viewing Paper (1976)",
+        "EarthTech Metric Engineering Papers"
+      ],
+      "bio_summary": "American electrical engineer and physicist who co-founded the SRI remote viewing program and later led EarthTech International in Austin, Texas. Beyond psi research, he has worked on quantum vacuum fluctuations, metric engineering, and served as a scientific contractor/advisor on AATIP/AAWSAP and To The Stars Academy. He occupies a uniquely central bridge between declassified psi programs and contemporary UAP disclosure circles.",
+      "source_ids": [
+        "src-rv-puthoff-targ-ieee-1976",
+        "src-rv-targ-puthoff-mind-reach",
+        "src-rv-exp-cia-perceptual-aug-exec"
+      ],
+      "entity_id": "ent-rv-hal-puthoff"
+    },
+    {
+      "id": "bg-ppl-edwin-may",
+      "name": "Edwin C. May",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1940–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "Star Gate Project",
+        "SAIC",
+        "Anomalous Cognition",
+        "Decision Augmentation Theory"
+      ],
+      "key_works": [
+        "Anomalous Cognition: Remote Viewing Research and Theory (2014)",
+        "ESP Wars East and West (2015)",
+        "The Star Gate Archives"
+      ],
+      "bio_summary": "American nuclear physicist who directed the U.S. government's Star Gate remote viewing research program at SRI and later SAIC from 1985 until its termination in 1995. He championed 'Decision Augmentation Theory' and edited multi-volume compilations of declassified laboratory data with Sonali Bhatt Marwaha. May remains a rigorously empirical, yet strictly secular, voice in anomalous cognition research.",
+      "source_ids": [
+        "src-rv-may-esp-wars",
+        "src-rv-may-marwaha-stargate-archives",
+        "src-rv-exp-may-marwaha-anomalous-cognition"
+      ],
+      "entity_id": "ent-rv-edwin-may"
+    },
+    {
+      "id": "bg-ppl-lyn-buchanan",
+      "name": "Lyn Buchanan",
+      "role": "remote_viewer",
+      "lifespan_or_active": "1947–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "Star Gate Project",
+        "CRV",
+        "Database Manager",
+        "Problems>Solutions>Innovations"
+      ],
+      "key_works": [
+        "The Seventh Sense (2003)"
+      ],
+      "bio_summary": "Retired U.S. Army Sergeant First Class who served in the military remote viewing unit at Fort Meade from 1984 to 1992, acting as trainer, operational viewer, and database manager. His memoir The Seventh Sense provides an insider account of CRV protocols, psychological strain, and the bureaucratic life of the unit. After retirement he founded Problems>Solutions>Innovations (PSI) to teach CRV publicly.",
+      "source_ids": [
+        "src-rv-buchanan-seventh-sense",
+        "src-rv-crviewer-buchanan"
+      ],
+      "entity_id": "ent-rv-lyn-buchanan"
+    },
+    {
+      "id": "bg-ppl-paul-h-smith",
+      "name": "Paul H. Smith",
+      "role": "remote_viewer",
+      "lifespan_or_active": "1950–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "Star Gate Project",
+        "CRV Manual",
+        "Remote Viewing Instructional Services"
+      ],
+      "key_works": [
+        "Reading the Enemy's Mind (2005)",
+        "The Essential Guide to Remote Viewing"
+      ],
+      "bio_summary": "Retired U.S. Army Major who served seven years in the Fort Meade Star Gate unit and became the primary author of the unit's 1985 CRV training manual under Ingo Swann's guidance. His book Reading the Enemy's Mind is widely cited as one of the most balanced histories of military remote viewing. He later founded Remote Viewing Instructional Services and helped lead the International Remote Viewing Association (IRVA).",
+      "source_ids": [
+        "src-rv-smith-reading-enemys-mind",
+        "src-rv-smith-essential-guide",
+        "src-rv-crv-manual-1985"
+      ],
+      "entity_id": "ent-rv-paul-h-smith"
+    },
+    {
+      "id": "bg-ppl-courtney-brown",
+      "name": "Courtney Brown",
+      "role": "remote_viewer",
+      "lifespan_or_active": "1952–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "Farsight Institute",
+        "Ancient Mars",
+        "IS-BE / Death Traps",
+        "Remote Viewing"
+      ],
+      "key_works": [
+        "Cosmic Voyage (1996)",
+        "Cosmic Explorers (1999)",
+        "Farsight Institute Video Archive"
+      ],
+      "bio_summary": "American political scientist at Emory University and founder of the Farsight Institute, a nonprofit dedicated to blind-protocol remote viewing of historical, extraterrestrial, and metaphysical targets. Farsight has released widely discussed projects targeting the Great Pyramid, Atlantis, ancient Mars, and the purported 'Death Traps' reincarnation barrier. Critics and even some former Star Gate viewers dispute Farsight's unverified non-feedback targets.",
+      "source_ids": [
+        "src-rv-farsight-institute-site",
+        "src-rv-farsight-death-traps",
+        "src-rv-brown-cosmic-voyage",
+        "src-rv-brown-cosmic-explorers"
+      ],
+      "entity_id": "ent-rv-courtney-brown"
+    },
+    {
+      "id": "bg-ppl-robert-monroe",
+      "name": "Robert A. Monroe",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1915–1995",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "Hemi-Sync",
+        "Focus Levels",
+        "Loosh",
+        "Out-of-Body Experiences"
+      ],
+      "key_works": [
+        "Journeys Out of the Body (1971)",
+        "Far Journeys (1985)",
+        "Ultimate Journey (1994)"
+      ],
+      "bio_summary": "American radio broadcasting executive who experienced spontaneous out-of-body experiences beginning in 1958 and went on to found The Monroe Institute in Faber, Virginia. He patented the binaural-beat audio technology Hemi-Sync and mapped non-physical experiential realms into numbered 'Focus Levels' (Focus 10, 12, 15, 21, 27). His concept of 'loosh'—emotional energy supposedly harvested in the cosmos—became a cornerstone of modern prison-planet lore.",
+      "source_ids": [
+        "src-rv-monroe-journeys-oob",
+        "src-rv-monroe-far-journeys",
+        "src-rv-monroe-institute-site"
+      ],
+      "entity_id": "ent-rv-robert-monroe"
+    },
+    {
+      "id": "bg-ppl-thomas-campbell",
+      "name": "Thomas W. Campbell",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1944–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "My Big TOE",
+        "Larger Consciousness System",
+        "Virtual Reality Cosmology",
+        "Monroe Institute"
+      ],
+      "key_works": [
+        "My Big TOE Trilogy (2003)"
+      ],
+      "bio_summary": "American applied physicist and former NASA/defense systems analyst who helped Robert Monroe establish the early laboratory at The Monroe Institute in the 1970s. Drawing on decades of OBE experimentation, he published the trilogy My Big TOE (Theory of Everything), modeling physical reality as a multiplayer virtual simulation computed by a 'Larger Consciousness System' for entropy reduction. He continues lecturing and funding quantum delayed-choice experiments.",
+      "source_ids": [
+        "src-rv-campbell-my-big-toe"
+      ],
+      "entity_id": "ent-rv-thomas-campbell"
+    },
+    {
+      "id": "bg-ppl-dean-radin",
+      "name": "Dean Radin",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1952–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "IONS",
+        "Global Consciousness Project",
+        "Double-Slit Psi",
+        "Presentiment"
+      ],
+      "key_works": [
+        "The Conscious Universe (1997)",
+        "Entangled Minds (2006)",
+        "Real Magic (2018)"
+      ],
+      "bio_summary": "American parapsychologist and Chief Scientist at the Institute of Noetic Sciences (IONS) who previously worked on the Star Gate program and at Princeton's PEAR-affiliated networks. His meta-analyses of ganzfeld, RNG, presentiment, and double-slit optical experiments argue for statistically small but replicable mind-matter correlations. Skeptics cite file-drawer bias, optional stopping, and replication failures in mainstream labs.",
+      "source_ids": [
+        "src-rv-radin-conscious-universe",
+        "src-rv-radin-entangled-minds",
+        "src-rv-radin-real-magic",
+        "src-rv-radin-site"
+      ],
+      "entity_id": "ent-rv-dean-radin"
+    },
+    {
+      "id": "bg-ppl-rupert-sheldrake",
+      "name": "Rupert Sheldrake",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1942–present",
+      "primary_domain": "02-remote-viewing",
+      "associated_beings_or_topics": [
+        "Morphic Resonance",
+        "Extended Mind",
+        "Sense of Being Stared At",
+        "Dog Telepathy"
+      ],
+      "key_works": [
+        "A New Science of Life (1981)",
+        "Science Set Free / The Science Delusion (2012)"
+      ],
+      "bio_summary": "British biologist and former Cambridge fellow best known for proposing 'morphic resonance'—the hypothesis that natural systems inherit a collective memory from prior similar systems across space and time. He has also conducted empirical studies on telephone telepathy, pets knowing when owners return, and the sense of being stared at. Mainstream biologists largely reject morphic resonance as lacking a known physical mechanism and rigorous replication.",
+      "source_ids": [
+        "src-rv-sheldrake-new-science",
+        "src-rv-sheldrake-science-set-free",
+        "src-rv-sheldrake-site"
+      ],
+      "entity_id": "ent-rv-rupert-sheldrake"
+    },
+    {
+      "id": "bg-ppl-william-buhlman",
+      "name": "William Buhlman",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1948–present",
+      "primary_domain": "13-mysticism-astral-energy",
+      "associated_beings_or_topics": [
+        "Out-of-Body Experiences",
+        "Astral Projection",
+        "Monroe Institute"
+      ],
+      "key_works": [
+        "Adventures Beyond the Body (1996)",
+        "The Secret of the Soul (2001)"
+      ],
+      "bio_summary": "American author, lecturer, and longtime trainer at The Monroe Institute specializing in induced out-of-body experiences (OBEs). His books catalog practical vibrational techniques, thought-responsive astral environments, and survey data from thousands of OBE experiencers worldwide. He frames astral exploration as a direct experiential tool for confronting fear of death and realizing non-physical identity.",
+      "source_ids": [
+        "src-my-buhlman-adventures",
+        "src-my-buhlman-secret-soul",
+        "src-my-buhlman-astralinfo"
+      ],
+      "entity_id": "ent-my-william-buhlman"
+    },
+    {
+      "id": "bg-ppl-stephen-laberge",
+      "name": "Stephen LaBerge",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1947–present",
+      "primary_domain": "13-mysticism-astral-energy",
+      "associated_beings_or_topics": [
+        "Lucid Dreaming",
+        "Eye-Signal Verification",
+        "MILD Technique",
+        "Lucidity Institute"
+      ],
+      "key_works": [
+        "Lucid Dreaming (1985)",
+        "Exploring the World of Lucid Dreaming (with Howard Rheingold)"
+      ],
+      "bio_summary": "American psychophysiologist who obtained his Ph.D. at Stanford University and founded The Lucidity Institute. In landmark 1980–1981 sleep-laboratory experiments, he scientifically validated lucid dreaming by recording pre-arranged left-right ocular signals executed during polysomnographically verified REM sleep. He developed the Mnemonic Induction of Lucid Dreams (MILD) technique and remains the pioneer of empirical lucid dream research.",
+      "source_ids": [
+        "src-my-laberge-1981-paper",
+        "src-my-laberge-lucid-dreaming",
+        "src-my-laberge-rheingold-exploring"
+      ],
+      "entity_id": "ent-my-stephen-laberge"
+    },
+    {
+      "id": "bg-ppl-dolores-cannon",
+      "name": "Dolores Cannon",
+      "role": "regressionist",
+      "lifespan_or_active": "1931–2014",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "QHHT",
+        "The Subconscious / SC",
+        "Three Waves of Volunteers",
+        "New Earth"
+      ],
+      "key_works": [
+        "The Convoluted Universe series",
+        "Between Death and Life",
+        "Keepers of the Garden",
+        "The Custodians"
+      ],
+      "bio_summary": "American hypnotherapist and author who developed Quantum Healing Hypnosis Technique (QHHT), inducing somnambulistic trance states to elicit purported past-life memories and contact a 'Subconscious.' Over four decades her books compiled transcripts describing extraterrestrial seeding of humanity, the 'Three Waves of Volunteers,' and a splitting New Earth. Skeptics point to high suggestibility and confabulation risks in deep hypnosis.",
+      "source_ids": [
+        "src-nd-cannon-convoluted-universe",
+        "src-nd-cannon-between-death-life",
+        "src-nd-cannon-keepers-garden",
+        "src-ca-exp-cannon-custodians-1998"
+      ],
+      "entity_id": "ent-nd-dolores-cannon"
+    },
+    {
+      "id": "bg-ppl-michael-newton",
+      "name": "Michael Newton",
+      "role": "regressionist",
+      "lifespan_or_active": "1931–2016",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "Life Between Lives (LBL)",
+        "Council of Elders",
+        "Soul Groups",
+        "Newton Institute"
+      ],
+      "key_works": [
+        "Journey of Souls (1994)",
+        "Destiny of Souls (2000)"
+      ],
+      "bio_summary": "American counseling hypnotherapist who pioneered 'Life Between Lives' (LBL) spiritual regression, claiming to guide clients past their last death into the inter-life spirit world. Based on thousands of case transcripts, he described recurring motifs such as spirit guides, soul groups, healing showers, and a 'Council of Elders.' He founded The Newton Institute to train practitioners worldwide.",
+      "source_ids": [
+        "src-nd-newton-journey-of-souls",
+        "src-nd-newton-destiny-of-souls",
+        "src-nd-newton-institute"
+      ],
+      "entity_id": "ent-nd-michael-newton"
+    },
+    {
+      "id": "bg-ppl-brian-weiss",
+      "name": "Brian L. Weiss",
+      "role": "regressionist",
+      "lifespan_or_active": "1944–present",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "Past-Life Regression",
+        "The Masters",
+        "Reincarnation Therapy"
+      ],
+      "key_works": [
+        "Many Lives, Many Masters (1988)"
+      ],
+      "bio_summary": "American psychiatrist trained at Columbia and Yale who served as chairman of psychiatry at Mount Sinai Medical Center in Miami. His 1988 bestseller Many Lives, Many Masters recounted hypnotic regression sessions with a patient named 'Catherine' who began reporting past-life traumas and messages from 'the Masters.' The book propelled past-life regression therapy into mainstream popular awareness.",
+      "source_ids": [
+        "src-nd-weiss-many-lives"
+      ],
+      "entity_id": "ent-nd-brian-weiss"
+    },
+    {
+      "id": "bg-ppl-ian-stevenson",
+      "name": "Ian Stevenson",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1918–2007",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "Reincarnation Cases",
+        "UVA DOPS",
+        "Birthmarks & Past-Life Injuries"
+      ],
+      "key_works": [
+        "Twenty Cases Suggestive of Reincarnation (1966)",
+        "Reincarnation and Biology (1997)",
+        "European Cases of the Reincarnation Type"
+      ],
+      "bio_summary": "Canadian-American psychiatrist who chaired the Department of Psychiatry at the University of Virginia and founded the Division of Perceptual Studies (DOPS). Over forty years he investigated more than 2,500 cases of young children claiming verifiable memories of previous lives, often documenting matching birthmarks and phobias. Critics praised his meticulous fieldwork while citing cultural reinforcement and confirmation bias as alternative explanations.",
+      "source_ids": [
+        "src-nd-stevenson-twenty-cases",
+        "src-nd-stevenson-biology",
+        "src-nd-stevenson-european-cases",
+        "src-nd-uva-dops-website"
+      ],
+      "entity_id": "ent-nd-ian-stevenson"
+    },
+    {
+      "id": "bg-ppl-jim-tucker",
+      "name": "Jim B. Tucker",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1960–present",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "UVA DOPS",
+        "Children's Past-Life Memories",
+        "Reincarnation"
+      ],
+      "key_works": [
+        "Life Before Life (2005)",
+        "Return to Life (2013)",
+        "Before (2021)"
+      ],
+      "bio_summary": "American child psychiatrist and Bonner-Lowry Professor of Psychiatry and Neurobehavioral Sciences at the University of Virginia, where he succeeded Ian Stevenson as director of DOPS. Focusing largely on American cases such as James Leininger and Ryan Hammons, he has digitized and statistically analyzed over 2,500 reincarnation-type reports. His work frames consciousness as potentially fundamental rather than strictly brain-generated.",
+      "source_ids": [
+        "src-nd-tucker-life-before-life",
+        "src-nd-tucker-return-to-life",
+        "src-nd-exp-tucker-before-2021",
+        "src-nd-uva-dops-website"
+      ],
+      "entity_id": "ent-nd-jim-tucker"
+    },
+    {
+      "id": "bg-ppl-raymond-moody",
+      "name": "Raymond A. Moody Jr.",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1944–present",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "Near-Death Experiences (NDE)",
+        "Shared Death Experiences",
+        "IANDS"
+      ],
+      "key_works": [
+        "Life After Life (1975)",
+        "Glimpses of Eternity (with Paul Perry)"
+      ],
+      "bio_summary": "American philosopher, psychologist, and physician who coined the term 'near-death experience' (NDE) in his landmark 1975 bestseller Life After Life. Compiling over 150 survivor accounts, he sketched the classic composite sequence including out-of-body perception, a tunnel, bright light, life review, and deceased relatives. He later expanded research into shared death experiences and psychomanteum mirror-gazing.",
+      "source_ids": [
+        "src-nd-moody-life-after-life",
+        "src-nd-exp-moody-perry-glimpses-eternity"
+      ],
+      "entity_id": "ent-nd-raymond-moody"
+    },
+    {
+      "id": "bg-ppl-bruce-greyson",
+      "name": "Bruce Greyson",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1946–present",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "Greyson NDE Scale",
+        "UVA DOPS",
+        "Terminal Lucidity",
+        "IANDS"
+      ],
+      "key_works": [
+        "After: A Doctor Explores What Near-Death Experiences Reveal About Life and Beyond (2021)",
+        "Journal of Near-Death Studies (editor)"
+      ],
+      "bio_summary": "American psychiatrist and professor emeritus at the University of Virginia's Division of Perceptual Studies, widely regarded as a foundational empirical researcher of near-death experiences. He developed the 16-item Greyson NDE Scale, co-founded the International Association for Near-Death Studies (IANDS), and edited the Journal of Near-Death Studies for nearly three decades. He has also co-authored peer-reviewed studies on terminal and paradoxical lucidity.",
+      "source_ids": [
+        "src-nd-greyson-after",
+        "src-nd-exp-nahm-greyson-terminal-lucidity-2009",
+        "src-nd-exp-nahm-greyson-terminal-lucidity-2012"
+      ],
+      "entity_id": "ent-nd-bruce-greyson"
+    },
+    {
+      "id": "bg-ppl-pim-van-lommel",
+      "name": "Pim van Lommel",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1943–present",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "2001 Lancet NDE Study",
+        "Nonlocal Consciousness",
+        "Cardiac Arrest NDEs"
+      ],
+      "key_works": [
+        "Near-death experience in survivors of cardiac arrest: a prospective study in the Netherlands (The Lancet, 2001)",
+        "Consciousness Beyond Life (2010)"
+      ],
+      "bio_summary": "Dutch cardiologist who led the landmark 2001 prospective study of 344 cardiac arrest survivors across ten hospitals in the Netherlands, published in The Lancet. Finding that 18% reported NDEs with no straightforward correlation to medication or hypoxia duration, he argued that consciousness may operate nonlocally with the brain acting as a transceiver. Mainstream neuroscientists dispute that conclusion, pointing to transient post-resuscitation surges and undetected cortical activity.",
+      "source_ids": [
+        "src-nd-van-lommel-lancet-2001",
+        "src-nd-van-lommel-consciousness-beyond-life",
+        "src-nd-bics-van-lommel-2021"
+      ],
+      "entity_id": "ent-nd-pim-van-lommel"
+    },
+    {
+      "id": "bg-ppl-sam-parnia",
+      "name": "Sam Parnia",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1970–present",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "AWARE & AWARE II Studies",
+        "Recalled Experiences of Death",
+        "Resuscitation Science"
+      ],
+      "key_works": [
+        "AWARE (Resuscitation, 2014)",
+        "AWARE II (Resuscitation, 2023)",
+        "Erasing Death (2013)",
+        "Lucid Dying (2024)"
+      ],
+      "bio_summary": "British-born critical care physician and director of critical care and resuscitation research at NYU Langone Health. He led the multi-center AWARE (2014) and AWARE II (2023) cardiac arrest studies attempting to test visual awareness via hidden upward-facing targets while monitoring cerebral oxygenation and EEG. His team documented lucid 'recalled experiences of death' alongside transient gamma/delta brain activity bursts during CPR.",
+      "source_ids": [
+        "src-nd-parnia-aware-2014",
+        "src-nd-parnia-aware-ii-2023",
+        "src-nd-parnia-erasing-death",
+        "src-nd-parnia-lucid-dying"
+      ],
+      "entity_id": "ent-nd-sam-parnia"
+    },
+    {
+      "id": "bg-ppl-jeffrey-long",
+      "name": "Jeffrey Long",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1957–present",
+      "primary_domain": "07-afterlife-nde",
+      "associated_beings_or_topics": [
+        "NDERF",
+        "NDE Database",
+        "ADCRF"
+      ],
+      "key_works": [
+        "Evidence of the Afterlife (2010)",
+        "NDERF Online Archive"
+      ],
+      "bio_summary": "American radiation oncologist who founded the Near-Death Experience Research Foundation (NDERF) in 1998. Over two decades NDERF has gathered more than 4,000 structured online accounts worldwide, categorizing recurring features such as out-of-body perception, heightened senses, and life reviews. Critics note the inherent self-selection and lack of medical record verification in online survey repositories.",
+      "source_ids": [
+        "src-nd-long-evidence-afterlife",
+        "src-nd-nderf-website",
+        "src-nd-exp-adcrf-archive"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-david-grusch",
+      "name": "David Grusch",
+      "role": "uap_whistleblower",
+      "lifespan_or_active": "1987–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "UAP Crash Retrieval",
+        "Non-Human Biologics",
+        "UAPTF",
+        "2023 House Hearing"
+      ],
+      "key_works": [
+        "The Debrief Report (June 2023)",
+        "U.S. House Oversight UAP Hearing Testimony (July 26, 2023)"
+      ],
+      "bio_summary": "Former U.S. Air Force intelligence officer and National Geospatial-Intelligence Agency (NGA) representative to the Unidentified Anomalous Phenomena Task Force (UAPTF). In June 2023 he went public—and testified under oath before Congress in July 2023—alleging multi-decade covert crash-retrieval and reverse-engineering programs involving non-human craft and 'biologics.' Because his claims rely largely on classified interviews rather than public physical evidence, they remain fiercely contested pending official declassification.",
+      "source_ids": [
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-house-hearing-2023",
+        "src-is-newsnation-grusch-2023",
+        "src-ml-jre-2065-david-grusch"
+      ],
+      "entity_id": "ent-ufo-david-grusch"
+    },
+    {
+      "id": "bg-ppl-bob-lazar",
+      "name": "Bob Lazar",
+      "role": "uap_whistleblower",
+      "lifespan_or_active": "1959–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "Area 51 / S-4",
+        "Element 115",
+        "Sport Model Craft",
+        "George Knapp"
+      ],
+      "key_works": [
+        "1989 KLAS-TV Interview with George Knapp",
+        "Dreamland: An Autobiography (2019)"
+      ],
+      "bio_summary": "American figure who came forward in 1989 via Las Vegas journalist George Knapp claiming he had reverse-engineered an extraterrestrial propulsion system powered by stable 'Element 115' at a secret facility called S-4 near Papoose Lake (Area 51). Although no academic records confirm his claimed degrees from MIT and Caltech, his testimony permanently shaped modern Area 51 lore and drew renewed attention after later interviews with Joe Rogan and Jeremy Corbell.",
+      "source_ids": [
+        "src-ufo-lazar-dreamland-2019",
+        "src-is-art-bell-bob-lazar-1997",
+        "src-is-jre-1315-lazar"
+      ],
+      "entity_id": "ent-ufo-bob-lazar"
+    },
+    {
+      "id": "bg-ppl-luis-elizondo",
+      "name": "Luis Elizondo",
+      "role": "uap_whistleblower",
+      "lifespan_or_active": "1972–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "AATIP",
+        "Pentagon UAP Videos",
+        "Imminent",
+        "2024 House Hearing"
+      ],
+      "key_works": [
+        "Imminent: Inside the Pentagon's Hunt for UFOs (2024)",
+        "U.S. House UAP Hearing Testimony (Nov 13, 2024)"
+      ],
+      "bio_summary": "Former U.S. Army counterintelligence special agent and Defense Department official who resigned in 2017 to help bring Pentagon UAP videos (FLIR1, Gimbal, GoFast) into the New York Times. He identifies himself as former director of the Advanced Aerospace Threat Identification Program (AATIP), a role Pentagon spokespeople have disputed in nuance. His 2024 memoir Imminent and congressional testimony allege crash retrievals and government secrecy.",
+      "source_ids": [
+        "src-ufo-elizondo-imminent-2024",
+        "src-ufo-house-hearing-2024",
+        "src-is-60-minutes-uap-2021",
+        "src-ufo-nyt-2017-aatip"
+      ],
+      "entity_id": "ent-ufo-luis-elizondo"
+    },
+    {
+      "id": "bg-ppl-karl-nell",
+      "name": "Karl Nell",
+      "role": "uap_whistleblower",
+      "lifespan_or_active": "active 2020s–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "Non-Human Intelligence",
+        "UAP Disclosure Act",
+        "UAPTF",
+        "SALT Conference 2024"
+      ],
+      "key_works": [
+        "SALT iConnections New York Keynote (May 2024)",
+        "Jesse Michels Interview (2024)"
+      ],
+      "bio_summary": "Retired U.S. Army Colonel and aerospace executive who served as the Army's liaison to the UAP Task Force alongside David Grusch. At the May 2024 SALT conference in New York, Nell stated publicly that there is 'zero doubt' non-human intelligence exists and has interacted with humanity, endorsing Grusch's integrity. His senior defense background lent unusual credibility to disclosure debates, though he cited no declassified physical proof.",
+      "source_ids": [
+        "src-ufo-karl-nell-salt-2024",
+        "src-is-michels-karl-nell-pasulka-2024"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-philip-corso",
+      "name": "Philip J. Corso",
+      "role": "uap_whistleblower",
+      "lifespan_or_active": "1915–1998",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "Roswell 1947",
+        "Reverse Engineering",
+        "Pentagon Foreign Technology Desk"
+      ],
+      "key_works": [
+        "The Day After Roswell (1997, with William J. Birnes)"
+      ],
+      "bio_summary": "Retired U.S. Army Lieutenant Colonel who served in Dwight Eisenhower's National Security Council staff and led the Foreign Technology Desk in Army R&D. In his posthumously debated 1997 memoir The Day After Roswell, he claimed to have seeded recovered alien artifacts into American defense contractors, sparking lasers, fiber optics, and integrated circuits. Historians generally dismiss his technological provenance claims as contradicted by documented invention histories.",
+      "source_ids": [
+        "src-ufo-corso-day-after-roswell"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-steven-greer",
+      "name": "Steven M. Greer",
+      "role": "contactee",
+      "lifespan_or_active": "1955–present",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "CSETI",
+        "CE-5 Protocol",
+        "2001 National Press Club",
+        "Disclosure Project"
+      ],
+      "key_works": [
+        "Disclosure (2001)",
+        "Hidden Truth, Forbidden Knowledge",
+        "Unacknowledged"
+      ],
+      "bio_summary": "American retired trauma physician who founded the Center for the Study of Extraterrestrial Intelligence (CSETI) and The Disclosure Project. He organized the landmark May 2001 National Press Club briefing featuring over 20 military and intelligence witnesses testifying to UFO encounters and secrecy. Greer also promotes CE-5 (Human-Initiated Contact Events) meditation protocols and argues that extraterrestrials are universally peaceful.",
+      "source_ids": [
+        "src-ufo-greer-npc-2001",
+        "src-ufo-greer-disclosure-book-2001",
+        "src-ca-greer-hidden-truth",
+        "src-ca-greer-unacknowledged"
+      ],
+      "entity_id": "ent-ca-steven-greer"
+    },
+    {
+      "id": "bg-ppl-jacques-vallee",
+      "name": "Jacques Vallée",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1939–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "Interdimensional Hypothesis",
+        "Control System",
+        "Folklore & Fairies",
+        "Trinity Case"
+      ],
+      "key_works": [
+        "Passport to Magonia (1969)",
+        "The Invisible College (1975)",
+        "Forbidden Science series",
+        "Trinity: The Best-Kept Secret"
+      ],
+      "bio_summary": "French-born computer scientist, venture capitalist, and astronomer (co-developer of early ARPANET concepts and Mars maps) who has studied UFOs for over six decades. Starting with Passport to Magonia, he challenged the literal extraterrestrial hypothesis by mapping structural parallels between modern UFO encounters, medieval fairy lore, and Marian apparitions. He proposed an interdimensional 'control system' manipulating human belief across history.",
+      "source_ids": [
+        "src-ufo-vallee-passport-magonia",
+        "src-ufo-vallee-invisible-college",
+        "src-ufo-vallee-forbidden-science",
+        "src-ufo-trinity-vallee-harris"
+      ],
+      "entity_id": "ent-ufo-jacques-vallee"
+    },
+    {
+      "id": "bg-ppl-john-keel",
+      "name": "John A. Keel",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1930–2009",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Ultraterrestrials",
+        "Mothman",
+        "Point Pleasant",
+        "Men in Black",
+        "High Strangeness"
+      ],
+      "key_works": [
+        "UFOs: Operation Trojan Horse (1970)",
+        "The Mothman Prophecies (1975)",
+        "The Eighth Tower (1975)"
+      ],
+      "bio_summary": "American journalist and influential anomaly researcher who coined terms such as 'ultraterrestrial' and popularized the concept of 'Men in Black' and high strangeness. Investigating the 1966–1967 Mothman flap in Point Pleasant, West Virginia, he rejected nuts-and-bolts extraterrestrial explanations in favor of a deceptive paraphysical 'superspectrum' interacting with human perception. His work deeply shaped modern folklore and X-Files-era culture.",
+      "source_ids": [
+        "src-ca-keel-mothman",
+        "src-ca-keel-trojan-horse",
+        "src-my-keel-eighth-tower"
+      ],
+      "entity_id": "ent-ca-john-keel"
+    },
+    {
+      "id": "bg-ppl-john-mack",
+      "name": "John E. Mack",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1929–2004",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Abduction Phenomenon",
+        "Ariel School (1994)",
+        "Ontological Shock",
+        "PEER"
+      ],
+      "key_works": [
+        "Abduction: Human Encounters with Aliens (1994)",
+        "Passport to the Cosmos (1999)"
+      ],
+      "bio_summary": "Pulitzer Prize-winning American psychiatrist and professor at Harvard Medical School who investigated over 200 individuals reporting alien abduction experiences, as well as the 1994 Ariel School witnesses in Zimbabwe. Concluding that his subjects lacked conventional psychopathology and were experiencing something transformative, he triggered a rare Harvard faculty review before his tenure was reaffirmed. Mack viewed the phenomenon as an ontological challenge to Western materialism.",
+      "source_ids": [
+        "src-ca-mack-abduction",
+        "src-ca-mack-passport",
+        "src-ca-ariel-phenomenon-doc"
+      ],
+      "entity_id": "ent-ca-john-mack"
+    },
+    {
+      "id": "bg-ppl-budd-hopkins",
+      "name": "Budd Hopkins",
+      "role": "regressionist",
+      "lifespan_or_active": "1931–2011",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Missing Time",
+        "Abduction Research",
+        "Hybrid Program",
+        "Intruders Foundation"
+      ],
+      "key_works": [
+        "Missing Time (1981)",
+        "Intruders (1987)",
+        "Witnessed (1996)"
+      ],
+      "bio_summary": "American abstract painter and pioneer of modern alien abduction investigation who founded the Intruders Foundation. Using hypnotic regression, he popularized the concepts of 'missing time,' recurring abduction scenarios, and an alleged alien-human hybridization program. Critics questioned the reliability of hypnosis-derived narratives, warning that leading questions can generate false memories.",
+      "source_ids": [
+        "src-ca-hopkins-missing-time",
+        "src-ca-hopkins-intruders",
+        "src-ca-hopkins-witnessed"
+      ],
+      "entity_id": "ent-ca-budd-hopkins"
+    },
+    {
+      "id": "bg-ppl-david-jacobs",
+      "name": "David M. Jacobs",
+      "role": "regressionist",
+      "lifespan_or_active": "1942–present",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Alien Abductions",
+        "Hybrids / Hubrids",
+        "Threat Narrative",
+        "Hypnotic Regression"
+      ],
+      "key_works": [
+        "Secret Life (1992)",
+        "The Threat (1998)",
+        "Walking Among Us (2015)"
+      ],
+      "bio_summary": "Retired Temple University historian who wrote a doctoral dissertation on the American UFO controversy before turning extensively to hypnotic regression with abduction experiencers. Unlike John Mack's transformational interpretation, Jacobs concluded that Grey and Mantid-type beings conduct a covert hybridization program intended to integrate human-alien hybrids into society. Mainstream psychologists strongly critique his regression methodology and dark conclusions.",
+      "source_ids": [
+        "src-ca-jacobs-secret-life",
+        "src-ca-jacobs-threat",
+        "src-ca-exp-jacobs-ufos-abductions-2000"
+      ],
+      "entity_id": "ent-ca-david-jacobs"
+    },
+    {
+      "id": "bg-ppl-karla-turner",
+      "name": "Karla Turner",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1947–1996",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Abduction Deception",
+        "MILABs",
+        "Screen Memories",
+        "Masquerade of Angels"
+      ],
+      "key_works": [
+        "Into the Fringe (1992)",
+        "Taken (1994)",
+        "Masquerade of Angels (1994)"
+      ],
+      "bio_summary": "American university English professor and abduction researcher who documented her own family's alleged encounters alongside dozens of experiencer case files. She argued that purportedly benevolent alien agendas often masked deceptive manipulation, screen memories, and possible military-abduction (MILAB) involvement. Her warnings against uncritically trusting channeled or abducted contact narratives continue to resonate in skeptical contact circles.",
+      "source_ids": [
+        "src-ca-turner-into-fringe",
+        "src-ca-turner-taken",
+        "src-ca-turner-masquerade"
+      ],
+      "entity_id": "ent-ca-karla-turner"
+    },
+    {
+      "id": "bg-ppl-whitley-strieber",
+      "name": "Whitley Strieber",
+      "role": "contactee",
+      "lifespan_or_active": "1945–present",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "The Visitors",
+        "Communion",
+        "Master of the Key",
+        "Unknown Country"
+      ],
+      "key_works": [
+        "Communion (1987)",
+        "Transformation (1988)",
+        "Them (2023)",
+        "Unknown Country website"
+      ],
+      "bio_summary": "American horror and speculative fiction author whose 1987 nonfiction memoir Communion brought the iconic large-eyed Grey 'visitor' face into global pop culture. Describing harrowing nighttime experiences at his upstate New York cabin, he refused to commit solely to an extraterrestrial explanation, framing 'the visitors' as potentially dimensional or spiritual. He has hosted the Dreamland podcast and Unknown Country platform for decades.",
+      "source_ids": [
+        "src-ca-strieber-communion",
+        "src-ca-strieber-transformation",
+        "src-ca-strieber-them",
+        "src-ca-strieber-unknowncountry"
+      ],
+      "entity_id": "ent-ca-whitley-strieber"
+    },
+    {
+      "id": "bg-ppl-betty-barney-hill",
+      "name": "Betty & Barney Hill",
+      "role": "contactee",
+      "lifespan_or_active": "1919–2004 (Betty); 1922–1969 (Barney)",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "1961 Abduction",
+        "Zeta Reticuli Star Map",
+        "Missing Time",
+        "Dr. Benjamin Simon"
+      ],
+      "key_works": [
+        "The Interrupted Journey (John G. Fuller, 1966)",
+        "Captured! (Kathleen Marden & Stanton Friedman, 2007)"
+      ],
+      "bio_summary": "American interracial couple from Portsmouth, New Hampshire, whose September 19–20, 1961 drive through the White Mountains produced the first widely publicized modern alien abduction report. Under medical hypnosis with psychiatrist Benjamin Simon in 1964, they independently recalled medical exams aboard a craft and Betty drew a 'star map' later famously linked to Zeta Reticuli by Marjorie Fish. Skeptics cite sleep deprivation, hypnosis confabulation, and highway lighting misperception.",
+      "source_ids": [
+        "src-ca-hill-interrupted-journey",
+        "src-ca-exp-friedman-marden-captured-2007",
+        "src-ca-dickinson-zeta-reticuli"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-travis-walton",
+      "name": "Travis Walton",
+      "role": "contactee",
+      "lifespan_or_active": "1953–present",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "1975 Snowflake Incident",
+        "Fire in the Sky",
+        "Greys & Nordic Beings"
+      ],
+      "key_works": [
+        "The Walton Experience (1978)",
+        "Fire in the Sky (1996)"
+      ],
+      "bio_summary": "American logger whose reported five-day disappearance in the Apache-Sitgreaves National Forest on November 5, 1975—witnessed by six coworkers who said he was struck by a beam from a hovering craft—became one of the most documented UFO abduction claims. Upon returning, Walton described encountering both small grey-like beings and human-looking occupants aboard a disc. Skeptics including Philip Klass argued the event was an elaborate hoax, while Walton and coworkers maintained their accounts for decades.",
+      "source_ids": [
+        "src-ca-walton-experience",
+        "src-ca-walton-site"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-billy-meier",
+      "name": "Billy Meier",
+      "role": "contactee",
+      "lifespan_or_active": "1937–present",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Plejaren",
+        "Semjase",
+        "FIGU",
+        "Beamship Photos"
+      ],
+      "key_works": [
+        "FIGU Contact Reports",
+        "Future of Mankind Archive"
+      ],
+      "bio_summary": "Swiss contactee and founder of FIGU (Free Community of Interests for Fringe and Spiritual Sciences and Ufological Studies) in Schmidrüti, Switzerland. Since 1975 he has claimed ongoing physical contact with human-like extraterrestrials called the Plejaren (initially Pleiadians), including Semjase, releasing hundreds of photographs and metal samples. Independent investigators such as Kal Korff documented clear photographic model artifacts and staged evidence.",
+      "source_ids": [
+        "src-ca-meier-figu",
+        "src-ca-meier-futureofmankind",
+        "src-ca-korff-spaceships-pleiades"
+      ],
+      "entity_id": "ent-ca-billy-meier"
+    },
+    {
+      "id": "bg-ppl-george-adamski",
+      "name": "George Adamski",
+      "role": "contactee",
+      "lifespan_or_active": "1891–1965",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Orthon",
+        "Venusians",
+        "1950s Contactee Movement",
+        "Scout Ship"
+      ],
+      "key_works": [
+        "Flying Saucers Have Landed (1953, with Desmond Leslie)",
+        "Inside the Space Ships (1955)"
+      ],
+      "bio_summary": "Polish-born American author who became the archetype of the 1950s 'contactee' movement after claiming to meet a benevolent, blonde Venusian named Orthon in the Mojave Desert in November 1952. His books described flights to Venus, Mars, and the Moon accompanied by Nordic-looking space brothers warning against nuclear weapons. Researchers widely regard his photographs as hoaxes involving household lamp shades and chicken brooders.",
+      "source_ids": [
+        "src-ca-adamski-landed",
+        "src-ca-adamski-inside"
+      ],
+      "entity_id": "ent-ca-george-adamski"
+    },
+    {
+      "id": "bg-ppl-chris-bledsoe",
+      "name": "Chris Bledsoe",
+      "role": "contactee",
+      "lifespan_or_active": "1962–present",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Cape Fear River Incident (2007)",
+        "The Lady",
+        "Orbs",
+        "UFO of God"
+      ],
+      "key_works": [
+        "UFO of God (2023)",
+        "Bledsoe Said So Podcast (hosted by Ryan Bledsoe)"
+      ],
+      "bio_summary": "North Carolina builder and experiencer whose reported January 2007 orb-and-entity encounter along the Cape Fear River drew interest from MUFON investigators and figures linked to government UAP programs. In his 2023 book UFO of God, Bledsoe describes recurring encounters with luminous spheres and a radiant feminine figure he calls 'The Lady.' His story exemplifies the convergence of modern UAP investigation with visionary religious experience.",
+      "source_ids": [
+        "src-ca-bledsoe-ufo-of-god",
+        "src-is-danny-jones-chris-bledsoe",
+        "src-is-shawn-ryan-165-bledsoe"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-richard-dolan",
+      "name": "Richard M. Dolan",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1962–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "Breakaway Civilization",
+        "UFOs & National Security",
+        "USOs",
+        "Disclosure"
+      ],
+      "key_works": [
+        "UFOs and the National Security State Vols. 1–2",
+        "A.D. After Disclosure (with Bryce Zabel)",
+        "A History of USOs (2024)"
+      ],
+      "bio_summary": "American historian (M.A. University of Rochester) and prolific author specializing in the national security dimensions of UFO history since World War II. He coined the influential concept of a 'breakaway civilization'—an offshoot human technological elite potentially operating independently via reverse-engineered craft. His 2024 book compiles historical reports of Unidentified Submerged Objects (USOs).",
+      "source_ids": [
+        "src-ufo-dolan-national-security-v1",
+        "src-ufo-dolan-national-security-v2",
+        "src-ufo-dolan-ad-after-disclosure",
+        "src-ca-exp-dolan-history-usos-2024"
+      ],
+      "entity_id": "ent-ufo-richard-dolan"
+    },
+    {
+      "id": "bg-ppl-leslie-kean",
+      "name": "Leslie Kean",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1957–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "2017 NYT AATIP Story",
+        "David Grusch Report",
+        "Survival of Death"
+      ],
+      "key_works": [
+        "UFOs: Generals, Pilots, and Government Officials Go on the Record (2010)",
+        "Surviving Death (2017)",
+        "2017 NYT & 2023 Debrief Reports"
+      ],
+      "bio_summary": "American investigative journalist whose reporting transformed mainstream media coverage of UAPs. She co-authored both the watershed December 16, 2017 New York Times article revealing the Pentagon's AATIP program and the June 2023 Debrief article introducing whistleblower David Grusch. Outside ufology, she also authored the widely read investigative book Surviving Death examining NDEs, mediumship, and reincarnation.",
+      "source_ids": [
+        "src-ufo-nyt-2017-aatip",
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-leslie-kean-ufos",
+        "src-nd-kean-surviving-death"
+      ],
+      "entity_id": "ent-ufo-leslie-kean"
+    },
+    {
+      "id": "bg-ppl-ross-coulthart",
+      "name": "Ross Coulthart",
+      "role": "media_host",
+      "lifespan_or_active": "1962–present",
+      "primary_domain": "09-interviews-social",
+      "associated_beings_or_topics": [
+        "In Plain Sight",
+        "David Grusch Interview",
+        "Jake Barber / Skywatcher",
+        "Need to Know"
+      ],
+      "key_works": [
+        "In Plain Sight (2021)",
+        "NewsNation David Grusch Special (2023)",
+        "Need to Know Podcast (with Bryce Zabel)"
+      ],
+      "bio_summary": "Australian investigative journalist (five-time Walkley Award winner) who became a leading broadcaster on modern UAP whistleblower stories. He conducted the televised June 2023 NewsNation interview introducing David Grusch and later reported claims involving former retrieval contractor Jake Barber. Critics note his reliance on anonymous sources regarding large buried craft and unverified retrieval programs.",
+      "source_ids": [
+        "src-ufo-coulthart-in-plain-sight",
+        "src-is-newsnation-grusch-2023",
+        "src-ufo-jake-barber-skywatcher-2025",
+        "src-ml-need-to-know-podcast"
+      ],
+      "entity_id": "ent-is-ross-coulthart"
+    },
+    {
+      "id": "bg-ppl-george-knapp",
+      "name": "George Knapp",
+      "role": "media_host",
+      "lifespan_or_active": "1952–present",
+      "primary_domain": "09-interviews-social",
+      "associated_beings_or_topics": [
+        "Bob Lazar",
+        "Skinwalker Ranch",
+        "Weaponized Podcast",
+        "AAWSAP"
+      ],
+      "key_works": [
+        "Hunt for the Skinwalker (with Colm Kelleher)",
+        "Weaponized Podcast (with Jeremy Corbell)"
+      ],
+      "bio_summary": "American investigative television journalist at KLAS-TV in Las Vegas who first brought Bob Lazar and Area 51 to national attention in 1989. Working closely with Robert Bigelow, Colm Kelleher, and James Lacatski, he documented anomalous reports at Skinwalker Ranch and covered the AAWSAP program. He co-hosts the Weaponized podcast with Jeremy Corbell and regularly hosts Coast to Coast AM.",
+      "source_ids": [
+        "src-ufo-kelleher-knapp-skinwalker",
+        "src-ml-weaponized-podcast",
+        "src-ufo-lacatski-skinwalkers-pentagon"
+      ],
+      "entity_id": "ent-is-george-knapp"
+    },
+    {
+      "id": "bg-ppl-diana-walsh-pasulka",
+      "name": "Diana Walsh Pasulka",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1964–present",
+      "primary_domain": "09-interviews-social",
+      "associated_beings_or_topics": [
+        "American Cosmic",
+        "UAP as New Religion",
+        "Garry Nolan",
+        "Vatican Archives"
+      ],
+      "key_works": [
+        "American Cosmic (2019)",
+        "Encounters (2023)"
+      ],
+      "bio_summary": "Professor of religious studies at the University of North Carolina Wilmington specializing in Catholic history and comparative religion. In American Cosmic, she conducted ethnographic fieldwork with pseudonymous scientists and aerospace insiders ('Tyler D.' and 'James') who believe UAP encounters resemble ancient mystical revelations and are shaping a nascent global religion. Her work bridges academic humanities with contemporary aerospace UAP circles.",
+      "source_ids": [
+        "src-ufo-pasulka-american-cosmic",
+        "src-ufo-pasulka-encounters-2023",
+        "src-is-jre-2091-pasulka"
+      ],
+      "entity_id": "ent-ml-exp-diana-pasulka"
+    },
+    {
+      "id": "bg-ppl-garry-nolan",
+      "name": "Garry P. Nolan",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1961–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "Sol Foundation",
+        "Anomalous Materials",
+        "Caudate-Putamen",
+        "Havana Syndrome / UAP Injury"
+      ],
+      "key_works": [
+        "Improved Instrumental Techniques for Anomalous Materials (with Jacques Vallée, 2022)",
+        "Sol Foundation Symposia"
+      ],
+      "bio_summary": "Stanford University immunologist, professor of pathology, and biotech entrepreneur holding over 40 patents. He co-founded the Sol Foundation to bring academic rigor to UAP policy and scientific research, collaborated with Jacques Vallée on isotropic analysis of alleged anomalous metal samples, and examined brain MRI patterns in military personnel reporting UAP encounters. Nolan maintains a cautiously open stance while emphasizing repeatable material data.",
+      "source_ids": [
+        "src-ufo-nolan-vallee-materials-2022",
+        "src-ufo-sol-foundation-symposium",
+        "src-ml-lex-262-garry-nolan"
+      ],
+      "entity_id": "ent-ufo-garry-nolan"
+    },
+    {
+      "id": "bg-ppl-avi-loeb",
+      "name": "Avi Loeb",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1962–present",
+      "primary_domain": "11-megaliths-anomalies",
+      "associated_beings_or_topics": [
+        "'Oumuamua",
+        "Galileo Project",
+        "IM1 Spherules",
+        "Technosignatures"
+      ],
+      "key_works": [
+        "Extraterrestrial (2021)",
+        "Interstellar (2023)",
+        "Galileo Project Observatory Papers"
+      ],
+      "bio_summary": "Harvard University astrophysicist and former chair of the Department of Astronomy who sparked widespread scientific debate by arguing the interstellar object 'Oumuamua (2017) may be a relic of alien technology. He founded the Galileo Project to deploy calibrated all-sky optical and acoustic sensors for open scientific UAP study. Peer astronomers frequently critique his technological interpretations of 'Oumuamua and Pacific ocean spherules.",
+      "source_ids": [
+        "src-ma-loeb-extraterrestrial-2021",
+        "src-ufo-galileo-project-harvard",
+        "src-is-lex-154-loeb"
+      ],
+      "entity_id": "ent-ufo-avi-loeb"
+    },
+    {
+      "id": "bg-ppl-eric-w-davis",
+      "name": "Eric W. Davis",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1961–present",
+      "primary_domain": "12-consciousness-physics",
+      "associated_beings_or_topics": [
+        "Wilson-Davis Memo (2002)",
+        "Wormholes & Warp Drives",
+        "AAWSAP DIRDs",
+        "Teleportation"
+      ],
+      "key_works": [
+        "Wilson-Davis Notes (Oct 16, 2002)",
+        "Teleportation Physics Study (AFRL, 2004)",
+        "The Age of Disclosure (2025)"
+      ],
+      "bio_summary": "American astrophysicist and senior researcher associated with EarthTech International and The Aerospace Corporation who authored Defense Intelligence Reference Documents (DIRDs) on traversable wormholes and warp metrics for AAWSAP. He is widely linked to the leaked October 2002 'Wilson-Davis Memo,' purporting to summarize a meeting with retired Vice Admiral Thomas Wilson regarding denied access to a covert alien-craft reverse-engineering program. Neither Davis nor Wilson has publicly verified all legal details of the memo's provenance.",
+      "source_ids": [
+        "src-ufo-wilson-davis-memo",
+        "src-is-farah-age-of-disclosure-2025"
+      ],
+      "entity_id": "ent-cp-eric-davis"
+    },
+    {
+      "id": "bg-ppl-zecharia-sitchin",
+      "name": "Zecharia Sitchin",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1920–2010",
+      "primary_domain": "05-ancient-myth",
+      "associated_beings_or_topics": [
+        "Anunnaki",
+        "Nibiru",
+        "12th Planet",
+        "Enki & Enlil"
+      ],
+      "key_works": [
+        "The 12th Planet (1976)",
+        "The Earth Chronicles series"
+      ],
+      "bio_summary": "Azerbaijani-born American author whose Earth Chronicles series proposed that ancient Sumerian texts recount actual visits by extraterrestrials called the Anunnaki from an elliptical-orbit planet named Nibiru. He claimed the Anunnaki genetically engineered early humans to mine gold. Mainstream Assyriologists, including Michael Heiser, thoroughly reject his translations of Sumerian cuneiform and astronomical claims.",
+      "source_ids": [
+        "src-am-sitchin-12th-planet",
+        "src-am-sitchin-earth-chronicles",
+        "src-am-heiser-sitchiniswrong"
+      ],
+      "entity_id": "ent-am-zecharia-sitchin"
+    },
+    {
+      "id": "bg-ppl-graham-hancock",
+      "name": "Graham Hancock",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1950–present",
+      "primary_domain": "05-ancient-myth",
+      "associated_beings_or_topics": [
+        "Lost Ice-Age Civilization",
+        "Younger Dryas Impact",
+        "Göbekli Tepe",
+        "Psychedelics"
+      ],
+      "key_works": [
+        "Fingerprints of the Gods (1995)",
+        "Magicians of the Gods (2015)",
+        "America Before (2019)"
+      ],
+      "bio_summary": "British journalist and bestselling author advancing the hypothesis that an advanced Ice Age civilization was destroyed during the Younger Dryas cataclysm (~12,800 years ago), leaving survivors who seeded agriculture and megalithic architecture worldwide. He gained renewed global reach via Netflix's Ancient Apocalypse and a 2024 Joe Rogan debate with archaeologist Flint Dibble. Mainstream archaeologists strongly dispute his thesis for lacking material Ice Age artifacts.",
+      "source_ids": [
+        "src-am-hancock-fingerprints",
+        "src-am-hancock-magicians",
+        "src-am-hancock-america-before",
+        "src-is-r3-jre-2136-dibble-hancock"
+      ],
+      "entity_id": "ent-am-graham-hancock"
+    },
+    {
+      "id": "bg-ppl-robert-schoch",
+      "name": "Robert M. Schoch",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1957–present",
+      "primary_domain": "11-megaliths-anomalies",
+      "associated_beings_or_topics": [
+        "Great Sphinx Water Erosion",
+        "Yonaguni Monument",
+        "Solar Outbursts"
+      ],
+      "key_works": [
+        "Voices of the Rocks",
+        "Forgotten Civilization",
+        "Great Sphinx Erosion Papers"
+      ],
+      "bio_summary": "American geologist and associate professor of natural sciences at Boston University best known for his 1990s hypothesis that vertical precipitation erosion on the Great Sphinx enclosure predates Old Kingdom Egypt (c. 2500 B.C.) by millennia. He also investigated the submerged Yonaguni formations in Japan, suggesting possible human modification of natural bedrock. Most Egyptologists and many geologists reject his Sphinx redating in favor of salt-weathering and wind erosion.",
+      "source_ids": [
+        "src-am-schoch-sphinx",
+        "src-ma-schoch-sphinx-erosion",
+        "src-ma-schoch-yonaguni"
+      ],
+      "entity_id": "ent-am-robert-schoch"
+    },
+    {
+      "id": "bg-ppl-randall-carlson",
+      "name": "Randall Carlson",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1953–present",
+      "primary_domain": "11-megaliths-anomalies",
+      "associated_beings_or_topics": [
+        "Channeled Scablands",
+        "Younger Dryas Impact",
+        "Sacred Geometry",
+        "Catastrophism"
+      ],
+      "key_works": [
+        "Kosmographia Podcast",
+        "Sacred Geometry & Catastrophism Lectures",
+        "JRE Appearances"
+      ],
+      "bio_summary": "American architectural designer, master builder, and independent researcher specializing in ice-age flood geology, sacred geometry, and the Younger Dryas Impact Hypothesis. Working frequently with Graham Hancock, he guides field tours across Washington's Channeled Scablands to argue for sudden meltwater-pulse cataclysms around 12,800–11,600 years ago. Critics note that while megafloods are accepted geology, his cosmic-impact and lost-civilization extrapolations remain contested.",
+      "source_ids": [
+        "src-am-randall-carlson",
+        "src-ma-carlson-sacred-geometry",
+        "src-is-jre-961-hancock-carlson-shermer"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-bernardo-kastrup",
+      "name": "Bernardo Kastrup",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1974–present",
+      "primary_domain": "12-consciousness-physics",
+      "associated_beings_or_topics": [
+        "Analytic Idealism",
+        "Essentia Foundation",
+        "Dissociation",
+        "2021 BICS Contest"
+      ],
+      "key_works": [
+        "Why Materialism Is Baloney (2014)",
+        "Analytic Idealism in a Nutshell (2024)",
+        "BICS Essay (2021)"
+      ],
+      "bio_summary": "Dutch computer engineer and philosopher (Ph.D. in computer engineering and Ph.D. in philosophy) who leads the Essentia Foundation. He is the foremost contemporary champion of Analytic Idealism, arguing that fundamental reality is a single transpersonal experiential field and that individual minds arise via cosmic 'dissociation' analogous to Dissociative Identity Disorder. His rigorous critique of physicalism bridges philosophy of mind, psychedelics, and survival research.",
+      "source_ids": [
+        "src-ml-kastrup-analytic-idealism-2024",
+        "src-ml-kastrup-why-materialism-2014",
+        "src-nd-bics-kastrup-2021"
+      ],
+      "entity_id": "ent-nd-bernardo-kastrup"
+    },
+    {
+      "id": "bg-ppl-donald-hoffman",
+      "name": "Donald D. Hoffman",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1955–present",
+      "primary_domain": "12-consciousness-physics",
+      "associated_beings_or_topics": [
+        "Interface Theory of Perception",
+        "Conscious Realism",
+        "Spacetime Is Doomed"
+      ],
+      "key_works": [
+        "The Case Against Reality (2019)",
+        "Conscious Agents Papers"
+      ],
+      "bio_summary": "American cognitive scientist and professor emeritus at UC Irvine who developed the Interface Theory of Perception (ITP) and Conscious Realism. Using evolutionary game-theory simulations, he argues that natural selection shapes perception for fitness payoffs rather than objective truth, rendering spacetime a desktop-like user interface over a deeper network of 'conscious agents.' His model is frequently cited alongside idealism and simulation theories.",
+      "source_ids": [
+        "src-ml-hoffman-case-against-reality-2019",
+        "src-ml-lex-293-donald-hoffman",
+        "src-is-toe-donald-hoffman-2020"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ppl-roger-penrose",
+      "name": "Roger Penrose",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1931–present",
+      "primary_domain": "12-consciousness-physics",
+      "associated_beings_or_topics": [
+        "Orch-OR",
+        "Non-Computability",
+        "Quantum Gravity",
+        "Microtubules"
+      ],
+      "key_works": [
+        "The Emperor's New Mind (1989)",
+        "Shadows of the Mind (1994)",
+        "Orch-OR Review (with Stuart Hameroff, 2014)"
+      ],
+      "bio_summary": "Nobel Prize-winning British mathematical physicist and emeritus Rouse Ball Professor at Oxford. Invoking Gödel's incompleteness theorems, he argued that human mathematical insight is non-computable and collaborated with anesthesiologist Stuart Hameroff on Orchestrated Objective Reduction (Orch-OR), proposing quantum-gravitational collapse inside neuronal microtubules underlies consciousness. Many neuroscientists remain skeptical that warm biological systems sustain coherent quantum states long enough.",
+      "source_ids": [
+        "src-cp-penrose-emperors-new-mind-1989",
+        "src-cp-penrose-shadows-of-the-mind-1994",
+        "src-cp-hameroff-penrose-orch-or-1996",
+        "src-cp-hameroff-penrose-review-2014"
+      ],
+      "entity_id": "ent-cp-roger-penrose"
+    },
+    {
+      "id": "bg-ppl-david-bohm",
+      "name": "David Bohm",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1917–1992",
+      "primary_domain": "12-consciousness-physics",
+      "associated_beings_or_topics": [
+        "Implicate Order",
+        "Pilot-Wave Theory",
+        "Nonlocality",
+        "Wholeness"
+      ],
+      "key_works": [
+        "Quantum Theory (1951)",
+        "Hidden Variables Papers (1952)",
+        "The Undivided Universe (with Basil Hiley, 1993)"
+      ],
+      "bio_summary": "American-born theoretical physicist who formulated the causal pilot-wave (de Broglie–Bohm) interpretation of quantum mechanics, demonstrating that nonlocal hidden variables remain mathematically viable. Later, influenced by discussions with Jiddu Krishnamurti, he proposed the 'implicate order'—a deeper undivided wholeness from which spacetime and matter continuously unfold. His physics strongly influenced holographic-universe theorists like Karl Pribram.",
+      "source_ids": [
+        "src-cp-bohm-hidden-variables-1952",
+        "src-cp-bohm-hiley-undivided-universe-1993"
+      ],
+      "entity_id": "ent-cp-david-bohm"
+    },
+    {
+      "id": "bg-ppl-jeffrey-kripal",
+      "name": "Jeffrey J. Kripal",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1962–present",
+      "primary_domain": "04-contact-abduction",
+      "associated_beings_or_topics": [
+        "Archives of the Impossible",
+        "Super Natural",
+        "Dual-Aspect Monism",
+        "Mysticism & UFOs"
+      ],
+      "key_works": [
+        "Authors of the Impossible (2010)",
+        "Mutants and Mystics (2011)",
+        "How to Think Impossibly (2024)"
+      ],
+      "bio_summary": "American scholar of comparative religion and J. Newton Rayzor Chair at Rice University who established the Archives of the Impossible housing Jacques Vallée's and Whitley Strieber's papers. He studies anomalous phenomena, UFOs, parapsychology, and pop-culture mythologies through a humanistic 'dual-aspect monism' lens, arguing that materiality and meaning are two expressions of a deeper shared reality. Kripal is a leading bridge between academic humanities and frontier studies.",
+      "source_ids": [
+        "src-ca-exp-kripal-authors-impossible-2010",
+        "src-ml-exp-kripal-mutants-mystics-2011",
+        "src-es-r4-kripal-how-to-think-impossibly"
+      ],
+      "entity_id": "ent-ca-exp-jeffrey-kripal"
+    },
+    {
+      "id": "bg-ppl-justin-sledge",
+      "name": "Justin Sledge",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1979–present",
+      "primary_domain": "09-interviews-social",
+      "associated_beings_or_topics": [
+        "Esoterica YouTube Channel",
+        "Kabbalah",
+        "Hermeticism",
+        "Gnosticism & Goetia"
+      ],
+      "key_works": [
+        "Esoterica (YouTube lecture series, 2019–present)"
+      ],
+      "bio_summary": "American philosopher and historian of Western esotericism (Ph.D. in philosophy, University of Memphis) who created the widely acclaimed YouTube channel Esoterica. His rigorously cited academic lectures cover Kabbalah, alchemy, Hermeticism, Gnosticism, angelology, and Renaissance magic without sensationalism or apologetics. Sledge serves as a major public educator distinguishing historical esoteric texts from modern online syncretism.",
+      "source_ids": [
+        "src-ml-esoterica-channel"
+      ],
+      "entity_id": "ent-ml-justin-sledge"
+    },
+    {
+      "id": "bg-ppl-mick-west",
+      "name": "Mick West",
+      "role": "researcher_or_scholar",
+      "lifespan_or_active": "1967–present",
+      "primary_domain": "03-ufo-crashes",
+      "associated_beings_or_topics": [
+        "Metabunk",
+        "Gimbal & GoFast Analysis",
+        "Prosaic UAP Explanations"
+      ],
+      "key_works": [
+        "Escaping the Rabbit Hole (2018)",
+        "Metabunk Forensic Forum",
+        "X/Twitter Debunking Threads"
+      ],
+      "bio_summary": "British-American former video game programmer and founder of the forensic analysis site Metabunk. He became the most visible technical skeptic analyzing Pentagon UAP videos (GoFast, Gimbal, FLIR1, Pyramid drones), applying parallax geometry, lens-flare modeling, and infrared camera optics to argue for prosaic explanations. Supporters praise his open-source reconstructions, while UAP proponents criticize him for under-weighting sensor data and pilot testimony.",
+      "source_ids": [
+        "src-ufo-metabunk-mick-west",
+        "src-is-x-mick-west"
+      ],
+      "entity_id": "ent-ufo-mick-west"
+    }
+  ],
+  "landmark_sessions": [
+    {
+      "id": "bg-ses-ra-001",
+      "title": "The Law of One — Session 1 (First Ra Contact & Introduction)",
+      "session_type": "channeling_session",
+      "date": "January 15, 1981",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "First recorded trance session establishing contact with 'Ra, a humble messenger of the Law of One.' Ra stated that all things are one unified creation and explained that prior attempts to share the Law of One with Egyptians were later distorted.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-contact-2018",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-006",
+      "title": "The Law of One — Session 6 (Venus Origins, Densities & Pyramids)",
+      "session_type": "channeling_session",
+      "date": "January 24, 1981",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Ra claimed its social memory complex evolved on third-density Venus roughly 2.6 billion years ago (interpreted via Earth-equivalent cycles) and is now sixth-density. It described the Great Pyramid of Giza as built by thought-form/stone levitation roughly 6,000 years ago as an initiation and healing chamber.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-009",
+      "title": "The Law of One — Session 9 (Yahweh, Mars & Earth Quarantine)",
+      "session_type": "channeling_session",
+      "date": "January 27, 1981",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Ra outlined the purported transfer of third-density souls from Mars after planetary war destroyed Mars's atmosphere roughly 75,000 years ago. It introduced the 'Yahweh' genetic upgrades and explained the quarantine protecting Earth's free-will choice.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-013",
+      "title": "The Law of One — Session 13 (Cosmogenesis, Logos & Densities)",
+      "session_type": "channeling_session",
+      "date": "January 29, 1981",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Ra delivered its core cosmogenesis sequence: Infinite Intelligence becoming aware of Free Will, manifesting Love (the Logos), and projecting Light into a galactic spiral of seven octaves of density. It introduced the sub-Logos (solar systems) and sub-sub-Logos (mind/body/spirit complexes).",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-contact-2018",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-018",
+      "title": "The Law of One — Session 18 (Yahweh, Orion & Free Will)",
+      "session_type": "channeling_session",
+      "date": "February 4, 1981",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Ra detailed how the Confederation entity 'Yahweh' seeded taller genetic lineages that were co-opted by the negatively polarized Orion group to foster elitism. It also described the first 25,000-year major cycle of third density and the concept of the 'Law of Confusion' (free will).",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-026",
+      "title": "The Law of One — Session 26 (Nuclear Weapons, Eisenhower & Confederation)",
+      "session_type": "channeling_session",
+      "date": "February 18, 1981",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Ra stated that nuclear detonations create destructive effects extending into inner planes and prompted heightened Confederation monitoring. It alleged a 1950s contact effort with U.S. President Eisenhower involving peaceful intent that was declined due to refusal to surrender weapons.",
+      "source_ids": [
+        "src-ch-ra-material-book-2",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-050",
+      "title": "The Law of One — Session 50 (Pre-Incarnative Choice & The Veil)",
+      "session_type": "channeling_session",
+      "date": "May 14, 1981",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Ra elaborated on how souls program major catalysts and relationships before incarnating beneath the 'Veil of Forgetting.' It also provided the famous 'polarity' distinction between service-to-others (51% minimum to harvest positively) and service-to-self (95% to harvest negatively).",
+      "source_ids": [
+        "src-ch-ra-material-book-3",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-069-071",
+      "title": "The Law of One — Sessions 69–71 (Time/Space, Magic & Healing)",
+      "session_type": "channeling_session",
+      "date": "August 28 – September 11, 1981",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Across three closely linked sessions, Ra explored the metaphysics of 'time/space' versus 'space/time,' psychic greetings, and white/black magical invocation. It detailed how adept consciousness works with indigo-ray intelligent infinity and warned against egoic distortion.",
+      "source_ids": [
+        "src-ch-ra-material-book-3",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-076",
+      "title": "The Law of One — Session 76 (The Logos Before the Veil)",
+      "session_type": "channeling_session",
+      "date": "January 18, 1982",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Ra described an earlier phase of creation in which sub-Logoi experimented with mind/body/spirit complexes lacking a veil between conscious and subconscious mind. Without the veil, spiritual evolution proved extremely slow, leading to the design of the forgetting experiment.",
+      "source_ids": [
+        "src-ch-ra-material-book-4",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-ra-082",
+      "title": "The Law of One — Session 82 (Introduction of the Veil & Archetypal Mind)",
+      "session_type": "channeling_session",
+      "date": "March 11, 1982",
+      "participants": [
+        "Carla Rueckert",
+        "Don Elkins",
+        "Jim McCarty",
+        "Ra (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Ra detailed how introducing the Veil accelerated polarization by forcing choice in apparent darkness, giving rise to distinct archetypal structures (Matrix, Potentiator, Catalyst, Experience, Significator, Transformation, Great Way) that underlie the Tarot.",
+      "source_ids": [
+        "src-ch-ra-material-book-4",
+        "src-ch-lawofone-info"
+      ]
+    },
+    {
+      "id": "bg-ses-seth-001",
+      "title": "The Seth Sessions — Session 1 (First Contact via Ouija Board)",
+      "session_type": "channeling_session",
+      "date": "December 2, 1963",
+      "participants": [
+        "Jane Roberts",
+        "Robert Butts",
+        "Seth (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "While experimenting with a Ouija board for a book project, Jane Roberts and Robert Butts received initial spelled messages from a personality initially identifying as 'Frank Withers' and soon transitioning to 'Seth.' Within weeks Roberts transitioned from the board to direct vocal dictation.",
+      "source_ids": [
+        "src-ch-seth-early-sessions",
+        "src-ch-seth-material-1970"
+      ]
+    },
+    {
+      "id": "bg-ses-seth-511",
+      "title": "The Seth Sessions — Session 511 (Opening of 'Seth Speaks')",
+      "session_type": "channeling_session",
+      "date": "January 21, 1970",
+      "participants": [
+        "Jane Roberts",
+        "Robert Butts",
+        "Seth (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Session 511 launched the book-length dictation published as Seth Speaks: The Eternal Validity of the Soul. Seth framed physical matter as a camouflage construction shaped by beliefs, introducing themes of probable selves, dream reality, and non-linear time.",
+      "source_ids": [
+        "src-ch-seth-speaks",
+        "src-ch-seth-center"
+      ]
+    },
+    {
+      "id": "bg-ses-quo-archive",
+      "title": "L/L Research Q'uo Conscious Channeling Archive (1985–Present)",
+      "session_type": "channeling_session",
+      "date": "1985–present",
+      "participants": [
+        "Carla Rueckert",
+        "Jim McCarty",
+        "Gary Bean",
+        "Q'uo (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Following Don Elkins's passing, L/L Research developed conscious channeling of Q'uo—a composite 'principle' blending fourth-density Hatonn, fifth-density Latwii, and sixth-density Ra. The thousands of archived Q&A sessions emphasize daily spiritual practice, heart-opening catalyst, and personal discernment.",
+      "source_ids": [
+        "src-ch-ll-quo-transcripts",
+        "src-ch-aaron-quo-dialogues",
+        "src-ch-llresearch-org"
+      ]
+    },
+    {
+      "id": "bg-ses-cassiopaea-001",
+      "title": "Cassiopaea Experiment — First Transcripts (July 1994)",
+      "session_type": "channeling_session",
+      "date": "July 16, 1994",
+      "participants": [
+        "Laura Knight-Jadczyk",
+        "Frank",
+        "Cassiopaeans (purported)"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "First documented spirit-board sessions initiated by Laura Knight-Jadczyk and collaborators in Florida, establishing contact with purported sixth-density beings identifying as 'We are you in the future' from the Cassiopaea sector. The transcripts introduced hyperdimensional STS/STO conflict and 'The Wave.'",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series",
+        "src-ch-transcript-reader-c"
+      ]
+    },
+    {
+      "id": "bg-ses-urantia-1934-1955",
+      "title": "The Urantia Papers — Indwelling Compilation & Publication",
+      "session_type": "channeling_session",
+      "date": "1934–1955",
+      "participants": [
+        "William S. Sadler",
+        "The Forum",
+        "Unidentified Sleeping Subject"
+      ],
+      "domain_id": "01-channeling",
+      "key_revelations_or_claims": "Over two decades, a Chicago discussion group led by psychiatrist William S. Sadler compiled 196 papers totaling over 2,000 pages purportedly authored by celestial beings describing the Grand Universe, Havona, and Jesus's 'bestowal' on Urantia (Earth). First published in 1955, the authorship remains officially anonymous.",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ]
+    },
+    {
+      "id": "bg-ses-cayce-364",
+      "title": "Edgar Cayce Reading 364 Series (Atlantis Overview)",
+      "session_type": "channeling_session",
+      "date": "February 16, 1932",
+      "participants": [
+        "Edgar Cayce",
+        "Gladys Davis (stenographer)"
+      ],
+      "domain_id": "06-esotericism",
+      "key_revelations_or_claims": "One of the earliest and most influential readings in the A.R.E. corpus outlining Cayce's narrative of Atlantis as an advanced prehistoric civilization utilizing crystal energy ('Tuaoi Stone') before successive destructions. Mainstream geology and archaeology find no physical support for a sunken Atlantic continent.",
+      "source_ids": [
+        "src-es-cayce-are-readings-archive",
+        "src-es-edgar-evans-cayce-atlantis"
+      ]
+    },
+    {
+      "id": "bg-ses-cayce-5748",
+      "title": "Edgar Cayce Reading 5748 (Great Pyramid & Hall of Records)",
+      "session_type": "channeling_session",
+      "date": "May 27, 1932 – July 1932",
+      "participants": [
+        "Edgar Cayce",
+        "Gladys Davis (stenographer)"
+      ],
+      "domain_id": "06-esotericism",
+      "key_revelations_or_claims": "Cayce dated the construction of the Great Pyramid of Giza to roughly 10,490–10,390 B.C. by refugees from Atlantis under Ra-Ta and Hermes, asserting a hidden 'Hall of Records' beneath the right paw of the Sphinx. Subsequent radar and excavation surveys have not uncovered a chamber containing Atlantean records.",
+      "source_ids": [
+        "src-es-cayce-are-readings-archive",
+        "src-es-stearn-sleeping-prophet"
+      ]
+    },
+    {
+      "id": "bg-ses-book-of-the-law-1904",
+      "title": "Cairo Working — Dictation of The Book of the Law (Liber AL vel Legis)",
+      "session_type": "channeling_session",
+      "date": "April 8–10, 1904",
+      "participants": [
+        "Aleister Crowley",
+        "Rose Edith Kelly",
+        "Aiwass (purported)"
+      ],
+      "domain_id": "06-esotericism",
+      "key_revelations_or_claims": "Over three consecutive midday hours in Cairo, Aleister Crowley transcribed three chapters dictated by a disembodied voice he named Aiwass. The resulting text proclaimed the 'Aeon of Horus' and the central maxim 'Do what thou wilt shall be the whole of the Law,' founding the philosophy of Thelema.",
+      "source_ids": [
+        "src-es-crowley-book-of-the-law"
+      ]
+    },
+    {
+      "id": "bg-ses-cia-gateway-1983",
+      "title": "U.S. Army / CIA 'Analysis and Assessment of Gateway Process' Report",
+      "session_type": "declassified_report",
+      "date": "June 9, 1983 (declassified 2003)",
+      "participants": [
+        "Lt. Col. Wayne M. McDonnell",
+        "Itzhak Bentov (cited model)",
+        "Robert Monroe (cited)"
+      ],
+      "domain_id": "02-remote-viewing",
+      "key_revelations_or_claims": "Authored by Lt. Col. Wayne McDonnell for U.S. Army Intelligence and Security Command, this 29-page memo used Itzhak Bentov's biomedical resonance model and Karl Pribram's holographic brain theory to explain Monroe Institute Hemi-Sync audio states. Declassified in 2003, it became a viral internet document symbolizing official exploration of non-physical realities.",
+      "source_ids": [
+        "src-rv-cia-gateway-1983"
+      ]
+    },
+    {
+      "id": "bg-ses-cia-gateway-p25",
+      "title": "Gateway Process Page 25 Recovery & Public Release",
+      "session_type": "declassified_report",
+      "date": "April 2021 (public surfacing)",
+      "participants": [
+        "Monroe Institute",
+        "Wayne M. McDonnell",
+        "Thobey Campion / Vice"
+      ],
+      "domain_id": "02-remote-viewing",
+      "key_revelations_or_claims": "For years the CIA's scanned PDF of the 1983 Gateway Report lacked Page 25, fueling conspiracy theories. When the Monroe Institute surfaced its archival copy in 2021, Page 25 was shown to discuss the 'Absolute,' reincarnation-like awareness loops, and the bridge from holographic physics to non-physical consciousness.",
+      "source_ids": [
+        "src-rv-gateway-page-25-recovery",
+        "src-rv-cia-gateway-1983"
+      ]
+    },
+    {
+      "id": "bg-ses-cia-mars-1984",
+      "title": "CIA Declassified 'Mars Exploration, May 22, 1984' Session",
+      "session_type": "remote_viewing_session",
+      "date": "May 22, 1984",
+      "participants": [
+        "Joseph W. McMoneagle (viewer)",
+        "Robert Monroe (monitor, cited)"
+      ],
+      "domain_id": "02-remote-viewing",
+      "key_revelations_or_claims": "Prompted with sealed coordinates and the time cue '1 million years B.C.' on Mars, remote viewer Joseph McMoneagle described giant pyramids, megalithic walls, and 'very large, thin people' sheltering from a severe planetary catastrophe. The session transcript (CIA-RDP96-00788R001900760001-9) cannot be independently verified as physical history.",
+      "source_ids": [
+        "src-rv-cia-mars-1984",
+        "src-rv-mcmoneagle-stargate-chronicles"
+      ]
+    },
+    {
+      "id": "bg-ses-swann-jupiter-1973",
+      "title": "Ingo Swann — Jupiter Remote Viewing ('Jupiter Probe')",
+      "session_type": "remote_viewing_session",
+      "date": "April 27, 1973",
+      "participants": [
+        "Ingo Swann",
+        "Harold Puthoff",
+        "Russell Targ"
+      ],
+      "domain_id": "02-remote-viewing",
+      "key_revelations_or_claims": "Six years before Voyager 1 photographed Jupiter's faint ring system in 1979, Ingo Swann conducted an outbounder/target-coordinate viewing of Jupiter at SRI and reported seeing a 'band of crystals' forming a ring around the planet. Skeptics point to other inaccurate details in the transcript alongside the hit on rings.",
+      "source_ids": [
+        "src-rv-swann-jupiter-1973",
+        "src-rv-exp-cia-scanate-1973"
+      ]
+    },
+    {
+      "id": "bg-ses-price-mount-hayes",
+      "title": "Pat Price — Project 8200 / Mount Hayes & Four Bases Notes",
+      "session_type": "remote_viewing_session",
+      "date": "1974–1975",
+      "participants": [
+        "Pat Price",
+        "Lyn Buchanan (later archive citation)"
+      ],
+      "domain_id": "02-remote-viewing",
+      "key_revelations_or_claims": "Prior to his death in July 1975, remote viewer Pat Price compiled unverified target notes alleging four deep underground extraterrestrial bases located inside Mount Hayes (Alaska), Mount Perdido (Pyrenees), Mount Inyangani (Zimbabwe), and Mount Ziel (Australia). Mount Hayes became an enduring focus in modern remote viewing lore.",
+      "source_ids": [
+        "src-rv-price-four-bases-project-8200",
+        "src-rv-exp-cia-scanate-1973"
+      ]
+    },
+    {
+      "id": "bg-ses-cia-scanate-1973",
+      "title": "SRI / CIA SCANATE (Scanning by Coordinate) Test Series",
+      "session_type": "remote_viewing_session",
+      "date": "May 29 – June 6, 1973",
+      "participants": [
+        "Ingo Swann",
+        "Pat Price",
+        "Harold Puthoff",
+        "Russell Targ"
+      ],
+      "domain_id": "02-remote-viewing",
+      "key_revelations_or_claims": "Series of early coordinate-prompted remote viewing trials funded by CIA sponsors, including Sugar Grove (West Virginia) and the Soviet Semipalatinsk site. Pat Price's surprisingly detailed sketches of cranes and a large steel sphere at Semipalatinsk helped secure multi-year federal funding for what became Star Gate.",
+      "source_ids": [
+        "src-rv-exp-cia-scanate-1973",
+        "src-rv-cia-foia-reading-room"
+      ]
+    },
+    {
+      "id": "bg-ses-farsight-death-traps",
+      "title": "Farsight Institute — 'The Death Traps' & Ancient Mars Projects",
+      "session_type": "remote_viewing_session",
+      "date": "2018–2023",
+      "participants": [
+        "Courtney Brown",
+        "Aziz Brown",
+        "Daz Smith / Farsight viewers"
+      ],
+      "domain_id": "02-remote-viewing",
+      "key_revelations_or_claims": "High-profile blind-target remote viewing broadcasts released by the Farsight Institute targeting alleged 'IS-BE' memory-wipe barriers around Earth ('The Death Traps') and prehistoric ruins on Mars. Because targets have no ground-truth feedback, mainstream scientists and several traditional CRV practitioners view the outputs as unfalsifiable.",
+      "source_ids": [
+        "src-rv-farsight-death-traps",
+        "src-rv-farsight-atlantis",
+        "src-rv-farsight-institute-site"
+      ]
+    },
+    {
+      "id": "bg-ses-magenta-1933",
+      "title": "1933 Magenta, Italy Crash Retrieval Claim (RS/33)",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "June 13, 1933",
+      "participants": [
+        "Benito Mussolini (alleged)",
+        "Roberto Pinotti (researcher)",
+        "David Grusch (cited)"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Based on Italian telegrams surfaced by researcher Roberto Pinotti and later referenced in David Grusch's 2023 testimony, a bell-shaped unidentified craft allegedly crashed near Magenta, Lombardy, prompting Mussolini to form 'Gabinetto RS/33' before eventual transfer to U.S. hands at the end of WWII. Skeptics dispute the authenticity of the leaked documents.",
+      "source_ids": [
+        "src-ufo-magenta-1933-pinotti",
+        "src-ufo-debrief-grusch-2023"
+      ]
+    },
+    {
+      "id": "bg-ses-trinity-1945",
+      "title": "1945 Trinity / San Antonio, New Mexico Crash Claim",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "August 1945",
+      "participants": [
+        "José Padilla (witness)",
+        "Reme Baca (witness)",
+        "Jacques Vallée",
+        "Paola Harris"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Investigated by Jacques Vallée and Paola Harris, two childhood witnesses alleged that an avocado-shaped metallic craft crashed near San Antonio, New Mexico, weeks after the Trinity atomic test, containing praying-mantis-like occupants. Critics later challenged inconsistencies in the witnesses' stories and military documentation.",
+      "source_ids": [
+        "src-ufo-trinity-vallee-harris"
+      ]
+    },
+    {
+      "id": "bg-ses-roswell-1947",
+      "title": "Roswell Incident — RAAF Press Release & Crash Retrieval Claim",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "July 4–8, 1947",
+      "participants": [
+        "Mac Brazel",
+        "Jesse Marcel",
+        "Roswell Army Air Field (509th Bomb Group)"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "On July 8, 1947, Roswell Army Air Field issued a press release stating it had recovered a 'flying disc,' before retracting the claim the next day as a weather balloon. U.S. Air Force reports in 1994 and 1997 attributed the debris to classified Project Mogul balloon trains, while researchers and witnesses argue it involved a recovered non-human craft.",
+      "source_ids": [
+        "src-ufo-roswell-incident-berlitz-moore",
+        "src-ufo-roswell-crash-randle-schmitt",
+        "src-ufo-usaf-roswell-1995",
+        "src-ufo-usaf-roswell-1997"
+      ]
+    },
+    {
+      "id": "bg-ses-hill-abduction-1961",
+      "title": "Betty & Barney Hill — White Mountains Encounter & Missing Time",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "September 19–20, 1961",
+      "participants": [
+        "Betty Hill",
+        "Barney Hill",
+        "Dr. Benjamin Simon (1964 hypnosis)"
+      ],
+      "domain_id": "04-contact-abduction",
+      "key_revelations_or_claims": "Driving south through New Hampshire's White Mountains, Betty and Barney Hill reported a hovering pancake-shaped craft and two hours of unexplained missing time. Subsequent 1964 hypnosis produced the archetype of modern alien abduction narratives—boarding, physical exams, and the Zeta Reticuli star map.",
+      "source_ids": [
+        "src-ca-hill-interrupted-journey",
+        "src-ca-exp-friedman-marden-captured-2007"
+      ]
+    },
+    {
+      "id": "bg-ses-malmstrom-1967",
+      "title": "Malmstrom AFB Echo/Oscar Flight Nuclear Missile Shutdown",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "March 16–24, 1967",
+      "participants": [
+        "Capt. Robert Salas",
+        "Capt. Robert Jamison",
+        "Malmstrom AFB Launch Crews"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Air Force missile launch officers including Robert Salas reported that ten Minuteman ICBMs simultaneously went offline into 'No-Go' status while security guards sighted a glowing red oval hovering above the launch facility gates. Pentagon/AARO reviews later questioned the link to UAP, citing potential electromagnetic pulse tests or electrical faults.",
+      "source_ids": [
+        "src-ufo-salas-faded-giant",
+        "src-ufo-hastings-ufos-and-nukes"
+      ]
+    },
+    {
+      "id": "bg-ses-walton-1975",
+      "title": "Travis Walton Snowflake Forest Encounter",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "November 5–10, 1975",
+      "participants": [
+        "Travis Walton",
+        "Mike Rogers",
+        "Six Forestry Crew Witnesses"
+      ],
+      "domain_id": "04-contact-abduction",
+      "key_revelations_or_claims": "Seven forestry workers in Arizona reported encountering a glowing metallic disc that struck Travis Walton with a blue-green beam; he vanished for five days before reappearing near Heber, Arizona. Walton recounted waking aboard a craft with small grey beings and human-like figures, while skeptics maintain the event was a hoax.",
+      "source_ids": [
+        "src-ca-walton-experience",
+        "src-ca-walton-site"
+      ]
+    },
+    {
+      "id": "bg-ses-rendlesham-1980",
+      "title": "Rendlesham Forest Incident & The Halt Memo",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "December 26–28, 1980",
+      "participants": [
+        "Lt. Col. Charles Halt",
+        "John Burroughs",
+        "Jim Penniston",
+        "RAF Bentwaters / Woodbridge"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Multiple U.S. Air Force personnel stationed at RAF Woodbridge in Suffolk, England, reported unexplained triangular craft and flashing lights in Rendlesham Forest over three nights, documented in Lt. Col. Charles Halt's January 13, 1981 memo and audio tape. Skeptics point to the Orfordness Lighthouse, bright meteors, and misidentified stars.",
+      "source_ids": [
+        "src-ufo-rendlesham-halt-memo",
+        "src-ufo-bruni-cant-tell-people",
+        "src-ufo-skeptoid-dunning"
+      ]
+    },
+    {
+      "id": "bg-ses-ariel-school-1994",
+      "title": "Ariel School Mass Sighting (Ruwa, Zimbabwe)",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "September 16, 1994",
+      "participants": [
+        "62 Schoolchildren (ages 6–12)",
+        "Cynthia Hind",
+        "John E. Mack"
+      ],
+      "domain_id": "04-contact-abduction",
+      "key_revelations_or_claims": "During morning recess at the Ariel School in Ruwa, Zimbabwe, roughly 62 children reported seeing one or more silver craft land near the playground and small black-clad beings with large eyes communicating telepathic warnings about environmental harm. Interviewed independently by Cynthia Hind and Harvard's John Mack, many maintained their testimony into adulthood.",
+      "source_ids": [
+        "src-ca-ariel-phenomenon-doc",
+        "src-ca-mack-passport"
+      ]
+    },
+    {
+      "id": "bg-ses-varginha-1996",
+      "title": "Varginha, Brazil Incident & Alleged Creature Capture",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "January 20, 1996",
+      "participants": [
+        "Liliane & Valquíria Fátima Silva",
+        "Kátia Andrade Xavier",
+        "Dr. Roger Leir (investigator)"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Three young women in Varginha, Minas Gerais, reported encountering a crouching, brown-skinned, red-eyed bipedal creature emitting an ammonia odor in a vacant lot, accompanied by rumors of military capture and a soldier's subsequent death from infection. An official Brazilian military inquiry concluded the creature was a local man known as 'Mudinho' seen in a rainstorm.",
+      "source_ids": [
+        "src-ufo-varginha-leir-2005"
+      ]
+    },
+    {
+      "id": "bg-ses-greer-npc-2001",
+      "title": "Disclosure Project — National Press Club Briefing",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "May 9, 2001",
+      "participants": [
+        "Steven M. Greer",
+        "20+ Military, FAA & Intelligence Witnesses"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "More than twenty retired military, air-traffic control, and intelligence personnel went on the record in Washington, D.C., testifying to radar-confirmed UFO incidents, nuclear site incursions, and alleged crash retrievals. The briefing laid a template for modern Congressional whistleblower hearings two decades later.",
+      "source_ids": [
+        "src-ufo-greer-npc-2001",
+        "src-ufo-greer-disclosure-book-2001"
+      ]
+    },
+    {
+      "id": "bg-ses-wilson-davis-2002",
+      "title": "The Wilson-Davis Memo Meeting (EG&G Las Vegas)",
+      "session_type": "declassified_report",
+      "date": "October 16, 2002 (leaked 2019)",
+      "participants": [
+        "Dr. Eric W. Davis",
+        "Vice Adm. Thomas R. Wilson (purported)"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "A 15-page set of notes leaked in 2019 and placed into the Congressional Record in 2022 purports to transcribe a meeting between astrophysicist Eric Davis and retired Vice Admiral Thomas Wilson. According to the notes, Wilson was denied access in 1997 to a corporate-held reverse-engineering SAP involving 'intact craft not of this Earth.'",
+      "source_ids": [
+        "src-ufo-wilson-davis-memo"
+      ]
+    },
+    {
+      "id": "bg-ses-nimitz-2004",
+      "title": "USS Nimitz Carrier Strike Group 'Tic-Tac' Incident",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "November 14, 2004",
+      "participants": [
+        "Cmdr. David Fravor",
+        "Lt. Cmdr. Alex Dietrich",
+        "Chad Underwood",
+        "USS Princeton"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Off the coast of San Diego, radar operators aboard the USS Princeton vectored F/A-18F fighters toward white wingless 'Tic-Tac' objects tracked descending rapidly from 80,000 feet to sea level. Cmdr. David Fravor reported rapid mirroring acceleration and a subsequent jet crew captured the FLIR1 infrared video later acknowledged by the Pentagon.",
+      "source_ids": [
+        "src-ufo-nimitz-scu-report-2019",
+        "src-ufo-nyt-2017-aatip",
+        "src-is-60-minutes-uap-2021"
+      ]
+    },
+    {
+      "id": "bg-ses-nyt-2017",
+      "title": "New York Times 'Glowing Auras and Black Money' AATIP Report",
+      "session_type": "declassified_report",
+      "date": "December 16, 2017",
+      "participants": [
+        "Helene Cooper",
+        "Ralph Blumenthal",
+        "Leslie Kean",
+        "Luis Elizondo"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Front-page New York Times article revealing the existence of the Pentagon's $22-million Advanced Aerospace Threat Identification Program (AATIP), accompanied by release of the FLIR1 and Gimbal Navy videos. The report shifted UAP discourse from tabloid fringe into mainstream national security and congressional oversight.",
+      "source_ids": [
+        "src-ufo-nyt-2017-aatip",
+        "src-ufo-elizondo-imminent-2024"
+      ]
+    },
+    {
+      "id": "bg-ses-house-hearing-2022",
+      "title": "U.S. House Intelligence Subcommittee Hearing on UAP",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "May 17, 2022",
+      "participants": [
+        "Ronald Moultrie",
+        "Scott Bray",
+        "Rep. André Carson"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "First open congressional hearing on UFOs/UAP in over 50 years, where Pentagon officials disclosed roughly 400 reported sightings and confirmed the 2021 UAPTF had no prosaic explanations for several cases. Lawmakers pressed officials on national-security flight-safety risks and historical records.",
+      "source_ids": [
+        "src-ufo-house-hearing-2022"
+      ]
+    },
+    {
+      "id": "bg-ses-house-hearing-2023",
+      "title": "U.S. House Oversight UAP Hearing (Grusch, Fravor, Graves)",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "July 26, 2023",
+      "participants": [
+        "David Grusch",
+        "David Fravor",
+        "Ryan Graves",
+        "Rep. Tim Burchett",
+        "Rep. Anna Paulina Luna"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Historic bipartisan sworn testimony before the House Oversight Subcommittee. Former Navy pilots Ryan Graves and David Fravor recounted firsthand flight-safety encounters, while former intelligence officer David Grusch alleged covert crash-retrieval programs and non-human biologics, promising to supply classified witness names in a SCIF.",
+      "source_ids": [
+        "src-ufo-house-hearing-2023",
+        "src-ufo-debrief-grusch-2023"
+      ]
+    },
+    {
+      "id": "bg-ses-aaro-vol1-2024",
+      "title": "AARO Historical Record Report, Volume 1",
+      "session_type": "declassified_report",
+      "date": "March 8, 2024",
+      "participants": [
+        "All-domain Anomaly Resolution Office (AARO)",
+        "U.S. Department of Defense"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Mandated by Congress, the Pentagon's AARO report reviewed U.S. government UAP investigations since 1945 and concluded it found no verifiable evidence of extraterrestrial technology, reverse-engineering programs, or cover-ups. Whistleblowers and lawmakers sharply criticized the report's methodology and reliance on interviewees denying unauthorized access.",
+      "source_ids": [
+        "src-ufo-aaro-historical-vol1-2024"
+      ]
+    },
+    {
+      "id": "bg-ses-house-hearing-2024",
+      "title": "U.S. House Oversight UAP Hearing ('Exposing the Truth')",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "November 13, 2024",
+      "participants": [
+        "Luis Elizondo",
+        "Rear Adm. Tim Gallaudet",
+        "Michael Shellenberger",
+        "Michael Gold"
+      ],
+      "domain_id": "03-ufo-crashes",
+      "key_revelations_or_claims": "Follow-up sworn House hearing examining government secrecy and alleged unacknowledged special access programs (USAPs) such as 'Immaculate Constellation.' Witnesses testified on transmedium underwater objects, alleged crash retrievals, and the need for independent academic access to UAP data.",
+      "source_ids": [
+        "src-ufo-house-hearing-2024",
+        "src-ufo-gallaudet-beneath-surface",
+        "src-ufo-elizondo-imminent-2024"
+      ]
+    },
+    {
+      "id": "bg-ses-strassman-dmt-trials",
+      "title": "UNM Clinical DMT Trials (Rick Strassman)",
+      "session_type": "regression_or_nde_case",
+      "date": "1990–1995",
+      "participants": [
+        "Dr. Rick Strassman",
+        "60 Volunteer Participants",
+        "University of New Mexico"
+      ],
+      "domain_id": "10-psychedelics-shamanism",
+      "key_revelations_or_claims": "First federally approved U.S. clinical psychedelic study in two decades, administering roughly 400 intravenous doses of N,N-DMT. Over half of high-dose participants reported realistic, autonomous encounters with non-human entities (clowns, insectoids, mantids, guides) inside luminous hyperspace environments, prompting Strassman to speculate about alternate realities.",
+      "source_ids": [
+        "src-nd-strassman-dmt-2000"
+      ]
+    },
+    {
+      "id": "bg-ses-johns-hopkins-dmt-2020",
+      "title": "Johns Hopkins Survey of DMT Entity Encounters",
+      "session_type": "regression_or_nde_case",
+      "date": "2020",
+      "participants": [
+        "Alan K. Davis",
+        "Roland Griffiths",
+        "2,561 Survey Respondents"
+      ],
+      "domain_id": "10-psychedelics-shamanism",
+      "key_revelations_or_claims": "Peer-reviewed survey published in the Journal of Psychopharmacology examining 2,561 people who reported encountering an autonomous entity on inhaled DMT. Over 80% described the experience as altering their fundamental conception of reality, and 72% believed the entity continued to exist after the drug wore off.",
+      "source_ids": [
+        "src-ps-davis-dmt-entity-survey-2020"
+      ]
+    },
+    {
+      "id": "bg-ses-pam-reynolds-1991",
+      "title": "Pam Reynolds Lowery Surgical Standstill NDE Case",
+      "session_type": "regression_or_nde_case",
+      "date": "August 1991",
+      "participants": [
+        "Pam Reynolds Lowery",
+        "Dr. Robert Spetzler",
+        "Dr. Michael Sabom"
+      ],
+      "domain_id": "07-afterlife-nde",
+      "key_revelations_or_claims": "During hypothermic cardiac arrest surgery for a basilar artery aneurysm—body cooled to 60°F, heart stopped, blood drained, flat EEG—musician Pam Reynolds reported observing the surgical bone saw from above and hearing nurses' remarks before meeting deceased relatives. Skeptics like Gerald Woerlee attribute her perceptions to anesthesia awareness before standstill.",
+      "source_ids": [
+        "src-nd-sabom-light-and-death",
+        "src-nd-woerlee-pam-reynolds"
+      ]
+    },
+    {
+      "id": "bg-ses-van-lommel-lancet-2001",
+      "title": "Dutch Prospective Cardiac Arrest NDE Study (The Lancet)",
+      "session_type": "regression_or_nde_case",
+      "date": "December 15, 2001",
+      "participants": [
+        "Pim van Lommel",
+        "344 Cardiac Arrest Patients",
+        "10 Dutch Hospitals"
+      ],
+      "domain_id": "07-afterlife-nde",
+      "key_revelations_or_claims": "Landmark prospective study finding 62 of 344 resuscitated cardiac arrest patients (18%) reported an NDE, with 12% describing a 'core' deep experience. Van Lommel noted that physiological variables alone did not predict who had an NDE, sparking ongoing medical debate over nonlocal consciousness versus undetected cortical activity.",
+      "source_ids": [
+        "src-nd-van-lommel-lancet-2001",
+        "src-nd-van-lommel-consciousness-beyond-life"
+      ]
+    },
+    {
+      "id": "bg-ses-aware-2014",
+      "title": "AWARE Study (AWAreness during REsuscitation)",
+      "session_type": "regression_or_nde_case",
+      "date": "2008–2012 (published October 2014)",
+      "participants": [
+        "Sam Parnia",
+        "15 Hospitals (UK, US, Austria)",
+        "2,060 Cardiac Arrest Events"
+      ],
+      "domain_id": "07-afterlife-nde",
+      "key_revelations_or_claims": "Examining 140 interviewed cardiac arrest survivors, 39% reported a sense of awareness and 2% described explicit visual/auditory 'seeing and hearing' recall consistent with resuscitation events, including one patient accurately describing automated defibrillator timing and personnel. None of the events occurred facing the hidden ceiling shelves.",
+      "source_ids": [
+        "src-nd-parnia-aware-2014"
+      ]
+    },
+    {
+      "id": "bg-ses-aware-ii-2023",
+      "title": "AWARE II Multi-Center Resuscitation & EEG Study",
+      "session_type": "regression_or_nde_case",
+      "date": "2017–2020 (published September 2023)",
+      "participants": [
+        "Sam Parnia",
+        "25 Hospitals",
+        "567 In-Hospital Cardiac Arrests"
+      ],
+      "domain_id": "07-afterlife-nde",
+      "key_revelations_or_claims": "Paired CPR monitoring with portable EEG and audio/visual tablet cues. Roughly 21% of interviewed survivors reported transcendent 'recalled experiences of death,' and transient bursts of gamma, delta, theta, and alpha brainwaves appeared up to 60 minutes into CPR—consistent with neuroelectric disinhibition.",
+      "source_ids": [
+        "src-nd-parnia-aware-ii-2023",
+        "src-nd-parnia-lucid-dying"
+      ]
+    },
+    {
+      "id": "bg-ses-bics-2021",
+      "title": "Bigelow Institute for Consciousness Studies (BICS) Afterlife Essay Contest",
+      "session_type": "declassified_report",
+      "date": "November 2021",
+      "participants": [
+        "Robert Bigelow",
+        "Jeffrey Mishlove (1st Place)",
+        "Pim van Lommel",
+        "Bernardo Kastrup",
+        "Stephen Braude"
+      ],
+      "domain_id": "07-afterlife-nde",
+      "key_revelations_or_claims": "Robert Bigelow awarded over $1.8 million for essays evaluating 'the best available evidence for the survival of human consciousness after permanent bodily death.' First prize went to Jeffrey Mishlove, with top honors awarded to Pim van Lommel, Leo Ruickbie, Stephen Braude, and Bernardo Kastrup.",
+      "source_ids": [
+        "src-nd-bics-2021-contest",
+        "src-nd-bics-mishlove-2021",
+        "src-nd-bics-braude-2021",
+        "src-nd-bics-van-lommel-2021",
+        "src-nd-bics-kastrup-2021"
+      ]
+    },
+    {
+      "id": "bg-ses-lacerta-1999",
+      "title": "The Lacerta Files — Purported Reptilian Interviews",
+      "session_type": "online_qa_transcript",
+      "date": "December 16, 1999 & April 27, 2000",
+      "participants": [
+        "Ole K. (interviewer)",
+        "Lacerta (purported subterranean reptilian)"
+      ],
+      "domain_id": "08-modern-lore",
+      "key_revelations_or_claims": "Two widely circulated transcripts purporting to record interviews in Sweden with a native subterranean reptilian being. 'Lacerta' claimed her species evolved independently on Earth prior to humanity and that modern humans were genetically engineered by alien 'Illojim' colonists. No physical proof corroborates the interviews.",
+      "source_ids": [
+        "src-ml-lacerta-files-1999-2000"
+      ]
+    },
+    {
+      "id": "bg-ses-hidden-hand-2008",
+      "title": "Hidden Hand — Above Top Secret Forum Q&A",
+      "session_type": "online_qa_transcript",
+      "date": "October 2008",
+      "participants": [
+        "'Hidden Hand' (anonymous poster)",
+        "Above Top Secret Forum Members"
+      ],
+      "domain_id": "08-modern-lore",
+      "key_revelations_or_claims": "In a famous multi-day ATS thread, an anonymous user claiming membership in a hereditary 'Luciferic' ruling bloodline answered hundreds of questions using terminology closely mirroring The Law of One. 'Hidden Hand' claimed its family played the role of negative catalyst ('the bad guys') under cosmic contract to accelerate humanity's third-density harvest.",
+      "source_ids": [
+        "src-ml-hidden-hand-2008",
+        "src-ml-exp-wanttoknow-hidden-hand-comp"
+      ]
+    },
+    {
+      "id": "bg-ses-eracidni-murev-te-2018",
+      "title": "Eracidni Murev Te — Godlike Productions Q&A Thread",
+      "session_type": "online_qa_transcript",
+      "date": "December 2018",
+      "participants": [
+        "'Eracidni Murev Te' (anonymous poster)",
+        "Godlike Productions Users"
+      ],
+      "domain_id": "08-modern-lore",
+      "key_revelations_or_claims": "Published ten years after Hidden Hand, this anonymous forum Q&A echoed similar Law of One metaphysics—describing Earth as a polarized school and 'Harvest' window—while updating themes to include technological singularity, media fragmentation, and inner sovereignty. Community analysts view it as either a successor lore piece or sophisticated creative writing.",
+      "source_ids": [
+        "src-ml-eracidni-murev-te-2018",
+        "src-ml-exp-wanttoknow-hidden-hand-comp"
+      ]
+    },
+    {
+      "id": "bg-ses-john-titor-2000",
+      "title": "John Titor — Time Traveler Forum Posts",
+      "session_type": "online_qa_transcript",
+      "date": "November 2000 – March 2001",
+      "participants": [
+        "'John Titor' (anonymous poster)",
+        "Time Travel Institute & Art Bell BBS"
+      ],
+      "domain_id": "08-modern-lore",
+      "key_revelations_or_claims": "Anonymous poster claiming to be a soldier from 2036 traveling in a GM-built C204 gravity-distortion machine to retrieve an IBM 5100 computer. Titor described multiverse divergence, predicting a mid-2000s U.S. civil war and nuclear exchange that never occurred in our timeline—becoming a foundational piece of internet folklore.",
+      "source_ids": [
+        "src-ml-john-titor-2000-2001",
+        "src-ml-skeptoid-john-titor-356"
+      ]
+    },
+    {
+      "id": "bg-ses-scanpyramids-2017",
+      "title": "ScanPyramids — Discovery of Khufu's Big Void (Nature)",
+      "session_type": "declassified_report",
+      "date": "November 2, 2017",
+      "participants": [
+        "Kunihiro Morishima",
+        "Mehdi Tayoubi",
+        "ScanPyramids Collaboration"
+      ],
+      "domain_id": "11-megaliths-anomalies",
+      "key_revelations_or_claims": "Using cosmic-ray muon radiography from three independent detectors, physicists published in Nature the discovery of an unrecorded internal cavity—at least 30 meters long—directly above the Grand Gallery inside the Great Pyramid of Giza. Its structural or ceremonial function remains unverified.",
+      "source_ids": [
+        "src-ma-scanpyramids-2017-nature"
+      ]
+    },
+    {
+      "id": "bg-ses-scanpyramids-2023",
+      "title": "ScanPyramids — North Face Corridor Endoscopy (Nature Communications)",
+      "session_type": "declassified_report",
+      "date": "March 2, 2023",
+      "participants": [
+        "ScanPyramids Team",
+        "Egyptian Ministry of Tourism & Antiquities"
+      ],
+      "domain_id": "11-megaliths-anomalies",
+      "key_revelations_or_claims": "Combining muon tomography, ground-penetrating radar, and ultrasonic testing, researchers confirmed a gabled 9-meter corridor behind the chevron blocks on Khufu's north face and imaged its empty interior via fiber-optic endoscope. The discovery validated non-invasive imaging inside megalithic monuments.",
+      "source_ids": [
+        "src-ma-scanpyramids-2023-natcomm"
+      ]
+    },
+    {
+      "id": "bg-ses-jre-2136-2024",
+      "title": "Joe Rogan Experience #2136 — Graham Hancock vs. Flint Dibble Debate",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "April 16, 2024",
+      "participants": [
+        "Joe Rogan",
+        "Graham Hancock",
+        "Dr. Flint Dibble"
+      ],
+      "domain_id": "09-interviews-social",
+      "key_revelations_or_claims": "Widely watched four-hour debate contrasting Graham Hancock's lost Ice Age civilization thesis with Cardiff University archaeologist Flint Dibble's presentation of paleobotany, shipwreck counts, and lack of Ice Age metal/ceramic artifacts. The episode became a cultural flashpoint for mainstream archaeology versus alternative-history media.",
+      "source_ids": [
+        "src-is-r3-jre-2136-dibble-hancock",
+        "src-ma-flint-dibble-debate"
+      ]
+    },
+    {
+      "id": "bg-ses-roper-poll-1992",
+      "title": "1992 Roper Poll on Unusual Personal Experiences (Abduction Survey)",
+      "session_type": "declassified_report",
+      "date": "1992",
+      "participants": [
+        "Roper Organization",
+        "Budd Hopkins",
+        "David Jacobs",
+        "Ron Westrum"
+      ],
+      "domain_id": "04-contact-abduction",
+      "key_revelations_or_claims": "National survey of nearly 6,000 American adults testing five indicator experiences (waking paralyzed, missing time, flying dreams, unusual lights, puzzling scars). Sponsored by abduction researchers, its sponsors extrapolated that up to 3.7 million Americans might be abductees—a conclusion widely criticized by skeptics as conflating sleep paralysis and ordinary phenomena.",
+      "source_ids": [
+        "src-ca-roper-poll-1992"
+      ]
+    },
+    {
+      "id": "bg-ses-60-minutes-uap-2021",
+      "title": "60 Minutes Special: 'UFOs Regularly Spotted in Restricted U.S. Airspace'",
+      "session_type": "uap_encounter_or_hearing",
+      "date": "May 16, 2021",
+      "participants": [
+        "Bill Whitaker",
+        "Luis Elizondo",
+        "David Fravor",
+        "Alex Dietrich",
+        "Ryan Graves"
+      ],
+      "domain_id": "09-interviews-social",
+      "key_revelations_or_claims": "Landmark primetime CBS News broadcast featuring Navy aviators David Fravor, Alex Dietrich, and Ryan Graves alongside former official Luis Elizondo describing daily encounters with unexplained objects off both U.S. coasts. The segment primed public and congressional reception for the June 2021 ODNI Preliminary Assessment on UAP.",
+      "source_ids": [
+        "src-is-60-minutes-uap-2021"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "batch_id": "batch-03",
+  "category": "Non-Human Intelligences, Contact & High Strangeness",
+  "topics": [
+    {
+      "id": "exp-13-mantid-hierarchy",
+      "number": 13,
+      "slug": "mantid-hierarchy",
+      "category": "Non-Human Intelligences, Contact & High Strangeness",
+      "question": "Do tall mantis-like beings recur across abductions, DMT sessions and online experiencer reports, and what role do they play relative to other entity types?",
+      "short_title": "Mantid / Insectoid Hierarchy",
+      "why_it_emerged": "Mantis/insectoid figures appear independently in abductee narratives (as 'doctors' or supervisors over Greys), in DMT entity surveys, and in a dedicated Reddit community, suggesting a cross-domain pattern worth comparing. (Note: the FREE survey is not a separate canonical source in the catalog; see the DMT survey and DMT-Nexus entries.)",
+      "corpus_consensus": "The corpus agrees that insectoid/mantis figures are reported repeatedly, usually as tall, authoritative, telepathic presences positioned above smaller Greys. It does not agree on whether they are physical beings, a psychological/neurochemical archetype, or something in between.",
+      "who_said_what": [
+        {
+          "voice": "David M. Jacobs",
+          "domain_id": "04-contact-abduction",
+          "take": "Abductee accounts describe a hierarchy of Greys, hybrids and taller insectoid beings; he treats the experiences as a physical reproductive program, not metaphor.",
+          "source_id": "src-ca-jacobs-threat"
+        },
+        {
+          "voice": "David M. Jacobs",
+          "domain_id": "04-contact-abduction",
+          "take": "Later work stresses covert hybrid integration and a controlling agenda behind the abductions.",
+          "source_id": "src-ca-jacobs-walking"
+        },
+        {
+          "voice": "John E. Mack",
+          "domain_id": "04-contact-abduction",
+          "take": "Experiencers report encounters with varied beings that carry transformative, ontological meaning; Mack stays agnostic on physical reality and emphasises psychological and spiritual impact.",
+          "source_id": "src-ca-mack-abduction"
+        },
+        {
+          "voice": "r/MantisEncounters community",
+          "domain_id": "08-modern-lore",
+          "take": "Self-reported experiencers describe mantis beings as calm, supervisory and sometimes comforting, often across repeated lifelong contact and sleep-state episodes.",
+          "source_id": "src-ml-exp-r-mantisencounters"
+        },
+        {
+          "voice": "Davis, Clifton, Weiss, Griffiths et al.",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Johns Hopkins survey of inhaled DMT entity encounters finds most respondents report entities that feel real; the survey describes entity types but this entry makes no claim that mantids dominate.",
+          "source_id": "src-ps-davis-dmt-entity-survey-2020"
+        },
+        {
+          "voice": "Michael, Luke & Robinson",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Thematic analysis of DMT reports shows recurring 'beings' with insect-like, reptilian or elf-like forms, framed as an encounter with 'the Other'.",
+          "source_id": "src-ps-michael-luke-dmt-other-2021"
+        },
+        {
+          "voice": "Jeffrey Kripal / Jacques Vallée",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Comparative approach treats entheogen, folklore and abduction entities as variations of one encounter structure.",
+          "source_id": "src-ps-kripal-psychedelics-supernatural"
+        }
+      ],
+      "key_agreements": [
+        "Insectoid/mantis figures recur across independent report streams.",
+        "They are often described as supervisory, telepathic and distinct from smaller Greys.",
+        "Entity encounters are experienced as vivid and 'more real than real' by many reporters."
+      ],
+      "key_contradictions": [
+        "Jacobs reads encounters as literal and hostile in agenda; Mack and many DMT/Reddit reporters describe benevolent or transformative contact.",
+        "DMT sessions are chemically induced, so overlap with abduction imagery may point to shared neurology rather than shared beings.",
+        "Online communities cross-pollinate imagery, so reports are not independent."
+      ],
+      "external_context": "Sleep-paralysis research (McNally & Clancy) offers a prosaic explanation for bedside entities. Mantis motifs also appear in cultural symbolism and popular media, which may seed reports. Survey data on DMT shows entity contact is common but does not itself fix their type or ontology.",
+      "linked_domains": [
+        "04-contact-abduction",
+        "08-modern-lore",
+        "10-psychedelics-shamanism"
+      ],
+      "linked_entity_ids": [
+        "ent-ca-mantids",
+        "ent-ca-david-jacobs",
+        "ent-ca-john-mack",
+        "ent-ps-dmt-hyperspace",
+        "ent-ps-machine-elves",
+        "ent-ps-rick-strassman"
+      ],
+      "cited_source_ids": [
+        "src-ca-jacobs-threat",
+        "src-ca-jacobs-walking",
+        "src-ca-mack-abduction",
+        "src-ml-exp-r-mantisencounters",
+        "src-ps-davis-dmt-entity-survey-2020",
+        "src-ps-kripal-psychedelics-supernatural",
+        "src-ps-michael-luke-dmt-other-2021"
+      ]
+    },
+    {
+      "id": "exp-14-hitchhiker-effect",
+      "number": 14,
+      "slug": "hitchhiker-effect",
+      "category": "Non-Human Intelligences, Contact & High Strangeness",
+      "question": "Can high-strangeness phenomena 'follow' investigators or witnesses home, and do poltergeist, UFO and cryptid events belong to one contagious phenomenon?",
+      "short_title": "The Hitchhiker Effect & Contagious High Strangeness",
+      "why_it_emerged": "Skinwalker Ranch researchers reported anomalies, injuries and paranormal events spreading from the ranch to staff and families, echoing John Keel's earlier claims and the poltergeist literature.",
+      "corpus_consensus": "The sources agree that many investigators report anomalies persisting beyond the original site. They do not agree whether the cause is an intelligent agent, a psychological/social contagion or selective memory.",
+      "who_said_what": [
+        {
+          "voice": "Kelleher & Knapp",
+          "domain_id": "03-ufo-crashes",
+          "take": "Ranch scientists and staff reported strange events spreading to homes and associates, which they called the 'hitchhiker effect'.",
+          "source_id": "src-ufo-kelleher-knapp-skinwalker"
+        },
+        {
+          "voice": "Lacatski, Kelleher & Knapp",
+          "domain_id": "03-ufo-crashes",
+          "take": "Inside account of AAWSAP/BAASS includes the program's concern with unusual phenomena following personnel.",
+          "source_id": "src-ufo-lacatski-skinwalkers-pentagon"
+        },
+        {
+          "voice": "Hunt for the Skinwalker (film)",
+          "domain_id": "09-interviews-social",
+          "take": "Documentary presents ranch witnesses describing mutilations, orbs and apparitions alongside the contagion narrative.",
+          "source_id": "src-is-corbell-hunt-skinwalker-2018"
+        },
+        {
+          "voice": "John A. Keel",
+          "domain_id": "04-contact-abduction",
+          "take": "Argues that 'ultraterrestrials' manipulate witnesses and that contact brings poltergeist-like disturbances into their lives.",
+          "source_id": "src-ca-keel-mothman"
+        },
+        {
+          "voice": "John A. Keel",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "The Eighth Tower frames UFO, entity and paranormal events as one phenomenon operating across an electromagnetic 'superspectrum'.",
+          "source_id": "src-my-keel-eighth-tower"
+        },
+        {
+          "voice": "William G. Roll",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Poltergeist outbreaks are tied to a living 'focus' person, treated as recurrent spontaneous psychokinesis.",
+          "source_id": "src-my-roll-the-poltergeist"
+        },
+        {
+          "voice": "Alan Gauld & A. D. Cornell",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Survey of poltergeist cases shows long-running disturbances, supporting patterns without proving a cause.",
+          "source_id": "src-my-gauld-cornell-poltergeists"
+        }
+      ],
+      "key_agreements": [
+        "Witnesses commonly report anomalies persisting after leaving the original site.",
+        "UFO, poltergeist and cryptid reports overlap in the same locations and people.",
+        "Experiencers often appear to be central to the events (focus person)."
+      ],
+      "key_contradictions": [
+        "Keel and Knapp lean towards intelligent or non-human agency; Roll and Gauld/Cornell frame it as human psychokinesis.",
+        "Cognitive bias, expectancy and group suggestion could produce a contagion-like pattern.",
+        "The effect is anecdotal; no controlled measurement is reported in the corpus."
+      ],
+      "external_context": "Skeptical analysis points to confirmation bias, folie à plusieurs and the cultural spread of a named effect. The term 'hitchhiker effect' comes from Skinwalker Ranch lore and has no standard scientific definition.",
+      "linked_domains": [
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "13-mysticism-astral-energy",
+        "09-interviews-social"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-skinwalker-ranch",
+        "ent-ufo-aawsap",
+        "ent-ca-john-keel",
+        "ent-my-rspk-poltergeist",
+        "ent-my-ultraterrestrials",
+        "ent-is-george-knapp"
+      ],
+      "cited_source_ids": [
+        "src-ca-keel-mothman",
+        "src-is-corbell-hunt-skinwalker-2018",
+        "src-my-gauld-cornell-poltergeists",
+        "src-my-keel-eighth-tower",
+        "src-my-roll-the-poltergeist",
+        "src-ufo-kelleher-knapp-skinwalker",
+        "src-ufo-lacatski-skinwalkers-pentagon"
+      ]
+    },
+    {
+      "id": "exp-15-uap-nuclear-nexus",
+      "number": 15,
+      "slug": "uap-nuclear-nexus",
+      "category": "Non-Human Intelligences, Contact & High Strangeness",
+      "question": "Why do UAP reports cluster around nuclear weapons and power sites, and is it surveillance, warning or coincidence?",
+      "short_title": "UAPs over Nuclear Sites",
+      "why_it_emerged": "Missile-silo shutdowns at Malmstrom, the Rendlesham incident near nuclear-capable bases and contactee 'warnings' about atomic weapons all appear in separate source families.",
+      "corpus_consensus": "The corpus agrees that a notable body of reports tie UAP to nuclear facilities. Interpretations range from monitoring to deliberate intervention to channeled moral warnings, and the evidence is witness testimony rather than hard data.",
+      "who_said_what": [
+        {
+          "voice": "Robert Hastings",
+          "domain_id": "03-ufo-crashes",
+          "take": "Collects veteran testimony of UFOs hovering over ICBM sites and disabling missiles, arguing for deliberate interest in nuclear arms.",
+          "source_id": "src-ufo-hastings-ufos-and-nukes"
+        },
+        {
+          "voice": "Robert Salas",
+          "domain_id": "03-ufo-crashes",
+          "take": "Launch officer's first-hand account of the March 1967 Malmstrom shutdown of Echo Flight missiles.",
+          "source_id": "src-ufo-salas-faded-giant"
+        },
+        {
+          "voice": "Lt. Col. Charles Halt",
+          "domain_id": "03-ufo-crashes",
+          "take": "Memo records unexplained lights near RAF Bentwaters and Woodbridge, which hosted nuclear-capable assets.",
+          "source_id": "src-ufo-rendlesham-halt-memo"
+        },
+        {
+          "voice": "NORAD / USAF OSI",
+          "domain_id": "03-ufo-crashes",
+          "take": "1975 Northern Tier incursions over SAC bases were treated as a security matter.",
+          "source_id": "src-ufo-exp-northern-tier-1975"
+        },
+        {
+          "voice": "George Van Tassel / Ashtar material",
+          "domain_id": "01-channeling",
+          "take": "Contactee-era channeling warned of atomic dangers; this reflects the 1950s moral-warning theme, not forensic evidence.",
+          "source_id": "src-ch-van-tassel-i-rode"
+        },
+        {
+          "voice": "Brian Dunning (Skeptoid)",
+          "domain_id": "03-ufo-crashes",
+          "take": "Critical analyses of Rendlesham attribute the lights to ordinary sources such as a lighthouse and a meteor.",
+          "source_id": "src-ufo-skeptoid-dunning"
+        },
+        {
+          "voice": "Ashtar Command Crew community",
+          "domain_id": "08-modern-lore",
+          "take": "Online channeling community carries forward the Ashtar-style warnings about nuclear weapons; lore rather than evidence.",
+          "source_id": "src-ml-r3-ashtar-command-crew"
+        }
+      ],
+      "key_agreements": [
+        "Reports of UAP near nuclear sites span decades and countries.",
+        "Many witnesses are military personnel with direct duty roles.",
+        "Channeled and contactee sources share the nuclear-warning theme."
+      ],
+      "key_contradictions": [
+        "Surveillance/intervention versus warning narratives conflict.",
+        "Official files seldom confirm technical causes for the missile shutdowns; the Malmstrom account is disputed.",
+        "Skeptics argue that nuclear sites are heavily patrolled and sensitive, so lights are more likely to be seen and reported there."
+      ],
+      "external_context": "Skeptical sources (e.g. Skeptoid) attribute Rendlesham to the Orfordness lighthouse and meteor events. The 'SCU nuclear pattern' and 1952 Ashtar warnings are discussed in lore, but the catalog has no dedicated source for them.",
+      "linked_domains": [
+        "03-ufo-crashes",
+        "01-channeling",
+        "04-contact-abduction"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-malmstrom-afb",
+        "ent-ufo-rendlesham-forest",
+        "ent-ch-ashtar-command"
+      ],
+      "cited_source_ids": [
+        "src-ch-van-tassel-i-rode",
+        "src-ml-r3-ashtar-command-crew",
+        "src-ufo-exp-northern-tier-1975",
+        "src-ufo-hastings-ufos-and-nukes",
+        "src-ufo-rendlesham-halt-memo",
+        "src-ufo-salas-faded-giant",
+        "src-ufo-skeptoid-dunning"
+      ]
+    },
+    {
+      "id": "exp-16-usos-oceanic-nhi",
+      "number": 16,
+      "slug": "usos-oceanic-nhi",
+      "category": "Non-Human Intelligences, Contact & High Strangeness",
+      "question": "Are Unidentified Submerged Objects evidence for a non-human presence in the oceans, and what are the best cases?",
+      "short_title": "USOs & Oceanic Civilizations",
+      "why_it_emerged": "Naval encounters, transmedium behavior in the Nimitz case and online leaks about underwater bases revived Ivan Sanderson's old 'invisible residents' hypothesis.",
+      "corpus_consensus": "The corpus agrees that transmedium reports are a growing research focus. It disagrees on whether USOs show hidden oceanic civilizations, and the underwater-base lore is unverified.",
+      "who_said_what": [
+        {
+          "voice": "Ivan T. Sanderson",
+          "domain_id": "04-contact-abduction",
+          "take": "Argues that intelligent beings may live beneath the sea and reviews maritime anomalies.",
+          "source_id": "src-ca-exp-sanderson-invisible-residents-1970"
+        },
+        {
+          "voice": "Richard M. Dolan",
+          "domain_id": "04-contact-abduction",
+          "take": "His USO history catalogs naval and maritime encounters through history.",
+          "source_id": "src-ca-exp-dolan-history-usos-2024"
+        },
+        {
+          "voice": "Tim Gallaudet",
+          "domain_id": "03-ufo-crashes",
+          "take": "Former NOAA head argues that UAP research should look at the oceans and treat them as an operating domain.",
+          "source_id": "src-ufo-gallaudet-beneath-surface"
+        },
+        {
+          "voice": "SCU",
+          "domain_id": "03-ufo-crashes",
+          "take": "Forensic analysis of the Nimitz encounter presents the transmedium behavior claims.",
+          "source_id": "src-ufo-nimitz-scu-report-2019"
+        },
+        {
+          "voice": "Anonymous 4chan poster",
+          "domain_id": "08-modern-lore",
+          "take": "Leak claims a hidden underwater construction facility; unverified and anonymous.",
+          "source_id": "src-ml-exp-4chan-underwater-uap-2023"
+        },
+        {
+          "voice": "Ivan T. Sanderson",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "Vile Vortices work links sea disappearance zones to possible anomalous causes.",
+          "source_id": "src-ma-sanderson-vile-vortices"
+        },
+        {
+          "voice": "Cmdr. David Fravor",
+          "domain_id": "08-modern-lore",
+          "take": "Describes the Nimitz Tic Tac and its rapid movement, with an apparent connection to the ocean surface.",
+          "source_id": "src-ml-jre-1361-david-fravor"
+        }
+      ],
+      "key_agreements": [
+        "Maritime anomalies are long-reported and under-studied.",
+        "Transmedium movement is central to the modern debate.",
+        "Oceans are a plausible hiding place due to depth and limited observation."
+      ],
+      "key_contradictions": [
+        "Sanderson and Dolan interpret patterns as evidence for hidden intelligence; others see missing data.",
+        "The 4chan lore is anonymous and unverified.",
+        "Nimitz data is contested; the Aguadilla case is not cited in a dedicated catalog source."
+      ],
+      "external_context": "Ocean exploration remains limited, so absence of evidence is not strong evidence of absence. Mundane explanations include misidentified natural phenomena, sensor artifacts and military craft.",
+      "linked_domains": [
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "08-modern-lore",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-transmedium-uso",
+        "ent-ml-exp-underwater-uap-facility",
+        "ent-ufo-richard-dolan"
+      ],
+      "cited_source_ids": [
+        "src-ca-exp-dolan-history-usos-2024",
+        "src-ca-exp-sanderson-invisible-residents-1970",
+        "src-ma-sanderson-vile-vortices",
+        "src-ml-exp-4chan-underwater-uap-2023",
+        "src-ml-jre-1361-david-fravor",
+        "src-ufo-gallaudet-beneath-surface",
+        "src-ufo-nimitz-scu-report-2019"
+      ]
+    },
+    {
+      "id": "exp-17-trickster-fairies-djinn",
+      "number": 17,
+      "slug": "trickster-fairies-djinn",
+      "category": "Non-Human Intelligences, Contact & High Strangeness",
+      "question": "Are fairies, djinn, demons and aliens one phenomenon wearing different cultural costumes, and is its absurdity deliberate?",
+      "short_title": "Trickster: Fairies, Djinn, Demons & Aliens",
+      "why_it_emerged": "Folklore parallels, absurd contact details and deceptive-contact cases led several researchers to propose a single shapeshifting, trickster-like intelligence.",
+      "corpus_consensus": "The corpus agrees on structural parallels between folklore and modern contact. It disagrees on what the phenomenon is: physical, psychological, spiritual or demonic.",
+      "who_said_what": [
+        {
+          "voice": "Jacques Vallée",
+          "domain_id": "03-ufo-crashes",
+          "take": "Passport to Magonia sets fairy lore beside UFO reports and argues for a continuous phenomenon beyond the extraterrestrial hypothesis.",
+          "source_id": "src-ufo-vallee-passport-magonia"
+        },
+        {
+          "voice": "W. Y. Evans-Wentz",
+          "domain_id": "04-contact-abduction",
+          "take": "Documents Celtic fairy beliefs, including a 'psychical' interpretation of the Otherworld.",
+          "source_id": "src-ca-evans-wentz-fairy-faith"
+        },
+        {
+          "voice": "John A. Keel",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Ultraterrestrials deceive and manipulate, taking forms that fit each era's expectations.",
+          "source_id": "src-my-keel-eighth-tower"
+        },
+        {
+          "voice": "George P. Hansen",
+          "domain_id": "04-contact-abduction",
+          "take": "The Trickster and the Paranormal argues that paranormal events resist proof and mirror trickster behaviour.",
+          "source_id": "src-ca-exp-hansen-trickster-2001"
+        },
+        {
+          "voice": "Rosemary Ellen Guiley",
+          "domain_id": "04-contact-abduction",
+          "take": "Connects djinn to shadow people, aliens and other contact phenomena.",
+          "source_id": "src-ca-guiley-djinn-connection"
+        },
+        {
+          "voice": "Jacques Vallée",
+          "domain_id": "04-contact-abduction",
+          "take": "Messengers of Deception explores contact claims that act like manipulation and belief engineering.",
+          "source_id": "src-ca-vallee-messengers"
+        },
+        {
+          "voice": "Joshua Cutchin",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Ecology of Souls argues that offering and food motifs recur across folklore and contact.",
+          "source_id": "src-my-cutchin-ecology-souls"
+        }
+      ],
+      "key_agreements": [
+        "Folklore and modern contact narratives share motifs.",
+        "The phenomenon often appears absurd or deceptive.",
+        "Contact tends to adapt to the witness's cultural expectations."
+      ],
+      "key_contradictions": [
+        "Vallée is non-committal about origin; Guiley favors djinn/spiritual agents; Evans-Wentz leans psychical.",
+        "Skeptics argue that the parallels reflect shared human cognition and narrative cultural borrowing.",
+        "Trickster framing is unfalsifiable by design, which Hansen himself acknowledges."
+      ],
+      "external_context": "Comparative folklore and psychology explain shared motifs through narrative archetypes, hypnagogic states and cultural transmission. Meheust documented how science fiction predates and shapes saucer reports.",
+      "linked_domains": [
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "13-mysticism-astral-energy"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-jacques-vallee",
+        "ent-ca-fairies-djinn",
+        "ent-my-djinn",
+        "ent-my-ultraterrestrials",
+        "ent-ca-john-keel",
+        "ent-ca-exp-george-hansen"
+      ],
+      "cited_source_ids": [
+        "src-ca-evans-wentz-fairy-faith",
+        "src-ca-exp-hansen-trickster-2001",
+        "src-ca-guiley-djinn-connection",
+        "src-ca-vallee-messengers",
+        "src-my-cutchin-ecology-souls",
+        "src-my-keel-eighth-tower",
+        "src-ufo-vallee-passport-magonia"
+      ]
+    },
+    {
+      "id": "exp-18-physical-traces-mutilations",
+      "number": 18,
+      "slug": "physical-traces-mutilations",
+      "category": "Non-Human Intelligences, Contact & High Strangeness",
+      "question": "What physical or biological evidence is reported for UAP encounters, and does it support a real non-human phenomenon?",
+      "short_title": "Physical Traces, Biological Effects & Mutilations",
+      "why_it_emerged": "Landing rings, injuries, anomalous materials and animal mutilations form the 'hard evidence' strand of the field, studied by scientists and investigators.",
+      "corpus_consensus": "The corpus agrees that trace and injury cases are the most testable claims. It disagrees on their quality: some are well documented, while others rely on testimony or have prosaic alternatives.",
+      "who_said_what": [
+        {
+          "voice": "Garry Nolan & Jacques Vallée",
+          "domain_id": "03-ufo-crashes",
+          "take": "Applies isotopic and instrumental analysis to purported anomalous materials.",
+          "source_id": "src-ufo-nolan-vallee-materials-2022"
+        },
+        {
+          "voice": "Garry Nolan",
+          "domain_id": "08-modern-lore",
+          "take": "Discusses his research on anomalous materials and biological effects on air.",
+          "source_id": "src-ml-lex-262-garry-nolan"
+        },
+        {
+          "voice": "Ted Phillips",
+          "domain_id": "04-contact-abduction",
+          "take": "Documents the 1971 Delphos landing ring and traces catalogs.",
+          "source_id": "src-ca-exp-delphos-1971-phillips"
+        },
+        {
+          "voice": "Stefan Michalak",
+          "domain_id": "04-contact-abduction",
+          "take": "The 1967 Falcon Lake case involves burns that Michalak attributed to a craft's exhaust.",
+          "source_id": "src-ca-exp-falcon-lake-1967-michalak"
+        },
+        {
+          "voice": "Bob Pratt",
+          "domain_id": "03-ufo-crashes",
+          "take": "Account of Colares, Brazil, where witnesses reported injuries and illness from light beams.",
+          "source_id": "src-ufo-pratt-ufo-danger-zone"
+        },
+        {
+          "voice": "Linda Moulton Howe",
+          "domain_id": "04-contact-abduction",
+          "take": "Links cattle mutilations to UFO activity, citing anomalous precision and lack of blood.",
+          "source_id": "src-ca-exp-howe-alien-harvest-1989"
+        },
+        {
+          "voice": "FBI Vault",
+          "domain_id": "04-contact-abduction",
+          "take": "Official files show law enforcement investigated mutilation claims in the 1970s.",
+          "source_id": "src-ca-exp-fbi-animal-mutilation-vault"
+        }
+      ],
+      "key_agreements": [
+        "Physical traces offer testable claims.",
+        "Injury cases cluster around close encounters.",
+        "Mutilation cases drew formal law-enforcement attention."
+      ],
+      "key_contradictions": [
+        "Predator and decomposition explanations are favored by many investigators and officials.",
+        "Materials studies need chain of custody and independent replication.",
+        "Howe's UFO link is not shown by official FBI findings."
+      ],
+      "external_context": "Veterinary forensic reviews attribute mutilations to scavengers and decomposition. Trace cases may be fungal or have natural soil causes. Burn cases can be examined for medical alternatives.",
+      "linked_domains": [
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "08-modern-lore",
+        "09-interviews-social"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-garry-nolan",
+        "ent-ca-exp-ted-phillips",
+        "ent-ufo-colares-brazil",
+        "ent-ca-exp-linda-moulton-howe"
+      ],
+      "cited_source_ids": [
+        "src-ca-exp-delphos-1971-phillips",
+        "src-ca-exp-falcon-lake-1967-michalak",
+        "src-ca-exp-fbi-animal-mutilation-vault",
+        "src-ca-exp-howe-alien-harvest-1989",
+        "src-ml-lex-262-garry-nolan",
+        "src-ufo-nolan-vallee-materials-2022",
+        "src-ufo-pratt-ufo-danger-zone"
+      ]
+    }
+  ]
+}

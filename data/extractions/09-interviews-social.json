@@ -1,0 +1,3208 @@
+{
+  "domain_id": "09-interviews-social",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-is-art-bell",
+      "name": "Art Bell",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Arthur William Bell III"
+      ],
+      "origin_or_realm": "Pahrump, Nevada, USA (syndicated overnight AM talk radio, 1988–2015)",
+      "role_and_alleged_intent": "Pioneering late-night radio broadcaster who created a non-judgmental overnight forum for UFO witnesses, parapsychologists, theoretical physicists, and fringe callers, shaping modern paranormal pop culture.",
+      "detailed_profile": "Art Bell (1945–2018) founded and hosted Coast to Coast AM from his home studio in Pahrump, Nevada, transforming overnight AM radio into a national clearinghouse for anomalous claims, UFO whistleblower accounts, remote viewing, near-death experiences, and conspiracy folklore. His signature style combined calm curiosity, high production sensitivity to dramatic silence, and open-lines call-in segments that produced enduring cultural touchstones such as Bob Lazar's 1997 S-4 broadcast, Father Malachi Martin's exorcism interviews, Mel's Hole, and the September 11, 1997 'Frantic Area 51 Employee' call. Bell also regularly hosted credentialed scientists such as theoretical physicist Michio Kaku alongside unvetted callers, establishing the mixed-epistemic template later inherited by long-form video podcasts.",
+      "source_ids": [
+        "src-is-art-bell-bob-lazar-1997",
+        "src-is-art-bell-mels-hole-1997",
+        "src-is-art-bell-area51-caller-1997",
+        "src-is-art-bell-malachi-martin-1996",
+        "src-is-art-bell-michio-kaku",
+        "src-is-strieber-dreamland"
+      ],
+      "related_entity_ids": [
+        "ent-is-coast-to-coast-am",
+        "ent-is-bob-lazar",
+        "ent-is-george-knapp",
+        "ent-is-malachi-martin",
+        "ent-is-mels-hole",
+        "ent-is-joe-rogan"
+      ],
+      "cross_domain_parallels": [
+        "Modern internet folklore and creepypasta precursors (08-modern-lore)",
+        "Area 51 crash-retrieval mythos amplification (03-ufo-crashes)",
+        "Late-night contactee and experiencer oral history (04-contact-abduction)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-coast-to-coast-am",
+      "name": "Coast to Coast AM",
+      "entity_type": "organization",
+      "aliases": [
+        "C2C AM"
+      ],
+      "origin_or_realm": "North American syndicated overnight radio network (Premiere Networks)",
+      "role_and_alleged_intent": "Flagship overnight broadcast platform for UFOs, high strangeness, esotericism, and alternative science reaching millions of listeners across hundreds of AM stations.",
+      "detailed_profile": "Launched by Art Bell in 1988 and later hosted primarily by George Noory with regular weekend hosting by George Knapp, Coast to Coast AM served as the primary mass-media incubator for 1990s and 2000s anomalous lore prior to YouTube and podcasting. Its broadcasts popularized Area 51 reverse-engineering claims (Bob Lazar, John Lear), Cydonia Mars ruins (Richard Hoagland), cattle mutilation reporting (Linda Moulton Howe), Vatican exorcism lore (Malachi Martin), and viral call-in urban legends (Mel's Hole, the Frantic Area 51 Caller). Because the show favored compelling narrative over adversarial vetting, its archives contain a dense mixture of sincere witness testimony, speculative physics, and influential hoaxes.",
+      "source_ids": [
+        "src-is-art-bell-bob-lazar-1997",
+        "src-is-art-bell-lazar-lear-1998",
+        "src-is-art-bell-john-lear",
+        "src-is-art-bell-linda-moulton-howe",
+        "src-is-art-bell-richard-hoagland",
+        "src-is-art-bell-mels-hole-1997"
+      ],
+      "related_entity_ids": [
+        "ent-is-art-bell",
+        "ent-is-george-knapp",
+        "ent-is-bob-lazar",
+        "ent-is-malachi-martin"
+      ],
+      "cross_domain_parallels": [
+        "Broadcast origin of Secret Space Program and MJ-12 tropes (08-modern-lore)",
+        "Planetary anomaly and Cydonia debates (11-megaliths-anomalies)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-george-knapp",
+      "name": "George Knapp",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "KLAS-TV Investigative Reporter"
+      ],
+      "origin_or_realm": "Las Vegas, Nevada, USA (KLAS-TV Channel 8, Coast to Coast AM, WEAPONIZED)",
+      "role_and_alleged_intent": "Veteran Peabody- and Murrow-winning investigative television journalist specializing in Area 51, Skinwalker Ranch, Soviet UFO files, and Pentagon UAP whistleblowers.",
+      "detailed_profile": "George Knapp broke the Bob Lazar Area 51 story on KLAS-TV Eyewitness News in May and November 1989, introducing S-4 and alleged saucer reverse-engineering into mainstream media. Over the ensuing three decades he bridged local television news, Coast to Coast AM weekend broadcasts, Robert Bigelow's NIDS and Skinwalker Ranch investigations, and congressional UAP testimony. Co-hosting the WEAPONIZED podcast with Jeremy Corbell since 2023, Knapp helped bring Immaculate Constellation whistleblower Matthew Brown on camera in 2025. Critics argue his long-standing advocacy for insider sources sometimes outpaces independent documentary verification, while supporters credit him with preserving key UAP witness accounts over four decades.",
+      "source_ids": [
+        "src-is-knapp-klas-lazar-1989",
+        "src-is-corbell-bob-lazar-2018",
+        "src-is-corbell-hunt-skinwalker-2018",
+        "src-is-weaponized-podcast",
+        "src-is-weaponized-74-76-matthew-brown"
+      ],
+      "related_entity_ids": [
+        "ent-is-bob-lazar",
+        "ent-is-jeremy-corbell",
+        "ent-is-art-bell",
+        "ent-is-matthew-brown",
+        "ent-is-coast-to-coast-am"
+      ],
+      "cross_domain_parallels": [
+        "Skinwalker Ranch and AAWSAP/BAASS investigations (03-ufo-crashes, 04-contact-abduction)",
+        "Cold War Soviet UFO archival research (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-bob-lazar",
+      "name": "Bob Lazar",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Robert Scott Lazar",
+        "Dennis"
+      ],
+      "origin_or_realm": "Las Vegas, Nevada / alleged S-4 facility near Papoose Lake, Groom Lake (Area 51)",
+      "role_and_alleged_intent": "Self-described propulsion physicist who came forward in 1989 claiming to have reverse-engineered one of nine non-human craft at S-4 powered by stable Element 115.",
+      "detailed_profile": "Bob Lazar first appeared in silhouette under the pseudonym 'Dennis' on George Knapp's KLAS-TV broadcast in May 1989 before revealing his identity that November. He claimed to have worked at a secret hillside hangar complex called S-4 south of Area 51 on a 'Sport Model' disc utilizing gravity amplifiers and Element 115 fuel. His 1997 Art Bell interview, 2018 Jeremy Corbell documentary, and 2019 Joe Rogan Experience #1315 appearance revived his story for multiple generations. While Knapp confirmed Lazar's listing in a Los Alamos National Laboratory phone directory (as a contractor technician) and friends corroborated night-time test-flight viewing trips near Groom Lake, Lazar's claimed MIT and Caltech degrees have never been verified, and physicists note that synthesized Moscovium (element 115) decays in milliseconds rather than exhibiting the stable gravity-wave properties he described.",
+      "source_ids": [
+        "src-is-knapp-klas-lazar-1989",
+        "src-is-art-bell-bob-lazar-1997",
+        "src-is-art-bell-lazar-lear-1998",
+        "src-is-corbell-bob-lazar-2018",
+        "src-is-jre-1315-lazar"
+      ],
+      "related_entity_ids": [
+        "ent-is-george-knapp",
+        "ent-is-art-bell",
+        "ent-is-jeremy-corbell",
+        "ent-is-joe-rogan"
+      ],
+      "cross_domain_parallels": [
+        "Area 51 crash-retrieval and reverse-engineering canon (03-ufo-crashes)",
+        "Element 115 and exotic propulsion folklore (08-modern-lore, 12-consciousness-physics)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-james-fox",
+      "name": "James Fox",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "James Fox Documentarian"
+      ],
+      "origin_or_realm": "United States independent documentary filmmaking (2003–present)",
+      "role_and_alleged_intent": "Investigative filmmaker documenting high-credibility military, aviation, political, and international mass-witness UAP cases for mainstream audiences.",
+      "detailed_profile": "James Fox has spent over two decades producing feature-length UAP documentaries known for on-the-record interviews with former officials, pilots, and international eyewitnesses. His filmography—Out of the Blue (2003), I Know What I Saw (2009), The Phenomenon (2020), Moment of Contact (2022, focusing on the 1996 Varginha, Brazil incident), and The Program (2024)—charts the transition of UAP cinema from fringe cable specials to policy-oriented investigative journalism. Fox's joint appearance with Jacques Vallée on Joe Rogan Experience #1574 brought archival cases like Lonnie Zamora, Malmstrom AFB, and Ruwa to tens of millions of viewers. Skeptics note his films privilege witness testimony over prosaic counter-hypotheses, particularly in the Varginha case.",
+      "source_ids": [
+        "src-is-fox-out-of-the-blue-2003",
+        "src-is-fox-i-know-what-i-saw-2009",
+        "src-is-fox-the-phenomenon-2020",
+        "src-is-fox-moment-of-contact-2022",
+        "src-is-fox-the-program-2024",
+        "src-is-jre-1574-vallee-fox"
+      ],
+      "related_entity_ids": [
+        "ent-is-jacques-vallee",
+        "ent-is-christopher-mellon",
+        "ent-is-joe-rogan",
+        "ent-is-dan-farah"
+      ],
+      "cross_domain_parallels": [
+        "1996 Varginha, Brazil crash and creature witness literature (03-ufo-crashes, 04-contact-abduction)",
+        "1967 Malmstrom AFB nuclear-missile UAP shutdown cases (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-dan-farah",
+      "name": "Dan Farah",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Director of The Age of Disclosure"
+      ],
+      "origin_or_realm": "Hollywood / Washington, D.C. documentary production (2025)",
+      "role_and_alleged_intent": "Producer and director who assembled 34 senior U.S. government, military, and intelligence figures on camera to argue that an 80-year UAP secrecy regime is nearing collapse.",
+      "detailed_profile": "Hollywood producer Dan Farah directed The Age of Disclosure, which premiered at SXSW in March 2025 to intense press attention. Featuring on-camera interviews with sitting and former U.S. officials—including Marco Rubio, Kirsten Gillibrand, James Clapper, Jay Stratton, Luis Elizondo, Christopher Mellon, and Garry Nolan—the film frames UAP crash-retrieval and reverse-engineering programs as an active cold-war arms race over non-human technology. Rather than presenting classified physical artifacts, Farah's documentary relies on institutional pedigree and bipartisan convergence to normalize UAP disclosure as a national-security and congressional oversight issue.",
+      "source_ids": [
+        "src-is-farah-age-of-disclosure-2025"
+      ],
+      "related_entity_ids": [
+        "ent-is-luis-elizondo",
+        "ent-is-christopher-mellon",
+        "ent-is-garry-nolan",
+        "ent-is-james-fox"
+      ],
+      "cross_domain_parallels": [
+        "Post-2017 UAP Disclosure Act and congressional oversight battles (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-leslie-kean",
+      "name": "Leslie Kean",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Leslie Kean Journalist"
+      ],
+      "origin_or_realm": "United States investigative journalism (The New York Times, The Debrief, Netflix)",
+      "role_and_alleged_intent": "Investigative journalist whose restrained, credentialed-source reporting helped bring both Pentagon UAP programs and empirical near-death/afterlife research into mainstream media.",
+      "detailed_profile": "Leslie Kean co-authored two of the most consequential UAP journalism stories of the modern era: the December 16, 2017 New York Times article exposing the Pentagon's AATIP program (with Helene Cooper and Ralph Blumenthal) and the June 5, 2023 Debrief report introducing whistleblower David Grusch (with Ralph Blumenthal). Beyond UAPs, Kean's 2017 book Surviving Death was adapted into a widely watched 2021 six-part Netflix docuseries examining near-death experiences, mediumship, and reincarnation cases studied at the University of Virginia's Division of Perceptual Studies. Critics have occasionally scrutinized her reliance on insider accounts (such as AATIP vs. AAWSAP program distinctions), while media historians recognize her as the central architect of post-2017 mainstream UAP reporting.",
+      "source_ids": [
+        "src-is-nyt-aatip-2017",
+        "src-is-debrief-grusch-2023",
+        "src-is-kean-surviving-death-2021"
+      ],
+      "related_entity_ids": [
+        "ent-is-ralph-blumenthal",
+        "ent-is-david-grusch",
+        "ent-is-luis-elizondo",
+        "ent-is-christopher-mellon"
+      ],
+      "cross_domain_parallels": [
+        "UVA DOPS empirical NDE and reincarnation literature (07-afterlife-nde)",
+        "Pentagon AATIP/AAWSAP disclosure timeline (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-ross-coulthart",
+      "name": "Ross Coulthart",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "@rosscoulthart"
+      ],
+      "origin_or_realm": "Australia / United States broadcast investigative journalism (NewsNation, Need to Know)",
+      "role_and_alleged_intent": "Award-winning Australian investigative journalist turned UAP disclosure correspondent, conducting landmark television interviews with David Grusch (2023) and Jake Barber (2025).",
+      "detailed_profile": "Formerly a prominent investigative reporter for Australia's 60 Minutes and Four Corners, Ross Coulthart became one of the most visible broadcast figures in the 2020s UAP disclosure movement through NewsNation specials, his Need to Know podcast with Bryce Zabel, and active X/Twitter commentary. Coulthart conducted David Grusch's June 2023 televised interview 'We Are Not Alone' and Jake Barber's January 2025 'Hunting UFOs' special introducing egg-shaped UAP retrieval footage and psionic summoning claims. While lauded by disclosure advocates for breaking whistleblower stories, Coulthart has faced recurring criticism from skeptics and fellow journalists for teasing unverifiable anonymous-source claims (such as an alleged buried giant UFO) without releasing corroborating evidence.",
+      "source_ids": [
+        "src-is-newsnation-grusch-2023",
+        "src-is-newsnation-jake-barber-2025",
+        "src-is-need-to-know-podcast",
+        "src-is-x-ross-coulthart",
+        "src-is-toe-ross-coulthart-2021-2023"
+      ],
+      "related_entity_ids": [
+        "ent-is-david-grusch",
+        "ent-is-jake-barber",
+        "ent-is-curt-jaimungal",
+        "ent-is-mick-west"
+      ],
+      "cross_domain_parallels": [
+        "Crash-retrieval whistleblower pipelines and anonymous-source vetting (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-david-grusch",
+      "name": "David Grusch",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "David Charles Grusch"
+      ],
+      "origin_or_realm": "United States Air Force / NGA / NRO / UAP Task Force intelligence officer",
+      "role_and_alleged_intent": "Former senior intelligence officer who filed a formal ICIG whistleblower complaint and went public in June 2023 alleging multi-decade unacknowledged UAP crash-retrieval and reverse-engineering programs.",
+      "detailed_profile": "David Grusch, a decorated Air Force combat officer and GS-15 intelligence official who represented the National Reconnaissance Office and National Geospatial-Intelligence Agency on the UAP Task Force, triggered a global media and congressional wave in June 2023 via The Debrief and NewsNation. Clearing his public statements through the Pentagon's DOPSR pre-publication review, Grusch alleged that he interviewed roughly 40 insiders over four years who described secret recovery of intact non-human craft, 'non-human biologics,' a 1933 Magenta, Italy retrieval, and potential interdimensional/holographic-principle origins. Subsequent long-form appearances on Joe Rogan Experience #2065 and American Alchemy expanded his framing. Critics and AARO's March 2024 Historical Record Report emphasize that Grusch's public testimony is secondhand and lacks publicly released physical or documentary proof.",
+      "source_ids": [
+        "src-is-debrief-grusch-2023",
+        "src-is-newsnation-grusch-2023",
+        "src-is-jre-2065-grusch",
+        "src-is-michels-david-grusch-2024"
+      ],
+      "related_entity_ids": [
+        "ent-is-ross-coulthart",
+        "ent-is-leslie-kean",
+        "ent-is-ralph-blumenthal",
+        "ent-is-jesse-michels",
+        "ent-is-joe-rogan"
+      ],
+      "cross_domain_parallels": [
+        "1933 Magenta, Italy and Roswell crash-retrieval lineage (03-ufo-crashes)",
+        "Holographic-principle and higher-dimensional UAP hypotheses (12-consciousness-physics)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-jake-barber",
+      "name": "Jake Barber",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Jacob Barber",
+        "Skywatcher Co-Founder"
+      ],
+      "origin_or_realm": "Former U.S. Air Force / private helicopter contractor and Skywatcher co-founder",
+      "role_and_alleged_intent": "Firsthand UAP retrieval claimant who went public in January 2025 describing helicopter sling-load recovery of an egg-shaped craft and consciousness-based 'psionic' UAP summoning.",
+      "detailed_profile": "In a January 18, 2025 NewsNation special hosted by Ross Coulthart, former Air Force serviceman and private helicopter pilot Jake Barber claimed he personally flew night-time retrieval operations for a covert program, including transporting a white, egg-shaped craft roughly 20 feet long with no visible propulsion. Barber further claimed he experienced an overwhelming emotional/telepathic presence during the mission and that retrieval teams utilized 'psionic assets'—individuals trained to summon or interface with UAPs via consciousness—a framework he subsequently pursued through the private group Skywatcher. Skeptics and investigative journalists scrutinized the short night-vision sling-load clip aired by NewsNation (which lacked chain-of-custody metadata) and questioned the lack of verifiable operational documentation for his psionic claims.",
+      "source_ids": [
+        "src-is-newsnation-jake-barber-2025"
+      ],
+      "related_entity_ids": [
+        "ent-is-ross-coulthart",
+        "ent-is-david-grusch",
+        "ent-is-steven-greer"
+      ],
+      "cross_domain_parallels": [
+        "CE-5 human-initiated contact and Stargate remote viewing protocols (02-remote-viewing, 04-contact-abduction)",
+        "Egg-shaped craft reports from 1964 Socorro/Lonnie Zamora to modern crash lore (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-matthew-brown",
+      "name": "Matthew Brown",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Immaculate Constellation Whistleblower"
+      ],
+      "origin_or_realm": "Former U.S. Department of Defense / Department of State official",
+      "role_and_alleged_intent": "Author of the October 2024 'Immaculate Constellation' report submitted to Congress, who identified himself publicly in 2025 to allege an unacknowledged executive-branch UAP collection program.",
+      "detailed_profile": "Following Michael Shellenberger's October 2024 Public Substack report on an alleged Unacknowledged Special Access Program (USAP) named 'Immaculate Constellation' and its entry into the November 2024 House Oversight hearing record, former Pentagon and State Department official Matthew Brown stepped forward publicly across a three-part 2025 WEAPONIZED interview (#74–#76) with Jeremy Corbell and George Knapp. Brown described stumbling upon classified briefing materials referencing Immaculate Constellation while working on defense policy, alleging the program quarantines high-resolution military sensor imagery of anomalous craft (orbs, discs, boomerangs, jellyfish) away from Congress and AARO. The Pentagon formally denied any record of a SAP or USAP named Immaculate Constellation, leaving Brown's account at the center of ongoing verification debates.",
+      "source_ids": [
+        "src-is-weaponized-74-76-matthew-brown",
+        "src-is-public-substack-immaculate",
+        "src-is-weaponized-podcast"
+      ],
+      "related_entity_ids": [
+        "ent-is-immaculate-constellation",
+        "ent-is-george-knapp",
+        "ent-is-jeremy-corbell",
+        "ent-is-david-grusch"
+      ],
+      "cross_domain_parallels": [
+        "Unacknowledged Special Access Program (USAP) secrecy architecture (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-immaculate-constellation",
+      "name": "Immaculate Constellation",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "IMCON"
+      ],
+      "origin_or_realm": "Alleged U.S. executive-branch Unacknowledged Special Access Program (USAP)",
+      "role_and_alleged_intent": "Purported parent collection and quarantine program designed to intercept and conceal high-resolution military imagery and intelligence of UAPs and reproduction vehicles.",
+      "detailed_profile": "First reported publicly by Michael Shellenberger on Public Substack in October 2024 and entered into the congressional record in November 2024 before author Matthew Brown revealed his identity on WEAPONIZED in 2025, Immaculate Constellation is alleged to be an executive-branch USAP established around 2017 to consolidate UAP imagery from military ISR platforms before conventional intelligence channels or Congress can access it. The submitted report catalogs recurring UAP morphologies—metallic spheres, saucers, triangles, and boomerang/organic forms—alongside alleged anomalous sensor interactions. The Department of Defense and AARO have officially stated they have no record of any program bearing that name, making Immaculate Constellation a prime case study in the tension between whistleblower disclosures and official classification denials.",
+      "source_ids": [
+        "src-is-public-substack-immaculate",
+        "src-is-weaponized-74-76-matthew-brown"
+      ],
+      "related_entity_ids": [
+        "ent-is-matthew-brown",
+        "ent-is-george-knapp",
+        "ent-is-jeremy-corbell",
+        "ent-is-david-grusch"
+      ],
+      "cross_domain_parallels": [
+        "Alleged Pentagon crash-retrieval and imagery-quarantine compartments (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-david-fravor",
+      "name": "Cmdr. David Fravor",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "David Fravor",
+        "Black Aces CO"
+      ],
+      "origin_or_realm": "U.S. Navy Strike Fighter Squadron 41 (VFA-41 Black Aces) / USS Nimitz Carrier Strike Group",
+      "role_and_alleged_intent": "Retired Navy F/A-18F commanding officer whose eyewitness testimony of the November 2004 'Tic Tac' UAP encounter became the cornerstone of modern mainstream UAP journalism.",
+      "detailed_profile": "Commanding Officer of the VFA-41 Black Aces aboard USS Nimitz in November 2004, David Fravor visually engaged a smooth, white, 40-foot-long wingless 'Tic Tac' object off Southern California after the cruiser USS Princeton tracked anomalous targets dropping from 80,000 feet to sea level. Fravor described the object mirroring his jet's descent, rapidly accelerating out of sight, and reappearing within seconds at his classified CAP (Combat Air Patrol) point 60 miles away—a sequence corroborated in part by wingman Lt. Cmdr. Alex Dietrich and a subsequent FLIR video recorded by Chad Underwood. Fravor's interviews in the 2017 NYT, Joe Rogan Experience #1361 (2019), Lex Fridman #122 (2020), and CBS 60 Minutes (2021) gave UAP reporting unprecedented military credibility.",
+      "source_ids": [
+        "src-is-nyt-aatip-2017",
+        "src-is-jre-1361-fravor",
+        "src-is-lex-122-fravor",
+        "src-is-60-minutes-uap-2021"
+      ],
+      "related_entity_ids": [
+        "ent-is-ryan-graves",
+        "ent-is-christopher-mellon",
+        "ent-is-joe-rogan",
+        "ent-is-lex-fridman",
+        "ent-is-mick-west"
+      ],
+      "cross_domain_parallels": [
+        "2004 USS Nimitz carrier strike group multi-sensor UAP case (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-ryan-graves",
+      "name": "Ryan Graves",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "@uncertainvector"
+      ],
+      "origin_or_realm": "Former U.S. Navy F/A-18F pilot (VFA-11) / Founder of Americans for Safe Aerospace",
+      "role_and_alleged_intent": "Aviation-safety advocate and former combat pilot pushing for destigmatized commercial and military UAP reporting systems.",
+      "detailed_profile": "Ryan Graves served as a Navy F/A-18F Super Hornet pilot whose squadron began tracking persistent UAPs off the U.S. East Coast (including 'dark gray or black cubes inside clear spheres') after upgrading to AESA radar in 2014–2015, culminating in a near-midair collision near Virginia Beach. Through his appearances on CBS 60 Minutes (2021), Lex Fridman Podcast #308 (2022), his X account (@uncertainvector), and his nonprofit Americans for Safe Aerospace (@Safe_Aerospace), Graves reframed UAP discourse around flight safety, radar-track anomalies, and pilot reporting protections rather than speculative alien lore.",
+      "source_ids": [
+        "src-is-60-minutes-uap-2021",
+        "src-is-lex-308-graves",
+        "src-is-x-ryan-graves",
+        "src-is-x-safe-aerospace"
+      ],
+      "related_entity_ids": [
+        "ent-is-david-fravor",
+        "ent-is-christopher-mellon",
+        "ent-is-lex-fridman",
+        "ent-is-mick-west"
+      ],
+      "cross_domain_parallels": [
+        "2014–2015 USS Theodore Roosevelt East Coast UAP radar encounters (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-christopher-mellon",
+      "name": "Christopher K. Mellon",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Chris Mellon",
+        "@ChrisKMellon"
+      ],
+      "origin_or_realm": "Former U.S. Deputy Assistant Secretary of Defense for Intelligence & Senate Intelligence Committee Staff Director",
+      "role_and_alleged_intent": "National-security policy strategist driving congressional UAP legislation, declassification of sensor data, and bipartisan oversight of DoD/IC UAP programs.",
+      "detailed_profile": "Christopher Mellon leveraged two decades of senior Pentagon and Senate Intelligence Committee experience to transform UAPs from a tabloid topic into a formal national-security and legislative issue. He acknowledged providing the three Navy FLIR videos (FLIR1, GIMBAL, GOFAST) to the New York Times in 2017, appeared in James Fox's The Phenomenon (2020), CBS 60 Minutes (2021), and Dan Farah's The Age of Disclosure (2025), and publishes widely cited policy analyses on X (@ChrisKMellon) and The Debrief. Mellon advocates for rigorous sensor transparency and congressional access to compartmentalized programs while generally maintaining disciplined national-security rhetoric.",
+      "source_ids": [
+        "src-is-60-minutes-uap-2021",
+        "src-is-x-christopher-mellon",
+        "src-is-fox-the-phenomenon-2020",
+        "src-is-farah-age-of-disclosure-2025",
+        "src-is-the-debrief-portal"
+      ],
+      "related_entity_ids": [
+        "ent-is-luis-elizondo",
+        "ent-is-david-fravor",
+        "ent-is-ryan-graves",
+        "ent-is-dan-farah",
+        "ent-is-james-fox"
+      ],
+      "cross_domain_parallels": [
+        "NDAA UAP whistleblower protections and UAP Disclosure Act drafting (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-garry-nolan",
+      "name": "Dr. Garry P. Nolan",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Garry Nolan",
+        "@garrypnolan"
+      ],
+      "origin_or_realm": "Stanford University School of Medicine (Pathology / Immunology) & Sol Foundation Co-Founder",
+      "role_and_alleged_intent": "Academic immunologist and biotech entrepreneur advocating open scientific analysis of alleged UAP metamaterials and neurological correlates in experiencers.",
+      "detailed_profile": "Stanford University professor Garry Nolan became a prominent scientific voice in modern UAP media through Lex Fridman Podcast #262 (2022), his X account (@garrypnolan), co-founding the Sol Foundation, and appearing in The Age of Disclosure (2025). Nolan has discussed conducting isotopic mass-spectrometry analyses of purported UAP metal fragments (in collaboration with Jacques Vallée) and reviewing MRI brain scans of military personnel and experiencers showing unusual caudate-putamen connectivity—work he frames as warranting peer-reviewed biomedical study rather than premature conclusions. Skeptics note that none of the analyzed metal fragments have yet been proven non-terrestrial in peer-reviewed literature.",
+      "source_ids": [
+        "src-is-lex-262-nolan",
+        "src-is-x-garry-nolan",
+        "src-is-farah-age-of-disclosure-2025"
+      ],
+      "related_entity_ids": [
+        "ent-is-jacques-vallee",
+        "ent-is-diana-pasulka",
+        "ent-is-lex-fridman",
+        "ent-is-dan-farah"
+      ],
+      "cross_domain_parallels": [
+        "Caudate-putamen neuroanatomy and anomalous perception (04-contact-abduction, 12-consciousness-physics)",
+        "Isotopic analysis of alleged UAP crash debris (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-curt-jaimungal",
+      "name": "Curt Jaimungal",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Theories of Everything Host"
+      ],
+      "origin_or_realm": "Toronto, Canada (Theories of Everything YouTube/Podcast, 2020–present)",
+      "role_and_alleged_intent": "Mathematically trained filmmaker and podcaster hosting technical, multi-hour dialogues across theoretical physics, consciousness philosophy, and UAP research.",
+      "detailed_profile": "Curt Jaimungal created Theories of Everything (TOE) to explore unified theories of physics and consciousness, rapidly becoming a premier venue for rigorous long-form interviews with physicists, philosophers, and UAP figures. Landmark TOE episodes include Bernardo Kastrup on analytic idealism, Donald Hoffman on conscious realism, Thomas Campbell on My Big TOE, Diana Walsh Pasulka on religious studies, Luis Elizondo, Ross Coulthart, and a rare 2022 technical interview with Navy aerospace engineer Dr. Salvatore Pais on the 'Pais Effect' and UAP-adjacent patents. Jaimungal's willingness to probe mathematical assumptions and cross-question guests distinguishes TOE from sensationalist paranormal podcasts.",
+      "source_ids": [
+        "src-is-toe-salvatore-pais-2022",
+        "src-is-toe-bernardo-kastrup-2021",
+        "src-is-toe-donald-hoffman-2020",
+        "src-is-toe-tom-campbell-2020",
+        "src-is-toe-luis-elizondo-2021",
+        "src-is-toe-ross-coulthart-2021-2023",
+        "src-is-toe-diana-pasulka-2022"
+      ],
+      "related_entity_ids": [
+        "ent-is-diana-pasulka",
+        "ent-is-luis-elizondo",
+        "ent-is-ross-coulthart",
+        "ent-is-jeffrey-mishlove",
+        "ent-is-lex-fridman"
+      ],
+      "cross_domain_parallels": [
+        "Analytic idealism, conscious realism, and quantum foundations (12-consciousness-physics)",
+        "Navy electrogravitics and inertial mass reduction patents (03-ufo-crashes, 12-consciousness-physics)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-jeffrey-mishlove",
+      "name": "Dr. Jeffrey Mishlove",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "New Thinking Allowed Host"
+      ],
+      "origin_or_realm": "United States (Thinking Allowed PBS, 1986–2002; New Thinking Allowed YouTube, 2015–present)",
+      "role_and_alleged_intent": "Holder of the only doctoral diploma in 'parapsychology' from an accredited American university (UC Berkeley), preserving thousands of long-form scholarly interviews on consciousness, psi, NDEs, and UAPs.",
+      "detailed_profile": "Jeffrey Mishlove has spent nearly four decades curating the largest continuous audio-visual interview archive in consciousness studies and parapsychology. His original PBS series Thinking Allowed preserved irreplaceable 1980s–1990s interviews with remote-viewing pioneer Ingo Swann and Jacques Vallée, while its YouTube successor New Thinking Allowed (winner of the 2021 Bigelow Institute for Consciousness Studies grand prize essay) has produced over a thousand in-depth dialogues with Bruce Greyson, Dean Radin, Russell Targ, Bernardo Kastrup, and Rupert Sheldrake. Mishlove's scholarly, sympathetic interviewing style makes the archive an essential primary repository for post-materialist thought, though critics note it rarely hosts hardline skeptical challengers.",
+      "source_ids": [
+        "src-is-mishlove-ingo-swann-archival",
+        "src-is-mishlove-dean-radin",
+        "src-is-mishlove-russell-targ",
+        "src-is-mishlove-bruce-greyson",
+        "src-is-mishlove-bernardo-kastrup",
+        "src-is-mishlove-rupert-sheldrake",
+        "src-is-mishlove-jacques-vallee"
+      ],
+      "related_entity_ids": [
+        "ent-is-jacques-vallee",
+        "ent-is-curt-jaimungal"
+      ],
+      "cross_domain_parallels": [
+        "SRI/Stargate remote viewing oral history (02-remote-viewing)",
+        "Empirical parapsychology, NDE science, and morphic resonance (07-afterlife-nde, 12-consciousness-physics)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-john-greenewald",
+      "name": "John Greenewald Jr.",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "The Black Vault",
+        "@blackvaultcom"
+      ],
+      "origin_or_realm": "United States (The Black Vault FOIA archive, 1996–present)",
+      "role_and_alleged_intent": "Independent FOIA archivist and investigator dedicated to acquiring, indexing, and publishing millions of pages of declassified government records on UAPs, CIA programs, and defense agencies.",
+      "detailed_profile": "Starting as a teenager in 1996, John Greenewald Jr. built The Black Vault into the largest private online clearinghouse of declassified U.S. government documents obtained via the Freedom of Information Act (over 3 million pages). Through his YouTube channel (The Black Vault Originals) and real-time X releases (@blackvaultcom), Greenewald has repeatedly supplied documentary corrections to viral UAP narratives—clarifying distinctions between AAWSAP and AATIP, tracking Pentagon public-affairs denials and contradictions, and archiving Navy UAP video release correspondence. Operating as a document-first agnostic rather than an ideological debunker or credulous advocate, Greenewald models primary-source verification within the online UAP ecosystem.",
+      "source_ids": [
+        "src-is-black-vault-youtube",
+        "src-is-x-black-vault"
+      ],
+      "related_entity_ids": [
+        "ent-is-tyler-rogoway",
+        "ent-is-mick-west",
+        "ent-is-luis-elizondo",
+        "ent-is-afu-archive"
+      ],
+      "cross_domain_parallels": [
+        "Declassified CIA Stargate, Project Blue Book, and AATIP/AAWSAP records (02-remote-viewing, 03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-mick-west",
+      "name": "Mick West",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "@MickWest",
+        "Metabunk Founder"
+      ],
+      "origin_or_realm": "California, USA (Metabunk.org, 2011–present; X/Twitter @MickWest)",
+      "role_and_alleged_intent": "Former video-game programmer and forensic skeptic developing open-source 3D reconstruction tools to test prosaic optical, sensor, and parallax explanations for UAP videos.",
+      "detailed_profile": "Co-founder of game studio Neversoft turned full-time science communicator and debunker, Mick West founded the collaborative forum Metabunk (2011) and built custom 3D visualization software (Sitrec) to model camera geometry, gimbal rotation, glare, and parallax in Pentagon UAP videos such as GOFAST, GIMBAL, FLIR1, and the Chilean Navy IR sighting. Active on X (@MickWest) and in televised debates with pilots and journalists, West represents the most technically engaged wing of modern UAP skepticism. Critics—including Navy pilots like Ryan Graves—argue that his optical reconstructions sometimes discount multi-sensor radar context and eyewitness testimony that cannot be captured in brief compressed video clips.",
+      "source_ids": [
+        "src-is-x-mick-west",
+        "src-is-forum-metabunk",
+        "src-is-60-minutes-uap-2021"
+      ],
+      "related_entity_ids": [
+        "ent-is-david-fravor",
+        "ent-is-ryan-graves",
+        "ent-is-ross-coulthart",
+        "ent-is-john-greenewald"
+      ],
+      "cross_domain_parallels": [
+        "Prosaic sensor-artifact critiques of Pentagon UAP footage (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-justin-sledge",
+      "name": "Dr. Justin Sledge",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "ESOTERICA Channel"
+      ],
+      "origin_or_realm": "Detroit, Michigan, USA (ESOTERICA YouTube channel, 2020–present)",
+      "role_and_alleged_intent": "Scholar of philosophy and Western esotericism translating peer-reviewed academic research on Kabbalah, Hermeticism, alchemy, Gnosticism, and grimoire traditions for mass online audiences.",
+      "detailed_profile": "Dr. Justin Sledge launched the YouTube channel ESOTERICA in 2020 to provide rigorous, citation-backed historical lectures on Western esotericism—covering the Greek Magical Papyri, Solomonic grimoires, John Dee's Enochian diaries, Lurianic Kabbalah, Renaissance alchemy, and Gnostic cosmology. Alongside Filip Holm (Let's Talk Religion) and Earl Fontainelle (SHWEP), Sledge anchors an 'academic esoteric media' counter-wave that corrects New Age anachronisms, internet prison-planet distortions, and ungrounded occult folklore using primary philological and historical sources.",
+      "source_ids": [
+        "src-is-esoterica-sledge"
+      ],
+      "related_entity_ids": [
+        "ent-is-filip-holm",
+        "ent-is-earl-fontainelle"
+      ],
+      "cross_domain_parallels": [
+        "Hermeticism, Kabbalah, Enochian magic, and Gnostic philology (05-ancient-myth, 06-esotericism)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-afu-archive",
+      "name": "Archives for the Unexplained (AFU)",
+      "entity_type": "organization",
+      "aliases": [
+        "AFU Sweden"
+      ],
+      "origin_or_realm": "Norrköping, Sweden (founded 1973)",
+      "role_and_alleged_intent": "World's largest physical and digital archival repository dedicated to preserving books, periodicals, witness audio/video tapes, and personal research estates on UFOs, Forteana, and parapsychology.",
+      "detailed_profile": "Founded in Sweden in 1973 and led by archivist Clas Svahn and colleagues, Archives for the Unexplained (AFU) maintains miles of shelving across multiple climate-controlled facilities in Norrköping, housing tens of thousands of books, rare UFO newsletters, case files, magnetic audio/video recordings, and estates of major historical researchers. Alongside Internet Archive, CUFOS/NICAP online collections, and volunteer video preservationists like Eyes on Cinema, AFU combats magnetic-tape decay and digital link rot to keep primary 20th-century anomalous media accessible to historians and scientists.",
+      "source_ids": [
+        "src-is-afu-sweden-archive",
+        "src-is-archive-org-ufo",
+        "src-is-cufos-nicap-archives"
+      ],
+      "related_entity_ids": [
+        "ent-is-john-greenewald",
+        "ent-is-jacques-vallee"
+      ],
+      "cross_domain_parallels": [
+        "Historical UFO case preservation and Fortean bibliography (03-ufo-crashes, 06-esotericism)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-douglas-dean-johnson",
+      "name": "Douglas Dean Johnson",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "D. Dean Johnson",
+        "@ddeanjohnson",
+        "Mirador"
+      ],
+      "origin_or_realm": "United States (Mirador blog / X @ddeanjohnson, 2021–present)",
+      "role_and_alleged_intent": "Independent researcher and policy journalist specializing in verbatim statutory tracking of U.S. congressional UAP legislation and oversight committees.",
+      "detailed_profile": "Douglas Dean Johnson publishes Mirador (douglasjohnson.ghost.io) and posts detailed legislative breakdowns on X (@ddeanjohnson), becoming a go-to primary reference for journalists and researchers tracking exact NDAA UAP statutory language, the Schumer-Rounds UAP Disclosure Act (UAPDA), and AARO reporting mandates. Unlike rumor-driven social accounts, Johnson anchors his reporting in bill texts, Congressional Record citations, and confirmed committee staff actions.",
+      "source_ids": [
+        "src-is-r3-douglas-dean-johnson-mirador"
+      ],
+      "related_entity_ids": [
+        "ent-is-christopher-mellon",
+        "ent-is-matt-laslo",
+        "ent-is-john-greenewald"
+      ],
+      "cross_domain_parallels": [
+        "Congressional UAP Disclosure Act and NDAA oversight history (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-flint-dibble",
+      "name": "Dr. Flint Dibble",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Flint Dibble",
+        "@flintdibble"
+      ],
+      "origin_or_realm": "Cardiff University, Wales / YouTube & X public archaeology",
+      "role_and_alleged_intent": "Academic zooarchaeologist engaging mass podcast and YouTube audiences to defend empirical archaeological methodology against Ice Age lost-civilization theories.",
+      "detailed_profile": "Cardiff University archaeologist Dr. Flint Dibble rose to global public prominence through his April 16, 2024 four-and-a-half-hour debate with Graham Hancock on Joe Rogan Experience #2136. Presenting ice-core pollution data, domesticated plant genetics, and excavation records, Dibble argued that an advanced global Ice Age civilization would have left unmistakable material signatures. Through his YouTube channel (Archaeology with Flint Dibble) and X feed, he models direct academic participation in algorithmic media, even amid heated post-debate disputes with Hancock over specific verbal statistics.",
+      "source_ids": [
+        "src-is-r3-jre-2136-dibble-hancock",
+        "src-is-r3-flint-dibble-youtube"
+      ],
+      "related_entity_ids": [
+        "ent-is-joe-rogan",
+        "ent-is-r3-milo-rossi",
+        "ent-is-r3-jason-colavito"
+      ],
+      "cross_domain_parallels": [
+        "Younger Dryas, Göbekli Tepe, and lost-civilization archaeological debates (11-megaliths-anomalies, 05-ancient-myth)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-jason-colavito",
+      "name": "Jason Colavito",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "jasoncolavito.com"
+      ],
+      "origin_or_realm": "United States (jasoncolavito.com, 2001–present)",
+      "role_and_alleged_intent": "Independent historian and critic documenting the modern literary and occult origins of ancient-astronaut and pseudoarchaeological claims.",
+      "detailed_profile": "For over two decades, Jason Colavito has maintained one of the internet’s most comprehensive skeptical archives debunking ancient-astronaut television, fringe-history books, and viral megalith claims. Best known for The Cult of Alien Gods, Colavito demonstrated how core ancient-alien motifs were shaped by H.P. Lovecraft’s cosmic horror and 20th-century pulp magazines before being repackaged as literal prehistory in the 1960s and 1970s.",
+      "source_ids": [
+        "src-is-r3-jason-colavito-blog"
+      ],
+      "related_entity_ids": [
+        "ent-is-r3-flint-dibble",
+        "ent-is-r3-milo-rossi",
+        "ent-is-r3-billy-carson"
+      ],
+      "cross_domain_parallels": [
+        "Ancient-astronaut historiography and Lovecraftian mythos parallels (05-ancient-myth, 08-modern-lore, 11-megaliths-anomalies)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-milo-rossi",
+      "name": "Milo Rossi (Miniminuteman)",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Miniminuteman",
+        "@miniminuteman773"
+      ],
+      "origin_or_realm": "United States (YouTube & TikTok, 2021–present)",
+      "role_and_alleged_intent": "Gen-Z science communicator countering viral TikTok and streaming pseudoarchaeology through comedic, citation-backed \"Googledebunking\" videos.",
+      "detailed_profile": "Trained in environmental science and archaeology, Milo Rossi built a multi-million-follower audience on YouTube and TikTok under the moniker Miniminuteman. His multi-part critiques of Netflix’s Ancient Apocalypse and rapid-response takedowns of viral pyramid-scan, giant-skeleton, and Atlantis TikToks demonstrate how native internet storytelling can counter algorithmic fringe-history pipelines.",
+      "source_ids": [
+        "src-is-r3-miniminuteman-milo-rossi"
+      ],
+      "related_entity_ids": [
+        "ent-is-r3-flint-dibble",
+        "ent-is-r3-jason-colavito"
+      ],
+      "cross_domain_parallels": [
+        "Megalithic anomalies, Giza pyramid claims, and Atlantis lore (11-megaliths-anomalies, 08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-angela-puca",
+      "name": "Dr. Angela Puca",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Angela's Symposium",
+        "@drangelapuca"
+      ],
+      "origin_or_realm": "United Kingdom / Italy (University of Leeds PhD; YouTube, 2019–present)",
+      "role_and_alleged_intent": "Academic religious-studies scholar bridging university research on magic, shamanism, paganism, and Western esotericism with online audiences.",
+      "detailed_profile": "Dr. Angela Puca founded Angela’s Symposium on YouTube to make peer-reviewed scholarship on magic, witchcraft, indigenous and contemporary shamanism, and Western esotericism freely accessible. Alongside Dr. Justin Sledge (ESOTERICA), Filip Holm (Let’s Talk Religion), and Dr. Andrew Henry (Religion for Breakfast), Puca represents a major wave of credentialed religious-studies communicators challenging ahistorical New Age and pop-occult claims.",
+      "source_ids": [
+        "src-is-r3-angelas-symposium-puca"
+      ],
+      "related_entity_ids": [
+        "ent-is-justin-sledge",
+        "ent-is-filip-holm",
+        "ent-is-earl-fontainelle"
+      ],
+      "cross_domain_parallels": [
+        "Western esotericism, folk magic, and comparative shamanism (06-esotericism, 10-psychedelics-shamanism)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-billy-carson",
+      "name": "Billy Carson",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "4biddenknowledge",
+        "@ForbiddenKnowledge1"
+      ],
+      "origin_or_realm": "United States (4biddenknowledge YouTube/social media, 2014–present)",
+      "role_and_alleged_intent": "Media entrepreneur and influencer marketing ancient-astronaut, Anunnaki, and Hermetic lore across YouTube, podcasts, and streaming networks.",
+      "detailed_profile": "Billy Carson built 4biddenknowledge into a large alternative-history and esoteric media brand blending Zecharia Sitchin-style Anunnaki narratives, Emerald Tablets commentary, and self-help themes. In late 2024, Carson became the center of a major online fact-checking controversy after his October 18, 2024 debate with Christian apologist Wes Huff exposed severe errors in Carson’s claims about the \"Sinai Bible\" and Genesis copying the Enuma Elish word-for-word, followed by publicized cease-and-desist disputes.",
+      "source_ids": [
+        "src-is-r3-billy-carson-4biddenknowledge"
+      ],
+      "related_entity_ids": [
+        "ent-is-r3-jason-colavito",
+        "ent-is-r3-flint-dibble"
+      ],
+      "cross_domain_parallels": [
+        "Modern ancient-astronaut and Sumerian Anunnaki pop-lore (05-ancient-myth, 08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-kabamur-taygeta",
+      "name": "Kabamur Taygeta",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Michael Cox",
+        "@Kabamur",
+        "Family of Taygeta"
+      ],
+      "origin_or_realm": "United States (X @Kabamur, Telegram, familyoftaygeta.com, 2017–present)",
+      "role_and_alleged_intent": "Social-media channeling influencer broadcasting telepathic messages purportedly received by his mother Judith Lynn from Pleiadian beings of the Galactic Federation.",
+      "detailed_profile": "Operating under the persona Kabamur Taygeta (@Kabamur), Michael Cox runs one of X/Twitter’s largest modern channeling and starseed feeds, cross-linked to familyoftaygeta.com. Claiming to be the human incarnation of a 7th-density Pleiadian soul, Kabamur publishes daily commentary framing global news and UAP sightings around an impending ascension event called \"The Shift.\" Critics on Reddit and skeptical forums characterize the platform as unfalsifiable New Age millenarianism.",
+      "source_ids": [
+        "src-is-r3-kabamur-taygeta-x"
+      ],
+      "related_entity_ids": [
+        "ent-is-r3-billy-carson"
+      ],
+      "cross_domain_parallels": [
+        "Pleiadian channeling, Galactic Federation lore, and starseed subcultures (01-channeling, 08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-jay-stratton",
+      "name": "Jay Stratton",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Former UAPTF Director"
+      ],
+      "origin_or_realm": "U.S. Defense Intelligence Agency (DIA) / Pentagon UAP Task Force (UAPTF)",
+      "role_and_alleged_intent": "Former senior Pentagon intelligence official who led the UAP Task Force and stepped forward publicly in 2025 alleging firsthand observation of non-human craft and beings.",
+      "detailed_profile": "A veteran DIA intelligence officer holding a civilian rank equivalent to a two-star general, Jay Stratton helped establish AAWSAP/AATIP and directed the Pentagon’s Unidentified Aerial Phenomena Task Force (UAPTF) until 2022. In 2025—anchored by Dan Farah’s SXSW documentary The Age of Disclosure and subsequent broadcast interviews—Stratton publicly stated, \"I have seen with my own eyes, non-human craft and non-human beings,\" elevating UAP claims to the highest operational level yet while offering no publicly verifiable physical or documentary proof.",
+      "source_ids": [
+        "src-is-r3-jay-stratton-public-interviews",
+        "src-is-farah-age-of-disclosure-2025"
+      ],
+      "related_entity_ids": [
+        "ent-is-dan-farah",
+        "ent-is-luis-elizondo",
+        "ent-is-david-grusch",
+        "ent-is-christopher-mellon"
+      ],
+      "cross_domain_parallels": [
+        "AAWSAP, AATIP, UAPTF, and Legacy Program whistleblower claims (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-scu",
+      "name": "Scientific Coalition for UAP Studies (SCU)",
+      "entity_type": "organization",
+      "aliases": [
+        "SCU",
+        "exploreSCU.org"
+      ],
+      "origin_or_realm": "United States (501(c)(3) research organization, founded 2017)",
+      "role_and_alleged_intent": "Data-driven civilian think tank of scientists, engineers, and former military personnel applying quantitative forensics to UAP sensor, radar, and historical sighting datasets.",
+      "detailed_profile": "Co-led by Executive Board members including chemist/former MUFON research director Robert Powell and IT/systems analyst Rich Hoffman, the Scientific Coalition for UAP Studies (SCU) publishes technical white papers, statistical pattern studies (such as UAP activity near nuclear infrastructure), and annual conference proceedings. Its landmark forensic analyses of the 2004 USS Nimitz and 2013 Aguadilla, Puerto Rico cases are widely cited in UAP literature, while remaining actively debated by open-source forensic skeptics like Mick West.",
+      "source_ids": [
+        "src-is-r3-scu-explorescu"
+      ],
+      "related_entity_ids": [
+        "ent-is-mick-west",
+        "ent-is-garry-nolan",
+        "ent-is-david-fravor"
+      ],
+      "cross_domain_parallels": [
+        "Forensic UAP kinematics and nuclear-site incursion studies (03-ufo-crashes, 12-consciousness-physics)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-erik-hoel",
+      "name": "Dr. Erik Hoel",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "The Intrinsic Perspective"
+      ],
+      "origin_or_realm": "United States (Tufts University / The Intrinsic Perspective Substack, 2021–present)",
+      "role_and_alleged_intent": "Theoretical neuroscientist and essayist examining mathematical theories of consciousness, causal emergence, dreaming, and the limits of AI functionalism.",
+      "detailed_profile": "Dr. Erik Hoel, known academically for formalizing causal emergence and the Overfitted Brain Hypothesis of dreaming, writes the widely read Substack The Intrinsic Perspective. His essays bridge peer-reviewed consciousness science (including nuanced defenses of Integrated Information Theory amid the 2023 pseudoscience letter controversy) with accessible commentary on AI sentience, neuroscience history, and cultural epistemology.",
+      "source_ids": [
+        "src-is-r3-erik-hoel-intrinsic-perspective"
+      ],
+      "related_entity_ids": [
+        "ent-is-r3-scott-alexander",
+        "ent-is-curt-jaimungal"
+      ],
+      "cross_domain_parallels": [
+        "Integrated Information Theory, causal emergence, and consciousness physics (12-consciousness-physics)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-scott-alexander",
+      "name": "Scott Alexander",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Astral Codex Ten",
+        "Slate Star Codex"
+      ],
+      "origin_or_realm": "United States (Astral Codex Ten Substack, 2021–present)",
+      "role_and_alleged_intent": "Psychiatrist and flagship rationalist essayist synthesizing Bayesian epistemics, AI capability models, simulation arguments, and scientific book reviews.",
+      "detailed_profile": "Writing first as Slate Star Codex and since 2021 as Astral Codex Ten, psychiatrist Scott Alexander anchors the modern online rationalist Substack ecosystem. His essays—such as his widely cited breakdown of Janus’s \"Simulators\" theory of Large Language Models—shape how technologists, philosophers, and forecasters conceptualize non-human machine intelligence, simulation hypotheses, and epistemic calibration.",
+      "source_ids": [
+        "src-is-r3-scott-alexander-acx"
+      ],
+      "related_entity_ids": [
+        "ent-is-r3-erik-hoel",
+        "ent-is-r3-vitalik-buterin"
+      ],
+      "cross_domain_parallels": [
+        "AI ontology, simulation theory, and epistemic calibration (12-consciousness-physics, 08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-is-r3-vitalik-buterin",
+      "name": "Vitalik Buterin",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Ethereum Co-Founder",
+        "d/acc Author"
+      ],
+      "origin_or_realm": "Global / Ethereum ecosystem (vitalik.eth.limo essays)",
+      "role_and_alleged_intent": "Cryptographer and Ethereum co-founder advocating \"d/acc\" (defensive, decentralized accelerationism) to navigate superintelligent AI and civilizational risks without centralized authoritarianism.",
+      "detailed_profile": "Beyond co-founding Ethereum, Vitalik Buterin publishes influential long-form essays on vitalik.eth.limo addressing AI governance, cryptographic proof-of-humanity, longevity, and civilizational coordination. His November 2023 manifesto \"My techno-optimism\" coined d/acc—proposing that humanity deliberately accelerate defensive, decentralized technologies (bio-defense, cyber-defense, open verification) to counter catastrophic AI and geopolitical concentration risks.",
+      "source_ids": [
+        "src-is-r3-vitalik-buterin-dacc"
+      ],
+      "related_entity_ids": [
+        "ent-is-r3-scott-alexander"
+      ],
+      "cross_domain_parallels": [
+        "AI civilizational management and future-trajectory essays (12-consciousness-physics)"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-is-001",
+      "core_question": "other-civilizations",
+      "topic_cluster": "area51-lazar-reverse-engineering",
+      "claim_title": "Bob Lazar alleges nine non-human craft and Element 115 gravity propulsion at S-4",
+      "claim_text": "Across George Knapp's 1989 KLAS-TV investigative broadcasts, Art Bell's September 26, 1997 Coast to Coast AM interview, Jeremy Corbell's 2018 documentary, and Joe Rogan Experience #1315 (2019), Bob Lazar claimed he was hired at the S-4 facility near Papoose Lake (Area 51) to reverse-engineer one of nine disc-shaped craft of non-human origin powered by a stable isotope of Element 115 generating amplified gravity waves.",
+      "source_ids": [
+        "src-is-knapp-klas-lazar-1989",
+        "src-is-art-bell-bob-lazar-1997",
+        "src-is-corbell-bob-lazar-2018",
+        "src-is-jre-1315-lazar"
+      ],
+      "entity_ids": [
+        "ent-is-bob-lazar",
+        "ent-is-george-knapp",
+        "ent-is-art-bell",
+        "ent-is-jeremy-corbell",
+        "ent-is-joe-rogan"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "KLAS-TV (May & Nov 1989); Coast to Coast AM (1997-09-26); JRE #1315 (2019-06-20)",
+      "agrees_with_hints": [
+        "Crash-retrieval reverse-engineering lore (03-ufo-crashes)",
+        "David Grusch and UAP whistleblower claims of compartmentalized NHI craft (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Unverified MIT/Caltech academic credentials and unstable synthesized Moscovium-115 physics",
+        "AARO Historical Record Report (2024) finding no evidence of reverse-engineering programs"
+      ]
+    },
+    {
+      "id": "clm-is-002",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "art-bell-extradimensional-lore",
+      "claim_title": "Frantic Area 51 caller warns of extra-dimensional beings infiltrating government agencies",
+      "claim_text": "During Art Bell's September 11, 1997 Coast to Coast AM Area 51 open-lines broadcast, a panicked anonymous caller claiming to be a recently discharged employee warned that 'extra-dimensional beings'—not conventional extraterrestrials—had infiltrated military and government structures before the GE-1 satellite uplink unexpectedly dropped off the air.",
+      "source_ids": [
+        "src-is-art-bell-area51-caller-1997"
+      ],
+      "entity_ids": [
+        "ent-is-art-bell",
+        "ent-is-coast-to-coast-am"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Coast to Coast AM broadcast, September 11, 1997 (archived audio; sampled in Tool's 'Faaip de Oiad')",
+      "agrees_with_hints": [
+        "Interdimensional and ultraterrestrial UAP hypotheses (04-contact-abduction, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "April 1998 follow-up caller claiming the broadcast was a dramatic hoax",
+        "Broadcast engineering attribution of the GE-1 dropout to a routine satellite technical fault"
+      ]
+    },
+    {
+      "id": "clm-is-003",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "mels-hole-portal-folklore",
+      "claim_title": "Mel's Hole radio saga establishes modern bottomless-pit and federal-buyout folklore",
+      "claim_text": "Beginning February 24, 1997 and continuing through 2002 updates on Coast to Coast AM, pseudonymous caller Mel Waters described a bottomless pit near Ellensburg, Washington exhibiting anomalous acoustic, biological-resurrection, and beam-emission phenomena before alleging a secret federal land buyout and a second shaft in Nevada.",
+      "source_ids": [
+        "src-is-art-bell-mels-hole-1997"
+      ],
+      "entity_ids": [
+        "ent-is-art-bell",
+        "ent-is-coast-to-coast-am",
+        "ent-is-mels-hole"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Coast to Coast AM, Mel Waters calls (Feb 24, 1997; 2000; 2002)",
+      "agrees_with_hints": [
+        "Portal and high-strangeness hotspot motifs (08-modern-lore, 04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "Absence of Kittitas County property records for Mel Waters or geological evidence of a bottomless shaft"
+      ]
+    },
+    {
+      "id": "clm-is-004",
+      "core_question": "afterlife",
+      "topic_cluster": "malachi-martin-exorcism-nonphysical",
+      "claim_title": "Father Malachi Martin frames demonic possession as objective non-physical entity intrusion",
+      "claim_text": "Across his 1996–2000 Coast to Coast AM interviews with Art Bell, former Jesuit priest Malachi Martin asserted that genuine Catholic exorcisms confront autonomous, malevolent non-physical intelligences capable of physical manipulation and linked spiritual warfare to suppressed geopolitical warnings in the Third Secret of Fatima.",
+      "source_ids": [
+        "src-is-art-bell-malachi-martin-1996"
+      ],
+      "entity_ids": [
+        "ent-is-art-bell",
+        "ent-is-malachi-martin",
+        "ent-is-coast-to-coast-am"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Coast to Coast AM, Art Bell interviews with Father Malachi Martin (debut Oct 18, 1996 – 2000)",
+      "agrees_with_hints": [
+        "Traditional Christian and esoteric demonology frameworks (06-esotericism, 07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Psychiatric and neurological explanations of possession phenomena",
+        "Biographical disputes by Catholic historians regarding Martin's Vatican claims"
+      ]
+    },
+    {
+      "id": "clm-is-005",
+      "core_question": "earth-history",
+      "topic_cluster": "cydonia-mars-hyperdimensional",
+      "claim_title": "Richard Hoagland promotes Cydonia Mars ruins and 19.5-degree hyperdimensional physics on radio",
+      "claim_text": "In recurring 1993–2015 Coast to Coast AM broadcasts, Richard C. Hoagland argued that NASA Viking orbital images of Cydonia on Mars and Apollo lunar photographs reveal artificial monuments built by a lost solar-system civilization aligned with tetrahedral 19.5-degree 'hyperdimensional physics.'",
+      "source_ids": [
+        "src-is-art-bell-richard-hoagland"
+      ],
+      "entity_ids": [
+        "ent-is-art-bell",
+        "ent-is-coast-to-coast-am"
+      ],
+      "epistemic_category": "archaeological_anomaly",
+      "citation_reference": "Coast to Coast AM, Art Bell & Richard C. Hoagland broadcasts (1993–2015)",
+      "agrees_with_hints": [
+        "Remote viewing Mars ruins narratives (02-remote-viewing)",
+        "Lost planetary civilization speculation (11-megaliths-anomalies)"
+      ],
+      "contradicts_hints": [
+        "High-resolution Mars Global Surveyor, MRO, and ESA Mars Express imagery showing a natural eroded mesa",
+        "Mainstream planetary geology and physics rejecting tetrahedral hyperdimensional claims"
+      ]
+    },
+    {
+      "id": "clm-is-006",
+      "core_question": "civilization-management",
+      "topic_cluster": "lear-mj12-soul-collector-lore",
+      "claim_title": "John Lear's radio broadcasts synthesize MJ-12, Dulce Base, and lunar soul-collector mythos",
+      "claim_text": "Through 1992–2008 Coast to Coast AM interviews (including a 1998 roundtable with Bob Lazar), retired pilot John Lear popularized an expansive conspiracy cosmology alleging secret human-alien treaties, Majestic 12 oversight, subterranean facilities at Dulce, and an artificial 'soul collector' operating on the Moon.",
+      "source_ids": [
+        "src-is-art-bell-john-lear",
+        "src-is-art-bell-lazar-lear-1998"
+      ],
+      "entity_ids": [
+        "ent-is-art-bell",
+        "ent-is-coast-to-coast-am",
+        "ent-is-bob-lazar"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Coast to Coast AM, John Lear interviews (1992–2008) & Lazar-Lear Roundtable (Jan 15, 1998)",
+      "agrees_with_hints": [
+        "Modern prison-planet / soul-trap internet lore (08-modern-lore)",
+        "Dulce Base and MJ-12 counterintelligence folklore (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Historical documentation linking late-1980s Dulce/Bennewitz lore to AFOSI counterintelligence disinformation",
+        "Complete absence of physical or archival evidence for lunar soul-harvesting machinery"
+      ]
+    },
+    {
+      "id": "clm-is-007",
+      "core_question": "civilization-management",
+      "topic_cluster": "project-camelot-unvetted-lore",
+      "claim_title": "Project Camelot's 2006–2009 video interviews incubate unvetted Secret Space Program lore",
+      "claim_text": "Project Camelot's long-form YouTube interviews with Robert O. Dean, Clifford Stone, Henry Deacon (Arthur Neumann), and Pete Peterson disseminated sweeping claims of a 1964 NATO multi-species assessment, a 57-species crash-retrieval manual, Mars jump-rooms, and suppressed free-energy hardware without independent journalistic verification.",
+      "source_ids": [
+        "src-is-camelot-bob-dean",
+        "src-is-camelot-clifford-stone",
+        "src-is-camelot-henry-deacon",
+        "src-is-camelot-pete-peterson"
+      ],
+      "entity_ids": [
+        "ent-is-mick-west"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Project Camelot video interview series (2006–2009), projectcamelotportal.com",
+      "agrees_with_hints": [
+        "2010s Secret Space Program and Gaia-era esoteric lore (08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Military service records contradicting Clifford Stone's claimed special-operations retrieval role",
+        "Total absence of the purported 1964 NATO SHAPE Assessment or 57-species manual in declassified archives"
+      ]
+    },
+    {
+      "id": "clm-is-008",
+      "core_question": "civilization-management",
+      "topic_cluster": "nyt-2017-aatip-disclosure",
+      "claim_title": "2017 New York Times report confirms Pentagon UAP program and releases Navy FLIR videos",
+      "claim_text": "On December 16, 2017, The New York Times (Helene Cooper, Ralph Blumenthal, and Leslie Kean) revealed the Pentagon's $22 million Advanced Aerospace Threat Identification Program (AATIP), published Navy F/A-18 infrared encounter footage (FLIR1 and GIMBAL), and reported that contractor Bigelow Aerospace modified Las Vegas buildings to store alleged anomalous metal alloys.",
+      "source_ids": [
+        "src-is-nyt-aatip-2017"
+      ],
+      "entity_ids": [
+        "ent-is-leslie-kean",
+        "ent-is-ralph-blumenthal",
+        "ent-is-luis-elizondo",
+        "ent-is-david-fravor"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "The New York Times, 'Glowing Auras and Black Money', December 16, 2017",
+      "agrees_with_hints": [
+        "Pentagon 2020 official release of FLIR1, GIMBAL, and GOFAST videos (03-ufo-crashes)",
+        "Subsequent ODNI 2021 UAP Preliminary Assessment (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "FOIA journalism (The Black Vault, Basement Office) noting the $22M funded DIA's AAWSAP rather than AATIP directly"
+      ]
+    },
+    {
+      "id": "clm-is-009",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nimitz-tic-tac-pilot-testimony",
+      "claim_title": "Cmdr. David Fravor details the 2004 USS Nimitz Tic Tac encounter across mainstream broadcasts",
+      "claim_text": "In interviews on Joe Rogan Experience #1361 (2019), Lex Fridman #122 (2020), and CBS 60 Minutes (2021), retired Navy commander David Fravor testified that in November 2004 he and three other aviators visually tracked a wingless, white 40-foot Tic Tac craft off California that mirrored his F/A-18F's maneuvers, accelerated instantaneously without exhaust plumes, and reappeared seconds later at his classified CAP point 60 miles away.",
+      "source_ids": [
+        "src-is-jre-1361-fravor",
+        "src-is-lex-122-fravor",
+        "src-is-60-minutes-uap-2021"
+      ],
+      "entity_ids": [
+        "ent-is-david-fravor",
+        "ent-is-joe-rogan",
+        "ent-is-lex-fridman"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "JRE #1361 (2019-10-04); Lex Fridman #122 (2020-09-08); CBS 60 Minutes (2021-05-16)",
+      "agrees_with_hints": [
+        "USS Princeton SPY-1 radar operator corroboration and Alex Dietrich's 60 Minutes testimony (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Skeptical hypotheses invoking classified U.S. electronic-warfare spoofing or misjudged distance/scale"
+      ]
+    },
+    {
+      "id": "clm-is-010",
+      "core_question": "other-civilizations",
+      "topic_cluster": "east-coast-uap-aviation-safety",
+      "claim_title": "Ryan Graves reports near-daily East Coast UAP cube-in-sphere encounters in restricted airspace",
+      "claim_text": "On CBS 60 Minutes (2021), Lex Fridman Podcast #308 (2022), and via Americans for Safe Aerospace, former Navy F/A-18F pilot Ryan Graves reported that his squadron tracked UAPs—including dark cubes suspended inside clear spheres—almost daily off Virginia Beach in 2014–2015, operating stationary in hurricane-force winds and posing an acute flight-safety hazard.",
+      "source_ids": [
+        "src-is-60-minutes-uap-2021",
+        "src-is-lex-308-graves",
+        "src-is-x-ryan-graves",
+        "src-is-x-safe-aerospace"
+      ],
+      "entity_ids": [
+        "ent-is-ryan-graves",
+        "ent-is-lex-fridman"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "CBS 60 Minutes (2021-05-16); Lex Fridman #308 (2022-08-04); @Safe_Aerospace",
+      "agrees_with_hints": [
+        "2021 ODNI UAP report confirming 144 military encounters and 11 near-misses (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "The War Zone / Mick West hypotheses identifying cube-in-sphere shapes as radar-reflector balloons or adversarial drones"
+      ]
+    },
+    {
+      "id": "clm-is-011",
+      "core_question": "other-civilizations",
+      "topic_cluster": "grusch-crash-retrieval-whistleblower",
+      "claim_title": "David Grusch alleges multi-decade U.S. retrieval of intact non-human craft and biologics",
+      "claim_text": "In The Debrief (June 5, 2023), Ross Coulthart's NewsNation special 'We Are Not Alone,' JRE #2065, and American Alchemy, former NGA/NRO UAP Task Force official David Grusch testified that roughly 40 intelligence insiders briefed him on unacknowledged U.S. crash-retrieval and reverse-engineering programs holding intact non-human craft, 'non-human biologics,' and a craft originally recovered in Magenta, Italy in 1933.",
+      "source_ids": [
+        "src-is-debrief-grusch-2023",
+        "src-is-newsnation-grusch-2023",
+        "src-is-jre-2065-grusch",
+        "src-is-michels-david-grusch-2024"
+      ],
+      "entity_ids": [
+        "ent-is-david-grusch",
+        "ent-is-ross-coulthart",
+        "ent-is-leslie-kean",
+        "ent-is-ralph-blumenthal",
+        "ent-is-joe-rogan",
+        "ent-is-jesse-michels"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "The Debrief (2023-06-05); NewsNation (2023-06-11); JRE #2065 (2023-11-21)",
+      "agrees_with_hints": [
+        "Historical crash-retrieval literature including 1933 Italy and 1947 Roswell (03-ufo-crashes)",
+        "ICIG finding Grusch's retaliation complaint 'credible and urgent'"
+      ],
+      "contradicts_hints": [
+        "AARO Historical Record Report (March 2024) concluding no verifiable evidence of extraterrestrial craft or reverse-engineering",
+        "Secondhand nature of Grusch's public testimony without publicly released physical evidence"
+      ]
+    },
+    {
+      "id": "clm-is-012",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "grusch-holographic-interdimensional",
+      "claim_title": "Grusch suggests non-human intelligences may be higher-dimensional rather than purely extraterrestrial",
+      "claim_text": "During his June 2023 NewsNation interview and November 2023 JRE #2065 appearance, David Grusch emphasized that he prefers the term 'non-human intelligence' over 'extraterrestrial' because theoretical frameworks such as the holographic principle allow for higher-dimensional origins projecting into three-dimensional spacetime.",
+      "source_ids": [
+        "src-is-newsnation-grusch-2023",
+        "src-is-jre-2065-grusch"
+      ],
+      "entity_ids": [
+        "ent-is-david-grusch",
+        "ent-is-ross-coulthart",
+        "ent-is-joe-rogan"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "NewsNation 'We Are Not Alone' (2023-06-11); JRE #2065 (2023-11-21)",
+      "agrees_with_hints": [
+        "Jacques Vallée's interdimensional hypothesis (04-contact-abduction)",
+        "Higher-dimensional physics and holographic-principle models (12-consciousness-physics)"
+      ],
+      "contradicts_hints": [
+        "Strictly nuts-and-bolts interstellar craft hypotheses"
+      ]
+    },
+    {
+      "id": "clm-is-013",
+      "core_question": "other-civilizations",
+      "topic_cluster": "jake-barber-egg-uap-psionics",
+      "claim_title": "Jake Barber claims firsthand helicopter retrieval of an egg-shaped UAP and psionic summoning",
+      "claim_text": "In Ross Coulthart's January 18, 2025 NewsNation special 'Hunting UFOs,' former Air Force serviceman and helicopter contractor Jake Barber claimed he personally sling-loaded a smooth white 20-foot egg-shaped craft during a covert night retrieval, experienced an intense emotional/telepathic presence, and worked alongside 'psionic assets' capable of summoning UAPs through consciousness.",
+      "source_ids": [
+        "src-is-newsnation-jake-barber-2025"
+      ],
+      "entity_ids": [
+        "ent-is-jake-barber",
+        "ent-is-ross-coulthart"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "NewsNation Special: 'Hunting UFOs', January 18, 2025",
+      "agrees_with_hints": [
+        "CE-5 human-initiated contact protocols (04-contact-abduction)",
+        "1964 Socorro Lonnie Zamora egg-shaped craft sighting (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Forensic criticism of the unverified night-vision sling-load video lacking chain-of-custody metadata",
+        "Absence of controlled empirical proof for psionic craft summoning"
+      ]
+    },
+    {
+      "id": "clm-is-014",
+      "core_question": "civilization-management",
+      "topic_cluster": "immaculate-constellation-usap",
+      "claim_title": "Matthew Brown and Public Substack allege an unacknowledged 'Immaculate Constellation' UAP USAP",
+      "claim_text": "First published by Michael Shellenberger on Public Substack in October 2024 and expanded by self-identified author Matthew Brown across WEAPONIZED episodes #74–#76 (2025), the Immaculate Constellation report alleges an executive-branch USAP created around 2017 to quarantine high-resolution military UAP imagery (spheres, discs, triangles, boomerangs) from Congress and AARO.",
+      "source_ids": [
+        "src-is-public-substack-immaculate",
+        "src-is-weaponized-74-76-matthew-brown",
+        "src-is-weaponized-podcast"
+      ],
+      "entity_ids": [
+        "ent-is-matthew-brown",
+        "ent-is-immaculate-constellation",
+        "ent-is-george-knapp",
+        "ent-is-jeremy-corbell"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Public Substack (Oct 2024); WEAPONIZED #74–#76 (2025)",
+      "agrees_with_hints": [
+        "David Grusch's claims of executive-branch UAP compartmentation beyond congressional oversight (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Official DoD and AARO denials stating no record exists of any SAP or USAP named Immaculate Constellation"
+      ]
+    },
+    {
+      "id": "clm-is-015",
+      "core_question": "civilization-management",
+      "topic_cluster": "age-of-disclosure-80-year-coverup",
+      "claim_title": "The Age of Disclosure (2025) assembles 34 officials alleging an 80-year UAP technology arms race",
+      "claim_text": "Dan Farah's 2025 SXSW documentary The Age of Disclosure features 34 current and former U.S. military, intelligence, and congressional figures—including Marco Rubio, Kirsten Gillibrand, James Clapper, Jay Stratton, Luis Elizondo, Christopher Mellon, and Garry Nolan—asserting that an 80-year secrecy apparatus conceals a secret international race to reverse-engineer non-human craft.",
+      "source_ids": [
+        "src-is-farah-age-of-disclosure-2025"
+      ],
+      "entity_ids": [
+        "ent-is-dan-farah",
+        "ent-is-luis-elizondo",
+        "ent-is-christopher-mellon",
+        "ent-is-garry-nolan"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "The Age of Disclosure (dir. Dan Farah, SXSW premiere, March 2025)",
+      "agrees_with_hints": [
+        "Bipartisan UAP Disclosure Act legislative language (03-ufo-crashes)",
+        "James Fox's The Phenomenon (2020) and The Program (2024)"
+      ],
+      "contradicts_hints": [
+        "Critics noting the film presents institutional testimony rather than declassified physical artifacts or peer-reviewed proof"
+      ]
+    },
+    {
+      "id": "clm-is-016",
+      "core_question": "other-civilizations",
+      "topic_cluster": "james-fox-military-nuclear-cases",
+      "claim_title": "James Fox's documentary trilogy documents persistent UAP incursions over nuclear and defense sites",
+      "claim_text": "Across Out of the Blue (2003), I Know What I Saw (2009), The Phenomenon (2020), and The Program (2024), filmmaker James Fox compiled on-camera military and political testimony linking UAP activity to nuclear-missile shutdowns (Malmstrom AFB 1967), the 1964 Socorro landing, the 1997 Phoenix Lights, and modern congressional disclosure battles.",
+      "source_ids": [
+        "src-is-fox-out-of-the-blue-2003",
+        "src-is-fox-i-know-what-i-saw-2009",
+        "src-is-fox-the-phenomenon-2020",
+        "src-is-fox-the-program-2024"
+      ],
+      "entity_ids": [
+        "ent-is-james-fox",
+        "ent-is-christopher-mellon",
+        "ent-is-jacques-vallee"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Out of the Blue (2003); I Know What I Saw (2009); The Phenomenon (2020); The Program (2024)",
+      "agrees_with_hints": [
+        "Robert Hastings' UFOs and Nukes documentation (03-ufo-crashes)",
+        "CNN Larry King Live 2007–2008 military-witness specials"
+      ],
+      "contradicts_hints": [
+        "Skeptical analyses attributing Malmstrom missile faults to routine electromagnetic/maintenance failures"
+      ]
+    },
+    {
+      "id": "clm-is-017",
+      "core_question": "other-civilizations",
+      "topic_cluster": "varginha-brazil-moment-of-contact",
+      "claim_title": "Moment of Contact (2022) documents multi-witness reports of a 1996 Varginha creature capture",
+      "claim_text": "James Fox's 2022 documentary Moment of Contact interviews Brazilian eyewitnesses, hospital staff, and former military personnel alleging that a cigar-shaped craft crashed near Varginha, Brazil in January 1996, followed by the sighting of a brown, oily, red-eyed bipedal creature by three young women and a covert military-hospital recovery that allegedly caused the fatal infection of officer Marco Eli Chereze.",
+      "source_ids": [
+        "src-is-fox-moment-of-contact-2022"
+      ],
+      "entity_ids": [
+        "ent-is-james-fox"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Moment of Contact (dir. James Fox, 2022)",
+      "agrees_with_hints": [
+        "South American UAP crash and humanoid-encounter archives (03-ufo-crashes, 04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "Official Brazilian military inquiry attributing the sighting to a local mentally disabled man ('Mudinho') during a rainstorm and routine hospital transports"
+      ]
+    },
+    {
+      "id": "clm-is-018",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "ariel-school-telepathic-warning",
+      "claim_title": "Ariel Phenomenon (2022) records 62 Zimbabwe students' telepathic environmental warning from UAP beings",
+      "claim_text": "Randall Nickerson's 2022 documentary Ariel Phenomenon (alongside Netflix's 2023 Encounters) preserves 1994 BBC footage, Harvard psychiatrist John E. Mack's interviews, and adult follow-ups with former Ariel School students in Ruwa, Zimbabwe, who consistently recalled silvery craft landing near their playground and black-suited beings with large eyes telepathically communicating warnings about technological destruction of Earth's environment.",
+      "source_ids": [
+        "src-is-nickerson-ariel-phenomenon-2022",
+        "src-is-netflix-encounters-2023"
+      ],
+      "entity_ids": [
+        "ent-is-randall-nickerson"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Ariel Phenomenon (dir. Randall Nickerson, 2022); Netflix Encounters Ep. 2 (2023)",
+      "agrees_with_hints": [
+        "Ecological stewardship warnings in contactee and channeling literature (01-channeling, 04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "Skeptical hypotheses (Gideon Reid, Brian Dunning) proposing a traveling puppet troupe combined with childhood suggestibility and post-event media contamination"
+      ]
+    },
+    {
+      "id": "clm-is-019",
+      "core_question": "afterlife",
+      "topic_cluster": "surviving-death-empirical-afterlife",
+      "claim_title": "Netflix's Surviving Death (2021) brings clinical NDE and UVA reincarnation research to global audiences",
+      "claim_text": "Adapted from Leslie Kean's book, the 2021 six-part Netflix docuseries Surviving Death presents clinical near-death experience accounts alongside interviews with University of Virginia Division of Perceptual Studies researchers (Bruce Greyson, Jim Tucker), examining veridical out-of-body perception during cardiac arrest and young children's verified past-life memories.",
+      "source_ids": [
+        "src-is-kean-surviving-death-2021"
+      ],
+      "entity_ids": [
+        "ent-is-leslie-kean"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Surviving Death (Netflix 6-part docuseries, January 2021)",
+      "agrees_with_hints": [
+        "UVA DOPS empirical NDE and reincarnation case studies (07-afterlife-nde)",
+        "Bruce Greyson's New Thinking Allowed interviews"
+      ],
+      "contradicts_hints": [
+        "Neurobiological materialist explanations of NDEs (hypoxia, endorphin surge, temporal-lobe activity)",
+        "Skeptical critiques of the docuseries' physical-mediumship episodes"
+      ]
+    },
+    {
+      "id": "clm-is-020",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "third-eye-spies-sri-remote-viewing",
+      "claim_title": "Third Eye Spies (2019) documents CIA-funded SRI remote viewing as non-local perception",
+      "claim_text": "Physicist Russell Targ's 2019 documentary Third Eye Spies compiles archival footage and interviews with Hal Puthoff, Ingo Swann, Pat Price, and Joe McMoneagle to argue that two decades of CIA/DIA-funded SRI research (later Project Stargate) demonstrated statistically significant non-local perception across space and time.",
+      "source_ids": [
+        "src-is-targ-third-eye-spies-2019",
+        "src-is-mishlove-russell-targ",
+        "src-is-mishlove-ingo-swann-archival"
+      ],
+      "entity_ids": [
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Third Eye Spies (dir. Lance Mungia / Russell Targ, 2019); New Thinking Allowed archives",
+      "agrees_with_hints": [
+        "Declassified CIA Stargate CREST archives and Jessica Utts 1995 statistical review (02-remote-viewing)"
+      ],
+      "contradicts_hints": [
+        "Ray Hyman's 1995 AIR evaluation concluding remote viewing lacked actionable intelligence utility and replicable mechanism"
+      ]
+    },
+    {
+      "id": "clm-is-021",
+      "core_question": "time-travel-future",
+      "topic_cluster": "mcmoneagle-stargate-precognition",
+      "claim_title": "Joe McMoneagle details operational remote viewing and precognitive time perception on Shawn Ryan #95",
+      "claim_text": "In a six-hour 2024 interview on the Shawn Ryan Show (#95), Army Remote Viewer #001 Joe McMoneagle recounted declassified Project Stargate intelligence targets (such as the Soviet Typhoon-class submarine), described remote viewing as accessing information outside linear time, and recounted his own 1970 near-death experience as a catalyst for his psychic abilities.",
+      "source_ids": [
+        "src-is-shawn-ryan-95-mcmoneagle"
+      ],
+      "entity_ids": [
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Shawn Ryan Show #95: Joe McMoneagle (2024)",
+      "agrees_with_hints": [
+        "Project Stargate operational files and Monroe Institute Gateway Hemi-Sync correlations (02-remote-viewing)",
+        "NDE-induced psychic aftereffects (07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Skeptical critiques questioning post-hoc target matching and selective recall in retrospective Stargate accounts"
+      ]
+    },
+    {
+      "id": "clm-is-022",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "hellier-synchronicity-ultraterrestrial",
+      "claim_title": "Hellier (2019–2020) models high strangeness as an interactive synchronicity and folklore labyrinth",
+      "claim_text": "Greg and Dana Newkirk's independent docuseries Hellier documents a Kentucky investigation into alleged cave goblins that morphs into an exploration of John Keel's ultraterrestrial theory, Thelemic/Enochian ciphers, Pan archetypes, and real-time synchronicities—proposing that anomalous phenomena behave as a trickster intelligence responsive to the observer's psyche.",
+      "source_ids": [
+        "src-is-newkirk-hellier-2019"
+      ],
+      "entity_ids": [
+        "ent-is-jacques-vallee"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Hellier Seasons 1–2 (Planet Weird, 2019–2020)",
+      "agrees_with_hints": [
+        "John Keel's Mothman/ultraterrestrial paradigm and Jacques Vallée's control-system thesis (04-contact-abduction, 08-modern-lore)",
+        "Estes Method and modern ceremonial-magic synchronicity reports (06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Cognitive psychology explanations attributing synchronicity chains to apophenia and confirmation bias"
+      ]
+    },
+    {
+      "id": "clm-is-023",
+      "core_question": "earth-history",
+      "topic_cluster": "in-search-of-ancient-mysteries",
+      "claim_title": "In Search Of... (1977–1982) codifies the television template for lost civilizations and UAP mysteries",
+      "claim_text": "Hosted by Leonard Nimoy across 144 syndicated episodes from 1977 to 1982, In Search Of... introduced mainstream broadcast audiences to Atlantis, ancient astronauts, the Bermuda Triangle, psychic espionage, near-death experiences, and UFO abductions, establishing the recurring thematic canon of modern anomalous media.",
+      "source_ids": [
+        "src-is-nimoy-in-search-of-1977"
+      ],
+      "entity_ids": [
+        "ent-is-art-bell"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "In Search Of... (Alan Landsburg Productions, 1977–1982)",
+      "agrees_with_hints": [
+        "1970s ancient-astronaut and lost-civilization pop literature (05-ancient-myth, 11-megaliths-anomalies)"
+      ],
+      "contradicts_hints": [
+        "Mainstream archaeology and astronomy noting sensationalist framing of speculative hypotheses"
+      ]
+    },
+    {
+      "id": "clm-is-024",
+      "core_question": "earth-history",
+      "topic_cluster": "jre-younger-dryas-cataclysm",
+      "claim_title": "JRE #872, #1897 & #961 popularize the Younger Dryas impact and lost Ice Age civilization debate",
+      "claim_text": "Across multi-hour Joe Rogan Experience appearances (#872 in 2016, #1897 in 2022) and a heated 2017 debate with skeptic Michael Shermer (#961), Graham Hancock and Randall Carlson argued that a ~12,800 BP cometary impact triggered Younger Dryas meltwater pulses that wiped out an advanced Ice Age civilization whose survivors seeded megalithic sites like Göbekli Tepe.",
+      "source_ids": [
+        "src-is-jre-872-hancock-carlson",
+        "src-is-jre-961-hancock-carlson-shermer"
+      ],
+      "entity_ids": [
+        "ent-is-joe-rogan"
+      ],
+      "epistemic_category": "archaeological_anomaly",
+      "citation_reference": "JRE #872 (2016); JRE #961 (2017-05-16); JRE #1897 (2022)",
+      "agrees_with_hints": [
+        "Younger Dryas Impact Hypothesis geochemical markers (platinum/nanodiamond anomalies, 11-megaliths-anomalies)",
+        "Global flood-myth convergence (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Mainstream archaeological consensus finding no material artifacts of a lost Ice Age high-tech civilization",
+        "Geological disputes over the Younger Dryas Impact Hypothesis"
+      ]
+    },
+    {
+      "id": "clm-is-025",
+      "core_question": "other-civilizations",
+      "topic_cluster": "vallee-control-system-podcasts",
+      "claim_title": "Jacques Vallée presents UAPs as a multi-layered physical and symbolic control system on JRE and NTA",
+      "claim_text": "In Joe Rogan Experience #1574 (2020) and archival/modern interviews with Jeffrey Mishlove, computer scientist and ufologist Jacques Vallée rejected a simplistic extraterrestrial hypothesis, arguing that UAPs exhibit both tangible physical effects (including anomalous slag/isotopic samples from the 1945 Trinity case) and absurd, culturally adaptive symbolic displays consistent with an interdimensional 'control system.'",
+      "source_ids": [
+        "src-is-jre-1574-vallee-fox",
+        "src-is-mishlove-jacques-vallee",
+        "src-is-jacques-vallee-public-archives"
+      ],
+      "entity_ids": [
+        "ent-is-jacques-vallee",
+        "ent-is-james-fox",
+        "ent-is-joe-rogan",
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "JRE #1574 (2020-12-04); Thinking Allowed / New Thinking Allowed (1988–2023)",
+      "agrees_with_hints": [
+        "Passport to Magonia folklore parallels (04-contact-abduction, 05-ancient-myth)",
+        "Diana Pasulka's religious-studies framing of UAP contact"
+      ],
+      "contradicts_hints": [
+        "Purely nuts-and-bolts interstellar craft models",
+        "Investigative critiques questioning the historical reliability of the 1945 Trinity crash witnesses"
+      ]
+    },
+    {
+      "id": "clm-is-026",
+      "core_question": "human-history",
+      "topic_cluster": "pasulka-technological-religion",
+      "claim_title": "Diana Pasulka frames modern UAP culture as an emergent technological religion among aerospace elites",
+      "claim_text": "Across JRE #2091 (2024), Theories of Everything (2022), Danny Jones #188 (2023), and American Alchemy (2024 with Col. Karl Nell), religious-studies professor Diana Walsh Pasulka argued that elite aerospace scientists and Silicon Valley 'Invisible College' figures treat UAP encounters and 'downloads' in ways structurally identical to historical Catholic mysticism, angelic visitations, and relic veneration.",
+      "source_ids": [
+        "src-is-jre-2091-pasulka",
+        "src-is-toe-diana-pasulka-2022",
+        "src-is-danny-jones-188-pasulka",
+        "src-is-michels-karl-nell-pasulka-2024"
+      ],
+      "entity_ids": [
+        "ent-is-diana-pasulka",
+        "ent-is-joe-rogan",
+        "ent-is-curt-jaimungal",
+        "ent-is-jesse-michels"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "TOE (2022-05-19); Danny Jones #188 (June 2023); JRE #2091 (2024-01-24); American Alchemy (2024-12-19)",
+      "agrees_with_hints": [
+        "Comparative religion parallels between angels, levitating saints, and UAP contactees (04-contact-abduction, 05-ancient-myth)",
+        "Jacques Vallée's cultural-conditioning thesis"
+      ],
+      "contradicts_hints": [
+        "Strict secular national-security framing treating UAPs solely as adversarial aerospace hardware"
+      ]
+    },
+    {
+      "id": "clm-is-027",
+      "core_question": "other-civilizations",
+      "topic_cluster": "avi-loeb-oumuamua-galileo",
+      "claim_title": "Avi Loeb advocates empirical technosignature searches for interstellar objects on Lex Fridman #154",
+      "claim_text": "In Lex Fridman Podcast #154 (January 2021), Harvard astrophysicist Avi Loeb argued that the non-gravitational acceleration and extreme geometry of interstellar object 1I/'Oumuamua justify scientifically investigating artificial extraterrestrial probes (light sails) rather than dismissing technological hypotheses a priori.",
+      "source_ids": [
+        "src-is-lex-154-loeb"
+      ],
+      "entity_ids": [
+        "ent-is-lex-fridman"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Lex Fridman Podcast #154: Avi Loeb (2021-01-14)",
+      "agrees_with_hints": [
+        "SETI technosignature and Galileo Project observatory initiatives (03-ufo-crashes, 12-consciousness-physics)"
+      ],
+      "contradicts_hints": [
+        "Mainstream astrophysical models explaining 'Oumuamua's acceleration via outgassing of molecular hydrogen or nitrogen ice"
+      ]
+    },
+    {
+      "id": "clm-is-028",
+      "core_question": "other-civilizations",
+      "topic_cluster": "garry-nolan-metamaterials-mri",
+      "claim_title": "Garry Nolan reports anomalous isotopic ratios and caudate-putamen brain density in UAP experiencers",
+      "claim_text": "On Lex Fridman Podcast #262 (February 2022) and via his X threads (@garrypnolan), Stanford immunologist Garry Nolan discussed mass-spectrometry analyses of purported UAP metal fragments showing unusual isotopic ratios and MRI scans of roughly 100 military and civilian experiencers exhibiting heightened neural connectivity in the caudate-putamen region.",
+      "source_ids": [
+        "src-is-lex-262-nolan",
+        "src-is-x-garry-nolan"
+      ],
+      "entity_ids": [
+        "ent-is-garry-nolan",
+        "ent-is-lex-fridman"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "Lex Fridman Podcast #262: Garry Nolan (2022-02-12); @garrypnolan",
+      "agrees_with_hints": [
+        "Biomedical and Havana Syndrome-adjacent UAP injury reports (03-ufo-crashes, 04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "Lack of peer-reviewed proof that any tested metal fragments are non-terrestrial in origin",
+        "Need for controlled baseline neuroanatomical studies before linking caudate-putamen density to anomalous perception"
+      ]
+    },
+    {
+      "id": "clm-is-029",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "weinstein-puthoff-spacetime-metric",
+      "claim_title": "Hal Puthoff and Eric Weinstein debate spacetime-metric engineering and institutional physics stagnation",
+      "claim_text": "In American Alchemy's 'The Physics of UFOs' (February 2022), physicist Hal Puthoff outlined general-relativistic 'spacetime metric engineering' models (polarizable vacuum and warp metrics) for explaining UAP transmedium performance, while Eric Weinstein questioned whether classified black-budget breakthroughs had diverged from stalled academic fundamental physics.",
+      "source_ids": [
+        "src-is-michels-weinstein-puthoff-2022"
+      ],
+      "entity_ids": [
+        "ent-is-jesse-michels"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "American Alchemy: 'The Physics of UFOs' (2022-02-11)",
+      "agrees_with_hints": [
+        "DIA/AAWSAP Defense Intelligence Reference Documents (DIRDs) on traversable wormholes and metric engineering (03-ufo-crashes, 12-consciousness-physics)"
+      ],
+      "contradicts_hints": [
+        "Mainstream theoretical physics noting immense exotic-energy requirements and lack of experimental validation for warp metrics"
+      ]
+    },
+    {
+      "id": "clm-is-030",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "pais-effect-electrogravitics",
+      "claim_title": "Salvatore Pais and Townsend Brown media revivals spotlight vacuum-engineering and electrogravitics patents",
+      "claim_text": "In Curt Jaimungal's March 2022 Theories of Everything interview, Navy aerospace engineer Dr. Salvatore Pais defended his U.S. Navy patents (inertial mass reduction and high-frequency gravitational wave generation) via the 'Pais Effect' of extreme electromagnetic energy density—paralleling American Alchemy's 2024 documentary reviving 1950s Thomas Townsend Brown electrogravitics lore.",
+      "source_ids": [
+        "src-is-toe-salvatore-pais-2022",
+        "src-is-michels-townsend-brown-2024"
+      ],
+      "entity_ids": [
+        "ent-is-curt-jaimungal",
+        "ent-is-jesse-michels"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Theories of Everything (2022-03-29); American Alchemy Townsend Brown documentary (Oct 2024)",
+      "agrees_with_hints": [
+        "Breakaway propulsion and zero-point energy speculation (08-modern-lore, 12-consciousness-physics)"
+      ],
+      "contradicts_hints": [
+        "The War Zone FOIA releases revealing NAWCAD's $500k plasma compression tests failed to verify the Pais Effect",
+        "NASA/Tajmar vacuum-chamber tests attributing the Biefeld-Brown effect to ionic wind rather than antigravity"
+      ]
+    },
+    {
+      "id": "clm-is-031",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "kastrup-analytic-idealism-interviews",
+      "claim_title": "Bernardo Kastrup argues on TOE and New Thinking Allowed that universal consciousness is ontological bedrock",
+      "claim_text": "Across multi-hour interviews on Theories of Everything (2021) and New Thinking Allowed (2018–2024), philosopher and computer scientist Bernardo Kastrup presented analytic idealism: physical matter is the extrinsic appearance of mental processes inside universal consciousness ('Mind at Large'), individual minds are dissociated alters, and UAPs/psi may reflect boundary-dissolution phenomena.",
+      "source_ids": [
+        "src-is-toe-bernardo-kastrup-2021",
+        "src-is-mishlove-bernardo-kastrup"
+      ],
+      "entity_ids": [
+        "ent-is-curt-jaimungal",
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Theories of Everything (2021-02-19); New Thinking Allowed (2018–2024)",
+      "agrees_with_hints": [
+        "Advaita Vedanta, Hermetic mentalism, and Law of One consciousness-first cosmologies (01-channeling, 06-esotericism, 12-consciousness-physics)"
+      ],
+      "contradicts_hints": [
+        "Reductive physicalism and neurocomputational materialism"
+      ]
+    },
+    {
+      "id": "clm-is-032",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "hoffman-conscious-realism-interface",
+      "claim_title": "Donald Hoffman proposes spacetime is an evolved user interface hiding a network of conscious agents",
+      "claim_text": "On Theories of Everything (2020 & 2024) and Lex Fridman Podcast #293 (2022), cognitive scientist Donald Hoffman presented his Fitness-Beats-Truth theorem to argue that natural selection drove veridical perception to zero—rendering spacetime and physical objects a species-specific VR desktop overlying a fundamental mathematical network of interacting conscious agents.",
+      "source_ids": [
+        "src-is-toe-donald-hoffman-2020",
+        "src-is-lex-293-hoffman"
+      ],
+      "entity_ids": [
+        "ent-is-curt-jaimungal",
+        "ent-is-lex-fridman"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Theories of Everything (2020-07-31 & 2024-06-20); Lex Fridman #293 (2022-06-09)",
+      "agrees_with_hints": [
+        "Bernardo Kastrup's analytic idealism and Tom Campbell's My Big TOE (12-consciousness-physics)",
+        "Vedic Maya / illusion of material appearance (05-ancient-myth, 06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Scientific realism and evolutionary epistemology arguing sensory fidelity tracks objective physical structure"
+      ]
+    },
+    {
+      "id": "clm-is-033",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "campbell-my-big-toe-entropy",
+      "claim_title": "Thomas Campbell models reality on TOE as a consciousness-rendered virtual schoolhouse to reduce entropy",
+      "claim_text": "In his December 2020 Theories of Everything interview, former physicist and Monroe Institute collaborator Thomas Campbell outlined My Big TOE: physical reality is a probabilistic information-based virtual reality rendered by a Larger Consciousness System so individuated units of consciousness can evolve toward lower entropy (love) across successive incarnations.",
+      "source_ids": [
+        "src-is-toe-tom-campbell-2020"
+      ],
+      "entity_ids": [
+        "ent-is-curt-jaimungal"
+      ],
+      "epistemic_category": "esoteric_treatise",
+      "citation_reference": "Theories of Everything: Thomas Campbell (2020-12-23)",
+      "agrees_with_hints": [
+        "Robert Monroe's OBE/Gateway cosmology (02-remote-viewing)",
+        "Law of One Earth-as-schoolhouse and NDE life-review purpose frameworks (01-channeling, 07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Materialist cosmology and standard quantum mechanics interpretations rejecting conscious-observer rendering"
+      ]
+    },
+    {
+      "id": "clm-is-034",
+      "core_question": "afterlife",
+      "topic_cluster": "greyson-nde-nonlocal-mind",
+      "claim_title": "Bruce Greyson argues on New Thinking Allowed that NDEs challenge brain-production models of consciousness",
+      "claim_text": "Across his 2018–2024 New Thinking Allowed interviews with Jeffrey Mishlove, University of Virginia psychiatrist Dr. Bruce Greyson summarized nearly five decades of clinical near-death experience research—highlighting lucid, hyper-real consciousness, veridical perception during physiological compromise, and profound post-NDE personality transformations that strain purely neurochemical explanations.",
+      "source_ids": [
+        "src-is-mishlove-bruce-greyson"
+      ],
+      "entity_ids": [
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "New Thinking Allowed: Dr. Bruce Greyson interviews (2018–2024)",
+      "agrees_with_hints": [
+        "Surviving Death (2021) clinical NDE documentation (07-afterlife-nde)",
+        "Filter/transmission theory of brain-consciousness interaction (12-consciousness-physics)"
+      ],
+      "contradicts_hints": [
+        "Neurological models attributing NDEs to residual cortical gamma surges or anoxic hallucination"
+      ]
+    },
+    {
+      "id": "clm-is-035",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "radin-sheldrake-experimental-psi",
+      "claim_title": "Dean Radin and Rupert Sheldrake present experimental psi and morphic resonance on New Thinking Allowed",
+      "claim_text": "In recurring New Thinking Allowed interviews (2016–2024), IONS chief scientist Dean Radin reviewed meta-analyses of presentiment, ganzfeld telepathy, and double-slit observer experiments, while biologist Rupert Sheldrake proposed 'morphic resonance'—non-local collective memory fields governing biological form, animal telepathy, and habit transmission.",
+      "source_ids": [
+        "src-is-mishlove-dean-radin",
+        "src-is-mishlove-rupert-sheldrake"
+      ],
+      "entity_ids": [
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "empirical_parapsychology",
+      "citation_reference": "New Thinking Allowed: Dean Radin (2016–2024) & Rupert Sheldrake (2017–2024)",
+      "agrees_with_hints": [
+        "Akashic field and collective unconscious frameworks (06-esotericism, 12-consciousness-physics)"
+      ],
+      "contradicts_hints": [
+        "Mainstream physics and biology critiques citing replication failures, small effect sizes, and publication bias in psi meta-analyses"
+      ]
+    },
+    {
+      "id": "clm-is-036",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "bledsoe-orbs-spiritual-contact",
+      "claim_title": "Chris Bledsoe recounts recurring orb encounters and intelligence-agency interest on Danny Jones & Shawn Ryan",
+      "claim_text": "On the Danny Jones Podcast (2023) and Shawn Ryan Show #165 (2025), North Carolina experiencer Chris Bledsoe claimed a 2007 Cape Fear River encounter cured his Crohn's disease and initiated ongoing luminous orb visitations, visions of a feminine divine figure ('The Lady'), and sustained visits from CIA, NASA, and aerospace insiders investigating his experiences.",
+      "source_ids": [
+        "src-is-danny-jones-chris-bledsoe",
+        "src-is-shawn-ryan-165-bledsoe"
+      ],
+      "entity_ids": [
+        "ent-is-diana-pasulka"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Danny Jones Podcast (2023); Shawn Ryan Show #165 (2025)",
+      "agrees_with_hints": [
+        "Marian apparitions (Fatima/Zeitoun) and Diana Pasulka's religious-studies UAP parallels (04-contact-abduction, 05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Skeptical analyses identifying several of Bledsoe's night-sky orb videos as satellites, flares, or out-of-focus point lights"
+      ]
+    },
+    {
+      "id": "clm-is-037",
+      "core_question": "human-history",
+      "topic_cluster": "paleocontact-podcast-interpretations",
+      "claim_title": "Danny Jones podcast guests advance paleo-contact and revisionist mythic readings of world religions",
+      "claim_text": "Across popular 2023–2025 episodes of the Danny Jones Podcast, authors Paul Wallis and Jason Reza Jorjani proposed that biblical 'Elohim' narratives, Sumerian texts, and global religious traditions encode literal prehistoric contact with non-human or breakaway intelligences rather than purely symbolic mythology.",
+      "source_ids": [
+        "src-is-danny-jones-paul-wallis",
+        "src-is-danny-jones-248-jorjani"
+      ],
+      "entity_ids": [
+        "ent-is-justin-sledge"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Danny Jones Podcast: Paul Wallis (2023–2024) & Jason Reza Jorjani (#248, #295, #355)",
+      "agrees_with_hints": [
+        "Zecharia Sitchin and Mauro Biglino ancient-astronaut textual readings (05-ancient-myth, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Academic Semitic philology and comparative religion scholarship (ESOTERICA, Let's Talk Religion) rejecting literalist astronaut translations"
+      ]
+    },
+    {
+      "id": "clm-is-038",
+      "core_question": "civilization-management",
+      "topic_cluster": "greer-herrera-black-budget-claims",
+      "claim_title": "Shawn Ryan Show amplifies Steven Greer's black-budget claims and Michael Herrera's 2009 Indonesia UAP report",
+      "claim_text": "In 2023 Shawn Ryan Show episodes (#48, #65, #66), Disclosure Project founder Dr. Steven Greer alleged a rogue transnational shadow syndicate operates man-made antigravity reproduction vehicles, while former Marine Michael Herrera claimed his six-man unit encountered a 300-foot octagonal craft guarded by unmarked armed operators during 2009 humanitarian relief in Sumatra.",
+      "source_ids": [
+        "src-is-shawn-ryan-48-65-greer",
+        "src-is-shawn-ryan-66-herrera",
+        "src-is-greer-unacknowledged-2017",
+        "src-is-greer-ce5-2020"
+      ],
+      "entity_ids": [
+        "ent-is-steven-greer"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Shawn Ryan Show #48, #65 (Greer) & #66 (Herrera), 2023; Unacknowledged (2017)",
+      "agrees_with_hints": [
+        "Breakaway black-budget ARV (Alien Reproduction Vehicle) lore (03-ufo-crashes, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Denials by Herrera's former Marine squadmates stating no such octagonal craft encounter occurred",
+        "Criticism of Greer's unverified claims (such as the Atacama 'Sirius' skeleton later shown by DNA to be human)"
+      ]
+    },
+    {
+      "id": "clm-is-039",
+      "core_question": "civilization-management",
+      "topic_cluster": "specialist-uap-journalism-ecosystem",
+      "claim_title": "Specialist outlets (The Debrief, Liberation Times, The Hill, Ask a Pol) sustain daily UAP oversight coverage",
+      "claim_text": "Between 2020 and 2025, an independent specialist press ecosystem—including The Debrief, Christopher Sharp's Liberation Times, Marik von Rennenkampff's columns in The Hill, and Matt Laslo's congressional hallway archive Ask a Pol—maintained continuous reporting on NDAA UAP amendments, AARO leadership disputes, and Pentagon classification pushback even when legacy newsrooms moved on.",
+      "source_ids": [
+        "src-is-the-debrief-portal",
+        "src-is-liberation-times",
+        "src-is-the-hill-rennenkampff",
+        "src-is-ask-a-pol-laslo",
+        "src-is-new-yorker-lewis-kraus-2021"
+      ],
+      "entity_ids": [
+        "ent-is-matt-laslo",
+        "ent-is-christopher-mellon",
+        "ent-is-leslie-kean"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "The Debrief (2020–); Liberation Times (2021–); Ask a Pol (2023–); The New Yorker (May 2021)",
+      "agrees_with_hints": [
+        "Christopher Mellon's policy advocacy and congressional UAP hearing records (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Critiques that specialist disclosure outlets can function as echo chambers reliant on a small pool of anonymous sources"
+      ]
+    },
+    {
+      "id": "clm-is-040",
+      "core_question": "civilization-management",
+      "topic_cluster": "twz-drone-adversarial-counteranalysis",
+      "claim_title": "The War Zone advances adversarial drone and electronic-warfare explanations for military UAP swarms",
+      "claim_text": "Through extensive defense-aviation reporting since 2016, Tyler Rogoway and The War Zone (TWZ) documented how numerous military 'UAP' incidents—including 2019 Navy destroyer swarms off California and restricted-airspace incursions—align with foreign unmanned aerial systems (UAS), radar-reflector balloons, and electronic-warfare intelligence gathering rather than exotic non-human craft.",
+      "source_ids": [
+        "src-is-the-war-zone-twz"
+      ],
+      "entity_ids": [
+        "ent-is-tyler-rogoway",
+        "ent-is-john-greenewald"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "The War Zone (TWZ) UAP, UAS & NAWCAD FOIA investigative series (2016–present)",
+      "agrees_with_hints": [
+        "AARO and DoD assessments attributing a large share of UAP reports to foreign ISR drones and balloons (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Claims that all multi-sensor military UAP encounters represent non-human transmedium technology"
+      ]
+    },
+    {
+      "id": "clm-is-041",
+      "core_question": "civilization-management",
+      "topic_cluster": "black-vault-foia-corrections",
+      "claim_title": "The Black Vault's FOIA litigation repeatedly corrects viral UAP narratives with primary records",
+      "claim_text": "Across millions of declassified pages, YouTube breakdowns, and X threads (@blackvaultcom), John Greenewald Jr. demonstrated that FOIA records frequently complicate viral UAP media claims—such as clarifying the contractual scope of DIA's AAWSAP versus AATIP, exposing Pentagon public-affairs contradictions, and documenting the actual bureaucratic provenance of released UAP videos.",
+      "source_ids": [
+        "src-is-black-vault-youtube",
+        "src-is-x-black-vault"
+      ],
+      "entity_ids": [
+        "ent-is-john-greenewald"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "The Black Vault Originals YouTube & @blackvaultcom FOIA releases (2013–present)",
+      "agrees_with_hints": [
+        "Primary-source archival standards at AFU Sweden and Internet Archive"
+      ],
+      "contradicts_hints": [
+        "Uncritical repetition of insider anecdotes without documentary corroboration"
+      ]
+    },
+    {
+      "id": "clm-is-042",
+      "core_question": "civilization-management",
+      "topic_cluster": "metabunk-mick-west-forensic-debunking",
+      "claim_title": "Mick West and Metabunk model optical glare, parallax, and gimbal artifacts in Pentagon UAP videos",
+      "claim_text": "Using collaborative crowdsourced geometry and 3D Sitrec reconstructions on Metabunk (2011–present) and X (@MickWest), Mick West demonstrated that apparent anomalous motion in the Navy's GOFAST video can be explained by parallax over a slow-moving object and that the GIMBAL object's rotation matches infrared glare rotating with the ATFLIR pod's derotation mechanism.",
+      "source_ids": [
+        "src-is-forum-metabunk",
+        "src-is-x-mick-west"
+      ],
+      "entity_ids": [
+        "ent-is-mick-west"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Metabunk.org forensic threads & Sitrec 3D reconstructions (2017–present); @MickWest",
+      "agrees_with_hints": [
+        "NASA UAP Independent Study Team (2023) parallax calculation for GOFAST (03-ufo-crashes)",
+        "Steven Greenstreet's Basement Office skeptical audits"
+      ],
+      "contradicts_hints": [
+        "Pilot eyewitness accounts (Ryan Graves, David Fravor) emphasizing broader radar tracks and multi-witness visual context absent from short IR clips"
+      ]
+    },
+    {
+      "id": "clm-is-043",
+      "core_question": "civilization-management",
+      "topic_cluster": "basement-office-skinwalker-critique",
+      "claim_title": "The Basement Office scrutinizes the AAWSAP/Skinwalker Ranch roots of modern Pentagon UAP lore",
+      "claim_text": "In the New York Post video series The Basement Office (2019–present), journalist Steven Greenstreet pivoted from early UAP enthusiasm to investigative skepticism, arguing that the modern Pentagon disclosure narrative originated from a small circle of Skinwalker Ranch/BAASS paranormal enthusiasts (the 'AAWSAP cabal') rather than a broad intelligence consensus on extraterrestrial craft.",
+      "source_ids": [
+        "src-is-basement-office-nypost",
+        "src-is-showtime-ufo-2021"
+      ],
+      "entity_ids": [
+        "ent-is-luis-elizondo",
+        "ent-is-george-knapp"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "The Basement Office (New York Post, 2019–present); Showtime UFO (2021)",
+      "agrees_with_hints": [
+        "AARO's March 2024 report attributing modern crash-retrieval claims to circular reporting among a small group of insiders (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Statements by Senators Rubio and Gillibrand and 34 officials in The Age of Disclosure affirming independent classified testimony"
+      ]
+    },
+    {
+      "id": "clm-is-044",
+      "core_question": "human-history",
+      "topic_cluster": "academic-esoteric-media-wave",
+      "claim_title": "ESOTERICA, Let's Talk Religion, and SHWEP counter pop-occult myths with university-level scholarship",
+      "claim_text": "Dr. Justin Sledge (ESOTERICA), Filip Holm (Let's Talk Religion), and Earl Fontainelle (SHWEP) built a high-reach academic esoteric media ecosystem presenting peer-reviewed philology and historiography on Hermeticism, Kabbalah, Gnosticism, Sufism, Neoplatonism, and Western grimoires—directly rebutting anachronistic internet claims about ancient aliens, forged occult lineages, and ahistorical Archon lore.",
+      "source_ids": [
+        "src-is-esoterica-sledge",
+        "src-is-lets-talk-religion",
+        "src-is-shwep-fontainelle"
+      ],
+      "entity_ids": [
+        "ent-is-justin-sledge",
+        "ent-is-filip-holm",
+        "ent-is-earl-fontainelle"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "ESOTERICA (2020–); Let's Talk Religion (2018–); SHWEP (2017–)",
+      "agrees_with_hints": [
+        "Academic Western esotericism scholarship (Wouter Hanegraaff, Nicholas Goodrick-Clarke, 06-esotericism)",
+        "Nag Hammadi and ancient Near Eastern historical-critical studies (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Pop-occult social media conflating modern New Age or prison-planet lore with authentic ancient Gnostic texts"
+      ]
+    },
+    {
+      "id": "clm-is-045",
+      "core_question": "other-civilizations",
+      "topic_cluster": "independent-uap-documentary-youtube",
+      "claim_title": "Independent YouTube investigators (UAP Gerb, Eyes on Cinema, Point of Convergence) build niche research archives",
+      "claim_text": "Specialist YouTube channels such as UAP Gerb (defense-contractor and crash-retrieval deep dives), Eyes on Cinema (restored 1950s–1990s archival witness broadcasts), and Darren King's Point of Convergence (consciousness-centered UAP synthesis) have emerged as decentralized alternatives to legacy television documentaries.",
+      "source_ids": [
+        "src-is-uap-gerb-channel",
+        "src-is-eyes-on-cinema",
+        "src-is-point-of-convergence",
+        "src-is-good-trouble-show"
+      ],
+      "entity_ids": [
+        "ent-is-afu-archive"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "UAP Gerb (2023–); Eyes on Cinema @RealEOC (2014–); Point of Convergence (2020–)",
+      "agrees_with_hints": [
+        "Archival preservation efforts at AFU Sweden and CUFOS/NICAP"
+      ],
+      "contradicts_hints": [
+        "Risks of algorithmic echo chambers and unverified secondary syntheses on YouTube"
+      ]
+    },
+    {
+      "id": "clm-is-046",
+      "core_question": "civilization-management",
+      "topic_cluster": "x-twitter-disclosure-policy-debates",
+      "claim_title": "X/Twitter hosts real-time policy and evidentiary clashes between disclosure insiders and skeptics",
+      "claim_text": "Public X/Twitter accounts of former defense officials and journalists (Christopher Mellon, Luis Elizondo, Ross Coulthart, Ryan Graves, Garry Nolan) alongside FOIA archivists (John Greenewald), advocacy groups (UAP Disclosure Fund), and forensic skeptics (Mick West) function as the primary real-time arena for debating NDAA legislation, leaked imagery, and whistleblower credibility.",
+      "source_ids": [
+        "src-is-x-christopher-mellon",
+        "src-is-x-luis-elizondo",
+        "src-is-x-ross-coulthart",
+        "src-is-x-ryan-graves",
+        "src-is-x-garry-nolan",
+        "src-is-x-mick-west",
+        "src-is-x-black-vault",
+        "src-is-x-uap-disclosure-fund"
+      ],
+      "entity_ids": [
+        "ent-is-christopher-mellon",
+        "ent-is-luis-elizondo",
+        "ent-is-ross-coulthart",
+        "ent-is-ryan-graves",
+        "ent-is-garry-nolan",
+        "ent-is-mick-west",
+        "ent-is-john-greenewald"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "X/Twitter public threads & policy statements (2018–2025)",
+      "agrees_with_hints": [
+        "Rapid crowdsourced peer-review of leaked UAP footage and legislative drafts"
+      ],
+      "contradicts_hints": [
+        "Platform engagement incentives rewarding tribal polarization, premature hype, and ad-hominem disputes"
+      ]
+    },
+    {
+      "id": "clm-is-047",
+      "core_question": "other-civilizations",
+      "topic_cluster": "reddit-ufos-crowdsourced-wiki",
+      "claim_title": "r/UFOs, r/HighStrangeness, and r/aliens operate as crowdsourced UAP research hubs with varying rigor",
+      "claim_text": "Large Reddit communities—led by r/UFOs (with its curated disclosure timeline and sighting-triage wiki), r/HighStrangeness, and r/aliens—aggregate congressional hearings, FOIA dumps, and amateur skywatch videos in real time, exhibiting constant epistemic tension between rapid crowdsourced debunking and viral unverified speculation.",
+      "source_ids": [
+        "src-is-reddit-ufos-wiki",
+        "src-is-reddit-highstrangeness",
+        "src-is-reddit-aliens"
+      ],
+      "entity_ids": [
+        "ent-is-mick-west",
+        "ent-is-john-greenewald"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Reddit r/UFOs Wiki, r/HighStrangeness, r/aliens (2008–present)",
+      "agrees_with_hints": [
+        "Decentralized citizen-science OSINT tracking of aviation transponders and satellite passes"
+      ],
+      "contradicts_hints": [
+        "Recurrent viral hoaxes (e.g., CGI videos, Starlink trains, flares) briefly amplified before correction"
+      ]
+    },
+    {
+      "id": "clm-is-048",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "reddit-practitioner-psi-communities",
+      "claim_title": "r/remoteviewing, r/TheGatewayTapes, and r/AstralProjection systematize DIY consciousness protocols",
+      "claim_text": "Moderated practitioner communities on Reddit—r/remoteviewing (blind-target practice and Stargate archives), r/TheGatewayTapes (study guides for the 1983 CIA Wayne McDonnell Gateway report and Monroe Hemi-Sync audio), and r/AstralProjection (OBE induction logs)—translate once-classified or niche consciousness techniques into open-source self-experimentation wikis.",
+      "source_ids": [
+        "src-is-reddit-remoteviewing",
+        "src-is-reddit-gatewaytapes",
+        "src-is-reddit-astralprojection"
+      ],
+      "entity_ids": [
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "remote_viewing",
+      "citation_reference": "Reddit r/remoteviewing, r/TheGatewayTapes, r/AstralProjection community wikis (2010–present)",
+      "agrees_with_hints": [
+        "Monroe Institute Gateway Process and SRI CRV training manuals (02-remote-viewing)"
+      ],
+      "contradicts_hints": [
+        "Lack of double-blind clinical controls in self-reported OBE and Gateway experience logs"
+      ]
+    },
+    {
+      "id": "clm-is-049",
+      "core_question": "afterlife",
+      "topic_cluster": "online-afterlife-experiencer-divergence",
+      "claim_title": "Online afterlife and contact forums diverge sharply between positive unity models and bleak soul-trap lore",
+      "claim_text": "Moderated experiential hubs such as r/NDE, r/Experiencers, r/lawofone, and the Bring4th forum generally interpret near-death, contact, and channeled phenomena through benevolent spiritual evolution and Service-to-Others unity, whereas r/EscapingPrisonPlanet and the Cassiopaea forum reframe the same phenomena as hyperdimensional Archonic soul-traps and 'loosh' harvesting.",
+      "source_ids": [
+        "src-is-reddit-nde",
+        "src-is-reddit-experiencers",
+        "src-is-reddit-lawofone",
+        "src-is-forum-bring4th",
+        "src-is-reddit-escapingprisonplanet",
+        "src-is-forum-cassiopaea"
+      ],
+      "entity_ids": [
+        "ent-is-justin-sledge"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Reddit r/NDE, r/Experiencers, r/lawofone, r/EscapingPrisonPlanet; Bring4th & Cassiopaea forums",
+      "agrees_with_hints": [
+        "Law of One positive-evolution cosmology (01-channeling) vs. modern prison-planet syncretism (08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Internal contradiction between benevolent NDE life-review reports and adversarial white-light soul-trap doctrines"
+      ]
+    },
+    {
+      "id": "clm-is-050",
+      "core_question": "human-history",
+      "topic_cluster": "archival-preservation-open-repositories",
+      "claim_title": "AFU Sweden, Internet Archive, and CUFOS/NICAP preserve endangered 20th-century anomalous media",
+      "claim_text": "Physical and digital repositories including Sweden's Archives for the Unexplained (AFU), the Internet Archive's UFO and Esoteric collections, and CUFOS/NICAP online case libraries safeguard decades of decaying magnetic broadcast tapes, out-of-print occult treatises, and historical sighting reports against platform takedowns and institutional erasure.",
+      "source_ids": [
+        "src-is-afu-sweden-archive",
+        "src-is-archive-org-ufo",
+        "src-is-archive-org-esoteric",
+        "src-is-cufos-nicap-archives"
+      ],
+      "entity_ids": [
+        "ent-is-afu-archive",
+        "ent-is-john-greenewald"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "AFU Sweden (1973–); Internet Archive UFO & Esoteric collections (1996–); CUFOS/NICAP",
+      "agrees_with_hints": [
+        "Volunteer broadcast-tape preservation on Eyes on Cinema"
+      ],
+      "contradicts_hints": [
+        "Copyright restrictions and uncurated OCR errors occasionally limiting open digital archives"
+      ]
+    },
+    {
+      "id": "clm-is-r3-01",
+      "core_question": "civilization-management",
+      "topic_cluster": "congressional-uap-legislation-tracking",
+      "claim_title": "Douglas Dean Johnson documents bipartisan UAP Disclosure Act & NDAA statutory battles",
+      "claim_text": "On his Mirador blog and X feed (@ddeanjohnson), Douglas Dean Johnson documents how bipartisan Senate language in the 2023–2024 UAP Disclosure Act—explicitly defining \"non-human intelligence\" and \"technologies of unknown origin\" alongside eminent-domain provisions—was repeatedly narrowed in House-Senate NDAA conference negotiations.",
+      "source_ids": [
+        "src-is-r3-douglas-dean-johnson-mirador"
+      ],
+      "entity_ids": [
+        "ent-is-r3-douglas-dean-johnson",
+        "ent-is-christopher-mellon"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Mirador (douglasjohnson.ghost.io), 2023–2025 legislative analyses",
+      "agrees_with_hints": [
+        "Ask a Pol congressional hallway interviews on UAPDA stripping (09-interviews-social)",
+        "NDAA UAP oversight timeline (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Claims that legislative resistance solely proves hidden craft rather than defense-contractor IP or jurisdictional disputes"
+      ]
+    },
+    {
+      "id": "clm-is-r3-02",
+      "core_question": "other-civilizations",
+      "topic_cluster": "sphere-network-orb-hypothesis",
+      "claim_title": "Patrick Jackson proposes metallic UAP spheres form a 3-tier global defense grid causing poltergeist effects",
+      "claim_text": "Across viral X threads (@PatrickQJackson), Patrick Jackson hypothesizes that reported metallic orbs constitute an automated three-tier \"Sphere Network\" (high-altitude Type 1, relay Type 2, ground-level Type 3 probes) and claims Type 3 probes generate localized electromagnetic anomalies historically interpreted as poltergeist hauntings.",
+      "source_ids": [
+        "src-is-r3-patrick-jackson-sphere-network"
+      ],
+      "entity_ids": [
+        "ent-is-garry-nolan",
+        "ent-is-mick-west"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "X/Twitter @PatrickQJackson Sphere Network threads (2021–2025)",
+      "agrees_with_hints": [
+        "High-strangeness convergence of UAP orbs and poltergeist phenomena (04-contact-abduction, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Lack of peer-reviewed physical telemetry; Metabunk optical analyses attributing many orb videos to bokeh, insects, or balloons"
+      ]
+    },
+    {
+      "id": "clm-is-r3-03",
+      "core_question": "human-history",
+      "topic_cluster": "jre-2136-ice-age-civilization-debate",
+      "claim_title": "Flint Dibble argues ice-core metallurgy, crops, and shipwrecks refute an advanced Ice Age civilization",
+      "claim_text": "In Joe Rogan Experience #2136 (April 16, 2024), archaeologist Dr. Flint Dibble argued against Graham Hancock that an advanced global Ice Age civilization would have left atmospheric lead/copper signatures in Greenland ice cores, domesticated plant pollen, and durable archaeological strata—none of which appear prior to the Holocene.",
+      "source_ids": [
+        "src-is-r3-jre-2136-dibble-hancock",
+        "src-is-r3-flint-dibble-youtube"
+      ],
+      "entity_ids": [
+        "ent-is-r3-flint-dibble",
+        "ent-is-joe-rogan"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "The Joe Rogan Experience #2136 (2024-04-16)",
+      "agrees_with_hints": [
+        "Mainstream Holocene archaeology and Miniminuteman critiques (11-megaliths-anomalies)"
+      ],
+      "contradicts_hints": [
+        "Graham Hancock and Randall Carlson lost-Ice-Age-civilization thesis (JRE #872, #1897)"
+      ]
+    },
+    {
+      "id": "clm-is-r3-04",
+      "core_question": "human-history",
+      "topic_cluster": "ancient-astronaut-literary-genealogy",
+      "claim_title": "Jason Colavito traces modern ancient-astronaut tropes to H.P. Lovecraft and 20th-century pulp fiction",
+      "claim_text": "Through his blog (jasoncolavito.com) and The Cult of Alien Gods, Jason Colavito demonstrates that key motifs of modern ancient-astronaut media—extraterrestrial creator gods, ancient nuclear wars, and alien-built megaliths—originated in Theosophy, H.P. Lovecraft’s Cthulhu Mythos, and 1930s–1950s pulp magazines before being presented as literal history.",
+      "source_ids": [
+        "src-is-r3-jason-colavito-blog"
+      ],
+      "entity_ids": [
+        "ent-is-r3-jason-colavito"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "jasoncolavito.com essay archive & Ancient Aliens reviews (2001–2025)",
+      "agrees_with_hints": [
+        "Academic historiography of modern mythmaking (05-ancient-myth, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Literalist paleo-contact readings promoted on Ancient Aliens and 4biddenknowledge"
+      ]
+    },
+    {
+      "id": "clm-is-r3-05",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "academic-religious-studies-youtube",
+      "claim_title": "Academic religious-studies YouTube separates historical esotericism and shamanism from New Age anachronisms",
+      "claim_text": "Channels led by credentialed scholars—including Dr. Angela Puca (Angela’s Symposium) and Dr. Andrew Henry (Religion for Breakfast)—use primary historical texts and ethnographic fieldwork to distinguish ancient Mediterranean magic, Gnosticism, and indigenous shamanism from modern syncretic New Age narratives.",
+      "source_ids": [
+        "src-is-r3-angelas-symposium-puca",
+        "src-is-r3-religion-for-breakfast"
+      ],
+      "entity_ids": [
+        "ent-is-r3-angela-puca",
+        "ent-is-justin-sledge"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Angela's Symposium & Religion for Breakfast YouTube archives (2014–2025)",
+      "agrees_with_hints": [
+        "ESOTERICA, Let’s Talk Religion, and SHWEP philological scholarship (06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Ahistorical pop-occult, neo-Gnostic prison-planet, and commercialized core-shamanism claims"
+      ]
+    },
+    {
+      "id": "clm-is-r3-06",
+      "core_question": "human-history",
+      "topic_cluster": "billy-carson-manuscript-fact-check",
+      "claim_title": "October 2024 Wes Huff debate exposes manuscript errors in Billy Carson’s 4biddenknowledge claims",
+      "claim_text": "During an October 18, 2024 public debate with textual researcher Wes Huff, viral ancient-astronaut influencer Billy Carson’s assertions that a \"Sinai Bible\" denies the crucifixion and that Genesis quotes the Babylonian Enuma Elish word-for-word were refuted against actual Codex Sinaiticus and ancient Near Eastern manuscript evidence.",
+      "source_ids": [
+        "src-is-r3-billy-carson-4biddenknowledge"
+      ],
+      "entity_ids": [
+        "ent-is-r3-billy-carson",
+        "ent-is-r3-jason-colavito"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Billy Carson vs. Wes Huff debate (October 18, 2024) & academic reviews",
+      "agrees_with_hints": [
+        "Academic critiques of pop-Sumerian and paleo-contact pseudo-scholarship (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "4biddenknowledge claims of direct textual plagiarism from Anunnaki tablets"
+      ]
+    },
+    {
+      "id": "clm-is-r3-07",
+      "core_question": "time-travel-future",
+      "topic_cluster": "pleiadian-shift-social-channeling",
+      "claim_title": "Kabamur Taygeta disseminates Pleiadian \"Shift\" ascension prophecies across X/Twitter",
+      "claim_text": "Via @Kabamur and familyoftaygeta.com, Kabamur Taygeta publishes messages purportedly telepathically channeled by Judith Lynn from Pleiadian members of the Galactic Federation, claiming humanity approaches an imminent planetary ascension event (\"The Shift\") into 5D consciousness.",
+      "source_ids": [
+        "src-is-r3-kabamur-taygeta-x"
+      ],
+      "entity_ids": [
+        "ent-is-r3-kabamur-taygeta"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "familyoftaygeta.com & X @Kabamur archives (2017–2025)",
+      "agrees_with_hints": [
+        "Modern Pleiadian and Galactic Federation channeling subcultures (01-channeling, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Skeptical critiques of unfalsifiable ascension timelines and recurring prophecy failures"
+      ]
+    },
+    {
+      "id": "clm-is-r3-08",
+      "core_question": "other-civilizations",
+      "topic_cluster": "jay-stratton-firsthand-nhi-claim",
+      "claim_title": "Former UAPTF Director Jay Stratton publicly claims firsthand observation of non-human craft and beings",
+      "claim_text": "In the 2025 documentary The Age of Disclosure and accompanying broadcast interviews, former Pentagon UAP Task Force Director Jay Stratton broke silence to state publicly: \"I have seen with my own eyes, non-human craft and non-human beings,\" alleging a multi-decade Legacy Program.",
+      "source_ids": [
+        "src-is-r3-jay-stratton-public-interviews",
+        "src-is-farah-age-of-disclosure-2025"
+      ],
+      "entity_ids": [
+        "ent-is-r3-jay-stratton",
+        "ent-is-dan-farah"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "The Age of Disclosure (SXSW March 2025) & 2025 broadcast interviews",
+      "agrees_with_hints": [
+        "David Grusch and Luis Elizondo Legacy Program allegations (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "AARO Historical Record Report (March 2024) finding no empirical evidence of NHI craft or biologics"
+      ]
+    },
+    {
+      "id": "clm-is-r3-09",
+      "core_question": "other-civilizations",
+      "topic_cluster": "scu-quantitative-uap-forensics",
+      "claim_title": "SCU publishes quantitative kinematic and nuclear-site pattern studies of UAP incidents",
+      "claim_text": "The Scientific Coalition for UAP Studies (SCU), led by researchers including Robert Powell and Rich Hoffman, publishes technical forensic reports arguing that radar-visual cases such as 2004 USS Nimitz and 2013 Aguadilla exhibit anomalous accelerations and non-random clustering near nuclear weapons facilities.",
+      "source_ids": [
+        "src-is-r3-scu-explorescu"
+      ],
+      "entity_ids": [
+        "ent-is-r3-scu",
+        "ent-is-david-fravor"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "exploreSCU.org technical papers & annual conference archives (2017–2025)",
+      "agrees_with_hints": [
+        "Military pilot eyewitness accounts of anomalous kinematics (03-ufo-crashes)"
+      ],
+      "contradicts_hints": [
+        "Metabunk / Mick West optical parallax and wind-drift reconstructions of Aguadilla and Nimitz FLIR clips"
+      ]
+    },
+    {
+      "id": "clm-is-r3-10",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "essentia-analytic-idealism",
+      "claim_title": "Essentia Foundation advances Analytic Idealism as a parsimonious alternative to physicalism",
+      "claim_text": "Through essays and free video courses at essentiafoundation.org, Dr. Bernardo Kastrup argues that physicalism cannot bridge the hard problem of consciousness, proposing instead that individual living organisms are dissociated alters within a single universal experiential field.",
+      "source_ids": [
+        "src-is-r3-essentia-foundation-kastrup"
+      ],
+      "entity_ids": [
+        "ent-is-curt-jaimungal",
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "essentiafoundation.org Analytic Idealism essays & course (2020–2025)",
+      "agrees_with_hints": [
+        "Donald Hoffman’s conscious realism and post-materialist NDE filter models (12-consciousness-physics, 07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Mainstream physicalist neuroscience and reductive materialism"
+      ]
+    },
+    {
+      "id": "clm-is-r3-11",
+      "core_question": "time-travel-future",
+      "topic_cluster": "acx-llm-simulators-epistemics",
+      "claim_title": "Astral Codex Ten popularizes the \"Simulators\" model of base LLMs as non-agentic persona engines",
+      "claim_text": "In his widely cited Astral Codex Ten essay unpacking Janus’s \"Simulators\" framework, Scott Alexander argues that base Large Language Models are neither simple stochastic parrots nor unified human-like agents, but alien simulator engines capable of instantiating arbitrary characters, philosophies, and simulated worlds.",
+      "source_ids": [
+        "src-is-r3-scott-alexander-acx"
+      ],
+      "entity_ids": [
+        "ent-is-r3-scott-alexander"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Astral Codex Ten, \"Janus’ Simulators\" (astralcodexten.com)",
+      "agrees_with_hints": [
+        "Simulation-theory and synthetic-mind discussions across consciousness Substacks (12-consciousness-physics)"
+      ],
+      "contradicts_hints": [
+        "Anthropomorphic claims that current LLMs possess unified human-style subjective agency"
+      ]
+    },
+    {
+      "id": "clm-is-r3-12",
+      "core_question": "civilization-management",
+      "topic_cluster": "dacc-defensive-acceleration",
+      "claim_title": "Vitalik Buterin proposes d/acc (defensive, decentralized acceleration) as an AI-era civilizational strategy",
+      "claim_text": "In \"My techno-optimism\" (November 27, 2023), Vitalik Buterin argues against both centralized AI-pause authoritarianism and unrestrained e/acc acceleration, advocating d/acc—deliberately building decentralized bio-defense, cryptography, and open-verification technologies to preserve human agency.",
+      "source_ids": [
+        "src-is-r3-vitalik-buterin-dacc"
+      ],
+      "entity_ids": [
+        "ent-is-r3-vitalik-buterin"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "vitalik.eth.limo, \"My techno-optimism\" (2023-11-27)",
+      "agrees_with_hints": [
+        "Decentralized institutional resilience themes in Balaji Srinivasan and Zvi Mowshowitz essays"
+      ],
+      "contradicts_hints": [
+        "Centralized global compute-governance proposals and unbridled e/acc techno-accelerationism"
+      ]
+    },
+    {
+      "id": "clm-is-r3-13",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "tiktok-gateway-reality-shifting",
+      "claim_title": "Somer et al. (2021) link TikTok’s viral #RealityShifting and #GatewayTapes wave to immersive daydreaming",
+      "claim_text": "While billions of TikTok views frame #RealityShifting and the declassified 1983 Army/CIA Gateway Process report as techniques for shifting consciousness into alternate universes, clinical psychologists Eli Somer et al. (Current Psychology, 2021) analyze the subculture as an emergent online practice rooted in immersive/maladaptive daydreaming, dissociation, and lucid-dream induction.",
+      "source_ids": [
+        "src-is-r3-tiktok-gateway-reality-shifting"
+      ],
+      "entity_ids": [
+        "ent-is-r3-kabamur-taygeta"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Somer et al., Current Psychology (2021); TikTok #GatewayTapes / #ShiftTok wave (2020–2025)",
+      "agrees_with_hints": [
+        "Psychological dissociation and hypnagogic-state explanations of OBE/astral travel (02-remote-viewing, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Practitioner beliefs that Reality Shifting physically transports consciousness to real fictional multiverses"
+      ]
+    },
+    {
+      "id": "clm-is-r3-14",
+      "core_question": "afterlife",
+      "topic_cluster": "youtube-nde-testimonial-ecosystem",
+      "claim_title": "YouTube NDE creator channels scale self-reported afterlife narratives far beyond clinical verification",
+      "claim_text": "Cinematic YouTube channels such as Coming Home, Anthony Chene Production, Shaman Oaks, and The Other Side NDE have built massive global audiences for first-person afterlife and life-review testimonials, yet generally lack the medical-chart verification, prospective hospital controls, and peer review characteristic of clinical NDE studies.",
+      "source_ids": [
+        "src-is-r3-youtube-nde-ecosystem"
+      ],
+      "entity_ids": [
+        "ent-is-leslie-kean",
+        "ent-is-jeffrey-mishlove"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Coming Home, Anthony Chene Production, Shaman Oaks YouTube ecosystems (2016–2025)",
+      "agrees_with_hints": [
+        "Recurring phenomenological motifs in IANDS/NDERF and UVA DOPS NDE archives (07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Clinical methodology standards requiring verified cardiac arrest and prospective target protocols (e.g., AWARE II)"
+      ]
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-is-epistemic-verification-tiers",
+      "tradition_name": "Epistemic Verification Tiers of Modern UAP, Consciousness & Esoteric Media",
+      "source_ids": [
+        "src-is-black-vault-youtube",
+        "src-is-forum-metabunk",
+        "src-is-the-war-zone-twz",
+        "src-is-60-minutes-uap-2021",
+        "src-is-esoterica-sledge",
+        "src-is-reddit-ufos-wiki",
+        "src-is-art-bell-mels-hole-1997"
+      ],
+      "spacetime_framework": "Information-epistemic stratification mapping how claims travel across modern broadcast, podcast, investigative, and social-media ecosystems—from primary verifiable records down to viral unvetted folklore.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Tier 1 — Primary Records, FOIA Releases & Peer-Reviewed Philology",
+          "description": "Verifiable declassified government documents (The Black Vault, CUFOS/NICAP, AFU), reproducible optical/sensor forensics (Metabunk, TWZ), clinical empirical studies (UVA DOPS), and citation-backed historical scholarship (ESOTERICA, SHWEP, Let's Talk Religion).",
+          "comparable_to": [
+            "Academic historiography and peer-reviewed empirical parapsychology (06-esotericism, 07-afterlife-nde)"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Tier 2 — Multi-Sensor Military & Credentialed On-the-Record Testimony",
+          "description": "Named, verifiable military aviators, intelligence officials, and lawmakers speaking on the record in vetted broadcasts and documentaries (60 Minutes 2021, NYT 2017, The Debrief Grusch 2023, The Age of Disclosure 2025), where institutional identity is confirmed even when underlying classified evidence remains unreleased.",
+          "comparable_to": [
+            "Congressional hearing testimony and official pilot sighting logs (03-ufo-crashes)"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Tier 3 — Long-Form Technical & Investigative Synthesis",
+          "description": "Multi-hour podcast dialogues and investigative documentaries (TOE, New Thinking Allowed, Lex Fridman, American Alchemy, James Fox films) that probe theoretical physics, analytic idealism, and anomalous case histories with varying levels of critical pushback.",
+          "comparable_to": [
+            "Secondary comparative synthesis in consciousness studies (12-consciousness-physics)"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Tier 4 — Crowdsourced Wikis & Moderated Experiencer Ecosystems",
+          "description": "Community-maintained research hubs (r/UFOs, r/remoteviewing, r/TheGatewayTapes, r/Experiencers, r/NDE, Bring4th) blending high-signal archival curation and practical self-experimentation with subjective reports and fluctuating moderation rigor.",
+          "comparable_to": [
+            "Experiencer oral-history networks (04-contact-abduction)"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Tier 5 — Unvetted Insider Lore, Call-In Folklore & Viral Speculation",
+          "description": "High-engagement broadcast and social narratives lacking documentary corroboration (Mel's Hole, Frantic Area 51 Caller, Project Camelot, r/EscapingPrisonPlanet soul-trap memes), often mixing sincere folklore, creative hoaxes, and counterintelligence residues.",
+          "comparable_to": [
+            "Modern internet creepypasta and Secret Space Program syncretism (08-modern-lore)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-is-disclosure-nhi-ontology",
+      "tradition_name": "2017–2025 Disclosure Media NHI & Consciousness Convergence Model",
+      "source_ids": [
+        "src-is-nyt-aatip-2017",
+        "src-is-newsnation-grusch-2023",
+        "src-is-newsnation-jake-barber-2025",
+        "src-is-jre-1574-vallee-fox",
+        "src-is-jre-2091-pasulka",
+        "src-is-michels-weinstein-puthoff-2022"
+      ],
+      "spacetime_framework": "A five-stage ontological progression observed across 2017–2025 UAP interviews and documentaries, moving from conventional aerospace defense framing toward spacetime metric engineering, psionic interfaces, and emergent technological religion.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Aviation-Safety & Aerospace Hardware Layer",
+          "description": "Observable UAPs tracked on AESA radar and FLIR cameras in restricted military airspace (Fravor, Graves, 60 Minutes 2021), initially framed as potential foreign drones or unknown physical craft.",
+          "comparable_to": [
+            "Nuts-and-bolts military UAP reporting (03-ufo-crashes)"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Metric-Engineering & Reverse-Engineering Layer",
+          "description": "Alleged compartmentalized crash-retrieval programs (Grusch, Lazar, Immaculate Constellation) and speculative spacetime-metric or vacuum-engineering physics (Puthoff, Pais) accounting for transmedium, inertia-free flight.",
+          "comparable_to": [
+            "Breakaway propulsion and crash-retrieval lore (03-ufo-crashes, 12-consciousness-physics)"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Neurological & Psionic Interface Layer",
+          "description": "Consciousness-coupled UAP interactions reported in recent media—including Garry Nolan's caudate-putamen observations, Jake Barber's 'psionic assets,' Chris Bledsoe's orb summonings, and CE-5/Stargate overlaps.",
+          "comparable_to": [
+            "Remote viewing and human-initiated contact protocols (02-remote-viewing, 04-contact-abduction)"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Interdimensional & Holographic Control-System Layer",
+          "description": "Jacques Vallée's symbolic control system and David Grusch's holographic-principle framing, treating NHI as higher-dimensional intelligences projecting culturally tailored forms into 3D spacetime.",
+          "comparable_to": [
+            "Ultraterrestrial and multi-density cosmologies (01-channeling, 04-contact-abduction)"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Emergent Technological Religion Layer",
+          "description": "Diana Walsh Pasulka's ethnographic model observing how modern UAP media, Silicon Valley 'Invisible College' figures, and online disclosure communities generate new sacred myths, relics, and revelation narratives.",
+          "comparable_to": [
+            "Historical hierophanies and comparative mysticism (05-ancient-myth, 06-esotericism)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-is-consciousness-first-podcast-framework",
+      "tradition_name": "Long-Form Consciousness-First Dialogue Stack (TOE / New Thinking Allowed / Lex Fridman)",
+      "source_ids": [
+        "src-is-toe-bernardo-kastrup-2021",
+        "src-is-toe-donald-hoffman-2020",
+        "src-is-toe-tom-campbell-2020",
+        "src-is-lex-293-hoffman",
+        "src-is-mishlove-bruce-greyson",
+        "src-is-mishlove-dean-radin",
+        "src-is-mishlove-russell-targ"
+      ],
+      "spacetime_framework": "Post-materialist ontological stack repeatedly articulated across 2020–2025 technical podcasts, inverting physicalism by treating spacetime as a derivative perceptual interface generated within fundamental consciousness.",
+      "layers": [
+        {
+          "level": 1,
+          "name": "Spacetime Perceptual Interface (Desktop / VR Layer)",
+          "description": "Physical matter and linear spacetime interpreted not as ultimate reality, but as an evolved fitness-maximizing user interface (Hoffman) or probabilistic virtual rendering (Campbell).",
+          "comparable_to": [
+            "Vedic Maya and physical space/time illusion (01-channeling, 05-ancient-myth)"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Biological Filter & Dissociated Alter Layer",
+          "description": "The human brain and nervous system acting as a localized filter, receiver, or dissociated boundary within wider consciousness (Greyson, Kastrup) rather than the producer of awareness.",
+          "comparable_to": [
+            "Aldous Huxley reducing-valve and clinical NDE transmission models (07-afterlife-nde, 10-psychedelics-shamanism)"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Non-Local Psi & Information-Field Access Layer",
+          "description": "Experimental parapsychology, remote viewing, presentiment, and morphic resonance (Targ, Swann, Radin, Sheldrake) interpreted as direct informational access bypassing spacetime locality.",
+          "comparable_to": [
+            "SRI/Stargate non-local perception and Akashic field models (02-remote-viewing, 12-consciousness-physics)"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Post-Mortem & Transpersonal Continuity Layer",
+          "description": "Clinical NDEs and verified past-life memory cases (Greyson, Kean's Surviving Death) indicating continuity of individuated awareness beyond bodily dissolution.",
+          "comparable_to": [
+            "Bardo / interlife realms and Monroe Focus 27 (02-remote-viewing, 07-afterlife-nde)"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Mind at Large / Conscious Agent Network Layer",
+          "description": "Fundamental ontological ground—universal consciousness (Kastrup), interacting conscious agents (Hoffman), or Larger Consciousness System (Campbell)—from which all laws and experiences emerge.",
+          "comparable_to": [
+            "Intelligent Infinity / Logos and Neoplatonic One (01-channeling, 06-esotericism)"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-is-001",
+      "era_bucket": "modern-era",
+      "date_label": "1977–1982",
+      "sort_order": 1977,
+      "title": "In Search Of... (Leonard Nimoy) Pioneers Mainstream Anomalous Television",
+      "description": "Syndicated across 144 episodes hosted by Leonard Nimoy, In Search Of... establishes the enduring broadcast documentary template for ancient astronauts, lost civilizations, UFOs, psychic research, and afterlife mysteries.",
+      "tradition": "Broadcast Documentary Media",
+      "source_ids": [
+        "src-is-nimoy-in-search-of-1977"
+      ],
+      "entity_ids": [
+        "ent-is-art-bell"
+      ]
+    },
+    {
+      "id": "tl-is-002",
+      "era_bucket": "modern-era",
+      "date_label": "May–November 1989",
+      "sort_order": 1989,
+      "title": "George Knapp Breaks Bob Lazar & Area 51 / S-4 Story on KLAS-TV",
+      "description": "Las Vegas investigative reporter George Knapp airs silhouetted 'Dennis' interviews in May 1989 and Bob Lazar's on-camera reveal in November 1989, catapulting Area 51, S-4, and Element 115 reverse-engineering lore into global consciousness.",
+      "tradition": "Local Investigative Television",
+      "source_ids": [
+        "src-is-knapp-klas-lazar-1989"
+      ],
+      "entity_ids": [
+        "ent-is-george-knapp",
+        "ent-is-bob-lazar"
+      ]
+    },
+    {
+      "id": "tl-is-003",
+      "era_bucket": "modern-era",
+      "date_label": "1994–1997",
+      "sort_order": 1996,
+      "title": "Art Bell's Coast to Coast AM Reaches Peak Cultural Influence",
+      "description": "From his Pahrump, Nevada studio, Art Bell broadcasts landmark overnight episodes—Malachi Martin's exorcism series (1996), Mel's Hole (Feb 1997), the Frantic Area 51 Caller satellite blackout (Sep 11, 1997), and Bob Lazar's definitive radio interview (Sep 26, 1997)—while launching Dreamland (later hosted by Whitley Strieber).",
+      "tradition": "Overnight Talk Radio",
+      "source_ids": [
+        "src-is-art-bell-malachi-martin-1996",
+        "src-is-art-bell-mels-hole-1997",
+        "src-is-art-bell-area51-caller-1997",
+        "src-is-art-bell-bob-lazar-1997",
+        "src-is-strieber-dreamland"
+      ],
+      "entity_ids": [
+        "ent-is-art-bell",
+        "ent-is-coast-to-coast-am",
+        "ent-is-malachi-martin",
+        "ent-is-mels-hole",
+        "ent-is-bob-lazar"
+      ]
+    },
+    {
+      "id": "tl-is-004",
+      "era_bucket": "modern-era",
+      "date_label": "2003–2009",
+      "sort_order": 2003,
+      "title": "James Fox's Early Documentaries & CNN Larry King Live Military UFO Panels",
+      "description": "James Fox releases Out of the Blue (2003) and I Know What I Saw (2009) alongside high-profile CNN Larry King Live UFO specials featuring former Governor Fife Symington, Rendlesham witnesses, and skeptical panelists.",
+      "tradition": "Mainstream TV & Documentary Cinema",
+      "source_ids": [
+        "src-is-fox-out-of-the-blue-2003",
+        "src-is-fox-i-know-what-i-saw-2009",
+        "src-is-larry-king-live-ufo-specials"
+      ],
+      "entity_ids": [
+        "ent-is-james-fox"
+      ]
+    },
+    {
+      "id": "tl-is-005",
+      "era_bucket": "modern-era",
+      "date_label": "2006–2009",
+      "sort_order": 2006,
+      "title": "Project Camelot Launches Early YouTube-Era Unvetted Insider Video Interviews",
+      "description": "Kerry Cassidy and Bill Ryan publish long-form video testimonies with Robert O. Dean, Clifford Stone, Henry Deacon, and Pete Peterson, laying the narrative groundwork for 2010s Secret Space Program internet lore.",
+      "tradition": "Early Online Video Lore",
+      "source_ids": [
+        "src-is-camelot-bob-dean",
+        "src-is-camelot-clifford-stone",
+        "src-is-camelot-henry-deacon",
+        "src-is-camelot-pete-peterson"
+      ],
+      "entity_ids": [
+        "ent-is-mick-west"
+      ]
+    },
+    {
+      "id": "tl-is-006",
+      "era_bucket": "modern-era",
+      "date_label": "2011–2013",
+      "sort_order": 2011,
+      "title": "Launch of Metabunk Forensic Skepticism & The Black Vault Video FOIA Channel",
+      "description": "Mick West founds Metabunk (2011) for collaborative optical and forensic debunking while John Greenewald Jr. expands The Black Vault onto YouTube (2013), establishing documentary and technical verification counterweights online.",
+      "tradition": "FOIA Journalism & Forensic Skepticism",
+      "source_ids": [
+        "src-is-forum-metabunk",
+        "src-is-black-vault-youtube",
+        "src-is-x-black-vault"
+      ],
+      "entity_ids": [
+        "ent-is-mick-west",
+        "ent-is-john-greenewald"
+      ]
+    },
+    {
+      "id": "tl-is-007",
+      "era_bucket": "modern-era",
+      "date_label": "December 16, 2017",
+      "sort_order": 2017,
+      "title": "The New York Times Breaks Pentagon AATIP Story & Navy FLIR Videos",
+      "description": "Helene Cooper, Ralph Blumenthal, and Leslie Kean publish 'Glowing Auras and Black Money,' revealing the Pentagon's AATIP effort and Navy F/A-18 UAP encounters and triggering the modern mainstream disclosure era.",
+      "tradition": "Legacy Investigative Journalism",
+      "source_ids": [
+        "src-is-nyt-aatip-2017"
+      ],
+      "entity_ids": [
+        "ent-is-leslie-kean",
+        "ent-is-ralph-blumenthal",
+        "ent-is-luis-elizondo",
+        "ent-is-david-fravor"
+      ]
+    },
+    {
+      "id": "tl-is-008",
+      "era_bucket": "modern-era",
+      "date_label": "2017–2020",
+      "sort_order": 2018,
+      "title": "Academic Esoteric Media Wave & Third Eye Spies Remote-Viewing Revival",
+      "description": "SHWEP (2017), Let's Talk Religion (2018), and ESOTERICA (2020) bring peer-reviewed esotericism scholarship to millions, while Russell Targ's Third Eye Spies (2019) and Greg Newkirk's Hellier (2019) revive remote viewing and high-strangeness docuseries.",
+      "tradition": "Academic Esoteric Media & Independent Docuseries",
+      "source_ids": [
+        "src-is-shwep-fontainelle",
+        "src-is-lets-talk-religion",
+        "src-is-esoterica-sledge",
+        "src-is-targ-third-eye-spies-2019",
+        "src-is-newkirk-hellier-2019"
+      ],
+      "entity_ids": [
+        "ent-is-justin-sledge",
+        "ent-is-filip-holm",
+        "ent-is-earl-fontainelle"
+      ]
+    },
+    {
+      "id": "tl-is-009",
+      "era_bucket": "modern-era",
+      "date_label": "June–October 2019",
+      "sort_order": 2019,
+      "title": "Joe Rogan Experience #1315 (Lazar) & #1361 (Fravor) Mainstream UAP Podcasting",
+      "description": "Multi-hour JRE interviews with Bob Lazar (#1315) and USS Nimitz commander David Fravor (#1361) reach tens of millions of global listeners, establishing long-form video podcasts as the successor to Art Bell's overnight radio.",
+      "tradition": "Long-Form Video Podcasting",
+      "source_ids": [
+        "src-is-jre-1315-lazar",
+        "src-is-jre-1361-fravor"
+      ],
+      "entity_ids": [
+        "ent-is-joe-rogan",
+        "ent-is-bob-lazar",
+        "ent-is-david-fravor",
+        "ent-is-jeremy-corbell"
+      ]
+    },
+    {
+      "id": "tl-is-010",
+      "era_bucket": "modern-era",
+      "date_label": "2020",
+      "sort_order": 2020,
+      "title": "The Phenomenon (James Fox), Theories of Everything Launch & Lex Fridman #122",
+      "description": "James Fox releases The Phenomenon (paired with JRE #1574 with Jacques Vallée), Lex Fridman interviews David Fravor (#122), and Curt Jaimungal launches Theories of Everything with Donald Hoffman and Thomas Campbell.",
+      "tradition": "Documentary & Consciousness-Physics Podcasting",
+      "source_ids": [
+        "src-is-fox-the-phenomenon-2020",
+        "src-is-jre-1574-vallee-fox",
+        "src-is-lex-122-fravor",
+        "src-is-toe-donald-hoffman-2020",
+        "src-is-toe-tom-campbell-2020"
+      ],
+      "entity_ids": [
+        "ent-is-james-fox",
+        "ent-is-jacques-vallee",
+        "ent-is-curt-jaimungal",
+        "ent-is-lex-fridman",
+        "ent-is-david-fravor"
+      ]
+    },
+    {
+      "id": "tl-is-011",
+      "era_bucket": "modern-era",
+      "date_label": "January 2021",
+      "sort_order": 2021.01,
+      "title": "Netflix Releases Surviving Death Based on Leslie Kean's Afterlife Reporting",
+      "description": "The six-part streaming docuseries brings clinical near-death experience accounts and UVA Division of Perceptual Studies reincarnation research to a worldwide mainstream audience.",
+      "tradition": "Streaming Parapsychology Docuseries",
+      "source_ids": [
+        "src-is-kean-surviving-death-2021"
+      ],
+      "entity_ids": [
+        "ent-is-leslie-kean"
+      ]
+    },
+    {
+      "id": "tl-is-012",
+      "era_bucket": "modern-era",
+      "date_label": "May 16, 2021",
+      "sort_order": 2021.05,
+      "title": "CBS 60 Minutes Airs Watershed UAP Special Ahead of ODNI Report",
+      "description": "Bill Whitaker interviews Navy aviators David Fravor, Alex Dietrich, and Ryan Graves alongside Luis Elizondo, Christopher Mellon, and Senator Marco Rubio, normalizing UAPs as an aviation-safety and national-security story—accompanied by Gideon Lewis-Kraus's New Yorker feature.",
+      "tradition": "Network Broadcast Journalism",
+      "source_ids": [
+        "src-is-60-minutes-uap-2021",
+        "src-is-new-yorker-lewis-kraus-2021"
+      ],
+      "entity_ids": [
+        "ent-is-david-fravor",
+        "ent-is-ryan-graves",
+        "ent-is-luis-elizondo",
+        "ent-is-christopher-mellon"
+      ]
+    },
+    {
+      "id": "tl-is-013",
+      "era_bucket": "modern-era",
+      "date_label": "2022",
+      "sort_order": 2022,
+      "title": "Ariel Phenomenon, Moment of Contact & Technical Podcast Surge (Nolan, Pais, Hoffman, Graves)",
+      "description": "Feature documentaries Ariel Phenomenon and Moment of Contact debut alongside landmark technical podcasts: American Alchemy (Weinstein/Puthoff), Lex Fridman #262 (Garry Nolan), #293 (Donald Hoffman), and #308 (Ryan Graves), and TOE's interview with Navy patent author Salvatore Pais.",
+      "tradition": "Documentary & STEM Podcast Synthesis",
+      "source_ids": [
+        "src-is-nickerson-ariel-phenomenon-2022",
+        "src-is-fox-moment-of-contact-2022",
+        "src-is-michels-weinstein-puthoff-2022",
+        "src-is-lex-262-nolan",
+        "src-is-lex-293-hoffman",
+        "src-is-lex-308-graves",
+        "src-is-toe-salvatore-pais-2022"
+      ],
+      "entity_ids": [
+        "ent-is-randall-nickerson",
+        "ent-is-james-fox",
+        "ent-is-garry-nolan",
+        "ent-is-ryan-graves",
+        "ent-is-curt-jaimungal",
+        "ent-is-lex-fridman",
+        "ent-is-jesse-michels"
+      ]
+    },
+    {
+      "id": "tl-is-014",
+      "era_bucket": "modern-era",
+      "date_label": "June 5–11, 2023",
+      "sort_order": 2023.06,
+      "title": "The Debrief & NewsNation Break David Grusch's Crash-Retrieval Allegations",
+      "description": "Leslie Kean and Ralph Blumenthal publish Grusch's claims in The Debrief while Ross Coulthart airs 'We Are Not Alone' on NewsNation, igniting congressional hearings and global debate over alleged non-human craft and biologics.",
+      "tradition": "Investigative Whistleblower Media",
+      "source_ids": [
+        "src-is-debrief-grusch-2023",
+        "src-is-newsnation-grusch-2023"
+      ],
+      "entity_ids": [
+        "ent-is-david-grusch",
+        "ent-is-ross-coulthart",
+        "ent-is-leslie-kean",
+        "ent-is-ralph-blumenthal"
+      ]
+    },
+    {
+      "id": "tl-is-015",
+      "era_bucket": "modern-era",
+      "date_label": "November 2023 – early 2024",
+      "sort_order": 2023.11,
+      "title": "Podcast Wave Expands Disclosure & Psi Reach (JRE Grusch/Pasulka & Shawn Ryan McMoneagle)",
+      "description": "David Grusch (JRE #2065), Diana Walsh Pasulka (JRE #2091), and Project Stargate Remote Viewer #001 Joe McMoneagle (Shawn Ryan #95) bring crash-retrieval, religious-studies, and CIA remote-viewing narratives to massive podcast audiences.",
+      "tradition": "Long-Form Video Podcasting",
+      "source_ids": [
+        "src-is-jre-2065-grusch",
+        "src-is-jre-2091-pasulka",
+        "src-is-shawn-ryan-95-mcmoneagle"
+      ],
+      "entity_ids": [
+        "ent-is-david-grusch",
+        "ent-is-diana-pasulka",
+        "ent-is-joe-rogan"
+      ]
+    },
+    {
+      "id": "tl-is-016",
+      "era_bucket": "modern-era",
+      "date_label": "October–December 2024",
+      "sort_order": 2024.1,
+      "title": "Public Substack Publishes 'Immaculate Constellation'; James Fox Releases The Program",
+      "description": "Michael Shellenberger reports on the alleged Immaculate Constellation UAP USAP ahead of November 2024 congressional hearings, while James Fox releases The Program and American Alchemy pairs Col. Karl Nell with Diana Pasulka.",
+      "tradition": "Substack Investigative Media & Documentary Cinema",
+      "source_ids": [
+        "src-is-public-substack-immaculate",
+        "src-is-fox-the-program-2024",
+        "src-is-michels-karl-nell-pasulka-2024"
+      ],
+      "entity_ids": [
+        "ent-is-immaculate-constellation",
+        "ent-is-james-fox",
+        "ent-is-diana-pasulka",
+        "ent-is-jesse-michels"
+      ]
+    },
+    {
+      "id": "tl-is-017",
+      "era_bucket": "modern-era",
+      "date_label": "January 18, 2025",
+      "sort_order": 2025.01,
+      "title": "NewsNation Airs Jake Barber Interview Introducing Egg-Shaped UAP Retrieval & Psionic Assets",
+      "description": "Ross Coulthart's NewsNation special 'Hunting UFOs' presents former helicopter contractor Jake Barber's firsthand claim of retrieving an egg-shaped UAP and working with consciousness-based 'psionic assets,' merging crash-retrieval and psi narratives on broadcast TV.",
+      "tradition": "Broadcast Investigative Special",
+      "source_ids": [
+        "src-is-newsnation-jake-barber-2025"
+      ],
+      "entity_ids": [
+        "ent-is-jake-barber",
+        "ent-is-ross-coulthart"
+      ]
+    },
+    {
+      "id": "tl-is-018",
+      "era_bucket": "modern-era",
+      "date_label": "March–May 2025",
+      "sort_order": 2025.03,
+      "title": "The Age of Disclosure Premieres at SXSW & Matthew Brown Appears on WEAPONIZED #74–#76",
+      "description": "Dan Farah's documentary featuring 34 senior U.S. officials premieres at SXSW to mainstream press coverage, followed by former DoD/State official Matthew Brown identifying himself on WEAPONIZED as the author of the Immaculate Constellation report.",
+      "tradition": "Festival Documentary & Investigative Podcast",
+      "source_ids": [
+        "src-is-farah-age-of-disclosure-2025",
+        "src-is-weaponized-74-76-matthew-brown"
+      ],
+      "entity_ids": [
+        "ent-is-dan-farah",
+        "ent-is-matthew-brown",
+        "ent-is-immaculate-constellation",
+        "ent-is-george-knapp",
+        "ent-is-jeremy-corbell"
+      ]
+    },
+    {
+      "id": "tl-is-r3-01",
+      "era_bucket": "modern-era",
+      "date_label": "2017–2020",
+      "sort_order": 2017.5,
+      "title": "Founding of SCU, APEC Propulsion Forum & Expansion of Academic Religious-Studies YouTube",
+      "description": "The Scientific Coalition for UAP Studies (2017) and Tim Ventura’s APEC (2020) formalize civilian technical UAP/propulsion analysis, while Dr. Andrew Henry (Religion for Breakfast) and Dr. Angela Puca (Angela’s Symposium, 2019) expand peer-reviewed religious-studies and esotericism scholarship on YouTube.",
+      "tradition": "Civilian UAP Science & Academic YouTube",
+      "source_ids": [
+        "src-is-r3-scu-explorescu",
+        "src-is-r3-tim-ventura-apec",
+        "src-is-r3-angelas-symposium-puca",
+        "src-is-r3-religion-for-breakfast"
+      ],
+      "entity_ids": [
+        "ent-is-r3-scu",
+        "ent-is-r3-angela-puca"
+      ]
+    },
+    {
+      "id": "tl-is-r3-02",
+      "era_bucket": "modern-era",
+      "date_label": "2020–2021",
+      "sort_order": 2020.8,
+      "title": "TikTok #GatewayTapes CIA FOIA & #RealityShifting Viral Wave Studied by Psychologists",
+      "description": "During pandemic lockdowns, TikTok and YouTube propel the 1983 Army/CIA Gateway Process FOIA report and #RealityShifting to billions of views, prompting Eli Somer et al.’s landmark 2021 Current Psychology study linking the subculture to immersive and maladaptive daydreaming.",
+      "tradition": "Short-Form Viral Subcultures & Clinical Psychology",
+      "source_ids": [
+        "src-is-r3-tiktok-gateway-reality-shifting",
+        "src-is-reddit-gatewaytapes"
+      ],
+      "entity_ids": [
+        "ent-is-r3-kabamur-taygeta"
+      ]
+    },
+    {
+      "id": "tl-is-r3-03",
+      "era_bucket": "modern-era",
+      "date_label": "2021–2023",
+      "sort_order": 2023.11,
+      "title": "Substack Epistemics & Techno-Philosophy Wave (ACX, Intrinsic Perspective, Essentia, Vitalik d/acc)",
+      "description": "Long-form independent blogs and Substacks—Astral Codex Ten, The Intrinsic Perspective, Don’t Worry About the Vase, Essentia Foundation, and Vitalik Buterin’s November 2023 d/acc manifesto—become primary intellectual venues for debating AI simulators, analytic idealism, causal emergence, and civilizational risk.",
+      "tradition": "Independent Substack & Techno-Philosophy",
+      "source_ids": [
+        "src-is-r3-scott-alexander-acx",
+        "src-is-r3-erik-hoel-intrinsic-perspective",
+        "src-is-r3-zvi-mowshowitz-substack",
+        "src-is-r3-essentia-foundation-kastrup",
+        "src-is-r3-vitalik-buterin-dacc"
+      ],
+      "entity_ids": [
+        "ent-is-r3-scott-alexander",
+        "ent-is-r3-erik-hoel",
+        "ent-is-r3-vitalik-buterin"
+      ]
+    },
+    {
+      "id": "tl-is-r3-04",
+      "era_bucket": "modern-era",
+      "date_label": "June 2023",
+      "sort_order": 2023.065,
+      "title": "New York Times Opinion Engages Post-Grusch UAP Epistemics (Ezra Klein & Ross Douthat)",
+      "description": "Following the June 2023 David Grusch report, Ezra Klein interviews Leslie Kean on NYT’s flagship opinion podcast while columnist Ross Douthat publishes essays weighing UAP disclosures as both an institutional-oversight crisis and a modern parallel to religious high strangeness.",
+      "tradition": "Mainstream Opinion Journalism",
+      "source_ids": [
+        "src-is-r3-ezra-klein-kean-2023",
+        "src-is-r3-ross-douthat-nyt-uap"
+      ],
+      "entity_ids": [
+        "ent-is-leslie-kean",
+        "ent-is-david-grusch"
+      ]
+    },
+    {
+      "id": "tl-is-r3-05",
+      "era_bucket": "modern-era",
+      "date_label": "April–October 2024",
+      "sort_order": 2024.04,
+      "title": "Viral Academic vs. Alternative-History Confrontations (Dibble–Hancock JRE #2136 & Carson–Huff)",
+      "description": "Cardiff archaeologist Dr. Flint Dibble debates Graham Hancock for 4.5 hours on Joe Rogan Experience #2136 (April 2024), followed in October 2024 by Wes Huff’s viral manuscript fact-check of Billy Carson’s 4biddenknowledge claims—catalyzing a broader YouTube debunking wave led by Miniminuteman and Jason Colavito.",
+      "tradition": "Adversarial Podcast Debates & Public Scholarship",
+      "source_ids": [
+        "src-is-r3-jre-2136-dibble-hancock",
+        "src-is-r3-flint-dibble-youtube",
+        "src-is-r3-billy-carson-4biddenknowledge",
+        "src-is-r3-miniminuteman-milo-rossi",
+        "src-is-r3-jason-colavito-blog"
+      ],
+      "entity_ids": [
+        "ent-is-r3-flint-dibble",
+        "ent-is-r3-billy-carson",
+        "ent-is-r3-milo-rossi",
+        "ent-is-r3-jason-colavito",
+        "ent-is-joe-rogan"
+      ]
+    },
+    {
+      "id": "tl-is-r3-06",
+      "era_bucket": "modern-era",
+      "date_label": "March 2025",
+      "sort_order": 2025.035,
+      "title": "Former UAPTF Director Jay Stratton Publicly Claims Firsthand Observation of Non-Human Craft & Beings",
+      "description": "Through Dan Farah’s SXSW documentary The Age of Disclosure and national broadcast interviews, former Pentagon UAP Task Force Director Jay Stratton steps forward on camera with an unprecedented firsthand claim of seeing non-human craft and beings, intensifying calls for verifiable physical evidence.",
+      "tradition": "Senior-Official Broadcast Disclosure",
+      "source_ids": [
+        "src-is-r3-jay-stratton-public-interviews",
+        "src-is-farah-age-of-disclosure-2025"
+      ],
+      "entity_ids": [
+        "ent-is-r3-jay-stratton",
+        "ent-is-dan-farah"
+      ]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-is-001",
+      "title": "Media Migration: From Overnight AM Talk Radio (Art Bell) to Algorithmic Multi-Hour Video Podcasts",
+      "level": 5,
+      "summary": "This deep dive traces how anomalous discourse migrated from syndicated overnight AM radio (Art Bell's Coast to Coast AM, 1988–2007) to multi-hour streaming video podcasts (JRE, Lex Fridman, TOE, American Alchemy, Danny Jones, Shawn Ryan) between 2019 and 2025. While both formats share unhurried conversational intimacy and mixed-epistemic guest rosters—hosting credentialed physicists alongside unverified insiders—algorithmic YouTube/Spotify distribution transformed once-nocturnal subcultural lore into daytime mainstream political and scientific debate. Comparing Bob Lazar's 1989 KLAS-TV, 1997 Art Bell, and 2019 JRE appearances illustrates how the same contested narrative adapts to each media epoch's trust cues and clipping ecosystems.",
+      "newly_discovered_sources": [
+        "Coast to Coast AM archival transcript and audio preservation indexes (1993–2002)",
+        "Media-studies literature on parasocial epistemic trust in long-form video podcasts",
+        "Audience cross-pollination analyses between JRE UAP episodes and 2023–2024 congressional hearings"
+      ],
+      "linked_domains": [
+        "09-interviews-social",
+        "03-ufo-crashes",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-is-art-bell",
+        "ent-is-coast-to-coast-am",
+        "ent-is-bob-lazar",
+        "ent-is-joe-rogan",
+        "ent-is-lex-fridman",
+        "ent-is-curt-jaimungal"
+      ]
+    },
+    {
+      "id": "rh-is-002",
+      "title": "The 2023–2025 Whistleblower Media Pipeline (Grusch → Barber → Matthew Brown) & DOPSR/AARO Friction",
+      "level": 5,
+      "summary": "Between June 2023 and May 2025, a recognizable media pipeline emerged for UAP whistleblowers bypassing legacy newsrooms in favor of specialist outlets (The Debrief, Public Substack), cable specials (NewsNation), and investigative podcasts (WEAPONIZED). Each release—David Grusch's crash-retrieval claims, Jake Barber's egg-shaped UAP and psionic-asset testimony, and Matthew Brown's Immaculate Constellation dossier—highlighted acute epistemic friction between Pentagon DOPSR pre-publication clearance (which clears classification, not truth), official AARO/DoD denials, and public audiences demanding primary physical or sensor evidence beyond credentialed testimony.",
+      "newly_discovered_sources": [
+        "July 26, 2023 and November 13, 2024 U.S. House Oversight Committee UAP Hearing transcripts",
+        "DoD All-domain Anomaly Resolution Office (AARO) Historical Record Report Volume 1 (March 2024)",
+        "Department of Defense DOPSR pre-publication review policy directives"
+      ],
+      "linked_domains": [
+        "09-interviews-social",
+        "03-ufo-crashes",
+        "04-contact-abduction"
+      ],
+      "linked_entity_ids": [
+        "ent-is-david-grusch",
+        "ent-is-jake-barber",
+        "ent-is-matthew-brown",
+        "ent-is-immaculate-constellation",
+        "ent-is-ross-coulthart",
+        "ent-is-leslie-kean",
+        "ent-is-george-knapp"
+      ]
+    },
+    {
+      "id": "rh-is-003",
+      "title": "FOIA Journalism & Forensic Skepticism as Counterweights to Viral UAP Narratives",
+      "level": 5,
+      "summary": "As viral UAP clips and insider claims accelerated across X/Twitter and podcasts, a counter-ecosystem of FOIA archivists (John Greenewald Jr.'s The Black Vault), defense-aviation reporters (Tyler Rogoway's The War Zone), skeptical investigators (Steven Greenstreet's Basement Office), and open-source forensic analysts (Mick West and Metabunk) repeatedly reshaped public understanding. Key interventions include clarifying AAWSAP vs. AATIP funding streams, obtaining NAWCAD FOIA records showing the Salvatore Pais plasma tests failed to produce anomalous effects, modeling parallax/glare in GOFAST and GIMBAL, and tracking foreign drone incursions—demonstrating that durable UAP epistemology requires adversarial documentary and optical auditing.",
+      "newly_discovered_sources": [
+        "The Black Vault AAWSAP/AATIP FOIA document compendium",
+        "The War Zone NAWCAD Salvatore Pais 'UFO Patents' FOIA release",
+        "NASA Unidentified Anomalous Phenomena Independent Study Team Report (September 2023)",
+        "Metabunk Sitrec open-source 3D UAP video reconstruction repository"
+      ],
+      "linked_domains": [
+        "09-interviews-social",
+        "03-ufo-crashes",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-is-john-greenewald",
+        "ent-is-tyler-rogoway",
+        "ent-is-mick-west",
+        "ent-is-david-fravor",
+        "ent-is-ryan-graves"
+      ]
+    },
+    {
+      "id": "rh-is-004",
+      "title": "Consciousness-First Podcast Convergence: Bridging Analytic Idealism, NDE Science, Remote Viewing & UAPs",
+      "level": 5,
+      "summary": "Long-form interviews on Theories of Everything, New Thinking Allowed, and Lex Fridman increasingly treat analytic idealism (Bernardo Kastrup), conscious realism (Donald Hoffman), virtual-reality ontology (Thomas Campbell), clinical NDE science (Bruce Greyson, Leslie Kean's Surviving Death), experimental parapsychology (Dean Radin, Russell Targ), and psionic UAP claims as intersecting fronts of a single post-materialist paradigm. This convergence breaks down historical silos between physics podcasts, parapsychology archives, and UAP disclosure media, while exposing unresolved methodological gaps between philosophical arguments, statistical psi anomalies, and anecdotal UAP consciousness claims.",
+      "newly_discovered_sources": [
+        "Essentia Foundation analytic idealism essays and video lectures",
+        "University of Virginia Division of Perceptual Studies (DOPS) peer-reviewed bibliography",
+        "AWARE II multi-center cardiac-arrest consciousness study (Sam Parnia et al., Resuscitation 2023)"
+      ],
+      "linked_domains": [
+        "09-interviews-social",
+        "02-remote-viewing",
+        "07-afterlife-nde",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-is-curt-jaimungal",
+        "ent-is-jeffrey-mishlove",
+        "ent-is-lex-fridman",
+        "ent-is-leslie-kean",
+        "ent-is-garry-nolan"
+      ]
+    },
+    {
+      "id": "rh-is-005",
+      "title": "The Academic Esoteric Media Counter-Wave vs. Pop-Occult & Paleo-Contact Social Lore",
+      "level": 5,
+      "summary": "Simultaneous with viral paleo-contact podcasts and TikTok/Reddit prison-planet lore, a cohort of university-trained scholars—Dr. Justin Sledge (ESOTERICA), Filip Holm (Let's Talk Religion), and Earl Fontainelle (SHWEP)—built large online audiences for philologically rigorous Western esotericism and comparative religion. By walking viewers directly through primary manuscripts (Nag Hammadi codices, Greek Magical Papyri, John Dee's diaries, Kabbalistic treatises), these channels provide an essential epistemic corrective against ahistorical conflations of ancient Gnostic Archons with modern reptilian/soul-trap memes or literalist ancient-astronaut readings of biblical Hebrew.",
+      "newly_discovered_sources": [
+        "Wouter Hanegraaff, Western Esotericism: A Guide for the Perplexed (2013)",
+        "SHWEP scholarly interviews with Dylan Burns on Gnosticism and Sethian cosmology",
+        "ESOTERICA annotated bibliography on the Greek Magical Papyri and Solomonic grimoires"
+      ],
+      "linked_domains": [
+        "09-interviews-social",
+        "05-ancient-myth",
+        "06-esotericism",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-is-justin-sledge",
+        "ent-is-filip-holm",
+        "ent-is-earl-fontainelle",
+        "ent-is-diana-pasulka"
+      ]
+    },
+    {
+      "id": "rh-is-006",
+      "title": "Preservation Crisis & Decentralized Community Knowledge Graphs (AFU, Eyes on Cinema, Reddit Wikis)",
+      "level": 5,
+      "summary": "Primary 20th-century anomalous media faces acute physical and digital fragility due to magnetic-tape degradation, deceased researchers' uncataloged estates, and social-platform takedowns. Institutional archives like Sweden's Archives for the Unexplained (AFU), open repositories like Internet Archive and CUFOS/NICAP, volunteer digitization channels like Eyes on Cinema, and moderated Reddit research wikis (r/UFOs, r/remoteviewing, r/TheGatewayTapes, r/Experiencers, r/NDE) collectively function as a decentralized living knowledge graph—preserving primary witness voices while illustrating how moderation norms shape community epistemology.",
+      "newly_discovered_sources": [
+        "Archives for the Unexplained (AFU) Norrköping digitization and estate-acquisition reports",
+        "CUFOS J. Allen Hynek audio-visual and case-file catalog",
+        "Digital-ethnography studies of moderated Reddit anomalous and esoteric communities"
+      ],
+      "linked_domains": [
+        "09-interviews-social",
+        "01-channeling",
+        "02-remote-viewing",
+        "03-ufo-crashes",
+        "07-afterlife-nde"
+      ],
+      "linked_entity_ids": [
+        "ent-is-afu-archive",
+        "ent-is-john-greenewald",
+        "ent-is-jacques-vallee"
+      ]
+    },
+    {
+      "id": "rh-is-r3-01",
+      "title": "Algorithmic Epistemics on TikTok & YouTube: From #GatewayTapes and #RealityShifting to NDE & Modern Esoteric Creator Economies",
+      "level": 5,
+      "summary": "Between 2020 and 2025, short-form TikTok feeds and long-form YouTube recommendation algorithms transformed niche archival documents and subjective spiritual testimonials into global youth and mainstream subcultures. The viral #GatewayTapes wave repackaged Wayne McDonnell’s 1983 U.S. Army FOIA assessment of Monroe Institute binaural beats into a supposed CIA blueprint for #RealityShifting—a phenomenon clinical psychologists Eli Somer et al. (2021) linked to immersive and maladaptive daydreaming. Simultaneously, cinematic NDE channels (Coming Home, Anthony Chene Production, Shaman Oaks) and modern esoteric/Gnostic creators (Library of the Untold, MorgueOfficial, Actualized.org, Gigi Young, Kabamur Taygeta) scaled first-person spiritual narratives to tens of millions of viewers while operating largely outside peer-reviewed clinical or philological verification.",
+      "newly_discovered_sources": [
+        "Eli Somer, Etzel Cardeña, Rafael F. Catelan & Nirit Soffer-Dudek, \"Reality shifting: psychological features of an emergent online daydreaming culture\" (Current Psychology, 2021)",
+        "Lt. Col. Wayne M. McDonnell, Analysis and Assessment of Gateway Process (U.S. Army Intelligence and Security Command, June 9, 1983, CIA FOIA Reading Room)",
+        "Comparative media audits of YouTube NDE testimonial channels vs. prospective hospital cardiac-arrest studies (AWARE II, 2023)"
+      ],
+      "linked_domains": [
+        "09-interviews-social",
+        "02-remote-viewing",
+        "07-afterlife-nde",
+        "08-modern-lore",
+        "06-esotericism"
+      ],
+      "linked_entity_ids": [
+        "ent-is-r3-kabamur-taygeta",
+        "ent-is-r3-angela-puca",
+        "ent-is-leslie-kean",
+        "ent-is-jeffrey-mishlove"
+      ]
+    },
+    {
+      "id": "rh-is-r3-02",
+      "title": "The 2024–2025 Academic, Skeptical & Substack Counter-Wave: From JRE #2136 (Dibble–Hancock) to Rationalist AI & Consciousness Epistemics",
+      "level": 5,
+      "summary": "As podcasts and social media amplified unvetted alternative-history, ancient-astronaut, and speculative consciousness claims, 2024–2025 witnessed an assertive counter-wave of credentialed scholars, public science communicators, and long-form Substack analysts entering the same algorithmic arenas. Watershed confrontations—Cardiff archaeologist Dr. Flint Dibble debating Graham Hancock on Joe Rogan Experience #2136 and Wes Huff fact-checking Billy Carson’s manuscript claims—paired with high-reach educational channels (Miniminuteman, Jason Colavito, Angela’s Symposium, Religion for Breakfast, Professor Dave Explains) and rigorous Substack/essay ecosystems (Astral Codex Ten, The Intrinsic Perspective, Essentia Foundation, Zvi Mowshowitz, Vitalik Buterin’s d/acc). Together they demonstrate that public epistemology in the 2020s is negotiated directly inside podcasts, YouTube debates, and independent newsletters rather than solely inside legacy institutions.",
+      "newly_discovered_sources": [
+        "Joe Rogan Experience #2136 transcript and Cardiff University / archaeological post-debate fact-check dossiers (2024)",
+        "Jason Colavito, The Cult of Alien Gods: H.P. Lovecraft and Extraterrestrial Pop Culture (Prometheus Books)",
+        "Scott Alexander, \"Janus’ Simulators\" (Astral Codex Ten) & Vitalik Buterin, \"My techno-optimism\" / d/acc (2023)"
+      ],
+      "linked_domains": [
+        "09-interviews-social",
+        "11-megaliths-anomalies",
+        "05-ancient-myth",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-is-r3-flint-dibble",
+        "ent-is-r3-milo-rossi",
+        "ent-is-r3-jason-colavito",
+        "ent-is-r3-billy-carson",
+        "ent-is-r3-scott-alexander",
+        "ent-is-r3-erik-hoel",
+        "ent-is-r3-vitalik-buterin"
+      ]
+    }
+  ]
+}

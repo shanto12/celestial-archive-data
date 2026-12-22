@@ -1,0 +1,2643 @@
+{
+  "domain_id": "01-channeling",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-ch-ra",
+      "name": "Ra",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "Social Memory Complex Ra",
+        "Humble Messengers of the Law of One"
+      ],
+      "origin_or_realm": "Sixth density (mid-sixth density; formerly third density on Venus)",
+      "role_and_alleged_intent": "Non-interventionist Confederation teacher aiming to clarify the Law of One, polarity, and evolutionary metaphysics without infringing human free will.",
+      "detailed_profile": "According to the 106 trance sessions recorded by L/L Research between January 1981 and March 1984, Ra identifies itself as a unified sixth-density social memory complex whose members previously evolved on Venus approximately 2.6 billion years ago. Ra states that it contacted ancient Egypt roughly 18,000 and 11,000 years ago, descending in bell-shaped craft and later constructing the Great Pyramid of Giza by thought-form approximately 6,000 years ago as a healing and initiation chamber. After Egyptian rulers distorted these teachings into hierarchical power structures, Ra reports withdrawing to protect human free will under the Law of Confusion. Across the sessions, Ra elaborates a seven-density cosmology (with an eighth density beginning the next octave), distinguishes space/time from time/space, defines service-to-others versus service-to-self polarity, and details the archetypical mind through 22 tarot correspondences. The sessions ended after severe stress and psychic strain affected the group and Don Elkins died in 1984.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-ra-material-book-3",
+        "src-ch-ra-material-book-4",
+        "src-ch-ra-contact-2018",
+        "src-ch-lawofone-info"
+      ],
+      "related_entity_ids": [
+        "ent-ch-confederation-of-planets",
+        "ent-ch-orion-group",
+        "ent-ch-ll-research",
+        "ent-ch-carla-rueckert",
+        "ent-ch-don-elkins",
+        "ent-ch-jim-mccarty",
+        "ent-ch-quo"
+      ],
+      "cross_domain_parallels": [
+        "Egyptian solar deity Ra (05-ancient-myth)",
+        "Great Pyramid esoteric theories (05-ancient-myth, 06-esotericism)",
+        "Theosophical root-race and Venusian adept traditions (06-esotericism)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-quo",
+      "name": "Q’uo",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "Principle of Q’uo",
+        "Blended Confederation Source"
+      ],
+      "origin_or_realm": "Blended principle combining fourth-density (Hatonn), fifth-density (Latwii), and sixth-density (Ra) perspectives",
+      "role_and_alleged_intent": "Primary conscious-channeling voice of L/L Research providing accessible ethical and spiritual guidance centered on love, light, and daily discernment.",
+      "detailed_profile": "According to L/L Research archives, Q’uo emerged in the mid-1980s after the organization transitioned from deep unconscious trance channeling (used for the Ra Contact) to conscious channeling following the 1984 suspension of Ra sessions. Q’uo describes itself not as a single entity but as a blended Confederation principle drawing upon Hatonn (fourth-density love), Latwii (fifth-density wisdom), and Ra (sixth-density unified awareness) to speak at a lower vibrational level suitable for conscious instruments. Channeled by Carla L. Rueckert, Jim McCarty, and newer L/L Research instruments, Q’uo addresses practical seekers' questions on meditation, catalyst, wanderers, relationships, and the planetary transition. In The Aaron/Q’uo Dialogues (2011), Q’uo co-channeled with Barbara Brodsky’s Buddhist-framed guide Aaron across a decade of joint sessions. L/L Research cautions readers that conscious channeling introduces higher instrument-filtering distortion than trance work.",
+      "source_ids": [
+        "src-ch-ll-quo-transcripts",
+        "src-ch-aaron-quo-dialogues",
+        "src-ch-wanderers-handbook",
+        "src-ch-llresearch-org"
+      ],
+      "related_entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-hatonn",
+        "ent-ch-latwii",
+        "ent-ch-aaron",
+        "ent-ch-ll-research",
+        "ent-ch-carla-rueckert",
+        "ent-ch-jim-mccarty"
+      ],
+      "cross_domain_parallels": [
+        "Vipassana mindfulness non-duality (06-esotericism)",
+        "Starseed/wanderer identity narratives (04-contact-abduction)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-confederation-of-planets",
+      "name": "Confederation of Planets in the Service of the Infinite Creator",
+      "entity_type": "organization",
+      "aliases": [
+        "The Confederation",
+        "Confederation of Planets"
+      ],
+      "origin_or_realm": "Fourth through sixth densities across the Milky Way galaxy",
+      "role_and_alleged_intent": "Non-interventionist alliance of positively polarized social memory complexes responding to calls for spiritual guidance while preserving Earth’s quarantine.",
+      "detailed_profile": "In L/L Research transcripts beginning in the 1970s (including Secrets of the UFO and Voices of the Confederation) and formalized in Ra Session 13 (January 29, 1981), the Confederation is described as a loose alliance of roughly 53 civilizations and 500 planets united by service-to-others polarity. Member groups cited across the corpus include Hatonn, Latwii, Ra, Oxal, Nona, and Laitos, each contributing distinct emphases such as love, wisdom, healing, or instrument conditioning. According to Ra, the Confederation maintains a Quarantine of Earth—enforced by angelic/guardian structures—to prevent direct interference that would violate the Law of Confusion (free will). Confederation entities state they respond to collective human seeking primarily through meditative telepathic channeling and occasional carefully calibrated sky phenomena rather than mass landings.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-secrets-of-the-ufo",
+        "src-ch-voices-of-the-confederation",
+        "src-ch-ll-quo-transcripts"
+      ],
+      "related_entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-quo",
+        "ent-ch-hatonn",
+        "ent-ch-latwii",
+        "ent-ch-orion-group",
+        "ent-ch-galactic-federation"
+      ],
+      "cross_domain_parallels": [
+        "1950s contactee Space Brothers councils (04-contact-abduction)",
+        "Galactic Federation of Light & Ashtar Command (04-contact-abduction, 08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-orion-group",
+      "name": "Orion Group",
+      "entity_type": "organization",
+      "aliases": [
+        "Orion Empire",
+        "Negative Confederation"
+      ],
+      "origin_or_realm": "Fourth and fifth densities (negative/service-to-self polarity), associated in transcripts with the Orion region",
+      "role_and_alleged_intent": "Hierarchical alliance seeking ideological conquest, enslavement of planetary populations, and elite concentration of power via manipulation of human fear and free will.",
+      "detailed_profile": "According to Ra Material Books I–III (including Sessions 7, 11, 12, and 69) and later L/L Research commentary, the Orion Group is the service-to-self counterpart to the Confederation, organized as a rigid hierarchy rather than a unified social memory complex of harmony. Ra alleges that Orion entities exploit openings in Earth’s quarantine—created by human free-will calls for power or through \"crusading\" contactees—to promote elitist, militaristic, or apocalyptic ideologies. In the Ra corpus, Orion operates primarily via thought-form seeding, psychic greetings, and rare physical appearances rather than overt military invasion, because overt conquest without consent violates cosmic polarity rules. Later channeled traditions, notably the Cassiopaea transcripts (1994 onward), expand Orion-associated entities into hyperdimensional fourth-density STS controllers linked to reptilian iconography.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-ra-material-book-3",
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series"
+      ],
+      "related_entity_ids": [
+        "ent-ch-confederation-of-planets",
+        "ent-ch-ra",
+        "ent-ch-cassiopaeans",
+        "ent-ch-law-of-one-polarity"
+      ],
+      "cross_domain_parallels": [
+        "Gnostic Archons & Demiurge rulers (05-ancient-myth, 06-esotericism)",
+        "4D STS / Prison Planet lore (08-modern-lore)",
+        "Abduction manipulation narratives (04-contact-abduction)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-ll-research",
+      "name": "L/L Research",
+      "entity_type": "organization",
+      "aliases": [
+        "Love/Light Research"
+      ],
+      "origin_or_realm": "Louisville, Kentucky, United States (founded 1970)",
+      "role_and_alleged_intent": "Nonprofit research and publishing organization archiving the Ra Contact and five decades of free conscious-channeling transcripts.",
+      "detailed_profile": "Founded in 1970 by physics professor and Eastern Airlines pilot Don Elkins and librarian Carla L. Rueckert—and joined by Jim McCarty in 1980—L/L Research began by bridging physical UFO investigations with experimental meditative telepathic contact. Between January 1981 and March 1984, the trio conducted the 106-session Ra Contact, published as The Law of One Books I–V and later re-transcribed from original magnetic tapes as The Ra Contact (2018). Following Elkins’s death in 1984, Rueckert and McCarty shifted permanently to conscious channeling and maintained a public archive exceeding 1,500 meditation transcripts featuring Q’uo, Hatonn, Latwii, Oxal, Nona, and Laitos. L/L Research explicitly disclaims infallibility, advises readers to discard material that does not resonate, and documents the concept of \"instrument distortion\" as an inherent filter in channeled communications.",
+      "source_ids": [
+        "src-ch-llresearch-org",
+        "src-ch-lawofone-info",
+        "src-ch-ra-contact-2018",
+        "src-ch-ra-material-book-5",
+        "src-ch-ll-quo-transcripts"
+      ],
+      "related_entity_ids": [
+        "ent-ch-don-elkins",
+        "ent-ch-carla-rueckert",
+        "ent-ch-jim-mccarty",
+        "ent-ch-ra",
+        "ent-ch-quo"
+      ],
+      "cross_domain_parallels": [
+        "Controlled Remote Viewing noise/overlay protocols (02-remote-viewing)",
+        "UFO research societies of the 1960s–1970s (03-ufo-crashes)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-seth",
+      "name": "Seth",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "Energy Personality Essence"
+      ],
+      "origin_or_realm": "Non-physical multidimensional consciousness beyond linear space-time",
+      "role_and_alleged_intent": "Philosophical educator describing belief-created reality, multidimensional identity, probable selves, and Framework 1/Framework 2 dynamics.",
+      "detailed_profile": "Dictated in trance by Elmira, New York writer Jane Roberts and transcribed by her husband Robert F. Butts from December 1963 to August 1984, Seth described itself as an \"energy personality essence no longer focused in physical matter.\" Moving from initial Ouija board spellings into over 500 spoken sessions, Seth delivered foundational New Age texts including Seth Speaks (1972), The Nature of Personal Reality (1974), The \"Unknown\" Reality (1977–1979), and The Individual and the Nature of Mass Events (1981). Seth rejects linear reincarnation and external anthropomorphic deities, portraying \"All That Is\" as a continually expanding gestalt of consciousness and asserting that individual beliefs literally structure waking perception, health, and collective mass events. Skeptics and psychological commentators often interpret Seth as a complex secondary personality or creative dissociative persona emerging from Roberts’s literary gifts.",
+      "source_ids": [
+        "src-ch-seth-material-1970",
+        "src-ch-seth-speaks",
+        "src-ch-nature-of-personal-reality",
+        "src-ch-unknown-reality",
+        "src-ch-individual-mass-events",
+        "src-ch-seth-early-sessions"
+      ],
+      "related_entity_ids": [
+        "ent-ch-jane-roberts",
+        "ent-ch-robert-butts",
+        "ent-ch-abraham",
+        "ent-ch-elias",
+        "ent-ch-bashar"
+      ],
+      "cross_domain_parallels": [
+        "Monroe Institute Focus levels & non-physical realms (02-remote-viewing, 07-afterlife-nde)",
+        "Analytic idealism and participatory consciousness (08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-jane-roberts",
+      "name": "Jane Roberts",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Ruburt (Seth’s term for her oversoul/entity)"
+      ],
+      "origin_or_realm": "Elmira, New York, United States (1929–1984)",
+      "role_and_alleged_intent": "Poet, novelist, and pioneering modern trance channel whose 21-year archive established the template for contemporary channeling literature.",
+      "detailed_profile": "Born in 1929 in Saratoga Springs, New York, Jane Roberts was a published poet and science-fiction novelist before she and her husband, artist Robert F. Butts, experimented with a Ouija board in late 1963 while researching ESP for a book project. Within weeks, Roberts began entering spoken trance states to deliver the Seth Material—a continuous corpus totaling over two decades of sessions preserved in the Yale University Library Jane Roberts Papers. Beyond Seth dictation, Roberts published her own psychological-philosophical works such as Psychic Politics (1976), exploring \"aspect psychology\" and questioning whether Seth represented an autonomous spirit, a deeper layer of her psyche, or a collaborative synthesis. Scholars such as Wouter Hanegraaff and Jon Klimo regard Roberts as the pivotal figure separating 19th-century Spiritualist mediumship from modern psychological channeling.",
+      "source_ids": [
+        "src-ch-seth-material-1970",
+        "src-ch-seth-center",
+        "src-ch-psychic-politics",
+        "src-ch-klimo-channeling",
+        "src-ch-hanegraaff-new-age"
+      ],
+      "related_entity_ids": [
+        "ent-ch-seth",
+        "ent-ch-robert-butts"
+      ],
+      "cross_domain_parallels": [
+        "Dissociative creativity studies in parapsychology (07-afterlife-nde)",
+        "Literary automatic writing traditions (06-esotericism)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-bashar",
+      "name": "Bashar",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "First Contact Specialist"
+      ],
+      "origin_or_realm": "Essassani civilization (allegedly ~300 years in Earth’s future, near Orion, in a quasi-physical frequency)",
+      "role_and_alleged_intent": "Self-described extraterrestrial \"first contact specialist\" coaching humans via \"The Formula\" to prepare vibrationally for Open Contact.",
+      "detailed_profile": "Channeled since 1983 by Los Angeles film visual-effects designer and director Darryl Anka, Bashar identifies as a multidimensional extraterrestrial belonging to the Essassani—a hybrid civilization combining human and Zeta Reticuli (Grey) genetics living roughly 300 years ahead of Earth’s linear timeline. In books such as Bashar: Blueprint for Change (1990), Quest for Truth (1997), and ongoing live seminars, Bashar teaches that physical reality consists of billions of static parallel Earths shifted through instantaneously based on belief and vibrational state. Central to the corpus is a five-step instruction set called \"The Formula\": act on highest excitement, do one’s best without insisting on an outcome, remain positive, and examine/release limiting beliefs. Over recent decades, Bashar projected an Open Contact window spanning 2026–2033, emphasizing 2026–2027 as key disclosure and contact catalysts.",
+      "source_ids": [
+        "src-ch-bashar-org",
+        "src-ch-bashar-blueprint",
+        "src-ch-bashar-quest-for-truth",
+        "src-ch-bashar-masters-of-limitation",
+        "src-ch-bashar-first-contact-doc",
+        "src-ch-bashar-formula-seminars"
+      ],
+      "related_entity_ids": [
+        "ent-ch-essassani",
+        "ent-ch-darryl-anka",
+        "ent-ch-seth",
+        "ent-ch-abraham"
+      ],
+      "cross_domain_parallels": [
+        "Zeta Reticuli hybridization narratives (04-contact-abduction)",
+        "Everett many-worlds / parallel timeline lore (08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-essassani",
+      "name": "Essassani",
+      "entity_type": "nhi_species",
+      "aliases": [
+        "Shakani / Sassani civilization"
+      ],
+      "origin_or_realm": "Alleged exoplanet near the Orion constellation in a quasi-physical/future frequency (~300 years ahead of Earth)",
+      "role_and_alleged_intent": "Post-hybridization civilization serving as intermediaries preparing humanity for membership in an Interstellar Alliance.",
+      "detailed_profile": "According to Darryl Anka’s Bashar transmissions (1983–present), the Essassani are a telepathic, emotionally integrated hybrid race born from a long-term genetic exchange between parallel-Earth humans and an exhausted, emotionless Zeta Reticuli (Grey) civilization. Described as operating in a slightly higher vibrational band than current third-density Earth, the Essassani allegedly require no monetary system, central government, or written language, living in ecological harmony on a world perpetually illuminated by diffused light. In Bashar’s taxonomy—echoed in Lyssa Royal’s galactic heritage writings—the Essassani represent one of several hybrid civilizations (alongside Yahyel and Shalinaya) positioned to initiate Open Contact once human collective fear subsides below a critical threshold.",
+      "source_ids": [
+        "src-ch-bashar-blueprint",
+        "src-ch-bashar-masters-of-limitation",
+        "src-ch-bashar-first-contact-doc",
+        "src-ch-lyssa-royal-contact-books"
+      ],
+      "related_entity_ids": [
+        "ent-ch-bashar",
+        "ent-ch-darryl-anka",
+        "ent-ch-lyssa-royal-holt",
+        "ent-ch-lyran-civilization"
+      ],
+      "cross_domain_parallels": [
+        "Abduction researcher hybridization hypotheses — John Mack & David Jacobs (04-contact-abduction)",
+        "Grey/human future-evolution models (08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-abraham",
+      "name": "Abraham",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "Infinite Intelligence",
+        "Group Consciousness Abraham"
+      ],
+      "origin_or_realm": "Non-physical vibrational collective (\"Source Energy\")",
+      "role_and_alleged_intent": "Practical guide to deliberate creation, emotional alignment, and the Law of Attraction.",
+      "detailed_profile": "First channeled by Esther Hicks in 1986 alongside her husband Jerry Hicks (who curated early Q&A sessions), Abraham defines itself not as a historical biblical figure but as a collective non-physical consciousness representing broader \"Source Energy.\" Through major Hay House releases—including Ask and It Is Given (2004), The Law of Attraction (2006), and The Vortex (2009)—Abraham popularizes a vibrational cosmology in which thoughts emit frequencies matched automatically by universal law. A signature framework is the 22-rung Emotional Guidance Scale, casting emotions as feedback gauging alignment with one’s \"Inner Being.\" Abraham-Hicks greatly influenced mainstream self-help culture and early drafts of the 2006 documentary The Secret, drawing scholarly commentary for its direct lineage from Jane Roberts’s Seth Material and New Thought optimism.",
+      "source_ids": [
+        "src-ch-abraham-hicks-site",
+        "src-ch-ask-and-it-is-given",
+        "src-ch-hicks-law-of-attraction",
+        "src-ch-hicks-the-vortex",
+        "src-ch-tuning-in-doc"
+      ],
+      "related_entity_ids": [
+        "ent-ch-esther-jerry-hicks",
+        "ent-ch-seth",
+        "ent-ch-bashar"
+      ],
+      "cross_domain_parallels": [
+        "19th-century New Thought & Mind Cure movements (06-esotericism)",
+        "Manifestation culture and modern wellness media (08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-kryon",
+      "name": "Kryon",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "Kryon of Magnetic Service"
+      ],
+      "origin_or_realm": "Non-physical angelic/cosmic magnetic service entity",
+      "role_and_alleged_intent": "Self-described planetary technician recalibrating Earth’s magnetic grid to facilitate post-1987 human spiritual evolution.",
+      "detailed_profile": "Channeled since 1989 by former San Diego audio engineer and author Lee Carroll, Kryon debuted in Kryon Book 1: The End Times (1993) with claims that an invisible \"grid team\" was adjusting Earth’s magnetic field following the 1987 Harmonic Convergence. Kryon asserts that this recalibration allowed humanity to shift off catastrophic apocalyptic timelines prophesied in earlier eras and into an era of expanded consciousness. Subsequent volumes—such as The Twelve Layers of DNA (2010) and The Gaia Effect (2013)—reframe esoteric concepts like karma, Lemuria, and multidimensional DNA as benign spiritual-biological interfaces rather than external threats. Carroll also co-authored The Indigo Children (1999), influencing modern spiritual-parenting subcultures, while scientists note Kryon’s magnetic-grid and 12-layer DNA metaphors lack biological or geophysical evidence.",
+      "source_ids": [
+        "src-ch-kryon-com",
+        "src-ch-kryon-end-times",
+        "src-ch-kryon-early-books",
+        "src-ch-kryon-twelve-layers-dna",
+        "src-ch-kryon-gaia-effect",
+        "src-ch-kryon-indigo-children"
+      ],
+      "related_entity_ids": [
+        "ent-ch-lee-carroll",
+        "ent-ch-pleiadians"
+      ],
+      "cross_domain_parallels": [
+        "Geomagnetic/Schumann resonance spirituality (08-modern-lore)",
+        "Lemurian heritage claims (05-ancient-myth)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-pleiadians",
+      "name": "The Pleiadians",
+      "entity_type": "nhi_species",
+      "aliases": [
+        "Pleiadian Collective",
+        "Family of Light",
+        "Satya (Barbara Hand Clow)"
+      ],
+      "origin_or_realm": "Pleiades star cluster (Seven Sisters / Alcyone) and future-era multidimensional vantage points",
+      "role_and_alleged_intent": "Cosmic kin claiming to assist humanity in reactivating dormant DNA and dissolving an alleged planetary frequency fence.",
+      "detailed_profile": "Popularized in 1990s channeling by Barbara Marciniak (Bringers of the Dawn, 1992; Earth, 1994), Barbara Hand Clow (The Pleiadian Agenda, 1995), and Amorah Quan Yin (The Pleiadian Workbook, 1995), \"the Pleiadians\" are presented as collective guides genetically linked to early Earth humans. Marciniak’s transcripts portray Earth as an experimental \"Living Library\" hijacked by \"creator gods\" (sometimes labeled \"lizzies\") who downgraded humanity from 12-strand DNA to two strands and imposed a controlling \"frequency fence.\" Hand Clow’s \"Satya\" voice emphasizes a nine-dimensional vertical axis, Mayan Long Count cycles, and the Solar System’s alleged transit through a \"Photon Belt\" around 2012. Scholars observe direct continuity between 1950s–1970s Nordic/Plejaren contactee lore, Sitchin’s Anunnaki revisionism, and late-20th-century Pleiadian channeling.",
+      "source_ids": [
+        "src-ch-bringers-of-the-dawn",
+        "src-ch-marciniak-earth",
+        "src-ch-marciniak-family-of-light",
+        "src-ch-pleiadian-agenda",
+        "src-ch-alchemy-nine-dimensions",
+        "src-ch-pleiadian-workbook"
+      ],
+      "related_entity_ids": [
+        "ent-ch-barbara-marciniak",
+        "ent-ch-barbara-hand-clow",
+        "ent-ch-lyran-civilization",
+        "ent-ch-galactic-federation"
+      ],
+      "cross_domain_parallels": [
+        "Billy Meier Plejaren & Nordic ET contactees (04-contact-abduction)",
+        "Zecharia Sitchin Anunnaki ancient-astronaut lore (05-ancient-myth)",
+        "Mayan 2012 calendar mythology (05-ancient-myth, 08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-ashtar-command",
+      "name": "Ashtar Command",
+      "entity_type": "organization",
+      "aliases": [
+        "Ashtar Galactic Command",
+        "Commander Ashtar"
+      ],
+      "origin_or_realm": "Orbital etheric/space fleet attributed to Venus and intergalactic confederations",
+      "role_and_alleged_intent": "Alleged airborne peacekeeping and spiritual-evacuation command monitoring nuclear weapons, planetary cataclysms, and Earth’s ascension.",
+      "detailed_profile": "Commander Ashtar entered modern esoteric history in 1952 when Giant Rock contactee George Van Tassel published I Rode a Flying Saucer, reporting telepathic warnings about nuclear weaponry from an entity named Ashtar. Over subsequent decades, dozens of independent channels adapted the Ashtar Command into a sprawling celestial fleet linked with \"Sananda\" (a cosmic framing of Jesus) and the Galactic Federation of Light. In 1982, American channel Tuella compiled Project: World Evacuation, prophesying mass spacecraft lift-offs for spiritually receptive humans during impending Earth pole shifts or cataclysms. Scholars of UFO religions, such as Christopher Partridge and Leon Festinger’s classic cognitive-dissonance case studies, trace how Ashtar lore evolved from Cold War nuclear anxieties into 1980s rapture-like evacuation narratives and 2000s online NESARA/debt-jubilee syncretism.",
+      "source_ids": [
+        "src-ch-van-tassel-i-rode",
+        "src-ch-tuella-world-evacuation",
+        "src-ch-nidle-paoweb",
+        "src-ch-hanegraaff-new-age"
+      ],
+      "related_entity_ids": [
+        "ent-ch-galactic-federation",
+        "ent-ch-sananda",
+        "ent-ch-confederation-of-planets"
+      ],
+      "cross_domain_parallels": [
+        "1950s contactee saucer conventions at Giant Rock (04-contact-abduction)",
+        "Modern NESARA/GESARA online conspiracy lore (08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-council-of-nine",
+      "name": "Council of Nine",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "The Nine",
+        "Tom (spokesperson)",
+        "Lab Nine"
+      ],
+      "origin_or_realm": "Deep space / cosmic administrative council linked in transcripts to the Egyptian Ennead",
+      "role_and_alleged_intent": "Self-described universal oversight council characterizing Earth as \"the only planet of choice\" and advising influential 1970s researchers and patrons.",
+      "detailed_profile": "First channeled in 1952–1953 during sessions hosted by physician and parapsychologist Andrija Puharich with Hindu mystic D. G. Vinod, the \"Council of Nine\" resurfaced prominently in the 1970s at Puharich’s Lab Nine estate in Ossining, New York. With medium Phyllis Schlemmer channeling \"Tom\" as spokesperson, the briefings attracted notable figures including Gene Roddenberry (Star Trek creator), Uri Geller, and Sir John Whitmore, later compiled in The Only Planet of Choice (1993). The Nine explicitly equated themselves with ancient Egypt’s Heliopolitan Ennead and claimed humanity holds unique free-will significance in the cosmos. Historians of parapsychology highlight Puharich’s direct role connecting the Lab Nine channeling circle, Stanford Research Institute (SRI) experiments with Uri Geller, and the origins of U.S. government remote-viewing programs.",
+      "source_ids": [
+        "src-ch-only-planet-of-choice",
+        "src-ch-klimo-channeling"
+      ],
+      "related_entity_ids": [
+        "ent-ch-confederation-of-planets",
+        "ent-ch-ra"
+      ],
+      "cross_domain_parallels": [
+        "Andrija Puharich, Uri Geller & SRI / Stargate remote viewing (02-remote-viewing)",
+        "Egyptian Heliopolitan Ennead myth (05-ancient-myth)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-cassiopaeans",
+      "name": "The Cassiopaeans",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "The C’s",
+        "Cassiopaean Collective"
+      ],
+      "origin_or_realm": "Sixth-density unified thought forms communicating via Cassiopeia region, framed as \"you in the future\"",
+      "role_and_alleged_intent": "Critical Q&A source warning humanity about fourth-density STS manipulation, cyclical cosmic cataclysms, and an approaching hyperdimensional Wave.",
+      "detailed_profile": "Initiated on July 16, 1994—as Comet Shoemaker-Levy 9 began colliding with Jupiter—by Laura Knight-Jadczyk (later joined by mathematical physicist Arkadiusz Jadczyk), the Cassiopaea Experiment used a manual planchette/Ouija board to transcribe hundreds of question-and-answer sessions. Opening with the statement \"We are you in the future,\" the Cassiopaeans adopt Law of One density and STO/STS terminology while replacing gentle New Age optimism with stark warnings about hyperdimensional fourth-density STS predators (\"Lizzies\" / Orion), covert manipulation, and cyclical cometary bombardments. Their core maxim, \"Knowledge protects, ignorance endangers,\" anchors Knight-Jadczyk’s multi-volume narrative The Wave (2000–2004). Critics note potential ideomotor effects inherent to planchette sessions and strong doctrinal feedback loops within the online Quantum Future Group community.",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-transcript-reader-c",
+        "src-ch-the-wave-series",
+        "src-ch-secret-history-world",
+        "src-ch-cassiopaea-com-hub"
+      ],
+      "related_entity_ids": [
+        "ent-ch-laura-knight-jadczyk",
+        "ent-ch-orion-group",
+        "ent-ch-law-of-one-polarity"
+      ],
+      "cross_domain_parallels": [
+        "Prison-planet & loosh energy-harvesting lore (02-remote-viewing, 08-modern-lore)",
+        "Younger Dryas / cyclic comet impact theories (05-ancient-myth)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-mythi",
+      "name": "Mythi",
+      "entity_type": "nhi_species",
+      "aliases": [
+        "Alien from Andromeda",
+        "Atlanticobr Contact"
+      ],
+      "origin_or_realm": "Andromeda galaxy (alleged humanoid emissary operating near Earth via coastal Brazil)",
+      "role_and_alleged_intent": "Alleged off-world observer delivering informal Q&A commentary on Earth quarantine, Moon structures, ancient colonies, and the Galactic Community.",
+      "detailed_profile": "Circulated in 2010–2011 via the Brazilian YouTube channel Atlanticobr and compiled into community mirrors as Answers of an Alien from Andromeda, the Mythi transcripts purport to record face-to-face meetings between an unnamed coastal Brazilian witness and an Andromedan visitor, translated and edited into English by \"Captain Bill.\" Unlike classic trance channeling, these online transcripts describe physical craft, ancient off-world colonies, Earth’s placement under a regional quarantine by the \"Galactic Community,\" and massive vessels operated by the advanced \"Krulian\" civilization. The logs also assert that Earth’s Moon contains abandoned bases and intergalactic portals and comment on historical terraforming, planetary atmospheres, and 2011–2012 cosmic shifts. Because no independent physical verification or traceable primary provenance exists, analysts classify the series as modern online contactee lore.",
+      "source_ids": [
+        "src-ch-mythi-captain-bill",
+        "src-ch-mythi-archive-mirrors"
+      ],
+      "related_entity_ids": [
+        "ent-ch-captain-bill",
+        "ent-ch-galactic-federation"
+      ],
+      "cross_domain_parallels": [
+        "Hollow/artificial Moon & lunar base theories (03-ufo-crashes, 08-modern-lore)",
+        "Anonymous 2010s internet ET lore (08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-urantia-foundation",
+      "name": "Urantia Foundation",
+      "entity_type": "organization",
+      "aliases": [
+        "Contact Commission custodians",
+        "Urantia trustees"
+      ],
+      "origin_or_realm": "Chicago, Illinois, United States (established 1950; book published 1955)",
+      "role_and_alleged_intent": "Custodial nonprofit publishing, translating, and defending the textual integrity of The Urantia Book.",
+      "detailed_profile": "Formed in 1950 in Chicago to oversee the 1955 publication of The Urantia Book—a 2,097-page compendium of 196 \"Papers\" assembled by a study group known as the Forum around psychiatrist William S. Sadler—the Urantia Foundation maintains global translations and archives of the revelation. The text attributes itself to non-human celestial beings detailing Paradise, Havona, seven superuniverses, our local universe Nebadon (administered by Christ Michael), Thought Adjusters, and the Lucifer Rebellion. In 1997, the U.S. Ninth Circuit ruling in Urantia Foundation v. Maaherra (114 F.3d 955) established a landmark precedent: copyright cannot protect \"creations of divine beings\" directly, yet the book qualified for copyright protection as a human compilation reflecting creative selection and arrangement. That precedent is frequently cited in contemporary AI-authorship copyright debates.",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ],
+      "related_entity_ids": [
+        "ent-ch-helen-schucman",
+        "ent-ch-enoch-metatron"
+      ],
+      "cross_domain_parallels": [
+        "Non-human authorship copyright law & AI debates (08-modern-lore)",
+        "19th–20th-century revelatory epics — Oahspe & Bailey (06-esotericism)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-helen-schucman",
+      "name": "Helen Schucman",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Scribe of A Course in Miracles"
+      ],
+      "origin_or_realm": "Columbia University Medical Center, New York City (1909–1981)",
+      "role_and_alleged_intent": "Research psychologist who reluctantly scribed A Course in Miracles via inner dictation between 1965 and 1972.",
+      "detailed_profile": "Dr. Helen Schucman was an associate professor of medical psychology at Columbia University’s College of Physicians and Surgeons when, in October 1965, she reported hearing a clear inner voice stating: \"This is a course in miracles. Please take notes.\" Assisted by colleague Dr. William Thetford—who encouraged the dictation after mutual workplace frustration and typed Schucman’s shorthand notebooks—she completed the Text, 365-lesson Workbook, and Manual for Teachers by September 1972. Published in 1976 by the Foundation for Inner Peace, ACIM advances a Christian-inflected radical non-dualism casting physical reality as an illusion of separation healed through forgiveness. Subsequent litigation culminating in 2003 stripped much of the original Urtext/ACIM copyright claims on technical pre-publication grounds, triggering decades of scholarship comparing Urantia, ACIM, and modern non-human authorship doctrines.",
+      "source_ids": [
+        "src-ch-acim-1976",
+        "src-ch-acim-circle-of-atonement",
+        "src-ch-disappearance-of-universe"
+      ],
+      "related_entity_ids": [
+        "ent-ch-urantia-foundation"
+      ],
+      "cross_domain_parallels": [
+        "Advaita Vedanta & non-dual mysticism (06-esotericism)",
+        "Non-human authorship copyright litigation (08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-ramtha",
+      "name": "Ramtha",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "Ramtha the Enlightened One"
+      ],
+      "origin_or_realm": "Claimed 35,000-year-old warrior-mystic from Lemuria who achieved ascension",
+      "role_and_alleged_intent": "Spiritual instructor emphasizing radical self-sovereignty, \"the Void,\" and overcoming emotional conditioning through Ramtha’s School of Enlightenment.",
+      "detailed_profile": "First encountered by JZ Knight in Tacoma, Washington in 1977, Ramtha is portrayed as a 35,000-year-old historical conqueror from Lemuria who fought against Atlantean tyranny before mastering consciousness and transcending death. In the 1980s, Knight’s trance performances became one of the most prominent—and commercially successful—icons of the American New Age movement, culminating in the establishment of Ramtha’s School of Enlightenment (RSE) in Yelm, Washington. Core teachings compiled in Ramtha: The White Book (1986; revised 1999) describe the \"Void\" as pure potentiality, urge students to dismantle habitual neurochemical emotional addictions, and advocate observer-driven reality creation. Religious-studies scholars and former participants have both documented RSE’s intense community dynamics and noted the lack of archaeological corroboration for Lemuria.",
+      "source_ids": [
+        "src-ch-ramtha-site",
+        "src-ch-ramtha-white-book",
+        "src-ch-brown-channeling-zone",
+        "src-ch-tuning-in-doc"
+      ],
+      "related_entity_ids": [
+        "ent-ch-jz-knight",
+        "ent-ch-seth"
+      ],
+      "cross_domain_parallels": [
+        "Lemuria / Mu lost-continent traditions (05-ancient-myth)",
+        "Observer-effect quantum mysticism (08-modern-lore)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-michael-entity",
+      "name": "Michael",
+      "entity_type": "channeled_entity",
+      "aliases": [
+        "Michael Entity",
+        "1,050 Soul Fragments"
+      ],
+      "origin_or_realm": "Causal plane collective of 1,050 reunited soul fragments",
+      "role_and_alleged_intent": "Neutral, non-dogmatic teacher detailing a structured typology of soul ages, seven roles, and personality \"overleaves\" governing human reincarnation.",
+      "detailed_profile": "Originating in 1973 among a San Francisco Bay Area study group using a Ouija board—and popularized globally by novelist Chelsea Quinn Yarbro’s Messages from Michael (1979)—Michael identifies itself as a unified causal-plane entity composed of 1,050 soul fragments who have completed the physical cycle. Unlike apocalyptic or extraterrestrial channelings, the Michael Teachings offer an elaborate psychological taxonomy categorizing souls by five progressive Soul Ages (Infant, Baby, Young, Mature, Old), seven fundamental Roles (Server, Artisan, Warrior, Scholar, Sage, Priest, King), and changeable lifetime traits called \"overleaves\" (goals, modes, attitudes, chief features, and centers). Scholars note the system’s strong functional resemblance to the Enneagram and personality psychology, illustrating channeling’s frequent use as a diagnostic framework for self-understanding.",
+      "source_ids": [
+        "src-ch-michael-teachings-site",
+        "src-ch-messages-from-michael",
+        "src-ch-more-messages-michael",
+        "src-ch-earth-to-tao"
+      ],
+      "related_entity_ids": [
+        "ent-ch-elias",
+        "ent-ch-lazaris",
+        "ent-ch-emmanuel"
+      ],
+      "cross_domain_parallels": [
+        "Enneagram & esoteric personality typologies (06-esotericism)",
+        "Soul-age reincarnation models — Michael Newton LBL (07-afterlife-nde)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-lyran-civilization",
+      "name": "Lyran Heritage / Prism of Lyra",
+      "entity_type": "historical_civilization",
+      "aliases": [
+        "Ancient Lyrans",
+        "Germane’s Galactic Family Tree"
+      ],
+      "origin_or_realm": "Constellation of Lyra (alleged primordial birthplace of humanoid consciousness in this galactic sector)",
+      "role_and_alleged_intent": "Foundational galactic-ancestor archetype from which Vegan, Pleiadian, Orion, Sirian, Zeta Reticuli, and Earth human lineages allegedly differentiated.",
+      "detailed_profile": "Introduced systematically in Lyssa Royal Holt and Keith Priest’s The Prism of Lyra (1989)—channeled through the collective entity \"Germane\"—the Lyran narrative serves as the master genealogy of modern starseed and galactic-history channeling. Using light passing through a prism as its central metaphor, the text depicts undivided Source consciousness splitting in Lyra into distinct humanoid polarities that migrated outward through Vega, the Pleiades, Orion, Sirius, and Zeta Reticuli. Orion embodies intense polarity conflict and domination, Sirius emphasizes technological and spiritual synthesis, the Pleiades reflect emotional kinship with Earth, and Zeta Reticuli faces emotional fragmentation resolved through hybridization. Earth is framed as the synthesis arena where all fragmented galactic lineages converge to integrate polarity.",
+      "source_ids": [
+        "src-ch-prism-of-lyra",
+        "src-ch-lyssa-royal-contact-books"
+      ],
+      "related_entity_ids": [
+        "ent-ch-lyssa-royal-holt",
+        "ent-ch-pleiadians",
+        "ent-ch-essassani",
+        "ent-ch-orion-group"
+      ],
+      "cross_domain_parallels": [
+        "Star-nation indigenous myth motifs (05-ancient-myth)",
+        "Zeta Reticuli abduction lore (04-contact-abduction)"
+      ]
+    },
+    {
+      "entity_id": "ent-ch-densities",
+      "name": "Seven Densities / Nine Dimensions Framework",
+      "entity_type": "realm_or_density",
+      "aliases": [
+        "Ra Octave",
+        "Densities of Consciousness",
+        "Vertical Axis of Nine Dimensions"
+      ],
+      "origin_or_realm": "Layered metaphysical architecture spanning physical matter through non-dual unity",
+      "role_and_alleged_intent": "Comparative structural scale mapping elemental awareness, biological life, self-conscious choice, love, wisdom, unity, and source return.",
+      "detailed_profile": "Across core channeling traditions, non-physical reality is commonly mapped onto nested vibrational tiers rather than separate geographic locations. The Ra Material (Sessions 13, 16, 48, 76) defines seven densities within an octave—1D elements, 2D growth/animals, 3D self-awareness and choice, 4D love/understanding, 5D light/wisdom, 6D unified love/wisdom, and 7D gateway/foreverness—before eighth density seeds the next octave. Cassiopaea adopts a closely parallel seven-density ladder emphasizing 4D STS/STO conflict. In contrast, Barbara Hand Clow’s Pleiadian Agenda (1995) and Alchemy of Nine Dimensions (2004) propose a nine-dimensional vertical axis anchored from Earth’s iron core (1D) through collective telluric/human realms to the galactic center (9D), a framework also echoed by contemporary channel Matías De Stefano.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-pleiadian-agenda",
+        "src-ch-alchemy-nine-dimensions",
+        "src-ch-matias-de-stefano",
+        "src-ch-cassiopaea-transcripts-org"
+      ],
+      "related_entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-barbara-hand-clow",
+        "ent-ch-matias-de-stefano",
+        "ent-ch-law-of-one-polarity"
+      ],
+      "cross_domain_parallels": [
+        "Monroe Institute Focus Levels (02-remote-viewing, 07-afterlife-nde)",
+        "Theosophical/Kabbalistic planes of existence (06-esotericism)",
+        "Tibetan Bardos & subtle realms (07-afterlife-nde)"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ch-001",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "logos-infinite-creator",
+      "claim_title": "One Original Thought initiates creation via Logos",
+      "claim_text": "According to Ra Session 13 (January 29, 1981) and Session 82 (March 27, 1982), creation originates from intelligent infinity becoming aware of itself through free will, generating Love (the Logos) and Light as the fundamental building blocks of all matter and consciousness. Each galaxy is described as a Logos and each star as a sub-Logos capable of designing local evolutionary experiments, physical laws, and archetypical minds.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-4",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-densities"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 13 (1981-01-29) & Session 82 (1982-03-27)",
+      "agrees_with_hints": [
+        "Hermetic/Logos cosmogony (06-esotericism)",
+        "Analytic idealism source mind (08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Materialist physicalism / Big Bang without intentionality"
+      ]
+    },
+    {
+      "id": "clm-ch-002",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "paradise-havona-center",
+      "claim_title": "Eternal Isle of Paradise anchors cosmic architecture",
+      "claim_text": "The Urantia Book (Papers 12–14) states that the cosmos radiates outward from the stationary, eternal Isle of Paradise surrounded by Havona, a central divine universe composed of one billion perfect worlds. Surrounding Havona are seven vast evolutionary superuniverses currently growing toward perfection under administrative hierarchies overseen by the Paradise Trinity.",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Urantia Book (1955), Part I, Papers 12, 13 & 14",
+      "agrees_with_hints": [
+        "Oahspe celestial administration (01-channeling, 06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Modern cosmological isotropy / no absolute stationary center"
+      ]
+    },
+    {
+      "id": "clm-ch-003",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "all-that-is-gestalt",
+      "claim_title": "All That Is expands continuously through inner dreaming",
+      "claim_text": "In Seth Speaks (1972) and Dreams, \"Evolution,\" and Value Fulfillment (1986), Seth defines God not as a static external creator but as \"All That Is,\" a primary multidimensional gestalt continuously creating itself by imagining and releasing conscious entities with full freedom to expand. According to Seth, creation occurred spontaneously when All That Is desired to explore its own inner potentials beyond infinite stasis.",
+      "source_ids": [
+        "src-ch-seth-speaks",
+        "src-ch-dreams-evolution-value"
+      ],
+      "entity_ids": [
+        "ent-ch-seth",
+        "ent-ch-jane-roberts"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Seth Speaks (1972), Ch. 14–15; Dreams, \"Evolution,\" and Value Fulfillment (1986)",
+      "agrees_with_hints": [
+        "Ra Infinite Creator exploring itself via free will",
+        "Process theology & idealism (08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Orthodox static/unchanging Creator doctrines"
+      ]
+    },
+    {
+      "id": "clm-ch-004",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "nondual-illusion-separation",
+      "claim_title": "Physical universe reflects illusory thought of separation",
+      "claim_text": "A Course in Miracles (1976) teaches strict non-dualism: ultimate reality consists solely of unchanging eternal love and oneness with God, while the physical universe of space, time, and bodies arose as an illusory dream born from a \"tiny, mad idea\" of separation. Because the world was not created by God, ACIM emphasizes healing the mind’s perception rather than perfecting the physical cosmos.",
+      "source_ids": [
+        "src-ch-acim-1976",
+        "src-ch-disappearance-of-universe"
+      ],
+      "entity_ids": [
+        "ent-ch-helen-schucman"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "A Course in Miracles (1976), Text Ch. 27, VIII; The Disappearance of the Universe (2003)",
+      "agrees_with_hints": [
+        "Advaita Vedanta Maya / illusion (06-esotericism)",
+        "Gnostic rejection of material realm (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Seth & Urantia affirmation of evolutionary value in physical matter"
+      ]
+    },
+    {
+      "id": "clm-ch-005",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "revelatory-cosmographies",
+      "claim_title": "Nineteenth-century Oahspe frames cosmos through etherean realms",
+      "claim_text": "Produced via automatic typing in 1882 by John Ballou Newbrough, Oahspe: A New Bible attributes universal origins to \"Jehovih,\" the uncreated infinite presence ruling rotating vortexes of corporal planets and etherean spirit worlds (\"atmospherea\"). Scholars cite Oahspe as an early revelatory precursor that framed heavens through bureaucratic councils and star cycles decades before modern UFO contactee channeling.",
+      "source_ids": [
+        "src-ch-oahspe",
+        "src-ch-hanegraaff-new-age"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Oahspe: A New Bible (1882), Book of Jehovih & Cosmology sections",
+      "agrees_with_hints": [
+        "Urantia Book cosmic bureaucracy",
+        "Ashtar/Galactic Federation councils (04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "Modern astrophysics & vacuum-space models (replaces 19th-century ether)"
+      ]
+    },
+    {
+      "id": "clm-ch-006",
+      "core_question": "origin-of-universe",
+      "topic_cluster": "prism-differentiation",
+      "claim_title": "Source consciousness refracts into galactic archetypes via Lyra",
+      "claim_text": "In The Prism of Lyra (1989), Lyssa Royal Holt’s channeled source Germane describes undivided Source energy entering physicality through a metaphorical \"prism\" in the constellation of Lyra, fracturing unity into differentiated polarities. Those initial polarized humanoid archetypes gradually dispersed across star systems to experience forgetting, conflict, and eventual re-integration.",
+      "source_ids": [
+        "src-ch-prism-of-lyra"
+      ],
+      "entity_ids": [
+        "ent-ch-lyran-civilization",
+        "ent-ch-lyssa-royal-holt"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Prism of Lyra (1989), Ch. 1–2 (\"The Womb of Lyra\")",
+      "agrees_with_hints": [
+        "Ra Logos fracturing into sub-Logoi and polarity"
+      ],
+      "contradicts_hints": [
+        "Conventional abiogenesis and Earth-centered human evolution"
+      ]
+    },
+    {
+      "id": "clm-ch-007",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "ra-seven-densities",
+      "claim_title": "Consciousness evolves through seven densities forming an octave",
+      "claim_text": "Ra outlines an octave of seven densities of consciousness: first density (awareness/elements), second (growth/biological life), third (self-awareness and choice of polarity), fourth (love and understanding), fifth (light and wisdom), sixth (unified love/wisdom), and seventh (gateway/timelessness). According to Ra, eighth density initiates the first density of the next higher cosmic octave.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-ra-contact-2018"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-densities"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 13 (1981-01-29) & Session 16 (1981-01-31)",
+      "agrees_with_hints": [
+        "Cassiopaea seven-density ladder",
+        "Theosophical seven planes (06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Nine-dimensional axis models (Hand Clow / De Stefano)"
+      ]
+    },
+    {
+      "id": "clm-ch-008",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "spacetime-vs-timespace",
+      "claim_title": "Space/time and time/space form reciprocal metaphysical realms",
+      "claim_text": "In Sessions 70 and 71 (September 9 and 18, 1981), Ra contrasts physical \"space/time\"—characterized by fixed space, flowing time, and linear causality—with its non-physical counterpart \"time/space,\" where space moves freely while time exhibits three-dimensional accessibility. Ra claims that minds in time/space can review past, present, and probable incarnative experiences simultaneously to plan future catalysts.",
+      "source_ids": [
+        "src-ch-ra-material-book-3",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-densities"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 70 (1981-09-09) & Session 71 (1981-09-18)",
+      "agrees_with_hints": [
+        "Seth Framework 1 vs. Framework 2",
+        "NDE life-review & timeless realms (07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Strict physicalist spacetime singularity without non-physical dual"
+      ]
+    },
+    {
+      "id": "clm-ch-009",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "seth-framework-1-2",
+      "claim_title": "Framework 2 generates outer physical events in Framework 1",
+      "claim_text": "In The Individual and the Nature of Mass Events (1981; terminology introduced September 17, 1977 and expanded in Session 818, February 6, 1978), Seth distinguishes Framework 1—consensus linear physical reality—from Framework 2, an inner psychological medium of simultaneous time and pure potential. According to Seth, coincidences, biological healing, and collective historical trends take form inside Framework 2 before appearing physically in Framework 1.",
+      "source_ids": [
+        "src-ch-individual-mass-events",
+        "src-ch-seth-center"
+      ],
+      "entity_ids": [
+        "ent-ch-seth",
+        "ent-ch-jane-roberts"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Individual and the Nature of Mass Events (1981), Part Two Ch. 3–5 (Session 818)",
+      "agrees_with_hints": [
+        "Ra space/time vs. time/space",
+        "Bohm implicate/explicate order & Monroe Focus levels (02-remote-viewing)"
+      ],
+      "contradicts_hints": [
+        "Bottom-up physicalist determinism"
+      ]
+    },
+    {
+      "id": "clm-ch-010",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "nine-dimension-axis",
+      "claim_title": "Vertical axis links nine dimensions from core to galactic center",
+      "claim_text": "Barbara Hand Clow’s The Pleiadian Agenda (1995) and Alchemy of Nine Dimensions (2004) map reality along a nine-dimensional vertical axis: 1D Earth’s iron core, 2D telluric elemental realm, 3D linear human reality, 4D archetypal/emotional plane, 5D Pleiadian love/heart axis, 6D sacred geometry, 7D galactic light highways, 8D Orion galactic federation, and 9D the galactic center.",
+      "source_ids": [
+        "src-ch-pleiadian-agenda",
+        "src-ch-alchemy-nine-dimensions"
+      ],
+      "entity_ids": [
+        "ent-ch-pleiadians",
+        "ent-ch-barbara-hand-clow",
+        "ent-ch-densities"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Pleiadian Agenda (1995), Ch. 1–3; Alchemy of Nine Dimensions (2004)",
+      "agrees_with_hints": [
+        "Matías De Stefano nine-dimensional model (01-channeling)"
+      ],
+      "contradicts_hints": [
+        "Ra seven-density non-spatial frequency scheme (differs in count and geometry)"
+      ]
+    },
+    {
+      "id": "clm-ch-011",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "cassiopaea-4d-hyperdimensional",
+      "claim_title": "Fourth density operates as variable physicality over earth",
+      "claim_text": "According to the Cassiopaea transcripts (1994 onward), densities represent states of consciousness and awareness rather than distant coordinates, with fourth density described as a realm of variable physicality overlapping third-density Earth. The C’s claim fourth-density entities—both Service-to-Others and Service-to-Self—can temporarily project into 3D space-time, accounting for high-strangeness UFO and abduction anomalies.",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series"
+      ],
+      "entity_ids": [
+        "ent-ch-cassiopaeans",
+        "ent-ch-orion-group",
+        "ent-ch-densities"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Cassiopaea Transcripts Archive (1994–1995); The Wave Vol. 1",
+      "agrees_with_hints": [
+        "Interdimensional UFO hypothesis — Vallee/Keel (03-ufo-crashes, 04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "Purely nuts-and-bolts extraterrestrial craft hypothesis"
+      ]
+    },
+    {
+      "id": "clm-ch-012",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "bashar-parallel-earths",
+      "claim_title": "Consciousness shifts rapidly across static parallel realities",
+      "claim_text": "In Bashar seminars and Blueprint for Change (1990), Darryl Anka’s source asserts that physical time and motion are illusions created as consciousness shifts billions of times per second across distinct, pre-existing parallel Earth frames. Because each belief selects a matching parallel track, Bashar teaches that individuals do not alter the past or others, but instead navigate to versions of Earth aligned with their changed frequency.",
+      "source_ids": [
+        "src-ch-bashar-blueprint",
+        "src-ch-bashar-formula-seminars"
+      ],
+      "entity_ids": [
+        "ent-ch-bashar",
+        "ent-ch-essassani"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Bashar: Blueprint for Change (1990); Live Seminar Series",
+      "agrees_with_hints": [
+        "Seth probable realities & alternate presents",
+        "Everett many-worlds interpretation analogies (08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Single consensus objective history"
+      ]
+    },
+    {
+      "id": "clm-ch-013",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "urantia-seven-superuniverses",
+      "claim_title": "Seven superuniverses organize habitable evolutionary worlds",
+      "claim_text": "The Urantia Book (Paper 15) places Earth—called \"Urantia\"—within the seventh superuniverse, Orvonton, headquartered at Uversa, and inside the local universe of Nebadon, whose capital is Salvington. Each superuniverse encompasses roughly one trillion inhabited or inhabitable worlds structured through nested tiers of major sectors, minor sectors, constellations, and local systems of roughly 1,000 worlds.",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Urantia Book (1955), Paper 15, Sections 2–3",
+      "agrees_with_hints": [
+        "Hierarchical cosmic governance myths (06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Observed astronomical scale and absence of verified megastructures or inhabited-world density"
+      ]
+    },
+    {
+      "id": "clm-ch-014",
+      "core_question": "earth-history",
+      "topic_cluster": "mars-to-earth-transfer",
+      "claim_title": "First 3D humans allegedly transferred from Mars 75,000 years ago",
+      "claim_text": "According to Ra Session 9 (January 27, 1981) and Session 20, Earth’s current 75,000-year third-density cycle began when souls from a war-ravaged Mars—whose atmosphere became inhospitable roughly 75,000 years ago—were transferred via \"birth\" into genetically prepared Earth bodies. Ra claims this transfer combined Martian souls with evolving indigenous second-density Earth life forms.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-confederation-of-planets"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 9 (1981-01-27) & Session 20 (1981-02-09)",
+      "agrees_with_hints": [
+        "Mars ancient-civilization remote viewing lore — McMoneagle/Farsight (02-remote-viewing)"
+      ],
+      "contradicts_hints": [
+        "Planetary science dating Martian atmosphere loss billions of years ago; paleoanthropology dating Homo sapiens ~300,000 BP"
+      ]
+    },
+    {
+      "id": "clm-ch-015",
+      "core_question": "earth-history",
+      "topic_cluster": "maldek-asteroid-belt",
+      "claim_title": "Destruction of Maldek formed the modern asteroid belt",
+      "claim_text": "Ra Sessions 10 and 11 state that a former inhabited planet named Maldek occupied the orbit between Mars and Jupiter until its third-density civilization destroyed the world through bellicose warfare approximately 500,000 years ago. According to Ra, the debris became the asteroid belt, and Maldek’s traumatized souls spent millennia untangling a \"knot of fear\" before incarnating on Earth roughly 500,000–75,000 years ago.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-confederation-of-planets"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 10 (1981-01-27) & Session 11 (1981-01-28)",
+      "agrees_with_hints": [
+        "Tiamat/Maldek exploded-planet lore (05-ancient-myth, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Mainstream solar-system formation models attributing asteroid belt to Jupiter’s gravitational perturbations"
+      ]
+    },
+    {
+      "id": "clm-ch-016",
+      "core_question": "earth-history",
+      "topic_cluster": "atlantis-wars-sinking",
+      "claim_title": "Crystal-weapon wars sank Atlantis in three destructive phases",
+      "claim_text": "In Sessions 10 and 24, Ra asserts that Atlantis flourished during the prior 25,000-year cycle before escalating technological conflicts involving intelligent-energy crystals triggered catastrophic Earth changes. Ra dates the first major Atlantean war to approximately 11,000 years ago (destroying ~40% of its population), the second inundation to 10,821 years ago (prompting migrations to Tibet, Peru, and Turkey), and the final submersion to roughly 9,600 years ago.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-contact-2018"
+      ],
+      "entity_ids": [
+        "ent-ch-ra"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 10 (1981-01-27) & Session 24 (1981-02-15)",
+      "agrees_with_hints": [
+        "Plato’s Timaeus/Critias 9,600 BCE / ~11,600 BP date (05-ancient-myth)",
+        "Edgar Cayce Atlantis crystal-weapon readings (05-ancient-myth, 06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Marine geology showing no sunken Atlantic continent within the Holocene"
+      ]
+    },
+    {
+      "id": "clm-ch-017",
+      "core_question": "earth-history",
+      "topic_cluster": "living-library-frequency-fence",
+      "claim_title": "Earth serves as a Living Library under a frequency fence",
+      "claim_text": "In Bringers of the Dawn (1992) and Earth (1994), Barbara Marciniak’s Pleiadians portray Earth as an engineered \"Living Library\" storing galactic biological and genetic data from multiple star systems. They claim hostile \"creator gods\" later seized control, installing an electromagnetic \"frequency fence\" around the planet to isolate humanity inside low-vibrational fear and suppress telepathic connection.",
+      "source_ids": [
+        "src-ch-bringers-of-the-dawn",
+        "src-ch-marciniak-earth"
+      ],
+      "entity_ids": [
+        "ent-ch-pleiadians",
+        "ent-ch-barbara-marciniak"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Bringers of the Dawn (1992), Ch. 1–4; Earth (1994)",
+      "agrees_with_hints": [
+        "Ra Quarantine of Earth (differing in benign vs. hostile framing)",
+        "Mythi quarantine barrier claims"
+      ],
+      "contradicts_hints": [
+        "Standard evolutionary ecology without extraterrestrial design"
+      ]
+    },
+    {
+      "id": "clm-ch-018",
+      "core_question": "earth-history",
+      "topic_cluster": "magnetic-grid-recalibration",
+      "claim_title": "Grid team adjusted Earth’s magnetic field after 1987",
+      "claim_text": "Kryon Book 1: The End Times (1993) asserts that following the 1987 Harmonic Convergence, humanity passed a collective spiritual threshold prompting Kryon and a \"grid team\" to realign Earth’s magnetic grid between 1989 and 2002. Lee Carroll’s transcripts claim this adjustment averted prophesied apocalyptic catastrophes and increased human spiritual receptivity.",
+      "source_ids": [
+        "src-ch-kryon-end-times",
+        "src-ch-kryon-gaia-effect"
+      ],
+      "entity_ids": [
+        "ent-ch-kryon",
+        "ent-ch-lee-carroll"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Kryon Book 1: The End Times (1993), Ch. 1–3",
+      "agrees_with_hints": [
+        "Bashar & Pleiadian shifts off catastrophic timelines"
+      ],
+      "contradicts_hints": [
+        "Geomagnetic survey records showing continuous natural secular variation without abrupt 1989 step changes"
+      ]
+    },
+    {
+      "id": "clm-ch-019",
+      "core_question": "earth-history",
+      "topic_cluster": "mythi-quarantine-moon-bases",
+      "claim_title": "Mythi transcripts claim Earth quarantine, colonies, and lunar portals",
+      "claim_text": "Online transcripts from the 2010–2011 Atlanticobr \"Answers of an Alien from Andromeda\" series—translated by \"Captain Bill\"—claim Earth is held under a protective galactic quarantine while transitioning through a cosmic \"sieve\" or shift. The logs assert that Earth’s Moon houses ancient abandoned underground bases and intergalactic gateway portals, alongside accounts of ancient off-world colonies and regional planetary terraforming efforts (such as preparing Mars or Venus).",
+      "source_ids": [
+        "src-ch-mythi-captain-bill",
+        "src-ch-mythi-archive-mirrors"
+      ],
+      "entity_ids": [
+        "ent-ch-mythi",
+        "ent-ch-captain-bill"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Atlanticobr / Mythi Transcripts Archive (2010–2011), compiled community mirrors",
+      "agrees_with_hints": [
+        "Ra Quarantine of Earth concept",
+        "Hollow/base Moon lore (03-ufo-crashes, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Lunar Reconnaissance Orbiter mapping & Apollo geology; no verifiable primary witness provenance"
+      ]
+    },
+    {
+      "id": "clm-ch-020",
+      "core_question": "human-history",
+      "topic_cluster": "great-pyramid-thought-form",
+      "claim_title": "Great Pyramid allegedly built by thought-form 6,000 years ago",
+      "claim_text": "In Sessions 2–4, 5–6, and 15, Ra states that the Great Pyramid of Giza was constructed approximately 6,000 years ago using focused thought-form energy rather than manual stone hauling, designed to serve as a healing apparatus and initiation chamber balancing mind, body, and spirit. Ra claims it later withdrew after human elites co-opted pyramid concepts into royal burial tombs and hierarchical religion.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-contact-2018"
+      ],
+      "entity_ids": [
+        "ent-ch-ra"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Sessions 5–6 (1981-01-24) & Session 15 (1981-01-30)",
+      "agrees_with_hints": [
+        "Keys of Enoch Giza energy-grid claims (01-channeling)",
+        "Edgar Cayce Great Pyramid dating (~10,500 BCE, differs by ~4,500 years) (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Egyptological evidence dating Khufu’s Great Pyramid to c. 2580–2560 BCE using quarries and worker villages"
+      ]
+    },
+    {
+      "id": "clm-ch-021",
+      "core_question": "human-history",
+      "topic_cluster": "yahweh-genetic-intervention",
+      "claim_title": "Confederation member Yahweh allegedly altered human genetics",
+      "claim_text": "Ra Session 18 (February 4, 1981) and Session 24 describe an entity named \"Yahweh\"—originally a positively oriented Confederation member—who attempted to aid early humans through genetic upgrades roughly 3,600 years ago (producing unusually tall or strong lineages such as Anakim). Ra states this intervention unintentionally infringed free will and was later mimicked and distorted by the Orion Group into supremacist \"chosen people\" doctrines.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-confederation-of-planets",
+        "ent-ch-orion-group"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 18 (1981-02-04)",
+      "agrees_with_hints": [
+        "Ancient-astronaut readings of Nephilim/Genesis 6 (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Mainstream biblical scholarship identifying Yahweh as an Iron Age Levantine deity"
+      ]
+    },
+    {
+      "id": "clm-ch-022",
+      "core_question": "human-history",
+      "topic_cluster": "tarot-archetypical-mind",
+      "claim_title": "Ra traces Major Arcana tarot to Egyptian initiation lessons",
+      "claim_text": "Beginning in Session 76 (February 3, 1982) through Session 106, Ra frames the 22 Major Arcana as visual teaching tools devised in ancient Egypt to transmit the Logos’s archetypical mind (divided into Matrix, Potentiator, Catalyst, Experience, Significator, Transformation, and Great Way of Mind, Body, and Spirit). Ra states that modern tarot decks retain partial distortions introduced over centuries of esoteric transmission.",
+      "source_ids": [
+        "src-ch-ra-material-book-4",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 76 (1982-02-03) & Session 92 (1982-07-08)",
+      "agrees_with_hints": [
+        "18th–19th-century occult Egyptology (Court de Gébelin / Golden Dawn) (06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Documented history dating earliest surviving tarot decks to 15th-century Northern Italy"
+      ]
+    },
+    {
+      "id": "clm-ch-023",
+      "core_question": "human-history",
+      "topic_cluster": "twelve-strand-dna-downgrade",
+      "claim_title": "Creator gods allegedly disconnected original twelve-strand human DNA",
+      "claim_text": "Barbara Marciniak’s Bringers of the Dawn (1992) claims primordial humans possessed twelve functional strands of DNA and twelve chakras granting multidimensional perception and telepathy. According to the Pleiadian narrative, invading \"creator gods\" genetically scrambled ten strands—leaving only the biological double helix plus \"junk DNA\"—to limit human awareness and render the population compliant.",
+      "source_ids": [
+        "src-ch-bringers-of-the-dawn",
+        "src-ch-kryon-twelve-layers-dna"
+      ],
+      "entity_ids": [
+        "ent-ch-pleiadians",
+        "ent-ch-barbara-marciniak",
+        "ent-ch-kryon"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Bringers of the Dawn (1992), Ch. 2–5; cf. Kryon Book 12 (2010)",
+      "agrees_with_hints": [
+        "Kryon 12-layer esoteric DNA metaphor (01-channeling)",
+        "Sitchin Anunnaki genetic engineering myths (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Molecular genetics finding no historical multi-helix human genome; non-coding DNA plays regulatory roles"
+      ]
+    },
+    {
+      "id": "clm-ch-024",
+      "core_question": "human-history",
+      "topic_cluster": "galactic-human-genealogy",
+      "claim_title": "Earth humans inherit DNA and archetypes from six star lineages",
+      "claim_text": "The Prism of Lyra (1989) asserts that terrestrial humanity serves as a genetic and psychological melting pot incorporating traits from Lyra, Vega, the Pleiades, Orion, Sirius, and Zeta Reticuli. According to Lyssa Royal Holt’s channeled entity Germane, unresolved conflicts from ancient galactic dramas—particularly Orion polarity struggles—re-emerge symbolically in human civilization to be harmonized.",
+      "source_ids": [
+        "src-ch-prism-of-lyra",
+        "src-ch-lyssa-royal-contact-books"
+      ],
+      "entity_ids": [
+        "ent-ch-lyran-civilization",
+        "ent-ch-lyssa-royal-holt",
+        "ent-ch-pleiadians"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Prism of Lyra (1989), Ch. 3–8",
+      "agrees_with_hints": [
+        "Pleiadian \"Family of Light\" narrative",
+        "Starseed origin lore (04-contact-abduction, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Comparative genomics confirming shared terrestrial ancestry with primates and hominins"
+      ]
+    },
+    {
+      "id": "clm-ch-025",
+      "core_question": "human-history",
+      "topic_cluster": "lucifer-rebellion-melchizedek",
+      "claim_title": "Lucifer rebellion isolated Earth until Melchizedek mission",
+      "claim_text": "Papers 53, 54, and 93 of The Urantia Book recount that Lucifer (system sovereign of Satania) and Planetary Prince Caligastia rebelled against cosmic administration roughly 200,000 years ago, isolating Urantia (Earth) under spiritual quarantine. To restore monotheistic truth prior to Christ Michael’s bestowal, the text states that Machiventa Melchizedek incarnated physically as the \"Sage of Salem\" roughly 4,000 years ago.",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Urantia Book (1955), Papers 53–54 & Paper 93",
+      "agrees_with_hints": [
+        "Genesis Melchizedek king of Salem (05-ancient-myth)",
+        "Theosophical/Bailey rebellion hierarchies (06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Conventional historical linguistics and archaeology of Bronze Age Canaan"
+      ]
+    },
+    {
+      "id": "clm-ch-026",
+      "core_question": "other-civilizations",
+      "topic_cluster": "confederation-vs-orion-polarity",
+      "claim_title": "Confederation and Orion represent polarized galactic alliances",
+      "claim_text": "According to Ra Sessions 12–13 and 25, interstellar politics in this galactic sector are shaped by two polarized alliances: the service-to-others Confederation of Planets (roughly 53 civilizations offering telepathic inspiration without coercion) and the service-to-self Orion Group (hierarchical empires pursuing conquest through ideological persuasion and psychic greeting). Both remain constrained by cosmic rules surrounding free will.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2"
+      ],
+      "entity_ids": [
+        "ent-ch-confederation-of-planets",
+        "ent-ch-orion-group",
+        "ent-ch-ra"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Sessions 12–13 (Jan 1981) & Session 25 (Feb 1981)",
+      "agrees_with_hints": [
+        "Cassiopaea STO/STS polarization model",
+        "Dualistic cosmic warfare myths (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Secular SETI assumptions regarding non-teleological technological civilizations"
+      ]
+    },
+    {
+      "id": "clm-ch-027",
+      "core_question": "other-civilizations",
+      "topic_cluster": "essassani-hybrid-civilization",
+      "claim_title": "Essassani described as future human-Zeta hybrid society",
+      "claim_text": "Darryl Anka’s Bashar transmissions describe the Essassani as a quasi-physical, telepathic hybrid species resulting from genetic cooperation between parallel-Earth humans and emotion-depleted Zeta Reticuli (Grey) beings. Living approximately 300 years in Earth’s future, Essassani society allegedly operates without money, government, or conflict, serving as first-contact ambassadors to developing worlds.",
+      "source_ids": [
+        "src-ch-bashar-blueprint",
+        "src-ch-bashar-first-contact-doc"
+      ],
+      "entity_ids": [
+        "ent-ch-bashar",
+        "ent-ch-essassani",
+        "ent-ch-darryl-anka"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Bashar: Blueprint for Change (1990); First Contact Documentary (2016)",
+      "agrees_with_hints": [
+        "Lyssa Royal Visitors from Within (1992/1993) hybrid-program reframing",
+        "John Mack abduction transformation accounts (04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "David Jacobs warning-oriented infiltration reading of abduction hybridization (04-contact-abduction)"
+      ]
+    },
+    {
+      "id": "clm-ch-028",
+      "core_question": "other-civilizations",
+      "topic_cluster": "cassiopaea-4d-sts-lizzies",
+      "claim_title": "Cassiopaeans describe predatory 4D STS reptilian controllers",
+      "claim_text": "Early Cassiopaea transcripts from 1994 onward assert that Earth is managed as a feeding ground by fourth-density Service-to-Self entities—colloquially labeled \"Lizzies\" or Orion-based reptilians—who utilize human suffering and deception to extract energetic sustenance. The transcripts frame Grey aliens largely as cybernetic probes deployed by these hyperdimensional controllers to conduct abductions and genetic monitoring.",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series",
+        "src-ch-secret-history-world"
+      ],
+      "entity_ids": [
+        "ent-ch-cassiopaeans",
+        "ent-ch-orion-group",
+        "ent-ch-laura-knight-jadczyk"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Cassiopaea Transcripts Archive (1994–1996); The Wave Vol. 1",
+      "agrees_with_hints": [
+        "Robert Monroe \"loosh\" metaphor as later literalized online (02-remote-viewing, 08-modern-lore)",
+        "David Icke reptilian/archon narratives (08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Bashar & Lyssa Royal benign/integrative portrayal of Grey-human contact"
+      ]
+    },
+    {
+      "id": "clm-ch-029",
+      "core_question": "other-civilizations",
+      "topic_cluster": "mythi-krulian-galactic-community",
+      "claim_title": "Mythi logs describe Krulian giant ships and Galactic Community",
+      "claim_text": "The 2010–2011 Mythi / Captain Bill online transcripts depict a regional \"Galactic Community\" of cooperative spacefaring civilizations policing developing planets while restraining predatory factions. Among its most advanced members, the logs name the humanoid \"Krulian\" civilization from the Kukan system (allegedly ~80,000 light-years away), claiming they operate colossal motherships larger than Jupiter capable of planetary adjustments.",
+      "source_ids": [
+        "src-ch-mythi-captain-bill",
+        "src-ch-mythi-archive-mirrors"
+      ],
+      "entity_ids": [
+        "ent-ch-mythi",
+        "ent-ch-captain-bill"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Answers of an Alien from Andromeda (Atlanticobr transcripts, 2010–2011)",
+      "agrees_with_hints": [
+        "Confederation / Galactic Federation cooperative-council motif"
+      ],
+      "contradicts_hints": [
+        "Astrophysical observability limits for Jupiter-scale artificial megastructures in the solar neighborhood"
+      ]
+    },
+    {
+      "id": "clm-ch-030",
+      "core_question": "other-civilizations",
+      "topic_cluster": "ashtar-galactic-federation-lineage",
+      "claim_title": "Ashtar Command merges saucer lore with celestial Christology",
+      "claim_text": "From George Van Tassel’s 1952 pamphlet I Rode a Flying Saucer through Tuella’s 1982 Project: World Evacuation and Sheldan Nidle’s 1990s PAOweb updates, the Ashtar Command and Galactic Federation of Light fuse extraterrestrial starship fleets with Christian-derived figures such as \"Sananda\" (cosmic Christ). Historians document a continuous evolution from Cold War nuclear warnings to late-20th-century mass-ascension and online NESARA claims.",
+      "source_ids": [
+        "src-ch-van-tassel-i-rode",
+        "src-ch-tuella-world-evacuation",
+        "src-ch-nidle-paoweb",
+        "src-ch-hanegraaff-new-age"
+      ],
+      "entity_ids": [
+        "ent-ch-ashtar-command",
+        "ent-ch-galactic-federation",
+        "ent-ch-sananda"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Van Tassel (1952); Tuella (1982); Hanegraaff, New Age Religion (1996)",
+      "agrees_with_hints": [
+        "1950s contactee Space Brothers narratives (04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "Unfulfilled 1982 evacuation and 1990s–2000s First Contact date forecasts"
+      ]
+    },
+    {
+      "id": "clm-ch-031",
+      "core_question": "other-civilizations",
+      "topic_cluster": "council-of-nine-ennead",
+      "claim_title": "Council of Nine links deep-space briefings to Egyptian Ennead",
+      "claim_text": "Compiled in The Only Planet of Choice (1993) from 1970s Lab Nine sessions led by Andrija Puharich with channel Phyllis Schlemmer, the entity \"Tom\" speaks for a cosmic \"Council of Nine\" identifying itself with the nine gods of ancient Egypt’s Heliopolitan Ennead. The briefings characterize Earth as uniquely endowed with emotional intensity and free will, drawing monitoring interest from numerous off-world civilizations.",
+      "source_ids": [
+        "src-ch-only-planet-of-choice",
+        "src-ch-klimo-channeling"
+      ],
+      "entity_ids": [
+        "ent-ch-council-of-nine"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Only Planet of Choice (1993), Ch. 1–4 (1974–1977 Lab Nine sessions)",
+      "agrees_with_hints": [
+        "Ra Egyptian contact motif",
+        "Aetherius Society Cosmic Masters hierarchy (01-channeling)"
+      ],
+      "contradicts_hints": [
+        "Egyptological understanding of the Ennead as mythic cosmogony rather than extraterrestrial council"
+      ]
+    },
+    {
+      "id": "clm-ch-032",
+      "core_question": "afterlife",
+      "topic_cluster": "timespace-healing-review",
+      "claim_title": "Post-death entities undergo time/space review and healing",
+      "claim_text": "In Sessions 69 and 71 (August 29 and September 18, 1981), Ra explains that after physical death the mind/body/spirit complex transitions into time/space to review incarnative choices without external judgment and heal emotional or energetic traumas—noting that sudden violent deaths or suicides often require extended healing before re-entering incarnation. Ra states that an entity’s post-mortem placement is governed by the light intensity it can comfortably tolerate (the \"walk of steps of light\").",
+      "source_ids": [
+        "src-ch-ra-material-book-3",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-densities"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 69 (1981-08-29) & Session 71 (1981-09-18)",
+      "agrees_with_hints": [
+        "NDE life-review reports (07-afterlife-nde)",
+        "Michael Newton inter-life healing (07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Permanent eternal damnation/reward doctrines",
+        "Prison-planet soul-trap recycling readings (08-modern-lore)"
+      ]
+    },
+    {
+      "id": "clm-ch-033",
+      "core_question": "afterlife",
+      "topic_cluster": "veil-preincarnative-programming",
+      "claim_title": "Pre-incarnative veil enables accelerated polarity choices",
+      "claim_text": "Ra Session 50 (May 6, 1981) explains that before incarnating into third density, each entity designs key catalysts, relationships, and lessons in consultation with its Higher Self, then voluntarily passes beneath a \"veil of forgetting.\" According to Ra, losing conscious memory of unity and past lives prevents automated conformity and enables genuine, high-velocity choices of love or control.",
+      "source_ids": [
+        "src-ch-ra-material-book-2",
+        "src-ch-ra-material-book-3"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-law-of-one-polarity"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 50 (1981-05-06)",
+      "agrees_with_hints": [
+        "Myth of Er River Lethe forgetfulness (05-ancient-myth)",
+        "Michael Newton soul contracts (07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Gnostic/prison-planet view casting amnesia as an imposed trap by hostile Archons (08-modern-lore)"
+      ]
+    },
+    {
+      "id": "clm-ch-034",
+      "core_question": "afterlife",
+      "topic_cluster": "seth-simultaneous-afterlife",
+      "claim_title": "Reincarnational lives run simultaneously outside linear time",
+      "claim_text": "In Seth Speaks (1972, Chapters 9–13), Seth asserts that death is merely a shift in conscious focus into environments initially molded by the deceased person’s expectations and religious beliefs, assisted by non-physical guides. Rather than sequential past lives, Seth describes all incarnations as happening simultaneously across a greater multidimensional entity, allowing reciprocal communication and mutual growth.",
+      "source_ids": [
+        "src-ch-seth-speaks",
+        "src-ch-seth-material-1970"
+      ],
+      "entity_ids": [
+        "ent-ch-seth",
+        "ent-ch-jane-roberts"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Seth Speaks (1972), Ch. 9–13",
+      "agrees_with_hints": [
+        "Monroe Institute belief-territory Focus 24–26 (02-remote-viewing, 07-afterlife-nde)",
+        "Tibetan Bardo mental projections (07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Strictly sequential karmic reincarnation chronologies"
+      ]
+    },
+    {
+      "id": "clm-ch-035",
+      "core_question": "afterlife",
+      "topic_cluster": "urantia-thought-adjusters",
+      "claim_title": "Thought Adjusters fuse with surviving human souls post-mortem",
+      "claim_text": "Papers 107–111 of The Urantia Book state that an individualized fragment of the Universal Father—termed a \"Thought Adjuster\" or \"Mystery Monitor\"—indwells each normal human mind around age five to six. Upon mortal death, faithful souls awaken on the first of seven \"mansion worlds\" (morontia transitional spheres), ascending through local-universe schools toward eventual fusion with their Adjuster and the Paradise pilgrimage.",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Urantia Book (1955), Part III, Papers 107–111",
+      "agrees_with_hints": [
+        "Divine spark doctrines in Neoplatonism & Gnosticism (05-ancient-myth, 06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Reincarnation models (Urantia explicitly rejects terrestrial reincarnation)"
+      ]
+    },
+    {
+      "id": "clm-ch-036",
+      "core_question": "afterlife",
+      "topic_cluster": "michael-soul-ages-astral",
+      "claim_title": "Souls progress through five ages toward astral plane reunion",
+      "claim_text": "Messages from Michael (1979) describes human souls returning to the astral plane between lifetimes to process karma and select new \"overleaves\"—personality traits, goals, and obstacles—while advancing across five Soul Ages (Infant, Baby, Young, Mature, Old). Upon completing roughly 80–120 physical lifetimes, soul fragments reunite on the causal plane as a collective entity similar to Michael.",
+      "source_ids": [
+        "src-ch-messages-from-michael",
+        "src-ch-more-messages-michael"
+      ],
+      "entity_ids": [
+        "ent-ch-michael-entity"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Messages from Michael (1979), Ch. 1–4",
+      "agrees_with_hints": [
+        "Ra third-density graduation & social memory complex formation",
+        "Michael Newton soul-level maturity (07-afterlife-nde)"
+      ],
+      "contradicts_hints": [
+        "Single-lifetime post-mortem ascent models (e.g., Urantia Book)"
+      ]
+    },
+    {
+      "id": "clm-ch-037",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "sto-sts-harvest-polarity",
+      "claim_title": "Harvest requires 51% service-to-others or 95% service-to-self",
+      "claim_text": "According to Ra Sessions 17, 48, and 50, the fundamental purpose of third density is making a conscious polarity choice between Service to Others (STO) and Service to Self (STS). To graduate into fourth density during Harvest, Ra specifies an asymmetric energetic threshold: at least 51% orientation toward service to others (positive path) or at least 95% orientation toward service to self (negative path), leaving unpolarized entities in the \"sinkhole of indifference\" to repeat third density.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-law-of-one-polarity"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 17 (1981-02-03) & Session 50 (1981-05-06)",
+      "agrees_with_hints": [
+        "Cassiopaea STO/STS binary orientation"
+      ],
+      "contradicts_hints": [
+        "Non-dual ACIM / Aaron views minimizing duality between positive and negative paths"
+      ]
+    },
+    {
+      "id": "clm-ch-038",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "wanderers-incarnating-earth",
+      "claim_title": "Higher-density Wanderers incarnate to raise Earth’s vibration",
+      "claim_text": "In Ra Session 12 and Carla Rueckert’s A Wanderer’s Handbook (2001), \"wanderers\" are defined as fourth-, fifth-, or sixth-density souls who voluntarily accept the risk of forgetting under Earth’s veil in order to lighten planetary consciousness through love and service. Ra estimated roughly 65 million wanderers were incarnated on Earth in 1981, noting many experience alienation, allergies, or depression from the heavy third-density environment.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-wanderers-handbook"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-quo",
+        "ent-ch-carla-rueckert"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 12 (1981-01-28); A Wanderer’s Handbook (2001)",
+      "agrees_with_hints": [
+        "Dolores Cannon Three Waves of Volunteers (07-afterlife-nde)",
+        "Starseed narratives (04-contact-abduction, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Critiques warning of spiritual exceptionalism or conflating clinical alienation with cosmic identity"
+      ]
+    },
+    {
+      "id": "clm-ch-039",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "bashar-excitement-formula",
+      "claim_title": "Bashar’s Formula prescribes acting on highest excitement",
+      "claim_text": "Across books and live transmissions, Bashar summarizes life’s practical compass in \"The Formula\": (1) act on your highest excitement at each moment, (2) take it as far as you can with integrity, (3) maintain zero insistence on a specific outcome, (4) remain in a positive state regardless of external triggers, and (5) continuously examine and drop limiting fear-based beliefs. According to Bashar, excitement serves as the physical translation of one’s true core frequency.",
+      "source_ids": [
+        "src-ch-bashar-formula-seminars",
+        "src-ch-bashar-quest-for-truth"
+      ],
+      "entity_ids": [
+        "ent-ch-bashar",
+        "ent-ch-darryl-anka"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Bashar Quest for Truth (1997); Live Seminar Series (\"The Formula\")",
+      "agrees_with_hints": [
+        "Abraham-Hicks Emotional Guidance Scale",
+        "Joseph Campbell \"follow your bliss\" motif"
+      ],
+      "contradicts_hints": [
+        "Traditional ascetic traditions valuing duty/renunciation over personal excitement"
+      ]
+    },
+    {
+      "id": "clm-ch-040",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "abraham-law-of-attraction",
+      "claim_title": "Emotional Guidance Scale tracks alignment with Source Vortex",
+      "claim_text": "Ask and It Is Given (2004) and The Vortex (2009) present Abraham’s 22-rung Emotional Guidance Scale—ranging from joy/knowledge/empowerment at the top down to fear/grief/despair at the bottom—as real-time navigational feedback. According to Esther and Jerry Hicks’s transcripts, emotions indicate the degree of vibrational resonance or resistance between conscious thoughts and the non-physical desires already assembled in one’s \"Vortex.\"",
+      "source_ids": [
+        "src-ch-ask-and-it-is-given",
+        "src-ch-hicks-law-of-attraction",
+        "src-ch-hicks-the-vortex"
+      ],
+      "entity_ids": [
+        "ent-ch-abraham",
+        "ent-ch-esther-jerry-hicks"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Ask and It Is Given (2004), Ch. 16–22; The Vortex (2009)",
+      "agrees_with_hints": [
+        "Seth belief-created reality (01-channeling)",
+        "New Thought positive-mind philosophy (06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Structural/material accounts of suffering and critiques of toxic positivity"
+      ]
+    },
+    {
+      "id": "clm-ch-041",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "acim-forgiveness-undoing",
+      "claim_title": "True forgiveness undoes the ego by recognizing illusion",
+      "claim_text": "A Course in Miracles (1976) reframes forgiveness not as pardoning a real transgression from moral superiority, but as recognizing that perceived attacks are illusory projections of the fear-based ego and calls for love. Through 365 daily Workbook lessons, students systematically train perception to release judgment, withdraw belief in guilt and separation, and awaken to inner peace.",
+      "source_ids": [
+        "src-ch-acim-1976",
+        "src-ch-acim-circle-of-atonement"
+      ],
+      "entity_ids": [
+        "ent-ch-helen-schucman"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "A Course in Miracles (1976), Workbook for Students (365 Lessons) & Manual",
+      "agrees_with_hints": [
+        "Buddhist non-attachment & compassion (06-esotericism)",
+        "Aaron/Q’uo Dialogues non-dual acceptance"
+      ],
+      "contradicts_hints": [
+        "Manifestation teachings encouraging deliberate pursuit of physical desires"
+      ]
+    },
+    {
+      "id": "clm-ch-042",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "aaron-quo-mindfulness-polarity",
+      "claim_title": "Joint dialogues contrast Buddhist mindfulness with polarity choice",
+      "claim_text": "In The Aaron/Q’uo Dialogues (2011), co-channeled by Barbara Brodsky (Aaron) and Carla L. Rueckert (Q’uo), the two voices compare vipassana mindfulness—which dissolves reactivity and dualistic labels—with the Confederation’s polarized service-to-others model. Both sources converge on compassion, discernment, and holding difficult life catalyst inside an open heart without bypassing human emotion.",
+      "source_ids": [
+        "src-ch-aaron-quo-dialogues",
+        "src-ch-ll-quo-transcripts"
+      ],
+      "entity_ids": [
+        "ent-ch-quo",
+        "ent-ch-aaron",
+        "ent-ch-carla-rueckert"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Aaron/Q’uo Dialogues (2011), North Atlantic Books",
+      "agrees_with_hints": [
+        "ACIM non-judgmental forgiveness",
+        "Contemplative neuroscience / mindfulness traditions"
+      ],
+      "contradicts_hints": [
+        "Skeptical readings noting stylistic convergence from mutual cueing during co-channeling"
+      ]
+    },
+    {
+      "id": "clm-ch-043",
+      "core_question": "civilization-management",
+      "topic_cluster": "quarantine-law-of-confusion",
+      "claim_title": "Guardians maintain Earth quarantine under Law of Confusion",
+      "claim_text": "According to Ra Sessions 7, 12, and 16, angelic/seventh-density \"Guardians\" maintain an energetic Quarantine around Earth that restricts both positive Confederation and negative Orion groups from unrestricted overt intervention. Ra calls the underlying cosmic principle the \"Law of Confusion\" (free will), asserting that undeniable physical proof of higher entities would compel belief and distort authentic spiritual polarization.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-confederation-of-planets",
+        "ent-ch-orion-group"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Sessions 7, 12 & 16 (Jan 1981)",
+      "agrees_with_hints": [
+        "Mythi galactic quarantine claims",
+        "Zoo hypothesis in SETI discourse"
+      ],
+      "contradicts_hints": [
+        "Claims of routine treaty-based physical alien management inside Earth governments (03-ufo-crashes, 04-contact-abduction)"
+      ]
+    },
+    {
+      "id": "clm-ch-044",
+      "core_question": "civilization-management",
+      "topic_cluster": "urantia-planetary-administration",
+      "claim_title": "Urantia details nested celestial councils managing inhabited worlds",
+      "claim_text": "The Urantia Book (Papers 43, 45, and 53) depicts planetary development as a structured administrative project directed by System Sovereigns, Constellation Fathers, Planetary Princes, and Material Sons (Adam and Eve), overseen in Nebadon by Melchizedek orders and Creator Son Christ Michael. When rebellion disrupted Earth’s normal chain of command, emergency receiverships and revelatory commissions were appointed.",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Urantia Book (1955), Papers 38, 43, 45 & 53",
+      "agrees_with_hints": [
+        "Oahspe celestial councils (1882)",
+        "Alice Bailey Spiritual Hierarchy (06-esotericism)"
+      ],
+      "contradicts_hints": [
+        "Non-hierarchical / unguided naturalistic history"
+      ]
+    },
+    {
+      "id": "clm-ch-045",
+      "core_question": "civilization-management",
+      "topic_cluster": "knowledge-protects-maxim",
+      "claim_title": "Cassiopaeans assert objective knowledge shields against control",
+      "claim_text": "A defining maxim across the Cassiopaea transcripts beginning in 1994 is \"Knowledge protects, ignorance endangers.\" Laura Knight-Jadczyk’s circle interprets this principle as an operational defense against covert disinformation and hyperdimensional 4D STS manipulation, arguing that rigorous historical research, critical skepticism, and refusal of passive faith alter an individual’s vulnerability to unseen control matrices.",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series",
+        "src-ch-secret-history-world"
+      ],
+      "entity_ids": [
+        "ent-ch-cassiopaeans",
+        "ent-ch-laura-knight-jadczyk"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Cassiopaea Transcripts Archive (1994–present); The Wave Vol. 1",
+      "agrees_with_hints": [
+        "Gnostic salvific gnosis motif (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Abraham-Hicks / Bashar advice emphasizing vibrational trust over scrutinizing negative conspiracies"
+      ]
+    },
+    {
+      "id": "clm-ch-046",
+      "core_question": "civilization-management",
+      "topic_cluster": "world-evacuation-1982",
+      "claim_title": "Project World Evacuation forecast mass spacecraft rescue",
+      "claim_text": "Compiled by channel Tuella in 1982, Project: World Evacuation presented directives attributed to Commander Ashtar and Sananda announcing an impending three-phase spacecraft evacuation during planetary pole shifts and cataclysms. Scholars cite the text as a hallmark example of Cold War-era channeled millenarianism merging Christian rapture imagery with flying-saucer rescue logistics—later morphing online into NESARA/debt-jubilee intervention stories.",
+      "source_ids": [
+        "src-ch-tuella-world-evacuation",
+        "src-ch-hanegraaff-new-age"
+      ],
+      "entity_ids": [
+        "ent-ch-ashtar-command",
+        "ent-ch-sananda",
+        "ent-ch-galactic-federation"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Tuella, Project: World Evacuation (1982); Partridge/Hanegraaff analyses",
+      "agrees_with_hints": [
+        "1950s contactee intervention prophecies (04-contact-abduction)"
+      ],
+      "contradicts_hints": [
+        "Ra non-interventionist Law of Confusion",
+        "Empirical non-occurrence of predicted 1980s evacuation"
+      ]
+    },
+    {
+      "id": "clm-ch-047",
+      "core_question": "civilization-management",
+      "topic_cluster": "nonhuman-authorship-copyright",
+      "claim_title": "Courts deny copyright to divine authors yet protect human compilation",
+      "claim_text": "In Urantia Foundation v. Maaherra (114 F.3d 955, 9th Cir. 1997), the court ruled that copyright law does not protect \"creations of divine beings\" directly, yet upheld copyright in The Urantia Book as a compilation because the human Contact Commission selected and arranged the questions and papers. Parallel litigation involving A Course in Miracles and Penguin Books around 2003 similarly reshaped stewardship rules for channeled works, establishing precedents now cited in generative-AI authorship disputes.",
+      "source_ids": [
+        "src-ch-urantia-org",
+        "src-ch-acim-circle-of-atonement"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation",
+        "ent-ch-helen-schucman"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Urantia Foundation v. Maaherra, 114 F.3d 955 (9th Cir. 1997); ACIM copyright litigation (2003)",
+      "agrees_with_hints": [
+        "U.S. Copyright Office human-authorship rulings for AI outputs (08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Community claims asserting exclusive divine ownership over public revelation"
+      ]
+    },
+    {
+      "id": "clm-ch-048",
+      "core_question": "time-travel-future",
+      "topic_cluster": "ra-harvest-cycle",
+      "claim_title": "75,000-year master cycle culminates in planetary Harvest",
+      "claim_text": "According to Ra Sessions 14, 17, 24, and 26, a planet’s third-density curriculum runs for one master cycle of approximately 75,000 years divided into three 25,000-year sub-cycles aligned roughly with precessional epochs. Ra projected Earth’s final Harvest transition window into fourth-density love/understanding as unfolding over approximately 2011–2013 (within a broader 100–700 year energetic transition), noting readers debate why no abrupt visible global shift occurred.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-densities"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Sessions 14, 17, 26 & 40 (1981)",
+      "agrees_with_hints": [
+        "Precession of the equinoxes & Yuga cycles (05-ancient-myth)"
+      ],
+      "contradicts_hints": [
+        "Absence of overt physical transformation during the 2011–2013 window"
+      ]
+    },
+    {
+      "id": "clm-ch-049",
+      "core_question": "time-travel-future",
+      "topic_cluster": "bashar-open-contact-2026-2033",
+      "claim_title": "Bashar forecasts Open Contact window spanning 2026 to 2033",
+      "claim_text": "Across recent live transmissions, Bashar narrowed its longstanding projection of \"Open Contact\"—formal global recognition of extraterrestrial civilizations—to a primary window spanning 2026–2033, emphasizing 2026 as a major disclosure threshold and 2027 as a pivotal contact turning point. Bashar links this horizon to a \"splitting prism\" in which human collectives vibrationally diverge onto distinct parallel Earth tracks aligned with either fear or peaceful galactic integration.",
+      "source_ids": [
+        "src-ch-bashar-formula-seminars",
+        "src-ch-bashar-first-contact-doc",
+        "src-ch-bashar-org"
+      ],
+      "entity_ids": [
+        "ent-ch-bashar",
+        "ent-ch-essassani",
+        "ent-ch-darryl-anka"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Bashar Live Seminar & Transmission Series (2020s Open Contact updates)",
+      "agrees_with_hints": [
+        "2027 disclosure lore across online UFO podcasts (03-ufo-crashes, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Skeptical analyses tracking repeatedly shifted contactee timelines since the 1950s"
+      ]
+    },
+    {
+      "id": "clm-ch-050",
+      "core_question": "time-travel-future",
+      "topic_cluster": "cassiopaea-wave-future-self",
+      "claim_title": "Future-self Cassiopaeans warn of incoming realm-border Wave",
+      "claim_text": "Opening on July 16, 1994 with the declaration \"We are you in the future,\" the Cassiopaea transcripts describe linear time as an illusion allowing sixth-density collective consciousness to communicate backward into 1990s–2000s Earth. Their multi-volume project The Wave (2000–2004) asserts that an approaching cosmic energy/information wave will trigger a \"realm border\" transition shifting Earth and polarized populations from third to fourth density.",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series"
+      ],
+      "entity_ids": [
+        "ent-ch-cassiopaeans",
+        "ent-ch-laura-knight-jadczyk"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "Cassiopaea Transcript, 1994-07-16; The Wave (2000–2004)",
+      "agrees_with_hints": [
+        "Ra Harvest & future-self Higher Self mechanics",
+        "Bashar future-origin communication"
+      ],
+      "contradicts_hints": [
+        "No empirically detected incoming hyperdimensional wave in astronomical telemetry"
+      ]
+    },
+    {
+      "id": "clm-ch-051",
+      "core_question": "time-travel-future",
+      "topic_cluster": "photon-belt-2012-shift",
+      "claim_title": "Solar System transiting Photon Belt catalyzed 2012 awakening",
+      "claim_text": "Barbara Hand Clow’s The Pleiadian Agenda (1995) asserts that Earth and the Solar System periodically enter a massive ring of photonic radiation—the \"Photon Belt\" emanating from the Pleiadian star Alcyone—which accelerates human consciousness, dissolves controlling frequencies, and anchors the Mayan Long Count calendar transition leading to 2012. Clow portrays the transition as an activation of nine-dimensional awareness rather than physical destruction.",
+      "source_ids": [
+        "src-ch-pleiadian-agenda",
+        "src-ch-alchemy-nine-dimensions"
+      ],
+      "entity_ids": [
+        "ent-ch-pleiadians",
+        "ent-ch-barbara-hand-clow"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Pleiadian Agenda (1995), Ch. 4–8",
+      "agrees_with_hints": [
+        "2012 Mayan Long Count ascension prophecies (05-ancient-myth, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Astrophysical measurements confirming the Solar System orbits away from rather than through Alcyone, with no known \"photon belt\""
+      ]
+    },
+    {
+      "id": "clm-ch-052",
+      "core_question": "time-travel-future",
+      "topic_cluster": "higher-self-future-loop",
+      "claim_title": "Higher Self operates as mid-sixth-density future self",
+      "claim_text": "In Sessions 48 (April 22, 1981) and 70 (September 9, 1981), Ra characterizes the \"Higher Self\" not as a detached deity, but as the entity’s own future self situated in mid-sixth density at the brink of unity. Because time/space grants simultaneous access to linear past and future, this future self serves as an internal resource offering intuitive guidance, pre-incarnative planning assistance, and energetic protection to its earlier selves.",
+      "source_ids": [
+        "src-ch-ra-material-book-2",
+        "src-ch-ra-material-book-3",
+        "src-ch-lawofone-info"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-densities"
+      ],
+      "epistemic_category": "channeled",
+      "citation_reference": "The Ra Contact, Session 48 (1981-04-22) & Session 70 (1981-09-09)",
+      "agrees_with_hints": [
+        "Cassiopaea \"we are you in the future\" framing",
+        "Precognitive & retrocausal consciousness theories (02-remote-viewing)"
+      ],
+      "contradicts_hints": [
+        "Strict forward-arrow thermodynamic causality with no retrocausal information transfer"
+      ]
+    },
+    {
+      "id": "clm-ch-053",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "academic-channeling-critique",
+      "claim_title": "Scholars frame channeling as patterned dissociation and secularized esotericism",
+      "claim_text": "Anthropologist Michael F. Brown (The Channeling Zone, 1997), historian of Western esotericism Wouter J. Hanegraaff (New Age Religion and Western Culture, 1996), and psychologist Jon Klimo (Channeling, 1987) analyze modern channeling primarily through cultural, historical, and psychological lenses rather than accepting literal non-human authorship. Brown documents how late-20th-century channeling workshops reflect therapeutic individualism, gender dynamics, and cultural anxiety, while Hanegraaff traces Seth, Ra, ACIM, and Ramtha to nineteenth-century Spiritualism, Theosophy, Swedenborgianism, and New Thought. Across psychological reviews, researchers (including Arthur Hastings, 1991) evaluate non-pathological dissociation, subconscious dramatization, and creative imagination as naturalistic explanations competing with parapsychological or transcendent hypotheses.",
+      "source_ids": [
+        "src-ch-brown-channeling-zone",
+        "src-ch-hanegraaff-new-age",
+        "src-ch-klimo-channeling",
+        "src-ch-hastings-tongues"
+      ],
+      "entity_ids": [
+        "ent-ch-jane-roberts",
+        "ent-ch-seth",
+        "ent-ch-ra",
+        "ent-ch-ramtha",
+        "ent-ch-helen-schucman"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Brown (1997); Hanegraaff (1996); Klimo (1987); Hastings (1991)",
+      "agrees_with_hints": [
+        "Secular psychology of creative dissociation & ideomotor effects (02-remote-viewing, 07-afterlife-nde)",
+        "Sociology of New Age religion & secularization (06-esotericism, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Literalist claims of autonomous sixth-density, extraterrestrial, or divine dictation"
+      ]
+    },
+    {
+      "id": "clm-ch-054",
+      "core_question": "earth-history",
+      "topic_cluster": "empirical-scientific-rebuttal",
+      "claim_title": "Mainstream science contradicts literalist channeled planetary and historical claims",
+      "claim_text": "Scholars and empirical researchers reviewing channeled corpora—including Hanegraaff (1996) and Klimo (1987)—note persistent friction between literalist empirical claims in channeled texts and established findings across astrophysics, planetary geology, Egyptology, and genetics. For example, claims of a Martian civilization 75,000 years ago and a destroyed planet Maldek forming the asteroid belt (Ra Sessions 9–11), thought-form construction of the Great Pyramid roughly 6,000 years ago (Ra Sessions 5–6, 15), twelve-strand primordial human DNA (Bringers of the Dawn, 1992), and Solar System transit through a Pleiadian \"Photon Belt\" (The Pleiadian Agenda, 1995) lack physical corroboration and conflict with mainstream scientific timelines. Historians also document recurring unrealized prophetic horizons—such as Tuella’s 1982 evacuation notices and early 2011–2013 ascension windows—prompting post-hoc reinterpretation inside channeling communities.",
+      "source_ids": [
+        "src-ch-hanegraaff-new-age",
+        "src-ch-klimo-channeling",
+        "src-ch-ra-material-book-1",
+        "src-ch-bringers-of-the-dawn",
+        "src-ch-pleiadian-agenda",
+        "src-ch-tuella-world-evacuation"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-pleiadians",
+        "ent-ch-ashtar-command"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Hanegraaff (1996) & Klimo (1987) vs. Ra Sessions 5–6, 9–11, 15; Marciniak (1992); Clow (1995); Tuella (1982)",
+      "agrees_with_hints": [
+        "Mainstream geological/archaeological rebuttals of Atlantis, Sitchin, and 2012 lore (05-ancient-myth)",
+        "When Prophecy Fails cognitive-dissonance analyses of missed contactee dates (04-contact-abduction, 08-modern-lore)"
+      ],
+      "contradicts_hints": [
+        "Literalist ancient-astronaut, Mars-transfer, Maldek, 12-strand DNA, and Photon Belt cosmologies"
+      ]
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-ch-ra-densities",
+      "tradition_name": "Law of One / Ra Material Seven-Density Octave",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-ra-material-book-3",
+        "src-ch-ra-contact-2018"
+      ],
+      "spacetime_framework": "Dual reciprocal realms: physical space/time (3D space, linear time) nested inside non-physical time/space (3D time, simultaneous review/healing), structured inside fractal galaxies (Logoi) and stars (sub-Logoi) radiating from Intelligent Infinity.",
+      "layers": [
+        {
+          "level": "1",
+          "name": "First Density — Awareness",
+          "description": "Elemental stage comprising wind, fire, water, and earth learning basic existence and movement toward light.",
+          "comparable_to": [
+            "Mineral kingdom (Theosophy, 06-esotericism)",
+            "1D planetary core (Hand Clow)"
+          ]
+        },
+        {
+          "level": "2",
+          "name": "Second Density — Growth",
+          "description": "Plant, animal, and microbial life exhibiting striving toward light, instinctual attachment, and emerging identity.",
+          "comparable_to": [
+            "2D telluric/biological realm (Hand Clow)",
+            "Organic biosphere evolution"
+          ]
+        },
+        {
+          "level": "3",
+          "name": "Third Density — Self-Awareness & Choice",
+          "description": "Veiled physical incarnation (75,000-year master cycle) dedicated to choosing Service-to-Others (51%+) or Service-to-Self (95%+) polarity.",
+          "comparable_to": [
+            "Seth Framework 1",
+            "Cassiopaea 3D Earth",
+            "Karmic schoolhouse (07-afterlife-nde)"
+          ]
+        },
+        {
+          "level": "4",
+          "name": "Fourth Density — Love / Understanding",
+          "description": "Social memory complex formation with transparent minds, lighter chemical/light bodies, and deepened positive or negative polarity.",
+          "comparable_to": [
+            "Cassiopaea 4D variable physicality",
+            "Bashar future-Earth Open Contact vibration"
+          ]
+        },
+        {
+          "level": "5",
+          "name": "Fifth Density — Light / Wisdom",
+          "description": "Free-floating light-body mastery refining discernment, clarity, and wisdom (exemplified by Latwii in L/L Research).",
+          "comparable_to": [
+            "Causal/mental planes (06-esotericism)",
+            "Focus 27+ non-physical learning centers (02-remote-viewing)"
+          ]
+        },
+        {
+          "level": "6",
+          "name": "Sixth Density — Unity (Love/Wisdom)",
+          "description": "Integration of love and wisdom where negative paths must ultimately turn positive to advance; home of Ra and human Higher Selves.",
+          "comparable_to": [
+            "Cassiopaea 6D unified thought forms",
+            "Buddha/Christ unity planes (06-esotericism)"
+          ]
+        },
+        {
+          "level": "7",
+          "name": "Seventh Density — Gateway / Foreverness",
+          "description": "Timeless completion of identity dissolving memory into totality as creation gathers back toward the Infinite Creator.",
+          "comparable_to": [
+            "Nirvana / Samadhi dissolution (06-esotericism)",
+            "Source return (07-afterlife-nde)"
+          ]
+        },
+        {
+          "level": "8",
+          "name": "Eighth Density — Next Octave Seed",
+          "description": "Simultaneously completes the current octave and serves as first density of the next higher creation cycle.",
+          "comparable_to": [
+            "Musical octave recurrence",
+            "Cyclic cosmic renewal (05-ancient-myth)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ch-seth-frameworks",
+      "tradition_name": "Seth Multidimensional Reality & Frameworks 1–2",
+      "source_ids": [
+        "src-ch-seth-speaks",
+        "src-ch-nature-of-personal-reality",
+        "src-ch-unknown-reality",
+        "src-ch-individual-mass-events"
+      ],
+      "spacetime_framework": "Simultaneous \"Spacious Present\" organized around nested psychological attention rather than physical distance; beliefs act as selection lenses converting unmanifest probability waves into linear experience.",
+      "layers": [
+        {
+          "level": "Framework 1",
+          "name": "Consensus Physical Reality",
+          "description": "Outer linear waking environment governed by physical senses, clocks, egoic assumptions, and shared cultural myths.",
+          "comparable_to": [
+            "Ra space/time",
+            "Bohm explicate order",
+            "Donald Hoffman spacetime interface (08-modern-lore)"
+          ]
+        },
+        {
+          "level": "Framework 2",
+          "name": "Inner Creative Source Medium",
+          "description": "Simultaneous psychological medium holding dreams, coincidences, biological self-repair, and probable events prior to physical emergence.",
+          "comparable_to": [
+            "Ra time/space",
+            "Bohm implicate order",
+            "Larger Consciousness System (02-remote-viewing)"
+          ]
+        },
+        {
+          "level": "Probable Systems",
+          "name": "Branching Alternate Selves",
+          "description": "Parallel tracks generated by every unchosen decision, inhabited by autonomous probable selves interacting softly through dreams and intuition.",
+          "comparable_to": [
+            "Bashar parallel Earths",
+            "Everett many-worlds analogies (08-modern-lore)"
+          ]
+        },
+        {
+          "level": "Inner Senses & Dream World",
+          "name": "Non-Physical Transit Arenas",
+          "description": "Nightly dream reality and post-mortem belief environments where consciousness rehearses creation independent of physical laws.",
+          "comparable_to": [
+            "Monroe Institute Focus 21–27 (02-remote-viewing, 07-afterlife-nde)",
+            "Tibetan Bardos (07-afterlife-nde)"
+          ]
+        },
+        {
+          "level": "Entity / Oversoul",
+          "name": "Multidimensional Identity",
+          "description": "Greater gestalt uniting simultaneous reincarnational personalities, counterparts, and probable selves outside linear time.",
+          "comparable_to": [
+            "Ra Higher Self / social memory complex",
+            "Michael causal entity"
+          ]
+        },
+        {
+          "level": "All That Is",
+          "name": "Primary Expanding Consciousness",
+          "description": "Creative fountainhead continually discovering itself through every consciousness unit (CU), free from fixed static perfection.",
+          "comparable_to": [
+            "Ra Infinite Creator",
+            "Analytic idealism universal consciousness (08-modern-lore)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ch-urantia-universe",
+      "tradition_name": "The Urantia Book Grand Universe Architecture",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ],
+      "spacetime_framework": "Concentric astronomical-spiritual geography anchored around the stationary, eternal Isle of Paradise, radiating outward through Havona, seven rotating superuniverses, and four unexplored outer-space levels.",
+      "layers": [
+        {
+          "level": "Center",
+          "name": "Isle of Paradise",
+          "description": "Eternal, non-evolving geographic and spiritual center of gravity, home of the Paradise Trinity and source of Thought Adjusters.",
+          "comparable_to": [
+            "Oahspe Jehovih central vortex (06-esotericism)",
+            "Platonist One / Empyrean"
+          ]
+        },
+        {
+          "level": "Ring 1",
+          "name": "Havona (Central Divine Universe)",
+          "description": "One billion perfect worlds arranged in seven concentric circuits revolving eternally around Paradise as the final training zone for ascending mortals.",
+          "comparable_to": [
+            "Ra seventh-density gateway",
+            "Celestial Jerusalem / pleroma (05-ancient-myth)"
+          ]
+        },
+        {
+          "level": "Ring 2",
+          "name": "Seven Superuniverses (incl. Orvonton)",
+          "description": "Grand evolutionary sectors orbiting Havona; Earth resides in Orvonton (capital Uversa), directed by Ancients of Days.",
+          "comparable_to": [
+            "Galaxy-scale bureaucratic hierarchies (Oahspe, Bailey)"
+          ]
+        },
+        {
+          "level": "Sub-Tier",
+          "name": "Local Universe of Nebadon",
+          "description": "Administrative domain of roughly 10 million habitable worlds created and governed by Christ Michael from capital Salvington.",
+          "comparable_to": [
+            "Gnostic Pleroma / Demiurgic local realms (inverted morally) (05-ancient-myth)"
+          ]
+        },
+        {
+          "level": "Local System",
+          "name": "Satania & Mansion Worlds",
+          "description": "System of ~1,000 worlds (including Urantia/Earth) whose headquarters Jerusem hosts seven morontia mansion worlds for post-mortem mortal education.",
+          "comparable_to": [
+            "Post-mortem transitional realms (07-afterlife-nde)",
+            "Seven planetary spheres (05-ancient-myth, 06-esotericism)"
+          ]
+        },
+        {
+          "level": "Periphery",
+          "name": "Four Outer Space Levels",
+          "description": "Vast expanding rings beyond the seven superuniverses currently mobilizing energy for future epochs of cosmic creation.",
+          "comparable_to": [
+            "Next-octave creations (Ra)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ch-prism-of-lyra",
+      "tradition_name": "Lyssa Royal / Germane Galactic Integration Model",
+      "source_ids": [
+        "src-ch-prism-of-lyra",
+        "src-ch-lyssa-royal-contact-books"
+      ],
+      "spacetime_framework": "Symbolic-historical galactic dispersion model in which unified non-physical Source refracts through stellar civilizations to embody distinct psychological polarities before re-integrating on Earth.",
+      "layers": [
+        {
+          "level": "Origin",
+          "name": "The Prism / Lyra",
+          "description": "Primary point of differentiation splitting unified Source into polarized humanoid archetypes; ancient ancestral cradle.",
+          "comparable_to": [
+            "Ra Logos fracturing into polarity",
+            "Biblical Eden/Tower dispersion motif (05-ancient-myth)"
+          ]
+        },
+        {
+          "level": "Branch 1",
+          "name": "Vega",
+          "description": "Early divergence emphasizing inner mental discipline, mystical order, and structured polarity opposite Lyran expansiveness.",
+          "comparable_to": [
+            "Early dualistic root traditions (06-esotericism)"
+          ]
+        },
+        {
+          "level": "Branch 2",
+          "name": "Orion",
+          "description": "Crucible of extreme positive/negative polarity conflict, dominance, resistance, and eventual realization of integration over victory.",
+          "comparable_to": [
+            "Ra Orion Group polarity struggle",
+            "Cassiopaea 4D STS/STO conflict"
+          ]
+        },
+        {
+          "level": "Branch 3",
+          "name": "Sirius",
+          "description": "Triad bridge emphasizing esoteric knowledge, technological advancement, and energetic alchemy connecting polarity extremes.",
+          "comparable_to": [
+            "Dogon & Egyptian Sirius lore (05-ancient-myth)"
+          ]
+        },
+        {
+          "level": "Branch 4",
+          "name": "Pleiades",
+          "description": "Emotional, artistic, and kin-oriented descendants closely linked genetically and psychologically with early terrestrial humanity.",
+          "comparable_to": [
+            "Marciniak Pleiadian Family of Light",
+            "Nordic/Plejaren contactee lore (04-contact-abduction)"
+          ]
+        },
+        {
+          "level": "Branch 5",
+          "name": "Zeta Reticuli",
+          "description": "Evolutionary extreme of mental control and suppressed emotion turning toward hybridization with humans to recover emotional wholeness.",
+          "comparable_to": [
+            "Bashar Essassani origin story",
+            "Grey abduction hybridization narratives (04-contact-abduction)"
+          ]
+        },
+        {
+          "level": "Integration",
+          "name": "Earth (Gaia)",
+          "description": "Convergence arena hosting genetics and unresolved archetypes from all preceding star nations to synthesize polarity into unity.",
+          "comparable_to": [
+            "Marciniak Living Library",
+            "Council of Nine \"Only Planet of Choice\""
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-ch-001",
+      "era_bucket": "cosmic-origin",
+      "date_label": "Eternal / Pre-time",
+      "sort_order": -15000000000,
+      "title": "Isle of Paradise & Havona Eternal Center (Urantia)",
+      "description": "According to The Urantia Book (Papers 12–14), the stationary Isle of Paradise and the central divine universe of Havona exist eternally prior to the emergence of linear time in the seven evolutionary superuniverses.",
+      "tradition": "Urantia Book",
+      "source_ids": [
+        "src-ch-urantia-book"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ]
+    },
+    {
+      "id": "tl-ch-002",
+      "era_bucket": "cosmic-origin",
+      "date_label": "Timeless Focus",
+      "sort_order": -13800000000,
+      "title": "One Original Thought & Galactic Logos (Ra Material)",
+      "description": "Ra Sessions 13 and 82 describe Intelligent Infinity applying free will to generate the One Original Thought (Love/Logos), initiating galactic sub-Logoi, light, and the seven-density octave of evolution.",
+      "tradition": "Law of One / Ra Material",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-4"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-densities"
+      ]
+    },
+    {
+      "id": "tl-ch-003",
+      "era_bucket": "pre-earth-civilizations",
+      "date_label": "Ancient Galactic Era",
+      "sort_order": -2600000,
+      "title": "Ra Evolves Through Third Density on Venus",
+      "description": "In Book I, Ra states that the members of its social memory complex previously experienced third density on Venus approximately 2.6 billion years ago (simplified here in pre-Earth sequence) before harvesting into fourth and eventually sixth density.",
+      "tradition": "Law of One / Ra Material",
+      "source_ids": [
+        "src-ch-ra-material-book-1"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-confederation-of-planets"
+      ]
+    },
+    {
+      "id": "tl-ch-004",
+      "era_bucket": "pre-earth-civilizations",
+      "date_label": "Mythic Pre-Earth Dispersion",
+      "sort_order": -1000000,
+      "title": "Lyran & Vegan Galactic Diaspora (Prism of Lyra)",
+      "description": "Lyssa Royal Holt’s Prism of Lyra (1989) depicts ancient humanoid consciousness fracturing out of Lyra and Vega into Orion, Sirius, the Pleiades, and Zeta Reticuli prior to seeding Earth.",
+      "tradition": "Prism of Lyra / Germane",
+      "source_ids": [
+        "src-ch-prism-of-lyra"
+      ],
+      "entity_ids": [
+        "ent-ch-lyran-civilization",
+        "ent-ch-pleiadians"
+      ]
+    },
+    {
+      "id": "tl-ch-005",
+      "era_bucket": "pre-earth-civilizations",
+      "date_label": "~500,000 BP",
+      "sort_order": -500000,
+      "title": "Destruction of Maldek & Asteroid Belt Formation",
+      "description": "Ra Sessions 10 and 11 state that warfare destroyed the third-density planet Maldek between Mars and Jupiter roughly 500,000 years ago, requiring its surviving souls to rehabilitate and eventually incarnate on Earth.",
+      "tradition": "Law of One / Ra Material",
+      "source_ids": [
+        "src-ch-ra-material-book-1"
+      ],
+      "entity_ids": [
+        "ent-ch-ra"
+      ]
+    },
+    {
+      "id": "tl-ch-006",
+      "era_bucket": "lost-earth-epochs",
+      "date_label": "~200,000 BP",
+      "sort_order": -200000,
+      "title": "Lucifer & Caligastia Rebellion on Urantia",
+      "description": "Papers 53–54 of The Urantia Book date the Satania system rebellion led by Lucifer and Planetary Prince Caligastia to approximately 200,000 years ago, placing Earth under spiritual isolation.",
+      "tradition": "Urantia Book",
+      "source_ids": [
+        "src-ch-urantia-book"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ]
+    },
+    {
+      "id": "tl-ch-007",
+      "era_bucket": "lost-earth-epochs",
+      "date_label": "~75,000 BP",
+      "sort_order": -75000,
+      "title": "Mars-to-Earth Third-Density Transfer Begins",
+      "description": "According to Ra Session 9, Earth’s 75,000-year third-density master cycle began when souls from an inhospitable Mars were genetically transferred into early terrestrial bodies by Confederation guardians.",
+      "tradition": "Law of One / Ra Material",
+      "source_ids": [
+        "src-ch-ra-material-book-1"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-confederation-of-planets"
+      ]
+    },
+    {
+      "id": "tl-ch-008",
+      "era_bucket": "lost-earth-epochs",
+      "date_label": "~11,000–9,600 BP",
+      "sort_order": -9000,
+      "title": "Atlantean Wars & Final Submersion",
+      "description": "Ra Sessions 10 and 24 trace three destructive Atlantean conflicts driven by weaponized crystal energy: first war ~11,000 BP, devastating inundation ~10,821 BP (migrations to Tibet, Peru, Turkey), and final sinking ~9,600 BP.",
+      "tradition": "Law of One / Ra Material",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-contact-2018"
+      ],
+      "entity_ids": [
+        "ent-ch-ra"
+      ]
+    },
+    {
+      "id": "tl-ch-009",
+      "era_bucket": "ancient-contact",
+      "date_label": "~6,000 BP (~4,000 BCE)",
+      "sort_order": -4000,
+      "title": "Great Pyramid Thought-Form Construction (Ra)",
+      "description": "Ra Sessions 5, 6, and 15 report returning to Egypt to construct the Great Pyramid of Giza by thought-form as a healing and initiation instrument before withdrawing due to priestly distortion.",
+      "tradition": "Law of One / Ra Material",
+      "source_ids": [
+        "src-ch-ra-material-book-1"
+      ],
+      "entity_ids": [
+        "ent-ch-ra"
+      ]
+    },
+    {
+      "id": "tl-ch-010",
+      "era_bucket": "ancient-contact",
+      "date_label": "~1973 BCE",
+      "sort_order": -1973,
+      "title": "Machiventa Melchizedek as Sage of Salem",
+      "description": "Urantia Book Paper 93 states that Machiventa Melchizedek incarnated physically in Canaan roughly four millennia ago to revive monotheistic teachings prior to Christ Michael’s earthly mission.",
+      "tradition": "Urantia Book",
+      "source_ids": [
+        "src-ch-urantia-book"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ]
+    },
+    {
+      "id": "tl-ch-011",
+      "era_bucket": "historical-esoteric",
+      "date_label": "1882",
+      "sort_order": 1882,
+      "title": "Oahspe: A New Bible Produced via Automatic Typing",
+      "description": "Dentist John Ballou Newbrough published Oahspe (1882), establishing an early blueprint for encyclopedic revelatory cosmographies staffed by cosmic councils and star-cycle administrators.",
+      "tradition": "Oahspe / 19th-Century Spiritualism",
+      "source_ids": [
+        "src-ch-oahspe",
+        "src-ch-hanegraaff-new-age"
+      ],
+      "entity_ids": [
+        "ent-ch-urantia-foundation"
+      ]
+    },
+    {
+      "id": "tl-ch-012",
+      "era_bucket": "historical-esoteric",
+      "date_label": "1952–1955",
+      "sort_order": 1952,
+      "title": "Van Tassel’s Ashtar (1952) & Urantia Book Publication (1955)",
+      "description": "George Van Tassel’s I Rode a Flying Saucer (1952) inaugurated channeled extraterrestrial commands via \"Ashtar,\" followed by the 1955 Chicago publication of The Urantia Book and the founding of the Aetherius Society.",
+      "tradition": "Contactee Era & Revelatory Texts",
+      "source_ids": [
+        "src-ch-van-tassel-i-rode",
+        "src-ch-aetherius-society",
+        "src-ch-urantia-book"
+      ],
+      "entity_ids": [
+        "ent-ch-ashtar-command",
+        "ent-ch-urantia-foundation"
+      ]
+    },
+    {
+      "id": "tl-ch-013",
+      "era_bucket": "modern-era",
+      "date_label": "1963–1972",
+      "sort_order": 1963,
+      "title": "Seth Sessions Begin (1963) & ACIM Scribing (1965–1972)",
+      "description": "Jane Roberts began channeling Seth in Elmira, New York in late 1963, transforming Spiritualism into modern psychological channeling. In October 1965, psychologist Helen Schucman began scribing A Course in Miracles, finishing in September 1972.",
+      "tradition": "Seth Material / ACIM",
+      "source_ids": [
+        "src-ch-seth-material-1970",
+        "src-ch-seth-speaks",
+        "src-ch-acim-1976"
+      ],
+      "entity_ids": [
+        "ent-ch-seth",
+        "ent-ch-jane-roberts",
+        "ent-ch-helen-schucman"
+      ]
+    },
+    {
+      "id": "tl-ch-014",
+      "era_bucket": "modern-era",
+      "date_label": "1981–1984",
+      "sort_order": 1981,
+      "title": "The Ra Contact (Sessions 1–106) & Bashar Debut (1983)",
+      "description": "Between January 15, 1981 and March 1984, L/L Research recorded all 106 trance sessions of the Ra Material, ending before Don Elkins’s death in 1984. In 1983, Darryl Anka began channeling Bashar in California; Tuella published Project: World Evacuation in 1982.",
+      "tradition": "L/L Research / Bashar / Ashtar",
+      "source_ids": [
+        "src-ch-ra-contact-2018",
+        "src-ch-ra-material-book-5",
+        "src-ch-bashar-org",
+        "src-ch-tuella-world-evacuation"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-ll-research",
+        "ent-ch-bashar",
+        "ent-ch-ashtar-command"
+      ]
+    },
+    {
+      "id": "tl-ch-015",
+      "era_bucket": "modern-era",
+      "date_label": "July 16, 1994",
+      "sort_order": 1994,
+      "title": "Cassiopaean Experiment Begins Amid Shoemaker-Levy 9 Impact",
+      "description": "As Comet Shoemaker-Levy 9 impacted Jupiter, Laura Knight-Jadczyk’s circle transcribed its first planchette session opening with \"We are you in the future,\" launching a controversial hyperdimensional STS/STO archive.",
+      "tradition": "Cassiopaea Experiment",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series"
+      ],
+      "entity_ids": [
+        "ent-ch-cassiopaeans",
+        "ent-ch-laura-knight-jadczyk"
+      ]
+    },
+    {
+      "id": "tl-ch-016",
+      "era_bucket": "modern-era",
+      "date_label": "2010–2011",
+      "sort_order": 2010,
+      "title": "Mythi / Captain Bill Anonymous Online Transcripts",
+      "description": "The Atlanticobr YouTube channel released \"Answers of an Alien from Andromeda,\" allegedly recording coastal Brazilian encounters with an Andromedan emissary named Mythi—becoming a case study in internet-era contactee lore.",
+      "tradition": "Modern Online ET Lore",
+      "source_ids": [
+        "src-ch-mythi-captain-bill",
+        "src-ch-mythi-archive-mirrors"
+      ],
+      "entity_ids": [
+        "ent-ch-mythi",
+        "ent-ch-captain-bill"
+      ]
+    },
+    {
+      "id": "tl-ch-017",
+      "era_bucket": "future-horizon",
+      "date_label": "2011–2013",
+      "sort_order": 2012,
+      "title": "Projected Ra Harvest & Pleiadian Photon Belt Window",
+      "description": "Both the 1981 Ra Material (Harvest transition around 2011–2013) and Barbara Hand Clow’s 1995 Pleiadian Agenda (Mayan Long Count / Photon Belt shift peaking in 2012) highlighted this era as an energetic threshold, sparking post-2012 reinterpretations when no overt physical shift occurred.",
+      "tradition": "Ra Material / Pleiadian Lore",
+      "source_ids": [
+        "src-ch-ra-material-book-2",
+        "src-ch-pleiadian-agenda"
+      ],
+      "entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-pleiadians"
+      ]
+    },
+    {
+      "id": "tl-ch-018",
+      "era_bucket": "future-horizon",
+      "date_label": "2026–2033",
+      "sort_order": 2027,
+      "title": "Bashar Projected Open Contact Window",
+      "description": "In recent seminar transmissions, Bashar narrowed humanity’s potential Open Contact window to 2026–2033—citing 2026 as a disclosure threshold and 2027 as a pivotal contact turning point—contingent on collective human frequency and parallel-Earth divergence.",
+      "tradition": "Bashar / Essassani",
+      "source_ids": [
+        "src-ch-bashar-formula-seminars",
+        "src-ch-bashar-first-contact-doc"
+      ],
+      "entity_ids": [
+        "ent-ch-bashar",
+        "ent-ch-essassani"
+      ]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-ch-001",
+      "title": "STO/STS Polarity Genealogy: Ra (1981) → Cassiopaea (1994) → Modern Prison-Planet Lore",
+      "level": 5,
+      "summary": "This deep dive traces how the Law of One’s relatively balanced polarity framework—where Service-to-Others (51%+) and Service-to-Self (95%+) operate under strict free-will safeguards—mutated sharply over four decades. Beginning in July 1994, Laura Knight-Jadczyk’s Cassiopaea transcripts retained Ra’s density vocabulary and STO/STS binary while fusing it with hyperdimensional predatory \"Lizzies\" and urgent defensive epistemology (\"knowledge protects\"). In the 2010s–2020s, online communities merged that 4D STS reading with Robert Monroe’s allegorical \"loosh\" passage and Nag Hammadi Archon myths into bleak literal prison-planet soul-trap doctrines. Comparing primary texts across each stage distinguishes original metaphysical nuance from successive internet-era hardening and memetic borrowing.",
+      "newly_discovered_sources": [
+        "The Ra Contact, Sessions 12, 17, 50 & 69 (lawofone.info)",
+        "Cassiopaea Transcripts Archive, July–December 1994 sessions",
+        "Robert Monroe, Far Journeys (1985), Chapter 12 (loosh allegory comparison)"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "05-ancient-myth",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-ra",
+        "ent-ch-orion-group",
+        "ent-ch-cassiopaeans",
+        "ent-ch-law-of-one-polarity"
+      ]
+    },
+    {
+      "id": "rh-ch-002",
+      "title": "Council of Nine (1953/1970s) → Andrija Puharich → SRI / Stargate Remote Viewing Pipeline",
+      "level": 5,
+      "summary": "Historical archives show an unexpected institutional bridge linking channeled deep-space briefings directly to early U.S. government remote-viewing research. Physician and parapsychologist Andrija Puharich led both the 1952–1953 D. G. Vinod \"Nine\" sessions and the 1970s Lab Nine circle where Phyllis Schlemmer channeled \"Tom,\" spokesperson for the Council of Nine (compiled in The Only Planet of Choice, 1993). Simultaneously, Puharich brought Israeli psychic Uri Geller to the United States, catalyzing early Stanford Research Institute (SRI) investigations alongside Russell Targ and Harold Puthoff that fed into the declassified Stargate program. Tracking guest lists, funding patrons, and overlapping correspondence clarifies how Cold War esoteric circles interacted with defense-funded parapsychology.",
+      "newly_discovered_sources": [
+        "Lynn Picknett & Clive Prince, The Stargate Conspiracy (critical historical investigation)",
+        "Andrija Puharich, Uri: A Journal of the Mystery of Uri Geller (1974)",
+        "Declassified CIA/SRI Remote Viewing records (1972–1975 context)"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "03-ufo-crashes",
+        "06-esotericism"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-council-of-nine",
+        "ent-ch-confederation-of-planets"
+      ]
+    },
+    {
+      "id": "rh-ch-003",
+      "title": "Non-Human Authorship & U.S. Copyright Law: Urantia (1997) → ACIM (2003) → Modern AI Debates",
+      "level": 5,
+      "summary": "Channeled scriptures triggered landmark federal intellectual-property rulings decades before generative artificial intelligence posed analogous questions about non-human authorship. In Urantia Foundation v. Maaherra (114 F.3d 955, 9th Cir. 1997), appellate judges ruled that copyright law excludes raw works attributed solely to divine or celestial beings, yet upheld protection because human Contact Commission members creatively selected and arranged the papers. Parallel litigation culminating around 2003 involving A Course in Miracles and Penguin Books underscored tensions between sacred stewardship, public-domain claims, and pre-publication distribution. Legal scholars now cite these channeling precedents alongside U.S. Copyright Office guidance denying registration to unedited machine-generated outputs.",
+      "newly_discovered_sources": [
+        "Urantia Foundation v. Maaherra, 114 F.3d 955 (9th Cir. 1997) court opinion",
+        "Penguin Books USA, Inc. v. New Christian Church of Full Endeavor (S.D.N.Y. 2003)",
+        "U.S. Copyright Office Compendium / 2023–2025 AI human-authorship guidance"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-urantia-foundation",
+        "ent-ch-helen-schucman"
+      ]
+    },
+    {
+      "id": "rh-ch-004",
+      "title": "Ashtar Command (1952) → Project World Evacuation (1982) → Galactic Federation & NESARA Syncretism",
+      "level": 5,
+      "summary": "Tracing the 70-year arc of Ashtar Command exposes how channeled extraterrestrial hierarchies repeatedly absorb prevailing geopolitical and economic anxieties. In 1952, George Van Tassel framed Ashtar around Cold War atomic-testing warnings; by 1982, Tuella’s Project: World Evacuation fused flying-saucer rescue logistics with Christian rapture imagery and impending pole-shift panic. During the 1990s–2000s, internet-era channelers merged Ashtar and Sananda into the \"Galactic Federation of Light,\" eventually grafting unpassed monetary-reform conspiracy lore (NESARA/GESARA debt jubilees and covert arrests) onto benign cosmic salvation scripts. Sociological analysis alongside Festinger’s When Prophecy Fails illuminates how communities reinterpret missed evacuation and disclosure dates.",
+      "newly_discovered_sources": [
+        "Christopher Partridge (ed.), UFO Religions (2003)",
+        "Leon Festinger, Henry Riecken & Stanley Schachter, When Prophecy Fails (1956)",
+        "Sheldan Nidle PAOweb archived updates & 2000s NESARA/Galactic Federation cross-over threads"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "04-contact-abduction",
+        "06-esotericism",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-ashtar-command",
+        "ent-ch-galactic-federation",
+        "ent-ch-sananda"
+      ]
+    },
+    {
+      "id": "rh-ch-005",
+      "title": "Analytical Overlay vs. Instrument Distortion: Shared Noise Models in Remote Viewing & Channeling",
+      "level": 5,
+      "summary": "Both L/L Research’s channeling methodology and U.S. military Controlled Remote Viewing (CRV) independently developed formal error models explaining why human expectations contaminate perceived non-local data. L/L Research characterizes channeling output as filtered through \"instrument distortion\"—vocabulary, emotional bias, fatigue, and subconscious beliefs—citing examples like physical diet and psychological tension affecting Ra’s narrow-band trance sessions (Session 18, Book V). Similarly, Ingo Swann’s CRV protocols diagnose \"analytical overlay\" (AOL) whenever the conscious left hemisphere prematurely labels raw sensory impressions using stored memories. Side-by-side comparison clarifies methodological self-critique across esoteric practices without validating the ontological source of either signal.",
+      "newly_discovered_sources": [
+        "Carla L. Rueckert, A Channeling Handbook (1987)",
+        "Ingo Swann, Controlled Remote Viewing (CRV) manuals & AOL definitions",
+        "The Law of One, Book V (Personal Material, 1998) & Session 18 distortion notes"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "02-remote-viewing",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-ll-research",
+        "ent-ch-carla-rueckert",
+        "ent-ch-ra"
+      ]
+    },
+    {
+      "id": "rh-ch-006",
+      "title": "Pleiadian DNA Seeding vs. Sitchin’s Anunnaki & Anonymous Online ET Transcripts (Mythi / Captain Bill)",
+      "level": 5,
+      "summary": "Late-20th- and early-21st-century galactic-history channelings illustrate heavy cross-pollination between ancient-astronaut revisionism, Sumerian philological disputes, and anonymous YouTube lore. Barbara Marciniak’s 1992 \"creator gods\" and Barbara Hand Clow’s 1995 Pleiadian Agenda explicitly adapted Zecharia Sitchin’s 1976 Anunnaki genetic-engineering thesis—despite Sumerian scholars such as Michael S. Heiser documenting misreadings of cuneiform terms like Nibiru and the VA 243 cylinder seal. Two decades later, anonymous online transcripts like the 2010–2011 Atlanticobr \"Mythi / Captain Bill\" series repackaged quarantine barriers, ancient lunar bases, and friendly galactic communities into conversational YouTube Q&A formats. Mapping citation chains separates primary cuneiform texts from modern channeled and online myth-making.",
+      "newly_discovered_sources": [
+        "Zecharia Sitchin, The 12th Planet (1976)",
+        "Michael S. Heiser, sitchiniswrong.com cuneiform lexicon critiques",
+        "Archived Atlanticobr YouTube / mythi.com.br mirror logs (2010–2011)"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "04-contact-abduction",
+        "05-ancient-myth",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ch-pleiadians",
+        "ent-ch-barbara-marciniak",
+        "ent-ch-barbara-hand-clow",
+        "ent-ch-mythi",
+        "ent-ch-captain-bill"
+      ]
+    }
+  ]
+}

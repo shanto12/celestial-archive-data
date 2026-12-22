@@ -1,0 +1,2096 @@
+{
+  "books": [
+    {
+      "id": "book-01-earth-history",
+      "order": 1,
+      "slug": "earth-history",
+      "title": "Earth's Hidden & Comparative History",
+      "subtitle": "Deep Time, Lost Continents, Cataclysms, and Megaliths — Esoteric, Channeled, and Remote-Viewed Accounts Alongside Mainstream Geology and Archaeology",
+      "target_word_count": "95,000–115,000 words",
+      "editorial_stance": "Neutral source-attributed comparative synthesis contrasting esoteric, channeled, RV, and mythological accounts against mainstream scientific evidence.",
+      "markdown_path": "docs/books/01-earth-history.md",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "primary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "01-channeling",
+        "02-remote-viewing",
+        "07-afterlife-nde"
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Epistemic Ground Rules: Reading Myth, Channeling, and Geology Side by Side",
+          "summary": "This opening chapter establishes the analytical method for the entire five-volume series: treating stratigraphy, radiocarbon dating, cuneiform philology, ancient myth, trance channeling, and remote viewing as distinct epistemic categories rather than interchangeable truth claims. It introduces the four-tier convergence rubric that distinguishes high multi-tradition independent overlap from shared literary lineage, single-source lore, and direct empirical contradiction. Drawing on Robert Anton Wilson's concept of reality tunnels and academic historians of Western esotericism such as Wouter Hanegraaff, it explains how 'rejected knowledge' acquires modern authority inside alternative history ecosystems. Readers gain a clear map of what counts as falsifiable geological evidence versus symbolic, experiential, or channeled narrative.",
+          "key_questions_explored": [
+            "How can a comparative book examine channeled and esoteric Earth histories without endorsing pseudoscience or dismissing mythological motifs prematurely?",
+            "Why do modern internet syntheses frequently blur literary ancestry, 19th-century occultism, and ancient primary texts?",
+            "What distinguishes a genuine cross-tradition convergence from downstream cultural borrowing?"
+          ],
+          "sections": [
+            "Section 1.1: The Comparative Mandate — Attribution Over Assertion",
+            "Section 1.2: Epistemic Categories and the 4-Tier Convergence Rubric",
+            "Section 1.3: How 'Rejected Knowledge' Enters Popular History (Hanegraaff & Hall)",
+            "Section 1.4: Reality Tunnels, Confirmation Bias, and Mainstream Scientific Baselines"
+          ],
+          "convergence_focus": "Establishes the tension between empirical scientific falsification (stratigraphy, astrophysics, archaeology) and symbolic/experiential traditions that claim non-physical modes of historical access.",
+          "key_source_ids": [
+            "src-ch-hanegraaff-new-age",
+            "src-es-hanegraaff-western-esotericism",
+            "src-es-hall-secret-teachings",
+            "src-ml-wilson-cosmic-trigger-1977",
+            "src-am-feder-frauds-myths",
+            "src-rv-cia-foia-reading-room"
+          ],
+          "key_claim_ids": [
+            "clm-ch-054",
+            "clm-es-026",
+            "clm-ml-017",
+            "clm-ml-040"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Before Earth: Planetary Refugees, Maldek, Mars, and Cosmic Epochs",
+          "summary": "Multiple channeled and esoteric systems begin Earth's human story off-planet, portraying Earth as a refuge or successor stage after prior planetary cataclysms. The Ra Material describes a transfer of third-density souls from Mars 75,000 years ago and the destruction of a planet called Maldek that allegedly formed the asteroid belt, while a declassified May 1984 CIA remote viewing transcript places tall entities on a dying Mars around 1,000,000 B.C. In contrast, 19th- and early-20th-century occultists such as Helena Blavatsky and Rudolf Steiner frame planetary prehistory through spiritual Root Races and prior incarnations of Earth (Saturn, Sun, and Moon). This chapter places those narratives directly beside planetary science—explaining why astronomers find no evidence of an exploded rocky planet in the asteroid belt or a prehistoric Martian civilization—and critically documents the racialized misuse of Theosophical Root Race concepts.",
+          "key_questions_explored": [
+            "Why do the Ra Material, Stargate remote viewing, and esoteric cosmologies independently recur to Mars as a prior habitat?",
+            "How do literalist Maldek narratives conflict with dynamical astronomy and meteorite chronology of the asteroid belt?",
+            "How did Blavatsky's and Steiner's evolutionary epochs shape 20th-century alternative history—and what historical critiques attach to Root Race theory?"
+          ],
+          "sections": [
+            "Section 2.1: The Ra Material's Mars Transfer and Maldek Destruction Narrative",
+            "Section 2.2: CIA's May 22, 1984 Mars Remote Viewing Transcript in Context",
+            "Section 2.3: Blavatsky's Root Races, Steiner's Planetary Epochs, and Occult Prehistory",
+            "Section 2.4: Planetary Astronomy, Asteroid Belt Accretion, and the Racialism Critique"
+          ],
+          "convergence_focus": "Tier 2 motif overlap across channeling (Ra) and RV (McMoneagle 1984) on a devastated Martian past; Tier 4 direct contradiction with planetary science, geology, and meteorite dating.",
+          "key_source_ids": [
+            "src-ch-ra-material-book-1",
+            "src-ch-lawofone-info",
+            "src-rv-cia-mars-1984",
+            "src-rv-mcmoneagle-mind-trek",
+            "src-es-blavatsky-secret-doctrine",
+            "src-es-steiner-outline-esoteric-science",
+            "src-es-goodrick-clarke-occult-roots"
+          ],
+          "key_claim_ids": [
+            "clm-ch-014",
+            "clm-ch-015",
+            "clm-rv-016",
+            "clm-rv-020",
+            "clm-es-015",
+            "clm-es-017",
+            "clm-ch-054"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Sunken Continents: Plato's Atlantis, Lemuria, and Mu",
+          "summary": "Few motifs bridge classical philosophy, occultism, channeling, remote viewing, and past-life regression as persistently as lost continents. This chapter traces Atlantis from Plato's Timaeus and Critias—dated 9,000 years before Solon—through Ignatius Donnelly's 19th-century diffusionism to modern esoteric expansions in Edgar Cayce's readings, Rudolf Steiner's Cosmic Memory, the Ra Material, Farsight RV, and Dolores Cannon's QHHT transcripts. It then tracks the separate genealogies of Lemuria, adapted by Theosophists from Philip Sclater's defunct Indian Ocean land-bridge hypothesis, and Mu, fabricated from James Churchward's and Augustus Le Plongeon's discredited readings of Mayan glyphs. Plate tectonics, ocean-floor bathymetry, and literary historiography provide the empirical counterweight throughout.",
+          "key_questions_explored": [
+            "What did Plato actually write about Atlantis, and how did later occultists and channels transform a political allegory into a crystal-tech empire?",
+            "Why do Cayce, Ra, and Steiner converge on multiple destructive phases rather than a single overnight sinking?",
+            "How did outdated 19th-century biogeography (Lemuria) and translation errors (Mu) become embedded as purported ancient history?"
+          ],
+          "sections": [
+            "Section 3.1: Plato's Timaeus and Critias vs. Modern Reception",
+            "Section 3.2: Multi-Phase Atlantis in Ra, Cayce, Steiner, Farsight, and QHHT",
+            "Section 3.3: Lemuria and Mu — From Victorian Biogeography to Mount Shasta Lore",
+            "Section 3.4: Plate Tectonics, Seafloor Mapping, and the Literary Genealogy of Lost Lands"
+          ],
+          "convergence_focus": "High cross-domain motif prevalence (Tier 2, likely heavily shaped by diffusion from Plato and Donnelly) contrasted sharply with plate tectonics and bathymetric evidence (Tier 4 contradiction).",
+          "key_source_ids": [
+            "src-am-plato-timaeus",
+            "src-am-plato-critias",
+            "src-am-donnelly-atlantis",
+            "src-es-cayce-are-readings-archive",
+            "src-es-edgar-evans-cayce-atlantis",
+            "src-es-steiner-cosmic-memory",
+            "src-es-scott-elliot-lost-lemuria",
+            "src-am-churchward-mu",
+            "src-rv-farsight-atlantis",
+            "src-nd-cannon-convoluted-universe"
+          ],
+          "key_claim_ids": [
+            "clm-am-017",
+            "clm-am-022",
+            "clm-ch-016",
+            "clm-es-016",
+            "clm-es-018",
+            "clm-es-019",
+            "clm-rv-017",
+            "clm-nd-037"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "The Younger Dryas & the Great Flood: Cataclysm Myths vs. Paleoclimate Evidence",
+          "summary": "At approximately 12,900 years ago, Earth experienced an abrupt return to near-glacial conditions known as the Younger Dryas, an event that has become the centerpiece of modern lost-civilization syntheses. This chapter evaluates Firestone et al.'s 2007 Younger Dryas Impact Hypothesis (YDIH) and its popularization by Graham Hancock and Randall Carlson alongside Holliday et al.'s comprehensive 2023 peer-reviewed refutation of the purported impact proxies. It then turns to the deep textual record of flood myths—Eridu Genesis, Atrahasis, the Epic of Gilgamesh, the Sumerian King List, and Irving Finkel's ark scholarship—examining how ancient Mesopotamian river floods and post-glacial meltwater pulses became universalized cosmic resets. Readers see precisely where paleoclimate instability is real scientific fact and where global-impact catastrophe theories remain unverified.",
+          "key_questions_explored": [
+            "What caused the Younger Dryas cooling event according to current paleoclimatology, and why did the 2007 impact hypothesis become so polarizing?",
+            "How do the earliest Sumerian and Akkadian flood texts relate chronologically and literarily to one another and to regional Mesopotamian inundation?",
+            "Why does the Sumerian King List split human history cleanly into 'before the Flood' and 'after the Flood'?"
+          ],
+          "sections": [
+            "Section 4.1: The Younger Dryas Impact Hypothesis (Firestone 2007) and Popularizers",
+            "Section 4.2: The 2023 Comprehensive Refutation (Holliday et al.) and Proxy Disputes",
+            "Section 4.3: Mesopotamian Flood Traditions — Eridu Genesis, Atrahasis, Gilgamesh, and Finkel",
+            "Section 4.4: Post-Glacial Meltwater Pulses vs. Global Civilization Reset Narratives"
+          ],
+          "convergence_focus": "Global flood archetypes exhibit Tier 1–2 cross-cultural narrative prevalence, while literal global cosmic-impact reset claims face Tier 4 empirical pushback from Holliday et al. (2023).",
+          "key_source_ids": [
+            "src-am-firestone-ydih-2007",
+            "src-am-holliday-ydih-2023",
+            "src-am-hancock-magicians",
+            "src-am-randall-carlson",
+            "src-am-eridu-genesis",
+            "src-am-atrahasis-dalley",
+            "src-am-gilgamesh-george",
+            "src-am-finkel-ark",
+            "src-am-sumerian-king-list"
+          ],
+          "key_claim_ids": [
+            "clm-am-015",
+            "clm-am-016",
+            "clm-am-018",
+            "clm-am-019"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Göbekli Tepe & the Neolithic Horizon: Rewriting Early Monumentalism",
+          "summary": "The excavation of Göbekli Tepe in southeastern Turkey by Klaus Schmidt transformed mainstream archaeology by demonstrating that hunter-gatherers built monumental carved limestone enclosures around 9,500 BCE—millennia before pottery, metal, or cities. This chapter compares the UNESCO and Schmidt archaeological record with alternative interpretations that read the site's Pillar 43 reliefs as a comet-impact memorial or the handiwork of Ice Age survivors. It broadens the lens to other subterranean and transitional refuges—comparing Cappadocia's real multi-level underground city of Derinkuyu with Hopi oral traditions of subterranean Ant People who sheltered humanity between worlds. Throughout, it highlights how genuine archaeological surprises genuinely expand human history without requiring an unattested global super-civilization.",
+          "key_questions_explored": [
+            "What do excavators actually know about who built Göbekli Tepe, why it was backfilled or rebuilt, and how it reshapes the timeline of sedentism?",
+            "How strong is the archaeoastronomical case linking Pillar 43 to the Younger Dryas boundary?",
+            "What connects verified ancient subterranean refuges like Derinkuyu to global myths of underground survival during sky-borne disasters?"
+          ],
+          "sections": [
+            "Section 5.1: Klaus Schmidt's Discovery and the Taş Tepeler Archaeological Context",
+            "Section 5.2: Comet Memorial or Neolithic Ritual Center? Evaluating Alternative Readings",
+            "Section 5.3: Derinkuyu and Hopi Ant People — Architecture Meets Oral Cataclysm Lore",
+            "Section 5.4: Hunter-Gatherer Complexity Without an Atlantis Hypothesis"
+          ],
+          "convergence_focus": "Archaeological consensus confirms monumental Neolithic complexity ~9,500 BCE; divergence occurs over whether iconography encodes Younger Dryas impact survivors (Tier 4 interpretive split).",
+          "key_source_ids": [
+            "src-am-gobekli-tepe-unesco",
+            "src-am-hancock-magicians",
+            "src-am-feder-frauds-myths",
+            "src-am-derinkuyu-unesco",
+            "src-am-waters-book-of-hopi"
+          ],
+          "key_claim_ids": [
+            "clm-am-021",
+            "clm-am-032"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Great Sphinx & Giza Plateau: Water Erosion, Acoustics, and Thought-Forms",
+          "summary": "No archaeological ensemble attracts a wider spectrum of competing hypotheses than the Giza plateau. On the geological front, Robert Schoch and John Anthony West argue that vertical fissures in the Great Sphinx enclosure indicate rainfall erosion predating Old Kingdom aridification, a claim contested by mainstream Egyptologists and geoarchaeologists who emphasize salt exfoliation, karst limestone bedding, and Old Kingdom quarry context. On the technological and esoteric front, Christopher Dunn interprets the Great Pyramid as an acoustic-mechanical power plant, Schwaller de Lubicz frames Egyptian temples as harmonic metrology, Edgar Cayce places an Atlantean Hall of Records beneath the Sphinx's right paw, Farsight remote viewers describe non-tomb energy engineering, and the Ra Material asserts the Great Pyramid was materialized by thought-form 6,000 years ago. Each layer is presented with its provenance, testable predictions, and archaeological counter-evidence.",
+          "key_questions_explored": [
+            "What specific geological observations drive the Sphinx water-erosion debate, and why do most geologists remain unconvinced?",
+            "How do engineered-machine hypotheses (Dunn), esoteric metrology (Schwaller de Lubicz), and channeled/RV claims (Ra, Farsight, Cayce) diverge even from one another?",
+            "What physical surveys—including ground-penetrating radar and muography—have actually been conducted around the Sphinx and Great Pyramid?"
+          ],
+          "sections": [
+            "Section 6.1: The Sphinx Rain-Erosion Debate (Schoch & West vs. Mainstream Geoarchaeology)",
+            "Section 6.2: Temples as Encoded Science — Schwaller de Lubicz and Dunn's Power Plant",
+            "Section 6.3: Esoteric Giza — Cayce's Hall of Records, Ra's Thought-Form, and Farsight RV",
+            "Section 6.4: Chronological Friction Between Old Kingdom Evidence and Channeled Dates"
+          ],
+          "convergence_focus": "Multiple alternative traditions converge on Giza being 'more than tombs/statues' (Tier 2), yet contradict each other wildly on dates and builders (thought-form 6,000 ya vs. Atlantean 10,500 BCE vs. Fourth Dynasty 2,500 BCE).",
+          "key_source_ids": [
+            "src-am-schoch-sphinx",
+            "src-am-west-serpent-sky",
+            "src-am-dunn-giza-power-plant",
+            "src-am-schwaller-temple-of-man",
+            "src-am-feder-frauds-myths",
+            "src-ch-ra-material-book-1",
+            "src-rv-farsight-great-pyramid",
+            "src-es-cayce-are-readings-archive",
+            "src-nd-cosme-hypnotists-journey"
+          ],
+          "key_claim_ids": [
+            "clm-am-020",
+            "clm-am-048",
+            "clm-ch-020",
+            "clm-rv-019",
+            "clm-es-023",
+            "clm-nd-038"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Subterranean Worlds: Agartha, Shambhala, and Cryptoterrestrial Lore",
+          "summary": "From Tibetan Buddhist scriptures to Cold War remote viewing dossiers and anonymous late-1990s internet interviews, legends of hidden underground civilizations persist as a mirror to lost-surface myths. This chapter separates authentic spiritual geography—such as the Kalachakra Tantra's mystical kingdom of Shambhala—from 19th-century occult fiction and modern hoaxes that birthed Agartha and the forged Admiral Byrd polar diary (Saint-Yves d'Alveydre, Ferdinand Ossendowski, Edward Bulwer-Lytton, Willis George Emerson). It then examines modern extensions: Pat Price's Stargate-era dossier listing four subterranean mountain bases, the internet-era Lacerta Files alleging native terrestrial reptilians, and recent theoretical proposals (Mac Tonnies; Lomas, Case & Masters 2024) that cautiously formalize 'cryptoterrestrial' sub-hypotheses for UAP studies.",
+          "key_questions_explored": [
+            "How did Buddhist Shambhala become fused with French occultism, hollow-earth fiction, and postwar polar-expedition myths?",
+            "What separates unverified internet lore like the Lacerta Files from formal philosophical thought experiments about cryptoterrestrials?",
+            "How do subterranean base rumors in remote viewing (Pat Price, Mount Hayes) echo older underworld archetypes?"
+          ],
+          "sections": [
+            "Section 7.1: Shambhala in the Kalachakra Tantra vs. Western Occult Appropriations",
+            "Section 7.2: Agartha's Literary Genealogy — Saint-Yves, Ossendowski, Bulwer-Lytton, and Byrd",
+            "Section 7.3: Modern Subterranean Lore — Pat Price's Four Bases and the Lacerta Files",
+            "Section 7.4: The Cryptoterrestrial Hypothesis (Tonnies; Lomas, Case & Masters 2024)"
+          ],
+          "convergence_focus": "Clear Tier 3/literary-diffusion trail for Hollow Earth/Agartha; Tier 2 thematic link between folklore underworlds, RV bases, and modern cryptoterrestrial speculation.",
+          "key_source_ids": [
+            "src-am-kalachakra-tantra",
+            "src-am-st-yves-mission-inde",
+            "src-am-ossendowski-beasts",
+            "src-am-bulwer-lytton-vril",
+            "src-am-emerson-smoky-god",
+            "src-rv-price-four-bases-project-8200",
+            "src-ml-lacerta-files-1999-2000",
+            "src-ca-tonnies-cryptoterrestrials",
+            "src-ca-lomas-cryptoterrestrial-2024"
+          ],
+          "key_claim_ids": [
+            "clm-am-034",
+            "clm-am-035",
+            "clm-rv-026",
+            "clm-ml-013",
+            "clm-ca-040",
+            "clm-ca-041"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Gridlines, Lost Tech, and Earth Changes: Modern Esoteric Geology",
+          "summary": "Beyond ancient cataclysms, many channeling and esoteric traditions argue that Earth possesses an active energetic anatomy responsive to human consciousness and solar cycles. This chapter surveys Kryon's post-1987 magnetic grid recalibration, Barbara Marciniak's Pleiadian portrait of Earth as a quarantined 'Living Library,' and Edgar Cayce's late-20th-century pole-shift and coastal-inundation forecasts—evaluating the latter against actual geological outcomes. It also audits recurring claims of lost high technology: contrasting the historical Arabic/Latin Emerald Tablet with Maurice Doreal's 1939 occult rewrite, and reviewing the 1974 Indian Institute of Science aerodynamic refutation of the Vaimanika Shastra. Finally, it considers undersea and aerial anomalies (Operation Prato, Dalnegorsk, transmedium USOs) as unresolved modern datasets often conscripted into Earth-history narratives.",
+          "key_questions_explored": [
+            "How have channeled Earth-change forecasts—especially Edgar Cayce's pole-shift timelines—fared under retrospective verification?",
+            "What happens when claimed 'ancient flight manuals' like the Vaimanika Shastra undergo engineering and textual scrutiny?",
+            "Why do modern anomalies like transmedium USOs and the Dalnegorsk droplets frequently get linked to hidden planetary histories?"
+          ],
+          "sections": [
+            "Section 8.1: Earth as Living Library and Energetic Grid (Marciniak & Kryon)",
+            "Section 8.2: Edgar Cayce's Late-20th-Century Earth Changes — Retrospective Audit",
+            "Section 8.3: Lost-Tech Audits — The Emerald Tablet vs. Doreal and the Vaimanika Shastra Study",
+            "Section 8.4: Unresolved Physical Anomalies — Operation Prato, Dalnegorsk, and Undersea USOs"
+          ],
+          "convergence_focus": "Shows sharp divergence between testable failed predictions (Cayce pole shifts, Vaimanika aerodynamics) and genuine unresolved physical/sensor anomalies (Dalnegorsk droplets, transmedium USOs).",
+          "key_source_ids": [
+            "src-ch-kryon-end-times",
+            "src-ch-kryon-gaia-effect",
+            "src-ch-bringers-of-the-dawn",
+            "src-es-cayce-are-readings-archive",
+            "src-es-stearn-sleeping-prophet",
+            "src-am-emerald-tablet",
+            "src-am-doreal-emerald-tablets",
+            "src-am-vaimanika-shastra",
+            "src-am-iisc-vymanika-critique",
+            "src-ufo-pratt-ufo-danger-zone",
+            "src-ufo-coyame-dalnegorsk-cases",
+            "src-ufo-gallaudet-beneath-surface"
+          ],
+          "key_claim_ids": [
+            "clm-ch-017",
+            "clm-ch-018",
+            "clm-es-020",
+            "clm-am-029",
+            "clm-am-030",
+            "clm-ufo-031",
+            "clm-ufo-039",
+            "clm-ufo-049"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Synthesis: Deep Time Without False Equivalence",
+          "summary": "The closing chapter assembles a master comparative timeline juxtaposing mainstream geology and archaeology against Mesopotamian/Platonic antiquity, 19th-century Theosophy, 20th-century channeling (Cayce, Ra, Kryon, Pleiadians), remote viewing (Mars 1984, Farsight), and QHHT regressions. It highlights where modern science itself has repeatedly revised timelines—such as Göbekli Tepe and Neolithic monumentality—while preserving strict boundaries against falsified literalisms like Mu, Lemuria, Maldek, and fabricated polar diaries. Finally, it introduces the central pivot to Volume 2: if Earth's hidden-history narratives behave less like reliable stratigraphy and more like mythic-experiential maps of consciousness, what do those traditions say about the origin and architecture of the universe itself?",
+          "key_questions_explored": [
+            "Where across Earth's deep-time record do alternative questions legitimately press mainstream paradigms, and where has the evidence decisively closed the door?",
+            "Why do wildly divergent timelines (6,000 ya vs. 10,500 BCE vs. 75,000 ya vs. 1M BCE) still recycle identical symbolic motifs?",
+            "How does our reading of planetary history prepare the analytical toolkit for comparative cosmology in Book 2?"
+          ],
+          "sections": [
+            "Section 9.1: Master Comparative Chronology (Geology vs. Myth vs. Esotericism vs. Channeling/RV)",
+            "Section 9.2: Scoring Convergence — Surviving Mysteries vs. Closed Cases",
+            "Section 9.3: Symbolic Memory vs. Literal History — An Interpretive Framework",
+            "Section 9.4: Handoff to Book 2 — From Planetary Epochs to Cosmic Architecture"
+          ],
+          "convergence_focus": "Synthesizes the full book's Tier 1–4 findings without smoothing contradictions, establishing the series-wide benchmark for evaluating extraordinary historical claims.",
+          "key_source_ids": [
+            "src-am-gobekli-tepe-unesco",
+            "src-am-holliday-ydih-2023",
+            "src-am-feder-frauds-myths",
+            "src-ch-ra-material-book-1",
+            "src-rv-cia-mars-1984",
+            "src-es-cayce-are-readings-archive",
+            "src-rv-schwartz-secret-vaults",
+            "src-nd-wambach-life-before-life"
+          ],
+          "key_claim_ids": [
+            "clm-ch-054",
+            "clm-rv-018",
+            "clm-nd-039",
+            "clm-am-019",
+            "clm-am-021"
+          ]
+        }
+      ],
+      "key_entities": [
+        "ent-am-atlantis",
+        "ent-es-lemuria",
+        "ent-am-mu",
+        "ent-am-gobekli-tepe",
+        "ent-am-klaus-schmidt",
+        "ent-am-great-sphinx",
+        "ent-am-robert-schoch",
+        "ent-am-ydih",
+        "ent-am-derinkuyu",
+        "ent-am-agartha",
+        "ent-am-shambhala",
+        "ent-ch-ra",
+        "ent-es-edgar-cayce",
+        "ent-es-helena-blavatsky",
+        "ent-es-rudolf-steiner",
+        "ent-rv-mars-cydonia-1mbc",
+        "ent-rv-farsight-institute",
+        "ent-am-graham-hancock",
+        "ent-am-irving-finkel",
+        "ent-am-vimanas"
+      ],
+      "research_gaps_and_next_steps": [
+        "Add peer-reviewed geoarchaeological papers specifically addressing Giza plateau salt-exfoliation and Sphinx enclosure stratigraphy to balance Schoch (1992).",
+        "Integrate recent Taş Tepeler (Karahan Tepe) excavation reports (2021–2025) alongside Klaus Schmidt's foundational Göbekli Tepe corpus.",
+        "Build a structured marine-bathymetry and paleoshoreline reference dataset for evaluating submerged continental-shelf claims (Bimini Road, Sundaland, Doggerland).",
+        "Audit Randall Carlson's and Graham Hancock's Meltwater Pulse 1A/1B citations directly against primary glaciological literature.",
+        "Cross-link Wave 2 radiocarbon re-dating of Mesopotamian flood strata (Ur, Shuruppak, Kish) with Atrahasis and Eridu Genesis textual layers."
+      ]
+    },
+    {
+      "id": "book-02-universe-history",
+      "order": 2,
+      "slug": "universe-history",
+      "title": "A Comparative History of the Universe",
+      "subtitle": "From the One and the Logos to Quantum Idealism, Simulation Theory, Densities, and Cosmic Cycles",
+      "target_word_count": "100,000–120,000 words",
+      "editorial_stance": "Neutral source-attributed comparative synthesis contrasting esoteric, channeled, RV, and mythological accounts against mainstream scientific evidence.",
+      "markdown_path": "docs/books/02-universe-history.md",
+      "core_questions": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "time-travel-future"
+      ],
+      "primary_domains": [
+        "01-channeling",
+        "05-ancient-myth",
+        "06-esotericism",
+        "08-modern-lore",
+        "02-remote-viewing"
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "The Problem of First Cause: From the Nasadiya Sukta to Cosmic Agnosticism",
+          "summary": "Every cosmological tradition begins at an edge where language breaks down. This chapter opens with the Rigveda's Nasadiya Sukta—which famously wonders whether even the highest overseer knows how creation arose—and contrasts radical ancient agnosticism with confident modern physicalist and metaphysical origin stories. It maps the core philosophical divides animating this volume: materialism versus idealism, creation ex nihilo versus emanation, and continuous digital computation versus non-dual awareness. Readers are given a neutral conceptual vocabulary for comparing Sanskrit sutras, Gnostic codices, 20th-century channeled books, and frontier theoretical physics without collapsing metaphor into math.",
+          "key_questions_explored": [
+            "Why do ancient mystical texts like the Nasadiya Sukta preserve explicit epistemological humility about first causes?",
+            "How do ontological primitives—matter, information, mind, or mathematical structure—reframe the classic 'why is there something rather than nothing' question?",
+            "What makes comparative cosmology rigorous rather than a grab bag of superficial analogies?"
+          ],
+          "sections": [
+            "Section 1.1: The Rigveda's Hymn of Creation and Radical Agnosticism",
+            "Section 1.2: Four Ontological Archetypes — Matter, Information, Mind, and Emanation",
+            "Section 1.3: Guardrails Against 'Quantum Woo' and False Equivalence",
+            "Section 1.4: Roadmap of the Eight-Layer Comparative Reality Matrix"
+          ],
+          "convergence_focus": "Surfaces a Tier 1 philosophical convergence around the limits of conceptual language at the boundary of origin, across Vedic hymns, Neoplatonism, and modern foundations of physics.",
+          "key_source_ids": [
+            "src-am-rigveda",
+            "src-am-upanishads-sbe15",
+            "src-ml-wheeler-it-from-bit-1989",
+            "src-ml-theories-of-everything",
+            "src-ml-closer-to-truth"
+          ],
+          "key_claim_ids": [
+            "clm-am-001",
+            "clm-am-043",
+            "clm-ml-001"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The One, the Logos, and Divine Withdrawal: Emanation Across Ancient and Channeled Systems",
+          "summary": "Across nearly three millennia and radically different cultural contexts, cosmogonic traditions repeatedly replace an external artisan-god with self-differentiating consciousness. This chapter compares Plotinus's Neoplatonic One, the Hermetic Poimandres, Lurianic Kabbalah's Tzimtzum (creation by divine contraction) and Sefer Yetzirah, the Gnostic Pleroma and Sophia's flawed emanation, and Upanishadic Brahman against modern channeled syntheses: Ra's One Original Thought and Logos, Seth's All That Is dreaming physical reality, the Urantia Book's Eternal Isle of Paradise, Lyssa Royal's Prism of Lyra, and A Course in Miracles' claim that separation is illusory. Crucial divergences—especially benign pedagogical emanation versus Gnostic cosmic error—are kept starkly visible.",
+          "key_questions_explored": [
+            "How do Lurianic Tzimtzum, Neoplatonic emanation, and Ra's Law of One solve the paradox of multiplicity arising from unity?",
+            "Where does Gnosticism break sharply from monist/panpsychist systems by casting physical creation as a flawed rupture?",
+            "Why do modern channeled texts recycle classical emanationist grammar—via independent insight or deep Western esoteric diffusion?"
+          ],
+          "sections": [
+            "Section 2.1: Classical Emanation — Plotinus, Poimandres, Brahman, and Tzimtzum",
+            "Section 2.2: The Gnostic Exception — Sophia, the Pleroma, and Cosmic Error",
+            "Section 2.3: Channeled Cosmogonies — Ra's Logos, Seth's All That Is, Urantia, and Lyra",
+            "Section 2.4: Non-Dual Radicalism in A Course in Miracles and 19th-Century Revelatory Texts"
+          ],
+          "convergence_focus": "Strong Tier 1–2 structural convergence on unity differentiating into layered reality; Tier 4 theological split between harmonious Logos/school models and Gnostic/demiurgic error.",
+          "key_source_ids": [
+            "src-es-plotinus-enneads",
+            "src-am-corpus-hermeticum-copenhaver",
+            "src-am-apocryphon-of-john",
+            "src-am-luria-etz-chaim",
+            "src-am-sefer-yetzirah",
+            "src-am-scholem-major-trends",
+            "src-ch-ra-material-book-1",
+            "src-ch-seth-speaks",
+            "src-ch-urantia-book",
+            "src-ch-acim-1976",
+            "src-ch-prism-of-lyra"
+          ],
+          "key_claim_ids": [
+            "clm-es-001",
+            "clm-es-002",
+            "clm-am-004",
+            "clm-am-005",
+            "clm-am-006",
+            "clm-am-007",
+            "clm-ch-001",
+            "clm-ch-002",
+            "clm-ch-003",
+            "clm-ch-004",
+            "clm-ch-006"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Physics of Information: It from Bit, Ruliad, and the Holographic Paradigm",
+          "summary": "In the late 20th century, a growing cohort of physicists began asking whether matter and spacetime are derivative rather than primary. This chapter traces John Archibald Wheeler's 'It from Bit' participatory-universe thesis alongside Stephen Wolfram's hypergraph rewriting rules (the Ruliad), Seth Lloyd's computational cosmos, and Max Tegmark's Mathematical Universe Hypothesis. It then assesses Michael Talbot's influential 1991 synthesis of David Bohm and Karl Pribram—the Holographic Universe—and compares these scientific/philosophical proposals with earlier esoteric wave-mechanics and process cosmologies by Walter Russell and Arthur M. Young, plus the 1983 CIA Gateway holographic framing.",
+          "key_questions_explored": [
+            "What do mainstream physicists actually mean by 'information is fundamental' and the holographic principle—versus popular spiritual reinterpretations?",
+            "How do Wolfram's Ruliad and Tegmark's mathematical platonism echo ancient linguistic-code cosmologies like the Sefer Yetzirah?",
+            "Where do esoteric wave theories (Walter Russell, Dion Fortune) diverge from testable mathematical physics?"
+          ],
+          "sections": [
+            "Section 3.1: Wheeler's Participatory Universe and 'It from Bit'",
+            "Section 3.2: Computational Spacetime — Wolfram's Ruliad, Lloyd, and Tegmark",
+            "Section 3.3: Bohm, Pribram, and the Popularization of the Holographic Paradigm",
+            "Section 3.4: Esoteric Precursors — Walter Russell, Dion Fortune, and Arthur M. Young"
+          ],
+          "convergence_focus": "Tier 2 conceptual resonance between informational physics and esoteric vibration/code models; key caveat is distinguishing formal mathematical hypotheses from poetic or channeled analogies.",
+          "key_source_ids": [
+            "src-ml-wheeler-it-from-bit-1989",
+            "src-ml-wolfram-physics-project",
+            "src-ml-lloyd-programming-universe-2006",
+            "src-ml-tegmark-mathematical-universe-2014",
+            "src-ml-talbot-holographic-universe-1991",
+            "src-es-russell-universal-one",
+            "src-es-fortune-cosmic-doctrine",
+            "src-es-young-reflexive-universe",
+            "src-rv-cia-gateway-1983"
+          ],
+          "key_claim_ids": [
+            "clm-ml-001",
+            "clm-ml-005",
+            "clm-ml-006",
+            "clm-es-005",
+            "clm-es-006",
+            "clm-es-007",
+            "clm-rv-001"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Quantum Idealism & the Hard Problem: Kastrup, Hoffman, and Faggin",
+          "summary": "If materialism struggles to derive subjective experience from neurons—the 'hard problem of consciousness'—a wave of contemporary philosophers, cognitive scientists, and physicists has flipped the premise. This chapter gives detailed, fair exposition to Bernardo Kastrup's Analytic Idealism (reality as transpersonal Mind-at-Large with dissociated alters), Donald Hoffman's Interface Theory of Perception and Conscious Realism, and Federico Faggin's quantum idealism arguing that conscious experience is irreducible to classical computation. It connects these contemporary formulations back to their philosophical ancestors—The Kybalion's mentalism, the Yoga Vasistha's nested dream worlds, and Frederic Myers's filter thesis revived in Irreducible Mind—while noting standard physicalist critiques and falsifiability challenges.",
+          "key_questions_explored": [
+            "How does Kastrup's dissociation metaphor account for shared objective reality without collapsing into solipsism?",
+            "Why does Donald Hoffman argue that natural selection tunes perception for fitness rather than veridical truth?",
+            "How closely do contemporary analytic and quantum idealisms resemble ancient Advaita/Yoga Vasistha non-dualism?"
+          ],
+          "sections": [
+            "Section 4.1: Analytic Idealism — Kastrup's Mind-at-Large and Dissociated Alters",
+            "Section 4.2: Hoffman's Fitness Desktop and Faggin's Quantum Fields of Experience",
+            "Section 4.3: Historical Echoes — Yoga Vasistha, The Kybalion, and the Filter Model",
+            "Section 4.4: Physicalist Pushback, Explanatory Power, and the Testability Question"
+          ],
+          "convergence_focus": "Tier 1 philosophical convergence between classical idealist metaphysics (Advaita, Hermetic mentalism) and contemporary analytic/quantum idealism on consciousness as ontologically primary.",
+          "key_source_ids": [
+            "src-ml-kastrup-analytic-idealism-2024",
+            "src-ml-kastrup-why-materialism-2014",
+            "src-ml-essentia-foundation",
+            "src-ml-hoffman-case-against-reality-2019",
+            "src-ml-lex-293-donald-hoffman",
+            "src-ml-faggin-irreducible-2024",
+            "src-am-yoga-vasistha",
+            "src-es-kybalion",
+            "src-nd-kelly-irreducible-mind"
+          ],
+          "key_claim_ids": [
+            "clm-ml-003",
+            "clm-ml-004",
+            "clm-ml-008",
+            "clm-am-009",
+            "clm-es-004",
+            "clm-nd-025"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The Simulation Trilemma & Virtual Realism: Reality as Rendered Code",
+          "summary": "In 2003, philosopher Nick Bostrom shifted the ancient 'world as illusion' trope into analytic probability with his simulation trilemma. This chapter examines Bostrom's argument, David Chalmers's defense of virtual worlds as genuine non-illusory realities (Reality+), and Rizwan Virk's popular synthesis linking video-game rendering engines to quantum physics and Eastern mysticism. It then bridges directly into consciousness-first virtual-reality models: Thomas Campbell's My Big TOE (Larger Consciousness System reducing entropy through iterative learning simulations) and anonymous modern lore threads like Hidden Hand and Eracidni Murev Te that frame Earth as a structured game or matrix.",
+          "key_questions_explored": [
+            "Why is Bostrom's argument a logical trilemma rather than a claim that we definitely live in a simulation?",
+            "How does Chalmers distinguish 'virtual realism' from nihilistic claims that simulated lives lack meaning?",
+            "Where does Thomas Campbell's consciousness-simulation model differ from silicon-substrate ancestor simulations?"
+          ],
+          "sections": [
+            "Section 5.1: Bostrom's 2003 Trilemma and the Ancestor-Simulation Premise",
+            "Section 5.2: Virtual Realism (Chalmers) vs. Gamer Metaphors (Virk)",
+            "Section 5.3: Campbell's Larger Consciousness System as Entropy-Reduction Engine",
+            "Section 5.4: Matrix Lore in Modern Insider Threads (Hidden Hand & Eracidni Murev Te)"
+          ],
+          "convergence_focus": "Tier 2 analogy between simulation theory, Maya/dream cosmologies, and RV virtual models; Tier 4 distinction between physical computer substrates (Bostrom) and primordial consciousness substrates (Campbell, Kastrup).",
+          "key_source_ids": [
+            "src-ml-bostrom-simulation-2003",
+            "src-ml-chalmers-reality-plus-2022",
+            "src-ml-virk-simulation-hypothesis-2019",
+            "src-rv-campbell-my-big-toe",
+            "src-ml-hidden-hand-2008",
+            "src-ml-eracidni-murev-te-2018"
+          ],
+          "key_claim_ids": [
+            "clm-ml-002",
+            "clm-ml-007",
+            "clm-ml-009",
+            "clm-ml-010",
+            "clm-rv-002",
+            "clm-ml-011",
+            "clm-ml-012"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Mapping the Layered Cosmos: Densities, Planes, Lokas, and Sephiroth",
+          "summary": "Nearly every mystical and channeled system rejects a flat, single-layer universe in favor of nested gradients of subtlety, consciousness, or frequency. This chapter performs a rigorous structural side-by-side comparison of seven-fold and multi-tiered cosmographies: Ra's seven densities forming an octave, Theosophy's seven interpenetrating planes, Swedenborg's correspondences, Hermetic Qabalah and Golden Dawn four worlds (ABYA), Puranic fourteen lokas, Norse Yggdrasil's nine realms, Gnostic seven planetary spheres, and the Sufi intermediate imaginal realm (Alam al-Mithal). It also charts modern variants including Barbara Hand Clow's nine-dimensional axis, the Urantia Book's seven superuniverses, and the Cassiopaeans' variable-physicality fourth density.",
+          "key_questions_explored": [
+            "Why do the numbers 4, 7, 9, and 12 recur so persistently across cross-cultural mappings of subtle realms?",
+            "Are 'dimensions' in channeling (e.g., 4D, 5D) mathematically equivalent to spatial dimensions in physics, or are they phenomenological density states?",
+            "How does the Islamic/Sufi imaginal realm (Alam al-Mithal) resolve the binary gap between pure spirit and dense matter?"
+          ],
+          "sections": [
+            "Section 6.1: Seven-Tier Architectures — Ra's Octave vs. Theosophy's Seven Planes",
+            "Section 6.2: Ancient Maps — Puranic Lokas, Kabbalistic ABYA, Yggdrasil, and Gnostic Spheres",
+            "Section 6.3: The Bridge Between Matter and Spirit — Swedenborg & Alam al-Mithal",
+            "Section 6.4: Modern Variations — 9D Axes, Urantia Superuniverses, and Variable-Physicality 4D"
+          ],
+          "convergence_focus": "Tier 1 structural convergence on nested, graded reality architectures; Tier 4 semantic mismatch between esoteric 'dimensions' (states of awareness) and mathematical spatial dimensions in physics.",
+          "key_source_ids": [
+            "src-ch-ra-material-book-2",
+            "src-ch-ra-contact-2018",
+            "src-es-blavatsky-secret-doctrine",
+            "src-es-sinnett-esoteric-buddhism",
+            "src-es-swedenborg-heaven-and-hell",
+            "src-es-fortune-mystical-qabalah",
+            "src-am-vishnu-purana",
+            "src-am-luria-etz-chaim",
+            "src-am-poetic-edda",
+            "src-am-suhrawardi-hikmat",
+            "src-ch-pleiadian-agenda",
+            "src-ch-cassiopaea-transcripts-org"
+          ],
+          "key_claim_ids": [
+            "clm-ch-007",
+            "clm-ch-010",
+            "clm-ch-011",
+            "clm-ch-013",
+            "clm-es-008",
+            "clm-es-011",
+            "clm-es-013",
+            "clm-am-008",
+            "clm-am-010",
+            "clm-am-011",
+            "clm-am-012",
+            "clm-am-013"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Space/Time vs. Time/Space: Bentov, Gateway, and Focus Levels",
+          "summary": "Beyond static layers, several 20th-century frameworks propose a dual-aspect reality in which ordinary physicality has an inverted inner counterpart. This chapter examines the striking convergence between Ra's reciprocal space/time and time/space realms, Itzhak Bentov's biomedical 7 Hz aorta oscillator hypothesis, Lt. Col. Wayne McDonnell's 1983 CIA Gateway Process assessment (including the recovered Page 25), and Robert Monroe's experiential Focus Levels extending from Focus 10 ('mind awake, body asleep') to non-local Focus 27 and 34/35. It rounds out the map with Seth's Framework 1 and 2 and Bashar's claim that consciousness shifts across billions of static parallel frames per second.",
+          "key_questions_explored": [
+            "What did the declassified 1983 CIA Gateway report actually conclude—and what did the famous missing Page 25 really say?",
+            "How does Bentov's oscillating-consciousness speculation hold up under modern biophysics and neuroscience?",
+            "How closely does Monroe's experiential cartography mirror Ra's time/space and Seth's Framework 2?"
+          ],
+          "sections": [
+            "Section 7.1: Ra's Reciprocal Realms — Space/Time and Time/Space",
+            "Section 7.2: Itzhak Bentov, Hemi-Sync, and the 1983 CIA Gateway Report",
+            "Section 7.3: Monroe's Focus Levels and the Recovery of Gateway Page 25",
+            "Section 7.4: Seth's Framework 1/2 and Bashar's Parallel Reality Frames"
+          ],
+          "convergence_focus": "Tier 1–2 structural convergence across channeling (Ra, Seth, Bashar) and OBE/Gateway literature on a non-physical inner domain structuring physical events; biophysical mechanisms remain speculative.",
+          "key_source_ids": [
+            "src-ch-ra-material-book-3",
+            "src-rv-cia-gateway-1983",
+            "src-rv-gateway-page-25-recovery",
+            "src-es-bentov-stalking-wild-pendulum",
+            "src-rv-monroe-far-journeys",
+            "src-rv-mcknight-cosmic-journeys",
+            "src-ch-individual-mass-events",
+            "src-ch-bashar-blueprint"
+          ],
+          "key_claim_ids": [
+            "clm-ch-008",
+            "clm-ch-009",
+            "clm-ch-012",
+            "clm-es-014",
+            "clm-rv-010",
+            "clm-rv-011",
+            "clm-rv-012"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Non-Local Perception in the Lab: SRI, PEAR, GCP, and Morphic Fields",
+          "summary": "If consciousness is fundamental or non-local, it should leave detectable signatures under controlled laboratory conditions. This chapter reviews the five-decade empirical battlefield: SRI's 1974 Nature and 1976 IEEE remote viewing papers (Targ, Puthoff, Price) alongside Marks and Kammann's sensory-cueing critiques; the 1995 Utts versus Hyman statistical dispute over SAIC data; Princeton's PEAR Lab random-event-generator experiments and the Global Consciousness Project; Ingo Swann's Coordinate Remote Viewing protocol; and Rupert Sheldrake's morphic resonance hypothesis alongside its famous Nature editorial rebuke. It concludes that statistical anomalies exist in the literature, yet replication, protocol rigor, and theoretical coherence remain fiercely contested.",
+          "key_questions_explored": [
+            "Why could statistician Jessica Utts and skeptic Ray Hyman examine the same SAIC remote viewing dataset in 1995 and reach opposite conclusions?",
+            "What do cumulative PEAR Lab and Global Consciousness Project deviations establish—and what methodological critiques challenge them?",
+            "Why do controlled psi results remain persistently small, noisy, and resistant to engineering scale-up?"
+          ],
+          "sections": [
+            "Section 8.1: Early SRI Remote Viewing (1974–1976) and Cueing Critiques",
+            "Section 8.2: CRV Stage Protocols and the 1995 Utts–Hyman Statistical Fault Line",
+            "Section 8.3: PEAR Lab, the Global Consciousness Project, and Micro-PK Debates",
+            "Section 8.4: Sheldrake's Morphic Resonance and Occult Clairvoyance Precedents"
+          ],
+          "convergence_focus": "Tier 4 scientific controversy between psi proponents reporting significant meta-analytic anomalies and skeptical evaluators citing cueing, file-drawer bias, and weak direct replication.",
+          "key_source_ids": [
+            "src-rv-targ-puthoff-nature-1974",
+            "src-rv-puthoff-targ-ieee-1976",
+            "src-rv-marks-kammann-psychic",
+            "src-rv-crv-manual-1985",
+            "src-rv-utts-assessment-1995",
+            "src-rv-hyman-evaluation-1995",
+            "src-rv-pear-margins-of-reality",
+            "src-rv-gcp-noosphere-site",
+            "src-rv-nelson-connected-2019",
+            "src-rv-sheldrake-new-science",
+            "src-es-besant-leadbeater-occult-chemistry"
+          ],
+          "key_claim_ids": [
+            "clm-rv-004",
+            "clm-rv-005",
+            "clm-rv-006",
+            "clm-rv-007",
+            "clm-rv-008",
+            "clm-rv-009",
+            "clm-rv-013",
+            "clm-rv-014",
+            "clm-rv-015",
+            "clm-es-010"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Cosmic Cycles & Teleology: Maha-Kalpas, Yugas, Precession, and Harvest",
+          "summary": "Unlike standard heat-death cosmology, traditional and channeled histories view the cosmos as rhythmic, cyclical, and evolutionary. This closing chapter juxtaposes Puranic and Siddhantic time scales (Yugas, Kalpas, and Surya Siddhanta), Sri Yukteswar's and Hamlet's Mill's controversial revisions linking myths to axial precession, Blavatsky's Maha-Kalpa breathing cosmos, Zoroastrian Frashokereti renewal, and Ra's 75,000-year master cycle culminating in planetary Harvest. It evaluates whether these grand macro-cycles reflect observational astronomy, psychological longing for cosmic renewal, or a genuine teleological arc—setting the stage for Book 3's inquiry into human origin, consciousness, and purpose.",
+          "key_questions_explored": [
+            "How do classical Puranic Yuga durations (millions of years) diverge sharply from Sri Yukteswar's 24,000-year precession revision?",
+            "What mathematical and mythological parallels drive Santillana and von Dechend's Hamlet's Mill thesis?",
+            "How does cyclical cosmic renewal differ fundamentally from modern ΛCDM cosmological timelines?"
+          ],
+          "sections": [
+            "Section 9.1: Classical Puranic Yugas vs. Precession-Based Revisions (Yukteswar & Hamlet's Mill)",
+            "Section 9.2: Maha-Kalpas, Zoroastrian Frashokereti, and Ra's 75,000-Year Harvest Cycle",
+            "Section 9.3: Comparing Cosmology Models — Linear Entropy vs. Cyclical Renewal",
+            "Section 9.4: Handoff to Book 3 — From Cosmic Architecture to the Human Condition"
+          ],
+          "convergence_focus": "Tier 1 motif recurrence of cyclical great ages and renewal across Vedic, Zoroastrian, Theosophical, and channeled sources; Tier 4 numerical contradiction across cycle lengths and modern Big Bang cosmology.",
+          "key_source_ids": [
+            "src-am-bhagavad-gita",
+            "src-am-surya-siddhanta",
+            "src-am-vishnu-purana",
+            "src-am-yukteswar-holy-science",
+            "src-am-hamlets-mill",
+            "src-am-zoroastrian-bundahishn",
+            "src-es-blavatsky-secret-doctrine",
+            "src-ch-ra-material-book-1"
+          ],
+          "key_claim_ids": [
+            "clm-am-049",
+            "clm-am-050",
+            "clm-am-051",
+            "clm-es-003",
+            "clm-ch-048"
+          ]
+        }
+      ],
+      "key_entities": [
+        "ent-ch-ra",
+        "ent-ch-densities",
+        "ent-ch-seth",
+        "ent-am-brahman-atman",
+        "ent-am-ein-sof",
+        "ent-am-pleroma",
+        "ent-am-tzimtzum",
+        "ent-am-alam-al-mithal",
+        "ent-am-yugas",
+        "ent-am-precession",
+        "ent-es-plotinus",
+        "ent-es-itzhak-bentov",
+        "ent-es-helena-blavatsky",
+        "ent-rv-hemi-sync",
+        "ent-rv-focus-levels",
+        "ent-rv-thomas-campbell",
+        "ent-ml-it-from-bit",
+        "ent-ml-simulation-trilemma",
+        "ent-ml-analytic-idealism",
+        "ent-ml-conscious-realism",
+        "ent-ml-ruliad",
+        "ent-rv-pear-lab",
+        "ent-rv-gcp",
+        "ent-rv-rupert-sheldrake"
+      ],
+      "research_gaps_and_next_steps": [
+        "Add primary physics papers on standard ΛCDM cosmology, eternal inflation, conformal cyclic cosmology (Penrose), and AdS/CFT holography to sharpen direct comparison with esoteric models.",
+        "Catalog technical critiques of Bernardo Kastrup's Analytic Idealism and Donald Hoffman's Fitness Beats Truth theorem (e.g., cognitive-science and philosophy-of-mind responses).",
+        "Cross-verify exact translation differences between classical Surya Siddhanta Yuga figures and modern popularizers.",
+        "Expand coverage of Buddhist Yogacara (Mind-Only) and Madhyamaka philosophy as rigorous non-Western counterparts to Kastrup and ACIM."
+      ]
+    },
+    {
+      "id": "book-03-human-civilization",
+      "order": 3,
+      "slug": "human-civilization",
+      "title": "Human Civilization, Consciousness & Purpose",
+      "subtitle": "Origins, Mystery Schools, Near-Death Evidence, Reincarnation, Earth-as-School, and the Prison Planet Debate",
+      "target_word_count": "105,000–125,000 words",
+      "editorial_stance": "Neutral source-attributed comparative synthesis contrasting esoteric, channeled, RV, and mythological accounts against mainstream scientific evidence.",
+      "markdown_path": "docs/books/03-human-civilization.md",
+      "core_questions": [
+        "human-history",
+        "afterlife",
+        "purpose-of-life",
+        "civilization-management"
+      ],
+      "primary_domains": [
+        "07-afterlife-nde",
+        "05-ancient-myth",
+        "06-esotericism",
+        "01-channeling",
+        "08-modern-lore"
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Who Made Us? Sumer, Enoch, and Gnostic Creation Myths vs. Scholarship",
+          "summary": "Ancient Near Eastern and apocryphal texts rarely portray humans as effortless masterpieces; instead, Atrahasis and Enuma Elish cast humanity as clay-formed laborers built to relieve weary gods, 1 Enoch depicts 200 Watchers descending to teach forbidden arts and father Nephilim, the Popol Vuh recounts sequential flawed trials, and the Myth of Adapa dramatizes lost immortality. This chapter juxtaposes those primary sources against Zecharia Sitchin's influential ancient-astronaut reading of Anunnaki gold-mining and Erich von Däniken's Chariots of the Gods—and puts both through biblical and Assyriological scrutiny via Michael Heiser's lexical refutations of Sitchin's Anunnaki, Nibiru, and VA 243 claims.",
+          "key_questions_explored": [
+            "What do Sumerian and Akkadian tablets actually say about the Anunnaki, Enki, Enlil, and human creation?",
+            "Why did Michael Heiser and mainstream Assyriologists conclude that Sitchin's translations fundamentally distort Sumerian grammar and astronomy?",
+            "How do Enochic Watchers and Mesoamerican creation cycles reflect shared anxieties about divine knowledge and mortality?"
+          ],
+          "sections": [
+            "Section 1.1: Mesopotamian Divine Labor — Atrahasis, Enuma Elish, and Adapa",
+            "Section 1.2: 1 Enoch, Watchers, Nephilim, and the Popol Vuh's Failed Creations",
+            "Section 1.3: Zecharia Sitchin, Erich von Däniken, and the Ancient Astronaut Thesis",
+            "Section 1.4: Assyriological Refutations — Heiser on Nibiru, Anunnaki, and VA 243"
+          ],
+          "convergence_focus": "Tier 2 mythic pattern of humanity crafted by lesser/plural deities for service; Tier 4 direct contradiction between Sitchin's literalist readings and peer-reviewed cuneiform scholarship.",
+          "key_source_ids": [
+            "src-am-atrahasis-dalley",
+            "src-am-enuma-elish",
+            "src-am-adapa-myth",
+            "src-am-1-enoch",
+            "src-am-book-of-jubilees",
+            "src-am-popol-vuh",
+            "src-am-sitchin-12th-planet",
+            "src-am-heiser-sitchiniswrong",
+            "src-am-heiser-unseen-realm",
+            "src-am-von-daniken-chariots",
+            "src-am-etcsl"
+          ],
+          "key_claim_ids": [
+            "clm-am-002",
+            "clm-am-003",
+            "clm-am-023",
+            "clm-am-024",
+            "clm-am-025",
+            "clm-am-026",
+            "clm-am-027",
+            "clm-am-028",
+            "clm-am-044"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Altered Biology or Natural Evolution? Genetic Intervention Narratives Examined",
+          "summary": "A striking modern translation of ancient creator-god myth is the claim of extraterrestrial genetic engineering. This chapter surveys that trope across four distinct domains: Ra's statement that Confederation member Yahweh altered human genetics, Barbara Marciniak's Pleiadian and Kryon narratives of a 'disconnected twelve-strand DNA,' Lyssa Royal's galactic genealogy across six star lineages, Dolores Cannon's regressed account in Keepers of the Garden, and the internet-era Lacerta Files' Elohim claim. Rather than blurring metaphor and molecular biology, it evaluates these claims directly against empirical evolutionary genetics, hominin fossil transitions, and non-coding DNA science.",
+          "key_questions_explored": [
+            "Why did late-20th-century channeling replace clay-and-breath creation metaphors with DNA and genetic-downgrade vocabulary?",
+            "How do modern evolutionary biology and paleogenomics account for Homo sapiens emergence without external intervention?",
+            "What internal contradictions divide channeled genetic narratives (benevolent upgrading vs. deliberate limitation)?"
+          ],
+          "sections": [
+            "Section 2.1: Yahweh, Twelve-Strand DNA, and Six Star Lineages in Modern Channeling",
+            "Section 2.2: Hypnotic Regression and Web Lore — Keepers of the Garden & Lacerta",
+            "Section 2.3: Evolutionary Genetics and Why Literal 'Junk DNA' Myths Fail Scrutiny",
+            "Section 2.4: DNA as Biological Molecule vs. Esoteric Metaphor"
+          ],
+          "convergence_focus": "Tier 2 convergence on 'humanity is biologically tweaked' across channeling, QHHT, and online lore; Tier 4 direct contradiction with empirical molecular genetics and evolutionary biology.",
+          "key_source_ids": [
+            "src-ch-ra-material-book-1",
+            "src-ch-bringers-of-the-dawn",
+            "src-ch-kryon-twelve-layers-dna",
+            "src-ch-prism-of-lyra",
+            "src-nd-cannon-keepers-garden",
+            "src-ml-lacerta-files-1999-2000",
+            "src-ch-hanegraaff-new-age"
+          ],
+          "key_claim_ids": [
+            "clm-ch-021",
+            "clm-ch-023",
+            "clm-ch-024",
+            "clm-nd-033",
+            "clm-ml-018",
+            "clm-ch-054"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "The Initiatory Stream: Mystery Schools, Theosophy, the Fourth Way, and Cayce",
+          "summary": "Long before modern podcasts, organized esoteric lineages sought to cultivate human latent faculties and trace hidden streams of wisdom. This chapter maps the Western initiatory arc from Renaissance Hermeticism (and Isaac Casaubon's 1614 philological redating that overturned the Mosaic-Hermes chronology) through the 17th-century Rosicrucian manifestos (Yates's Enlightenment thesis), the Golden Dawn, Aleister Crowley's Thelema (True Will), and Franz Bardon's elemental training. It then examines the major modern syntheses: Blavatsky's Theosophy (including Book of Dzyan provenance debates and the 1885 Hodgson Report vs. Harrison's 1986 review), G.I. Gurdjieff's Fourth Way awakening from 'waking sleep,' Rudolf Steiner's Lucifer–Ahriman–Christ balance, and Edgar Cayce's diagnostic life readings.",
+          "key_questions_explored": [
+            "How did Casaubon's 1614 redating of the Corpus Hermeticum reshape Western esoteric authority?",
+            "What unites Gurdjieff's self-remembering, Steiner's ethical individualism, Bardon's equilibrium, and Theosophy's bodhisattva ideal?",
+            "How do historians resolve controversies surrounding the Book of Dzyan and the SPR Hodgson investigation of Blavatsky?"
+          ],
+          "sections": [
+            "Section 3.1: Hermeticism, Casaubon's Redating, and the Rosicrucian Invisible College",
+            "Section 3.2: Ritual Initiation — Golden Dawn, Bardon, and Crowley's True Will",
+            "Section 3.3: Theosophy on Trial — Dzyan Provenance and the Hodgson/Harrison Debate",
+            "Section 3.4: Awakening in Everyday Life — Gurdjieff's Fourth Way, Steiner, and Cayce"
+          ],
+          "convergence_focus": "Tier 1 pedagogical convergence on overcoming mechanical consciousness through disciplined self-observation, ethics, and balance; ongoing scholarly disputes on lineage historicity.",
+          "key_source_ids": [
+            "src-es-corpus-hermeticum",
+            "src-es-yates-rosicrucian-enlightenment",
+            "src-es-regardie-the-golden-dawn",
+            "src-es-crowley-book-of-the-law",
+            "src-es-bardon-initiation-hermetics",
+            "src-es-blavatsky-voice-of-the-silence",
+            "src-es-hodgson-report-harrison-review",
+            "src-es-ouspensky-in-search-miraculous",
+            "src-es-steiner-knowledge-higher-worlds",
+            "src-es-cayce-are-readings-archive",
+            "src-ch-ra-material-book-4"
+          ],
+          "key_claim_ids": [
+            "clm-es-021",
+            "clm-es-022",
+            "clm-es-024",
+            "clm-es-025",
+            "clm-es-037",
+            "clm-es-038",
+            "clm-es-039",
+            "clm-es-040",
+            "clm-es-041",
+            "clm-es-042",
+            "clm-ch-022"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "At the Threshold of Death: Clinical NDEs, AWARE, and Dying-Brain Science",
+          "summary": "Near-death experiences represent the single largest modern clinical dataset touching questions of human consciousness beyond bodily crisis. This chapter traces the empirical arc from Raymond Moody's 1975 typology and Bruce Greyson's psychometric scale through Pim van Lommel's 2001 Lancet prospective study, Sam Parnia's AWARE (2014) and AWARE II (2023) cardiac-arrest studies, and contested veridical cases such as Pam Reynolds and Eben Alexander. It includes often-neglected distressing NDEs (Nancy Evans Bush, Howard Storm) and healing narratives (Anita Moorjani) alongside rigorous neuroscientific and skeptical challenges: Susan Blackmore, Christopher French, Keith Augustine's sightings of living persons, Jimo Borjigin's 2023 hypoxic gamma-surge findings, and DMT/ketamine pharmacological comparisons.",
+          "key_questions_explored": [
+            "Why did AWARE 2014 report zero confirmed visual-target hits despite compelling awareness narratives, and what did AWARE II's CPR gamma spikes reveal?",
+            "How closely do intravenous DMT (Timmermann 2018) and ketamine (Martial 2019) replicate clinical NDE phenomenology?",
+            "What do distressing, void, and hellish NDEs imply against sanitized 'all-love' afterlife stereotypes?"
+          ],
+          "sections": [
+            "Section 4.1: Foundations — Moody, Greyson Scale, van Lommel, and Prospective Cardiac Studies",
+            "Section 4.2: AWARE I & II, Pam Reynolds, and Contested Medical Cases (Eben Alexander)",
+            "Section 4.3: Distressing NDEs, Life Reviews, and Self-Reported Registries (NDERF)",
+            "Section 4.4: Dying-Brain Science — Borjigin 2023, Blackmore, Augustine, DMT, and Ketamine"
+          ],
+          "convergence_focus": "High empirical agreement on the recurring core phenomenology and transformative after-effects of NDEs; Tier 4 ontological stalemate between non-local consciousness and dying-brain neurophysiology.",
+          "key_source_ids": [
+            "src-nd-moody-life-after-life",
+            "src-nd-greyson-scale-1983",
+            "src-nd-van-lommel-lancet-2001",
+            "src-nd-parnia-aware-2014",
+            "src-nd-parnia-aware-ii-2023",
+            "src-nd-sabom-light-and-death",
+            "src-nd-woerlee-pam-reynolds",
+            "src-nd-bush-dancing-past-dark",
+            "src-nd-borjigin-human-2023",
+            "src-nd-blackmore-dying-to-live",
+            "src-nd-augustine-hallucinatory-2007",
+            "src-nd-timmermann-dmt-nde-2018",
+            "src-nd-martial-neurochemical-2019"
+          ],
+          "key_claim_ids": [
+            "clm-nd-001",
+            "clm-nd-002",
+            "clm-nd-003",
+            "clm-nd-004",
+            "clm-nd-005",
+            "clm-nd-006",
+            "clm-nd-007",
+            "clm-nd-008",
+            "clm-nd-009",
+            "clm-nd-010",
+            "clm-nd-014",
+            "clm-nd-015",
+            "clm-nd-016",
+            "clm-nd-019",
+            "clm-nd-029",
+            "clm-nd-030",
+            "clm-nd-032"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Maps of the Afterlife: Bardo, Duat, Devachan, and Life-Between-Lives",
+          "summary": "Comparing ancient funerary guides with modern regression and out-of-body cartographies reveals striking structural echoes alongside sharp cultural framing. This chapter places the Tibetan Bardo Thodol, Egyptian Book of the Dead (Duat heart-weighing), Inanna's Descent, Gospel of Mary, Garuda Purana, and Plato's Myth of Er beside Swedenborg's ruling-love spheres, Allan Kardec's Spiritism, Theosophical Devachan, Steiner's backward Kamaloka review, Ra's time/space healing, and Monroe's Focus 24–27 ('Belief System Territories,' Reception Center, and I-There oversoul). It then examines modern hypnotic Life-Between-Lives accounts—Michael Newton's Councils, Dolores Cannon's rest centers, Robert Schwartz's soul contracts, and Helen Wambach's surveys—noting both convergent themes (empathic review, veil of forgetting) and hypnotic-suggestion vulnerabilities.",
+          "key_questions_explored": [
+            "Why do Egyptian Duat, Tibetan Bardo, Steiner's Kamaloka, and clinical NDEs all emphasize post-mortem moral review and projection of mind?",
+            "How do classical karmic/judgment narratives compare with modern Western LBL accounts of voluntary body selection and soul contracts?",
+            "What do Monroe's 'Belief System Territories' add to explaining religiously varied afterlife reports?"
+          ],
+          "sections": [
+            "Section 5.1: Ancient Cartographies — Duat, Bardo Thodol, Inanna, Plato, and Garuda Purana",
+            "Section 5.2: Esoteric Afterlives — Swedenborg, Kardec, Devachan, and Steiner's Kamaloka",
+            "Section 5.3: OBE & Channeled Maps — Monroe Focus 24–27, Ra, Seth, Urantia, and Michael",
+            "Section 5.4: LBL & Pre-Birth Planning — Newton, Cannon, Wambach, and Robert Schwartz"
+          ],
+          "convergence_focus": "Tier 1 structural convergence on an intermediate review/purification stage, a veil of forgetting, and empathic accountability; Tier 4 divergences on judgment versus voluntary choice and individual persistence.",
+          "key_source_ids": [
+            "src-nd-bardo-thodol",
+            "src-am-book-of-the-dead",
+            "src-am-gospel-of-mary",
+            "src-am-inanna-descent",
+            "src-am-plato-republic-er",
+            "src-es-swedenborg-heaven-and-hell",
+            "src-es-kardec-spirits-book",
+            "src-es-mahatma-letters-sinnett",
+            "src-es-steiner-theosophy",
+            "src-rv-monroe-ultimate-journey",
+            "src-nd-newton-journey-of-souls",
+            "src-nd-cannon-between-death-life",
+            "src-nd-schwartz-your-souls-plan",
+            "src-ch-ra-material-book-3"
+          ],
+          "key_claim_ids": [
+            "clm-nd-017",
+            "clm-nd-018",
+            "clm-am-036",
+            "clm-am-037",
+            "clm-am-038",
+            "clm-am-039",
+            "clm-es-032",
+            "clm-es-033",
+            "clm-es-034",
+            "clm-es-036",
+            "clm-rv-030",
+            "clm-rv-031",
+            "clm-rv-032",
+            "clm-nd-020",
+            "clm-nd-021",
+            "clm-nd-022",
+            "clm-nd-023",
+            "clm-ch-032",
+            "clm-ch-033",
+            "clm-ch-034",
+            "clm-ch-035",
+            "clm-ch-036"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Evidence for Survival: CORT Reincarnation, Mediumship, and Super-Psi",
+          "summary": "Can consciousness survive bodily death in a way empirical researchers can actually test? This chapter focuses on the strongest evidentiary traditions outside NDEs: Ian Stevenson's 2,500 Cases of the Reincarnation Type (CORT) and birthmark anomalies at UVA DOPS, Jim Tucker's follow-up investigations (including James Leininger), Erlendur Haraldsson's psychological profiling showing dissociation traits in some claimants, blinded Windbridge mediumship trials versus Ray Hyman's critique, and the 2021 BICS $1.8 million survival essay contest. Crucially, it confronts two formidable conceptual hurdles: Elizabeth Loftus's false-memory science undermining adult hypnotic past-life regression, and Stephen Braude's 'super-psi' alternative alongside Bernardo Kastrup's de-dissociation argument against ego persistence.",
+          "key_questions_explored": [
+            "Why do academic survival researchers treat spontaneous children's memories (CORT) far more seriously than adult hypnotic regressions?",
+            "How does the 'living-agent super-psi' hypothesis rival postmortem survival as an explanation for accurate mediumship?",
+            "What happens to personal identity at death under Kastrup's Analytic Idealism versus Spiritist or LBL reincarnation models?"
+          ],
+          "sections": [
+            "Section 6.1: UVA DOPS & CORT — Stevenson, Tucker, Birthmarks, and Dissociation Findings",
+            "Section 6.2: Blinded Mediumship Trials (Windbridge) and the BICS 2021 Contest",
+            "Section 6.3: The Hypnotic Confabulation Barrier — Loftus vs. Past-Life Regression",
+            "Section 6.4: Super-Psi (Braude) and De-Dissociation (Kastrup) vs. Ego Survival"
+          ],
+          "convergence_focus": "CORT remains the strongest cross-cultural empirical dossier for apparent past-life transfer, yet remains contested via cultural cueing, super-psi, and alternative idealist interpretations of survival.",
+          "key_source_ids": [
+            "src-nd-stevenson-twenty-cases",
+            "src-nd-stevenson-biology",
+            "src-nd-tucker-return-to-life",
+            "src-nd-haraldsson-matlock-light",
+            "src-nd-beischel-schwartz-2007",
+            "src-nd-hyman-critique-mediumship",
+            "src-nd-bics-2021-contest",
+            "src-nd-bics-braude-2021",
+            "src-nd-bics-kastrup-2021",
+            "src-nd-loftus-false-memory-1995",
+            "src-nd-zohar-gilgul",
+            "src-es-cayce-are-readings-archive"
+          ],
+          "key_claim_ids": [
+            "clm-nd-011",
+            "clm-nd-012",
+            "clm-nd-013",
+            "clm-nd-027",
+            "clm-nd-028",
+            "clm-nd-040",
+            "clm-nd-041",
+            "clm-nd-042",
+            "clm-nd-050",
+            "clm-es-035"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Earth as School: Polarity, Service, Mindfulness, and Entropy Reduction",
+          "summary": "If we persist across incarnations or awaken inside a larger consciousness, what is human life actually for? This chapter examines the dominant optimistic teleology across classical religion, channeling, and virtual-reality philosophy: 'Earth as a school.' It compares Upanishadic Brahman-realization and Kabbalistic Tikkun Olam with Ra's polarity choice (51% service-to-others vs. 95% service-to-self) and incarnating Wanderers, Aaron/Q'uo dialogues bridging Buddhism and polarity, A Course in Miracles' forgiveness, Bashar's excitement formula, Abraham's emotional alignment, Thomas Campbell's entropy reduction via love, David Chalmers's defense of simulated value, and Dolores Cannon's Three Waves of Volunteers.",
+          "key_questions_explored": [
+            "How do traditions as different as the Law of One, Advaita Vedanta, and Campbell's digital physics converge on love, awareness, and reduced ego-entropy?",
+            "What ethical tensions arise inside Law-of-Attraction and pre-birth contract frameworks (such as victim-blaming risks)?",
+            "Why do Aaron/Q'uo dialogues reveal genuine friction between Buddhist non-self mindfulness and dualistic service-polarity frameworks?"
+          ],
+          "sections": [
+            "Section 7.1: Classical Teleologies — Brahman Realization, Tikkun Olam, and Bodhisattva Service",
+            "Section 7.2: Channeled Curricula — Ra's Polarity & Wanderers, Aaron/Q'uo, ACIM, Abraham, and Bashar",
+            "Section 7.3: Informational Ethics — Campbell's Entropy Reduction & Chalmers's Virtual Value",
+            "Section 7.4: Volunteer Narratives (Cannon) and Ethical Critiques of Spiritual Bypassing"
+          ],
+          "convergence_focus": "Tier 1 ethical convergence across ancient mysticism, channeling, NDEs, and VR philosophy that relational empathy, awakening, and service constitute the core evolutionary metric.",
+          "key_source_ids": [
+            "src-am-upanishads-sbe",
+            "src-am-bhagavad-gita",
+            "src-am-luria-etz-chaim",
+            "src-ch-ra-material-book-1",
+            "src-ch-wanderers-handbook",
+            "src-ch-aaron-quo-dialogues",
+            "src-ch-acim-1976",
+            "src-ch-bashar-formula-seminars",
+            "src-ch-ask-and-it-is-given",
+            "src-rv-campbell-my-big-toe",
+            "src-ml-chalmers-reality-plus-2022",
+            "src-nd-cannon-three-waves"
+          ],
+          "key_claim_ids": [
+            "clm-am-042",
+            "clm-am-043",
+            "clm-ch-037",
+            "clm-ch-038",
+            "clm-ch-039",
+            "clm-ch-040",
+            "clm-ch-041",
+            "clm-ch-042",
+            "clm-rv-036",
+            "clm-ml-035",
+            "clm-ml-038",
+            "clm-ml-039",
+            "clm-nd-047"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Prison Planet & Loosh: Gnostic Archons Meet Modern Internet Lore",
+          "summary": "Standing in stark opposition to Earth-as-School is the darkest fault line in modern anomalous cosmology: the Prison Planet / soul-trap hypothesis. This chapter traces its exact textual lineage—separating historical Gnostic Archons and Yaldabaoth (Elaine Pagels, April DeConick, Hans Jonas, Justin Sledge) from 20th- and 21st-century adaptations. It unpacks Robert Monroe's ambiguous 1985 'loosh' rote (which actually culminates in love as highest-grade output), Gurdjieff's warning that mechanical humans are 'food for the Moon,' Alien Interview's Old Empire IS-BE trap, Wayne Bush's Tricked by the Light, Wes Penre's exit protocols, Farsight's Death Traps RV project, David Icke's Saturn-Moon Matrix, and the r/EscapingPrisonPlanet community—placing the entire complex in a direct Tier-4 contradiction matrix with Confederation and NDE school models.",
+          "key_questions_explored": [
+            "How faithfully does modern Prison Planet lore reflect historical Nag Hammadi Gnosticism versus 1990s–2020s internet synthesis?",
+            "Why does Robert Monroe's 1985 loosh passage get cited simultaneously by both fear-based soul-trap theorists and love-centered explorers?",
+            "What psychological appeal—and existential risk—accompanies framing the white light at death as a deceptive trap?"
+          ],
+          "sections": [
+            "Section 8.1: Historical Gnosticism vs. Modern Archon Lore (Pagels, DeConick, Jonas, Sledge)",
+            "Section 8.2: Monroe's Ambiguous Loosh Rote and Gurdjieff's 'Food for the Moon'",
+            "Section 8.3: Modern Trap Synthesis — Alien Interview, Wayne Bush, Wes Penre, Farsight, and Icke",
+            "Section 8.4: Tier-4 Contradiction Matrix — Earth-as-School vs. Soul Farm"
+          ],
+          "convergence_focus": "Core Tier 4 contradiction of the entire knowledge base: benevolent evolutionary school (Ra, Newton, NDEs, Campbell) versus predatory recycling farm (Alien Interview, EscapingPrisonPlanet, Farsight Death Traps).",
+          "key_source_ids": [
+            "src-am-pagels-gnostic-gospels",
+            "src-am-deconick-gnostic-new-age",
+            "src-am-jonas-gnostic-religion",
+            "src-ml-esoterica-channel",
+            "src-rv-monroe-far-journeys",
+            "src-es-gurdjieff-beelzebubs-tales",
+            "src-ml-alien-interview-2008",
+            "src-ml-tricked-by-the-light",
+            "src-ml-wes-penre-papers",
+            "src-rv-farsight-death-traps",
+            "src-ml-david-icke-platform",
+            "src-ml-r-escapingprisonplanet"
+          ],
+          "key_claim_ids": [
+            "clm-am-041",
+            "clm-am-046",
+            "clm-ml-024",
+            "clm-ml-029",
+            "clm-ml-030",
+            "clm-ml-031",
+            "clm-ml-032",
+            "clm-ml-033",
+            "clm-ml-034",
+            "clm-ml-036",
+            "clm-rv-033",
+            "clm-rv-035",
+            "clm-es-046"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Stewards, Shadows, and Sovereignty: Hidden Governance & Channeling Critiques",
+          "summary": "Both school and trap traditions frequently posit invisible layers of planetary administration. This final chapter compares ancient Near Eastern Divine Councils, the Urantia Book's nested planetary councils, Ra's quarantine under the Law of Confusion, Theosophical Mahatmas and Alice Bailey's Externalisation of the Hierarchy, William Bramley's Gods of Eden, and anonymous internet insider Q&As (The Insider 2005, Hidden Hand 2008) portraying ruling bloodlines as 'catalyst providers.' It balances those claims with academic studies of channeling as patterned dissociation and secularized esotericism (Michael Brown, Hanegraaff, Arthur Hastings), copyright rulings denying divine authorship, and Cassiopaean maxim 'knowledge protects'—preparing the ground for Book 4's direct survey of non-human intelligences.",
+          "key_questions_explored": [
+            "How do benevolent stewardship narratives (Mahatmas, Urantia councils) invert into custodial conspiracy theories (Gods of Eden, Hidden Hand)?",
+            "What do anthropological and psychological studies (Brown, Hastings) tell us about the human channels behind purported cosmic briefings?",
+            "Why do modern lore communities splinter so fiercely into Confederation, School, and Prison Planet camps?"
+          ],
+          "sections": [
+            "Section 9.1: Benign Stewardship — Divine Councils, Urantia, Law of Confusion, and Mahatmas",
+            "Section 9.2: Adversarial Stewardship — Gods of Eden, The Insider, and Hidden Hand",
+            "Section 9.3: Channeling Under the Microscope — Dissociation, Authorship Law, and Media Polarization",
+            "Section 9.4: Handoff to Book 4 — Who Are the Alleged Intelligences Behind the Veil?"
+          ],
+          "convergence_focus": "Tier 2 convergence on 'hidden oversight'; Tier 4 split over whether oversight is compassionate non-interference, spiritual catalyst, or exploitative management—plus skeptical social-science reframing.",
+          "key_source_ids": [
+            "src-am-heiser-unseen-realm",
+            "src-ch-ra-material-book-1",
+            "src-ch-urantia-book",
+            "src-es-mahatma-letters-sinnett",
+            "src-es-bailey-externalisation-hierarchy",
+            "src-am-bramley-gods-of-eden",
+            "src-ml-the-insider-2005",
+            "src-ml-hidden-hand-2008",
+            "src-ch-brown-channeling-zone",
+            "src-ch-hastings-tongues",
+            "src-ch-cassiopaea-transcripts-org"
+          ],
+          "key_claim_ids": [
+            "clm-am-045",
+            "clm-am-047",
+            "clm-ch-043",
+            "clm-ch-044",
+            "clm-ch-045",
+            "clm-ch-047",
+            "clm-ch-053",
+            "clm-es-043",
+            "clm-es-044",
+            "clm-ml-019",
+            "clm-ml-020",
+            "clm-ml-022",
+            "clm-ml-037",
+            "clm-ml-044"
+          ]
+        }
+      ],
+      "key_entities": [
+        "ent-am-anunnaki",
+        "ent-am-enki",
+        "ent-am-zecharia-sitchin",
+        "ent-am-michael-heiser",
+        "ent-am-watchers",
+        "ent-am-nephilim",
+        "ent-am-archons",
+        "ent-es-helena-blavatsky",
+        "ent-es-gi-gurdjieff",
+        "ent-es-rudolf-steiner",
+        "ent-es-edgar-cayce",
+        "ent-nd-bruce-greyson",
+        "ent-nd-pim-van-lommel",
+        "ent-nd-sam-parnia",
+        "ent-nd-susan-blackmore",
+        "ent-nd-michael-newton",
+        "ent-nd-dolores-cannon",
+        "ent-nd-ian-stevenson",
+        "ent-nd-jim-tucker",
+        "ent-nd-bardo-realm",
+        "ent-am-duat",
+        "ent-rv-loosh",
+        "ent-ml-is-be",
+        "ent-ml-hidden-hand",
+        "ent-ml-justin-sledge"
+      ],
+      "research_gaps_and_next_steps": [
+        "Incorporate standard peer-reviewed paleogenomics papers (Neanderthal/Denisovan introgression, human chromosome 2 fusion) to directly evaluate ancient-DNA claims in channeling.",
+        "Add systematic clinical updates on terminal lucidity and post-2023 AWARE II replication efforts.",
+        "Audit copyright/legal primary filings for Urantia Foundation v. Maaherra and ACIM disputes cited in clm-ch-047.",
+        "Commission a Wave 2 critical comparison of victim-blaming ethics in pre-birth contract literature versus clinical trauma psychology."
+      ]
+    },
+    {
+      "id": "book-04-other-civilizations",
+      "order": 4,
+      "slug": "other-civilizations",
+      "title": "Other Civilizations & Non-Human Intelligence",
+      "subtitle": "Channeled Collectives, Crash Retrievals, Congressional Hearings, Abductions, Ultraterrestrials, and Skeptical Mirrors",
+      "target_word_count": "100,000–120,000 words",
+      "editorial_stance": "Neutral source-attributed comparative synthesis contrasting esoteric, channeled, RV, and mythological accounts against mainstream scientific evidence.",
+      "markdown_path": "docs/books/04-other-civilizations.md",
+      "core_questions": [
+        "other-civilizations",
+        "civilization-management",
+        "dimensions-densities"
+      ],
+      "primary_domains": [
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "01-channeling",
+        "08-modern-lore",
+        "02-remote-viewing"
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "The Taxonomy Problem: What Do We Mean by Non-Human Intelligence?",
+          "summary": "Public discourse often defaults to a binary choice: 'nuts-and-bolts aliens from another star' versus 'nothing is there.' This opening chapter breaks that binary open using Hal Puthoff's 2022 ultraterrestrial taxonomy, Jacques Vallée's decades-long 'control system' thesis, Avi Loeb's open-science technosignature search (Galileo Project), and the Sol Foundation's policy framing. It maps competing ontologies side by side—extraterrestrial, interdimensional, cryptoterrestrial, extratempestrial, and cognitive/folklore—explaining why congressional testimony now uses the deliberately broad term 'Non-Human Intelligence' (NHI) rather than 'ET.'",
+          "key_questions_explored": [
+            "Why did Jacques Vallée and Hal Puthoff move beyond the classic Extraterrestrial Hypothesis (ETH) toward broader ultraterrestrial models?",
+            "How do open-source instrument projects like Harvard's Galileo Project differ epistemically from witness-driven ufology?",
+            "What do historical thinkers like Giordano Bruno and Allan Kardec reveal about how old the 'plurality of worlds' debate really is?"
+          ],
+          "sections": [
+            "Section 1.1: Moving Beyond Binary ETH vs. Debunk — Puthoff's 2022 Taxonomy",
+            "Section 1.2: Vallée's Control System and the Shift to 'NHI' Terminology",
+            "Section 1.3: Open Science & Policy — Galileo Project, NASA 2023, and the Sol Foundation",
+            "Section 1.4: Pre-Modern Precedents — Giordano Bruno, Kardec, and Cosmic Pluralism"
+          ],
+          "convergence_focus": "Establishes the analytical frame for classifying every non-human intelligence report without forcing disparate phenomena into a single star-travel narrative.",
+          "key_source_ids": [
+            "src-ufo-puthoff-ultraterrestrial-2022",
+            "src-ca-vallee-dimensions",
+            "src-ufo-galileo-project-harvard",
+            "src-ufo-nasa-uap-study-2023",
+            "src-ufo-sol-foundation-symposium",
+            "src-es-bruno-infinite-universe",
+            "src-es-kardec-spirits-book"
+          ],
+          "key_claim_ids": [
+            "clm-ufo-018",
+            "clm-ufo-032",
+            "clm-ufo-033",
+            "clm-ufo-044",
+            "clm-ufo-048",
+            "clm-es-027",
+            "clm-es-029"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Channeled Galactic Chorus: Ra, Q'uo, Bashar, Pleiadians, Mythi, and Cassiopaea",
+          "summary": "Channeled corpora describe a densely populated galaxy organized into competing coalitions, councils, and evolutionary hierarchies. This chapter inventories the major lineages side by side: the Confederation of Planets versus the Orion Group (Ra/Q'uo), Bashar's hybrid Essassani civilization, Barbara Marciniak's Pleiadians, Lyssa Royal's Lyran–Sirian–Pleiadian genealogy, the serialized Andromedan/Krulian briefings of Captain Bill's Mythi, the Cassiopaeans' predatory 4D STS 'Lizzies,' the Council of Nine's Ennead connection, and the Ashtar Command/Galactic Federation stream bridging 1950s saucer lore with celestial Christology (plus Oahspe's angelic bureaucracy).",
+          "key_questions_explored": [
+            "Where do channeled galactic politics independently echo one another—and where do alliances and species moralities directly invert?",
+            "How did 1950s contactee movements (Van Tassel, Aetherius) evolve into modern Galactic Federation online mythos?",
+            "What separates high-coherence philosophical corpora (Ra, Seth) from serialized internet Q&As (Mythi)?"
+          ],
+          "sections": [
+            "Section 2.1: Confederation vs. Orion — Ra, Q'uo, and the Polarity Framework",
+            "Section 2.2: Hybrids, Star Lineages, and Predatory 4D — Bashar, Lyra, Pleiadians, and Cassiopaea",
+            "Section 2.3: From Ashtar Command to Galactic Federation & Council of Nine",
+            "Section 2.4: Serialized Online Contactees — Captain Bill's Mythi & Oahspe Precedents"
+          ],
+          "convergence_focus": "Tier 2 convergence on polarized galactic coalitions overseeing Earth; Tier 4 contradictions on whether Pleiadians/Greys/Reptilians are benevolent mentors, neutral hybrids, or hostile manipulators.",
+          "key_source_ids": [
+            "src-ch-ra-material-book-1",
+            "src-ch-ra-material-book-2",
+            "src-ch-bashar-blueprint",
+            "src-ch-bringers-of-the-dawn",
+            "src-ch-prism-of-lyra",
+            "src-ch-cassiopaea-transcripts-org",
+            "src-ch-mythi-captain-bill",
+            "src-ch-tuella-world-evacuation",
+            "src-ch-only-planet-of-choice",
+            "src-ch-oahspe"
+          ],
+          "key_claim_ids": [
+            "clm-ch-026",
+            "clm-ch-027",
+            "clm-ch-028",
+            "clm-ch-029",
+            "clm-ch-030",
+            "clm-ch-031",
+            "clm-es-030",
+            "clm-ml-023"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "From Aurora to Roswell: Classic Crash Retrievals and Archival Forensics",
+          "summary": "Physical crash-retrieval claims anchor the most dramatic wing of modern UAP history—and the most fiercely contested paper trails. This chapter audits the canonical timeline with forensic discipline: the 1897 Aurora airship hoax, Magenta 1933 (RS/33), Trinity 1945 (alongside archival critiques challenging the witnesses' timelines), Roswell 1947 (comparing Berlitz/Moore, Randle/Schmitt, and Friedman against USAF's 1995/1997 Project Mogul reports and Pflock/Korff critiques), Philip Corso's microelectronics claims, the Aztec 1948 fraud, Kingman 1953, Kecksburg 1965, Shag Harbour 1967, and Varginha 1996. Readers learn how to separate confirmed hoaxes, ambiguous military cordons, and genuine unresolved witness accounts.",
+          "key_questions_explored": [
+            "Which crash-retrieval cases rest on verifiable contemporaneous records versus decades-late sworn affidavits or known confidence men?",
+            "Why does Roswell 1947 remain polarizing nearly eighty years later despite detailed Project Mogul explanations?",
+            "How do international cases like Magenta 1933, Shag Harbour 1967, and Varginha 1996 complicate purely U.S.-centric narratives?"
+          ],
+          "sections": [
+            "Section 3.1: Hoaxes & Early Dispatches — Aurora 1897 and Aztec 1948",
+            "Section 3.2: Roswell 1947 — Captured Disc vs. Project Mogul & Corso's Tech Claims",
+            "Section 3.3: Pre- and Post-Roswell Cases — Magenta 1933, Trinity 1945, Kingman, and Kecksburg",
+            "Section 3.4: Water and International Retrievals — Shag Harbour 1967 and Varginha 1996"
+          ],
+          "convergence_focus": "Demonstrates wide evidentiary variance: confirmed hoaxes (Aztec, Aurora), fiercely disputed flagship cases (Roswell, Trinity, Varginha), and well-documented official mystery logs (Shag Harbour).",
+          "key_source_ids": [
+            "src-ufo-aurora-1897-haydon",
+            "src-ufo-magenta-1933-pinotti",
+            "src-ufo-trinity-vallee-harris",
+            "src-ufo-randle-blog",
+            "src-ufo-roswell-crash-randle-schmitt",
+            "src-ufo-usaf-roswell-1995",
+            "src-ufo-pflock-roswell-2001",
+            "src-ufo-corso-day-after-roswell",
+            "src-ufo-ramsey-aztec-incident",
+            "src-ufo-kingman-1953-fowler",
+            "src-ufo-kecksburg-1965-gordon",
+            "src-ufo-shag-harbour-dark-object",
+            "src-ufo-moment-of-contact-2022"
+          ],
+          "key_claim_ids": [
+            "clm-ufo-001",
+            "clm-ufo-002",
+            "clm-ufo-003",
+            "clm-ufo-004",
+            "clm-ufo-005",
+            "clm-ufo-006",
+            "clm-ufo-007",
+            "clm-ufo-008",
+            "clm-ufo-009",
+            "clm-ufo-010",
+            "clm-ufo-011",
+            "clm-ufo-047"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Official Records, Cover-Ups, and Hearings: Project Sign to Immaculate Constellation",
+          "summary": "Whatever lies behind the phenomenon, official institutional records prove governments spent over seven decades studying—and managing public perception of—unidentified aerial phenomena. This chapter tracks the historical record from Project Sign's split Estimate and Project Blue Book's 701 unidentified cases, through the 1953 Robertson Panel's debunking recommendations and the 1968 Condon Report, to France's GEIPAN/COMETA and the UK's atmospheric-plasma Condign Report. It then covers the modern acceleration: ODNI's 2021 report (143 unexplained), the Wilson–Davis memo, David Grusch's July 2023 House testimony alleging non-human biologics, the Schumer–Rounds UAPDA, AARO Volume 1's 2024 denial, the November 2024 Immaculate Constellation hearing, and 2025 whistleblower assertions (Karl Nell, Jake Barber/Skywatcher).",
+          "key_questions_explored": [
+            "Why does AARO Volume 1 (2024) directly contradict sworn congressional whistleblower testimony from Grusch and others?",
+            "How did Cold War national-security policy (Robertson Panel) shape lasting academic stigma around UAP research?",
+            "What do international official archives (GEIPAN, COMETA, Condign) reveal that U.S. secrecy narratives often overlook?"
+          ],
+          "sections": [
+            "Section 4.1: Cold War Stigma — Project Sign, Blue Book, Robertson Panel, and Condon",
+            "Section 4.2: Foreign Official Assessments — GEIPAN, COMETA, and UK Condign",
+            "Section 4.3: The Modern Turn — ODNI 2021, Wilson–Davis Memo, and AARO Vol. 1",
+            "Section 4.4: Hearings & Legislation — Grusch 2023, UAPDA, Immaculate Constellation, and 2025 Claims"
+          ],
+          "convergence_focus": "Tier 4 institutional contradiction between official Pentagon denials (AARO Vol. 1, Condon) and persistent internal documentation, foreign files, and sworn whistleblower allegations.",
+          "key_source_ids": [
+            "src-ufo-project-sign-grudge",
+            "src-ufo-project-blue-book-nara",
+            "src-ufo-robertson-panel-1953",
+            "src-ufo-condon-report-1968",
+            "src-ufo-geipan-cnes",
+            "src-ufo-cometa-report-1999",
+            "src-ufo-condign-report-uk-mod",
+            "src-ufo-odni-uaptf-2021",
+            "src-ufo-aaro-historical-vol1-2024",
+            "src-ufo-wilson-davis-memo",
+            "src-ufo-house-hearing-2023",
+            "src-ufo-uapda-schumer-rounds",
+            "src-ufo-house-hearing-2024",
+            "src-ufo-karl-nell-salt-2024",
+            "src-ufo-jake-barber-skywatcher-2025"
+          ],
+          "key_claim_ids": [
+            "clm-ufo-012",
+            "clm-ufo-013",
+            "clm-ufo-014",
+            "clm-ufo-015",
+            "clm-ufo-016",
+            "clm-ufo-017",
+            "clm-ufo-019",
+            "clm-ufo-020",
+            "clm-ufo-021",
+            "clm-ufo-022",
+            "clm-ufo-023",
+            "clm-ufo-024",
+            "clm-ufo-025",
+            "clm-ufo-026",
+            "clm-ufo-050"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Sensors, Nukes, and Oceans: Military Encounters and Breakaway Theses",
+          "summary": "Beyond paper trails lie high-profile military sensor cases and the contested Secret Space Program ecosystem. This chapter examines the 2004 USS Nimitz Tic Tac encounter alongside Mick West's optical/parallax critiques, Malmstrom AFB's 1967 nuclear-missile shutdowns, the 1980 Rendlesham Forest Halt memo, the Belgian Wave, and Phoenix Lights. It covers AAWSAP's 38 exotic-physics DIRDs and alleged Skinwalker 'hitchhiker effect,' then draws a sharp line between Richard Dolan's historically argued 'Breakaway Civilization' thesis and uncorroborated SSP whistleblower narratives—William Tompkins, Randy Cramer's Mars tour, Tony Rodrigues's Ceres Colony, and Corey Goode's Blue Avians / Gaia litigation.",
+          "key_questions_explored": [
+            "How can multi-sensor military cases like Nimitz 2004 produce starkly divergent kinematic and optical interpretations?",
+            "Why do researchers document a persistent correlation between aerial anomalies and Cold War nuclear sites?",
+            "Where does credible secrecy scholarship (Dolan) end and unverified SSP lore (20-and-back programs, Gaia lawsuits) begin?"
+          ],
+          "sections": [
+            "Section 5.1: Multi-Sensor Encounters — Nimitz 2004 vs. Mick West, Belgian Wave & Phoenix",
+            "Section 5.2: Nuclear & Forest Cases — Malmstrom 1967 and Rendlesham 1980",
+            "Section 5.3: AAWSAP's 38 DIRDs, Skinwalker High Strangeness, and Undersea USOs",
+            "Section 5.4: Dolan's Breakaway Civilization vs. Uncorroborated SSP Lore & Goode Litigation"
+          ],
+          "convergence_focus": "Clear analytical gradient from well-corroborated military/nuclear incidents (Tier 1/2 witness-plus-sensor records) to speculative breakaway theories and uncorroborated SSP litigation disclosures.",
+          "key_source_ids": [
+            "src-ufo-nimitz-scu-report-2019",
+            "src-ufo-metabunk-mick-west",
+            "src-ufo-belgian-wave-sobeps",
+            "src-ufo-phoenix-lights-kitei",
+            "src-ufo-salas-faded-giant",
+            "src-ufo-hastings-ufos-and-nukes",
+            "src-ufo-rendlesham-halt-memo",
+            "src-ufo-aawsap-dirds-38",
+            "src-ufo-lacatski-skinwalkers-pentagon",
+            "src-ufo-dolan-national-security-v1",
+            "src-ml-tompkins-selected-by-ets-2015",
+            "src-ml-randy-cramer-ssp",
+            "src-ml-rodrigues-ceres-colony-2021",
+            "src-ml-corey-goode-ssp-lawsuit"
+          ],
+          "key_claim_ids": [
+            "clm-ufo-027",
+            "clm-ufo-028",
+            "clm-ufo-029",
+            "clm-ufo-034",
+            "clm-ufo-035",
+            "clm-ufo-036",
+            "clm-ufo-051",
+            "clm-ml-025",
+            "clm-ml-026",
+            "clm-ml-027",
+            "clm-ml-041",
+            "clm-ml-042"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Contactees: Space Brothers, Hoaxes, and Modern Initiated Contact",
+          "summary": "Beginning in the 1950s, a distinct subculture moved beyond passive sightings to claim ongoing, face-to-face diplomacy with benevolent extraterrestrials. This chapter surveys George Adamski's 1952 Venusian encounter (later undercut by planetary probes), George Van Tassel's Giant Rock and Integratron, George King's Aetherius Society, Billy Meier's Plejaren photos (and Kal Korff's 1995 forensic critique), Sixto Paz Wells's Mission Rama, Alex Collier, Elena Danaan, and Bob Lazar's S-4 / Element 115 claims alongside persistent degree-record disputes. It closes with contemporary Human-Initiated Contact (CE-5/HICE) spearheaded by Steven Greer—contrasting experiencer testimonies and Joseph Burkes's Virtual Experience Hypothesis against documented flare and commercialization controversies.",
+          "key_questions_explored": [
+            "How did robotic planetary missions to Venus and Mars force contactee lore out of our solar system toward the Pleiades and beyond?",
+            "Why do Billy Meier and Bob Lazar retain dedicated followings despite severe forensic and biographical discrepancies?",
+            "Does CE-5/HICE reflect genuine consciousness-mediated contact, illusion, or misidentified nocturnal lights?"
+          ],
+          "sections": [
+            "Section 6.1: Classic Space Brothers — Adamski, Van Tassel, George King, and Probe Refutations",
+            "Section 6.2: Billy Meier, Mission Rama, Collier, and Danaan — Evolution of Federation Lore",
+            "Section 6.3: Bob Lazar, S-4, Element 115, and Biographical Disputes",
+            "Section 6.4: CE-5/HICE, the Virtual Experience Hypothesis, and Field Controversies"
+          ],
+          "convergence_focus": "Tracks cultural evolution and factual falsification (Adamski's habitable Venus, Meier forensic analyses, Lazar credential gaps) alongside enduring experiencer claims of interactive contact.",
+          "key_source_ids": [
+            "src-ca-adamski-landed",
+            "src-ch-van-tassel-i-rode",
+            "src-ca-king-aetherius",
+            "src-ca-meier-figu",
+            "src-ca-korff-spaceships-pleiades",
+            "src-ca-paz-wells-guias",
+            "src-ca-collier-sacred-ground",
+            "src-ca-danaan-gift-stars",
+            "src-ufo-lazar-dreamland-2019",
+            "src-ca-greer-hidden-truth",
+            "src-ca-burkes-contact-underground",
+            "src-ca-sheaffer-bad-ufos"
+          ],
+          "key_claim_ids": [
+            "clm-ca-001",
+            "clm-ca-002",
+            "clm-ca-003",
+            "clm-ca-004",
+            "clm-ca-005",
+            "clm-ca-006",
+            "clm-ca-007",
+            "clm-ca-008",
+            "clm-ca-009",
+            "clm-ca-043",
+            "clm-ca-044",
+            "clm-ufo-037",
+            "clm-ufo-038"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Abductions & Mass Sightings: From Betty & Barney Hill to Ariel School and FREE",
+          "summary": "Unlike utopian contactees, the abduction archive is marked by missing time, terror, medical imagery, and fierce interpretive wars among investigators. This chapter reviews landmark cases—Antonio Villas Boas (1957), Betty & Barney Hill (1961) and the Zeta Reticuli map debate, Socorro (1964), Westall (1966), Pascagoula (1973), Travis Walton (1975), Allagash (1976), Betty Andreasson, Cash-Landrum (1980), and Zimbabwe's 1994 Ariel School mass sighting alongside skeptical Zenit-2/contagion critiques. It then compares the five competing clinical frameworks—Budd Hopkins (reproductive trauma), David Jacobs (covert hybridization threat), Karla Turner (deception/negative agenda), John Mack (transformational crisis), and Whitley Strieber—culminating in the 1992 Roper Poll, Chris Bledsoe's Marian parallels, and the FREE survey of 4,200+ experiencers.",
+          "key_questions_explored": [
+            "How could clinical researchers Hopkins, Jacobs, Turner, and Mack study overlapping abduction populations and reach mutually opposed conclusions about entity motives?",
+            "What do mass schoolyard encounters (Westall 1966, Ariel School 1994) add that solitary bedroom hypnosis cases cannot?",
+            "How does FREE's 4,200+ anonymous survey challenge the darker abduction stereotype found in regression-heavy books?"
+          ],
+          "sections": [
+            "Section 7.1: Iconic Encounters — Villas Boas, Hill, Socorro, Pascagoula, Walton, Allagash, and Cash-Landrum",
+            "Section 7.2: Mass Schoolyard Cases — Westall 1966 and Ariel School 1994 vs. Skeptics",
+            "Section 7.3: Competing Frameworks — Hopkins, Jacobs, Turner, Mack, and Strieber",
+            "Section 7.4: Quantitative & Spiritual Shifts — Roper Poll, Chris Bledsoe, and the FREE Survey"
+          ],
+          "convergence_focus": "Tier 4 interpretive chasm over entity benevolence (FREE, Mack, Bledsoe, Cannon) versus covert threat/deception (Jacobs, Turner), plus methodological concerns over hypnotic regression.",
+          "key_source_ids": [
+            "src-ca-villas-boas-1957",
+            "src-ca-hill-interrupted-journey",
+            "src-ca-dickinson-zeta-reticuli",
+            "src-ca-socorro-zamora-1964",
+            "src-ca-westall-1966",
+            "src-ca-pascagoula-hickson",
+            "src-ca-walton-experience",
+            "src-ca-fowler-allagash",
+            "src-ca-fowler-andreasson",
+            "src-ca-cash-landrum-1980",
+            "src-ca-ariel-phenomenon-doc",
+            "src-ca-mack-abduction",
+            "src-ca-hopkins-missing-time",
+            "src-ca-jacobs-threat",
+            "src-ca-turner-masquerade",
+            "src-ca-strieber-communion",
+            "src-ca-free-beyond-ufos",
+            "src-ca-bledsoe-ufo-of-god"
+          ],
+          "key_claim_ids": [
+            "clm-ca-010",
+            "clm-ca-011",
+            "clm-ca-012",
+            "clm-ca-013",
+            "clm-ca-014",
+            "clm-ca-015",
+            "clm-ca-016",
+            "clm-ca-017",
+            "clm-ca-018",
+            "clm-ca-019",
+            "clm-ca-020",
+            "clm-ca-021",
+            "clm-ca-022",
+            "clm-ca-023",
+            "clm-ca-024",
+            "clm-ca-025",
+            "clm-ca-026",
+            "clm-ca-027",
+            "clm-ca-028",
+            "clm-ca-029",
+            "clm-ca-030",
+            "clm-ca-031",
+            "clm-nd-034",
+            "clm-nd-036"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "A Comparative Field Guide to Alleged NHI Species & Ultraterrestrials",
+          "summary": "This chapter synthesizes the recurring morphologies and origin claims across channeling, abduction, remote viewing, folklore, and internet lore into a sober comparative typology. It examines Small and Tall Greys, Nordics/Pleiadians, Reptilians/Draconians, Mantid insectoids, Charles Hall's Tall Whites, and the litigated Blue Avians—noting how descriptions shift over decades in tandem with popular media. It then widens to non-extraterrestrial intelligences: Vallée's folklore continuity with fairies and djinn (Passport to Magonia), John Keel's superspectrum ultraterrestrials, Mac Tonnies's and Lomas/Case/Masters's cryptoterrestrials, Michael Masters's future-human extratempestrials, Ingo Swann's Jupiter/Moon remote viewing (Penetration), and Monroe's Focus 34/35 Gathering.",
+          "key_questions_explored": [
+            "Why did Nordic 'Space Brothers' dominate the 1950s while Greys rose in the 1960s–1990s and Mantids proliferated online after 2000?",
+            "What structural traits link medieval fairy/djinn encounters directly to modern abduction accounts?",
+            "How do RV reports of Moon far-side beings (Swann) and Focus 34/35 observers (Monroe) expand the NHI typology?"
+          ],
+          "sections": [
+            "Section 8.1: Core Archetypes — Greys, Nordics/Pleiadians, Reptilians, Mantids, Tall Whites, and Blue Avians",
+            "Section 8.2: Folklore Continuity — Fairies, Djinn, Vallée's Magonia, and Keel's Superspectrum",
+            "Section 8.3: Terrestrial & Temporal Neighbors — Cryptoterrestrials and Extratempestrials",
+            "Section 8.4: Psychic & OBE Sightings — Swann's Penetration, Jupiter 1973, and Monroe's Gathering"
+          ],
+          "convergence_focus": "Tier 1–2 phenomenological continuity between ancient non-human folklore (fairies, djinn, tricksters) and modern NHI reports, contrasted with fluid, era-specific physical morphologies.",
+          "key_source_ids": [
+            "src-ca-dolan-alien-agendas",
+            "src-ca-hall-millennial-hospitality",
+            "src-ml-corey-goode-ssp-lawsuit",
+            "src-ufo-vallee-passport-magonia",
+            "src-ca-evans-wentz-fairy-faith",
+            "src-ca-guiley-djinn-connection",
+            "src-ca-keel-trojan-horse",
+            "src-ca-keel-eighth-tower",
+            "src-ca-tonnies-cryptoterrestrials",
+            "src-ca-lomas-cryptoterrestrial-2024",
+            "src-ca-masters-ifo",
+            "src-rv-swann-jupiter-1973",
+            "src-rv-swann-penetration",
+            "src-rv-monroe-far-journeys"
+          ],
+          "key_claim_ids": [
+            "clm-ca-032",
+            "clm-ca-033",
+            "clm-ca-034",
+            "clm-ca-035",
+            "clm-ca-036",
+            "clm-ca-037",
+            "clm-ca-038",
+            "clm-ca-039",
+            "clm-ca-040",
+            "clm-ca-041",
+            "clm-ca-042",
+            "clm-rv-024",
+            "clm-rv-025",
+            "clm-rv-029"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "The Mirror Hypothesis: Folklore, Cognitive Science, and Emerging UAP Religion",
+          "summary": "No honest survey of non-human intelligence is complete without examining the skeptical, psychological, and sociological mirrors. This closing chapter traces classic skepticism from Donald Menzel and Philip Klass to Mick West, details Susan Clancy and Richard McNally's sleep-paralysis, false-memory, and PTSD-like arousal studies of abductees, and audits known disinformation vectors including the FBI-debunked MJ-12 documents and Project Serpo lore. It then turns to Diana Pasulka's scholarship on emerging tech-inflected UFO religion, Garry Nolan and Jacques Vallée's forensic material protocols, and the stark epistemic split between r/UFOs (evidence focus) and r/Experiencers (support focus)—providing a clear evidence-grading rubric before Book 5 looks forward.",
+          "key_questions_explored": [
+            "What proportion of nocturnal abduction narratives can be explained by sleep paralysis, cultural scripts, and hypnotic confabulation?",
+            "How do intelligence disinformation and hoax cycles (MJ-12, Project Serpo) pollute the legitimate archival record?",
+            "Is the modern UAP phenomenon birthing a new technological religion—and can rigorous materials science test physical claims?"
+          ],
+          "sections": [
+            "Section 9.1: Skeptical & Cognitive Models — Menzel, Klass, Clancy, and McNally",
+            "Section 9.2: Disinformation & Lore Hygiene — MJ-12, Project Serpo, and Reddit Epistemic Norms",
+            "Section 9.3: Emerging UFO Religion (Pasulka) & Forensic Materials Protocols (Nolan/Vallée)",
+            "Section 9.4: Master NHI Evidence Rubric & Handoff to Book 5"
+          ],
+          "convergence_focus": "Balances irreducibly anomalous sensor/witness cases against powerful psychological, sociological, and disinformation explanations, preserving epistemic discipline.",
+          "key_source_ids": [
+            "src-ufo-menzel-flying-saucers",
+            "src-ufo-klass-ufos-explained-1974",
+            "src-ca-clancy-abducted",
+            "src-ca-mcnally-clancy-2005",
+            "src-ca-sagan-demon-haunted",
+            "src-ufo-fbi-majestic-12",
+            "src-ufo-project-serpo-lore",
+            "src-ufo-pasulka-american-cosmic",
+            "src-ufo-pasulka-encounters-2023",
+            "src-ufo-nolan-vallee-materials-2022",
+            "src-ml-r-ufos",
+            "src-ca-reddit-experiencers"
+          ],
+          "key_claim_ids": [
+            "clm-ufo-040",
+            "clm-ufo-041",
+            "clm-ufo-042",
+            "clm-ufo-043",
+            "clm-ufo-045",
+            "clm-ufo-046",
+            "clm-ca-045",
+            "clm-ca-046",
+            "clm-ca-047",
+            "clm-ca-048",
+            "clm-ml-028"
+          ]
+        }
+      ],
+      "key_entities": [
+        "ent-ufo-jacques-vallee",
+        "ent-rv-hal-puthoff",
+        "ent-ufo-ultraterrestrial-hypothesis",
+        "ent-ufo-david-grusch",
+        "ent-ufo-aaro",
+        "ent-ufo-roswell-nm",
+        "ent-ufo-bob-lazar",
+        "ent-ufo-garry-nolan",
+        "ent-ufo-diana-pasulka",
+        "ent-ufo-richard-dolan",
+        "ent-ufo-mick-west",
+        "ent-ufo-galileo-project",
+        "ent-ch-galactic-federation",
+        "ent-ch-pleiadians",
+        "ent-ch-bashar",
+        "ent-ch-cassiopaeans",
+        "ent-ch-mythi",
+        "ent-ca-greys",
+        "ent-ca-reptilians",
+        "ent-ca-mantids",
+        "ent-ca-tall-whites",
+        "ent-ca-john-mack",
+        "ent-ca-budd-hopkins",
+        "ent-ca-david-jacobs",
+        "ent-ca-karla-turner",
+        "ent-ca-ariel-school",
+        "ent-ca-free-ccri",
+        "ent-ca-susan-clancy",
+        "ent-ca-john-keel"
+      ],
+      "research_gaps_and_next_steps": [
+        "Track post-2025 legislative fate of UAPDA provisions, AARO Historical Record Volume 2, and any peer-reviewed Skywatcher or Galileo Project sensor papers.",
+        "Add primary statistical audits of the 1992 Roper Poll wording bias and the FREE Phase 1/2/3 survey sampling methodology.",
+        "Integrate forensic isotopic-analysis case studies (beyond Dalnegorsk and Council Bluffs) following Nolan & Vallée (2022) protocols.",
+        "Expand comparative non-Western encounter literature (Japanese, African, South American indigenous aerial-being traditions beyond Dogon and Operation Prato)."
+      ]
+    },
+    {
+      "id": "book-05-future-and-time-travel",
+      "order": 5,
+      "slug": "future-and-time-travel",
+      "title": "The Horizon: Our Future, Time Travel & Convergence",
+      "subtitle": "Non-Linear Time, Retrocausality, Precognitive RV, Time-Travel Lore, Future Humans, and the 2026–2033+ Disclosure Window",
+      "target_word_count": "90,000–110,000 words",
+      "editorial_stance": "Neutral source-attributed comparative synthesis contrasting esoteric, channeled, RV, and mythological accounts against mainstream scientific evidence.",
+      "markdown_path": "docs/books/05-future-and-time-travel.md",
+      "core_questions": [
+        "time-travel-future",
+        "dimensions-densities",
+        "civilization-management"
+      ],
+      "primary_domains": [
+        "08-modern-lore",
+        "02-remote-viewing",
+        "01-channeling",
+        "03-ufo-crashes",
+        "05-ancient-myth",
+        "07-afterlife-nde"
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "The Arrow of Time: Linear Perception vs. Non-Linear Cosmologies",
+          "summary": "Every future-facing hypothesis depends first on what time actually is. This opening chapter contrasts human evolutionary intuition—an irreversible river flowing from past to future—with traditions claiming linear time is a local perceptual filter: Aboriginal Dreamtime mapping ancestral time continuously onto land, Seth's assertion that reincarnational lives unfold simultaneously, Ra's reciprocal space/time realm, and Lt. Col. McDonnell's 1983 Gateway suggestion that oscillating consciousness can bend into non-linear time-space. It establishes the distinction between psychological time, thermodynamic entropy's arrow, and metaphysical timelessness.",
+          "key_questions_explored": [
+            "Why do indigenous, channeled, and mystical traditions overwhelmingly treat linear time as a localized artifact of physical incarnation?",
+            "How does thermodynamic irreversibility interact with claims of 'all moments existing at once'?",
+            "What conceptual problems arise when predicting dated calendar events from frameworks claiming time is illusory?"
+          ],
+          "sections": [
+            "Section 1.1: The Perceived Arrow — Entropy, Memory, and Fitness Interfaces",
+            "Section 1.2: Dreamtime, Simultaneous Incarnations (Seth), and Non-Linear Afterlives",
+            "Section 1.3: Space/Time vs. Time/Space and Gateway's Temporal Hypothesis",
+            "Section 1.4: The Prediction Paradox — Dating Events From Outside Linear Time"
+          ],
+          "convergence_focus": "Tier 1 cross-tradition convergence on non-linear reality underlying ordinary temporal experience; unresolved tension when those same sources issue rigid Gregorian-calendar predictions.",
+          "key_source_ids": [
+            "src-am-strehlow-songs",
+            "src-am-chatwin-songlines",
+            "src-ch-seth-speaks",
+            "src-ch-ra-material-book-3",
+            "src-rv-cia-gateway-1983",
+            "src-es-bentov-stalking-wild-pendulum",
+            "src-ml-hoffman-case-against-reality-2019"
+          ],
+          "key_claim_ids": [
+            "clm-am-014",
+            "clm-ch-008",
+            "clm-ch-034",
+            "clm-rv-049"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Physics of Retrocausality, Block Universes, and Branching Worlds",
+          "summary": "Can modern physics tolerate backward causation, static block universes, or branching timelines—and does laboratory psychology show any trace of them? This chapter surveys theoretical foundations—Wheeler's participatory delayed-choice framework, Wolfram's branching multiway Ruliad, Tegmark's mathematical timelessness, and Bashar's parallel-Earth shifting—alongside Eric Wargo's Time Loops synthesis of unconscious precognition. It then examines the flashpoint empirical debate: Daryl Bem's 2011 JPSP paper reporting nine positive precognition experiments versus Ritchie, Wiseman, and French's failed 2012 pre-registered replications, framed inside the broader Radin/Cardeña meta-analytic defense of psi anomalies.",
+          "key_questions_explored": [
+            "Does relativistic block-universe physics permit human beings to perceive or alter their own future?",
+            "What happened during the replication crisis surrounding Daryl Bem's 2011 'Feeling the Future' paper?",
+            "How do meta-analyses by Dean Radin and Etzel Cardeña defend anomalous cognition against skepticism and publication bias critiques?"
+          ],
+          "sections": [
+            "Section 2.1: Block Universe, Delayed Choice, and Multiway Branching (Wheeler, Wolfram, Tegmark)",
+            "Section 2.2: Eric Wargo's Time Loops and Unconscious Retrocausation",
+            "Section 2.3: The Bem 2011 Flashpoint vs. Ritchie, Wiseman & French (2012)",
+            "Section 2.4: Meta-Analytic Psi (Radin & Cardeña) vs. Parallel-Reality Channeling (Bashar)"
+          ],
+          "convergence_focus": "Tier 4 empirical deadlock between psi meta-analyses citing significant precognitive effects and failed high-profile pre-registered replications; block-universe physics remains strictly separate from agency-based retrocausality.",
+          "key_source_ids": [
+            "src-rv-bem-feeling-future-2011",
+            "src-rv-ritchie-wiseman-french-2012",
+            "src-rv-wargo-time-loops",
+            "src-rv-radin-conscious-universe",
+            "src-rv-cardena-am-psych-2018",
+            "src-ml-wolfram-physics-project",
+            "src-ml-tegmark-mathematical-universe-2014",
+            "src-ch-bashar-blueprint"
+          ],
+          "key_claim_ids": [
+            "clm-rv-046",
+            "clm-rv-047",
+            "clm-rv-050",
+            "clm-ml-006",
+            "clm-ch-012"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Remote Viewing the Future: Precognition, ARV, and The Ultimate Time Machine",
+          "summary": "Among anomalous-cognition traditions, remote viewing makes the boldest attempt to operationalize future perception under blind protocols. This chapter examines Joseph McMoneagle's The Ultimate Time Machine—which frames remote-viewed futures as probabilistic branches rather than fixed destiny—alongside Associative Remote Viewing (ARV) used by groups like the Applied Precognition Project and Future Forecasting Group to wager on binary outcomes, highlighting displacement errors and audit gaps. It grounds these civilian efforts inside the full Cold War Star Gate archive (1972 DIA 'psi gap' memo through five cryptonyms to the 1995 AIR termination) and contrasts internet-era lore groups against strict blind-feedback standards modeled by r/remoteviewing.",
+          "key_questions_explored": [
+            "Why do experienced remote viewers like McMoneagle argue that future targets remain inherently probabilistic and subject to displacement?",
+            "What structural flaw makes Associative Remote Viewing hard to audit cleanly across long forecasting streaks?",
+            "Why did the 1995 AIR review terminate Star Gate despite statistical positives acknowledged in Utts's assessment?"
+          ],
+          "sections": [
+            "Section 3.1: McMoneagle's Ultimate Time Machine and Probabilistic Branching",
+            "Section 3.2: Associative Remote Viewing (ARV) — Promise, Displacement, and Audit Gaps",
+            "Section 3.3: Historical Baseline — DIA 'Psi Gap,' Five Cryptonyms, and the 1995 AIR Termination",
+            "Section 3.4: Protocol Hygiene — Blind Feedback Standards (r/remoteviewing vs. Lore Channels)"
+          ],
+          "convergence_focus": "Operational RV practitioners converge with skeptics on one crucial rule: unblinded future-lore videos lack evidentiary value; only pre-registered, blind-judged targets count.",
+          "key_source_ids": [
+            "src-rv-mcmoneagle-time-machine",
+            "src-rv-targ-harary-mind-race",
+            "src-rv-applied-precog-site",
+            "src-rv-ffg-site",
+            "src-rv-dia-controlled-offensive-ussr",
+            "src-rv-dia-sun-streak-overview",
+            "src-rv-air-evaluation-1995",
+            "src-ml-r-remoteviewing"
+          ],
+          "key_claim_ids": [
+            "clm-rv-039",
+            "clm-rv-040",
+            "clm-rv-041",
+            "clm-rv-045",
+            "clm-rv-048",
+            "clm-ml-051"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Time-Travel Lore Under the Microscope: Philadelphia, Montauk, Looking Glass, and Titor",
+          "summary": "Modern internet culture overflows with claims of classified time machines, timeline portals, and stranded chrononauts—nearly all of which collapse under archival scrutiny. This chapter performs a forensic audit of the big six narratives: the 1943 Philadelphia Experiment (USS Eldridge deck logs and the Varo annotated edition), the Montauk Project and Al Bielek's 2137–2749 claims, Father Ernetti's Vatican Chronovisor (debunked photos and Latin text), Project Looking Glass's 2012 timeline bottleneck (Dan Burisch, Bill Wood), Andrew Basiago's Project Pegasus Mars jump rooms, and John Titor's failed 2000–2001 predictions. It concludes by diagnosing how Project Camelot launched modern web whistleblower culture with minimal vetting.",
+          "key_questions_explored": [
+            "How did Morris Jessup's UFO book and the Varo annotations snowball into full-blown invisibility and time-travel mythology?",
+            "What documentary evidence directly debunks the Philadelphia Experiment, Ernetti's Chronovisor, and John Titor?",
+            "Why do modern internet whistleblower platforms repeatedly recycle unvetted time-travel tropes despite failed predictions?"
+          ],
+          "sections": [
+            "Section 4.1: The Naval & Portal Lineage — Philadelphia Experiment (1943) and Montauk Project",
+            "Section 4.2: Vatican Devices & Quantum Viewers — Chronovisor and Project Looking Glass",
+            "Section 4.3: Jump Rooms & Forum Chrononauts — Project Pegasus and John Titor",
+            "Section 4.4: The Vetting Breakdown — Project Camelot and Web Whistleblower Ecology"
+          ],
+          "convergence_focus": "Decisive Tier 4 contradiction between viral internet time-travel narratives and primary naval deck logs, photographic forensics, geological records, and failed prediction audits.",
+          "key_source_ids": [
+            "src-ml-jessup-case-for-ufo-1955",
+            "src-ml-varo-edition-1957",
+            "src-ml-berlitz-moore-philadelphia-1979",
+            "src-ml-skeptoid-philadelphia-16",
+            "src-ml-montauk-project-1992",
+            "src-ml-al-bielek-testimony",
+            "src-ml-skeptoid-montauk-757",
+            "src-ml-ernetti-chronovisor-brune-2002",
+            "src-ml-project-looking-glass-burisch",
+            "src-ml-project-looking-glass-wood",
+            "src-ml-project-pegasus-basiago",
+            "src-ml-john-titor-2000-2001",
+            "src-ml-skeptoid-john-titor-356",
+            "src-ml-project-camelot"
+          ],
+          "key_claim_ids": [
+            "clm-ml-014",
+            "clm-ml-015",
+            "clm-ml-021",
+            "clm-ml-043",
+            "clm-ml-047",
+            "clm-ml-048",
+            "clm-ml-049",
+            "clm-ml-050"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The Future-Human Hypothesis: Extratempestrials, Higher Selves, and Temporal Loops",
+          "summary": "What if some reported non-human intelligences are not crossing light-years of space, but centuries of time? This chapter examines the convergence of 'temporal visitors' across four radically different domains: biological anthropologist Michael Masters's extratempestrial model (Identified Flying Objects), the Rendlesham Forest binary-code claims pointing toward future humanity, Ra's concept of the Higher Self as a mid-sixth-density future self guiding its earlier incarnations, the Cassiopaeans' explicit claim to be 'us in the future,' and Bashar's hybrid Essassani lineage. It maps both the explanatory appeal of evolutionary convergence and the severe physical paradoxes (thermodynamics, grandfather paradoxes, biological divergence) flagged by skeptics.",
+          "key_questions_explored": [
+            "Why do Masters (academic hypothesis), Ra (channeling), Cassiopaea (channeling), and Puthoff (ultraterrestrial taxonomy) all arrive at future-human temporal loops?",
+            "What makes the Rendlesham binary-code claim historically contested relative to the original 1980 Halt memo?",
+            "Can self-consistent temporal loops avoid classical paradoxes if consciousness operates outside linear time?"
+          ],
+          "sections": [
+            "Section 5.1: Masters's Extratempestrials and Puthoff's Temporal Ultraterrestrials",
+            "Section 5.2: Rendlesham Binary-Code Lore — Primary Memo vs. Later Additions",
+            "Section 5.3: Future Selves in Channeling — Ra's Higher Self, Cassiopaea, and Essassani",
+            "Section 5.4: Paradoxes, Convergent Evolution, and Testable Predictions"
+          ],
+          "convergence_focus": "Tier 1–2 structural convergence across academic speculation (Masters, Puthoff), UFO lore (Rendlesham), and channeling (Ra, Cassiopaea, Bashar) proposing future-human temporal contact.",
+          "key_source_ids": [
+            "src-ca-masters-ifo",
+            "src-ufo-puthoff-ultraterrestrial-2022",
+            "src-ufo-warren-left-at-east-gate",
+            "src-ufo-rendlesham-halt-memo",
+            "src-ch-ra-material-book-2",
+            "src-ch-cassiopaea-transcripts-org",
+            "src-ch-bashar-first-contact-doc"
+          ],
+          "key_claim_ids": [
+            "clm-ca-042",
+            "clm-ufo-030",
+            "clm-ufo-033",
+            "clm-ch-027",
+            "clm-ch-050",
+            "clm-ch-052"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Prophecy Track Records: Failed Dates vs. Archetypal Patterns",
+          "summary": "Before taking any contemporary forecast for 2026–2033 at face value, epistemic honesty demands auditing past prophetic track records. This chapter compiles a sober ledger of missed dates and dramatic eschatological forecasts: Project World Evacuation (1982), Edgar Cayce's late-20th-century Earth changes, the 2012 Photon Belt and Looking Glass convergence, Crowley's Aeon of Horus, Oahspe's 1848 Kosmon Era, and NDE prophetic visions by Dannion Brinkley (100+ future visions) and Howard Storm. Placing them beside ancient transition archetypes—Zoroastrian Frashokereti, Norse Ragnarok, and Hopi Fourth World prophecies—exposes a striking empirical rule: specific catastrophic dates almost universally fail, while symbolic myths of moral crisis and renewal endure.",
+          "key_questions_explored": [
+            "Why do channeled and prophetic communities repeatedly survive unambiguous failed dates without collapsing (cognitive dissonance and timeline-shift reframing)?",
+            "How did NDE future visions (Brinkley, Storm) blend Cold War geopolitics with universal ecological warnings?",
+            "What separates literal end-times calendars from cyclical moral renewal myths like Ragnarok and Frashokereti?"
+          ],
+          "sections": [
+            "Section 6.1: The Failed-Date Audit — 1982 Evacuation, Cayce, 2012 Photon Belt, and Titor",
+            "Section 6.2: NDE Prophecies — Dannion Brinkley and Howard Storm in Retrospective",
+            "Section 6.3: Esoteric Aeons — Oahspe's Kosmon Era and Crowley's Aeon of Horus",
+            "Section 6.4: Mythic Renewal Archetypes — Frashokereti, Ragnarok, and Hopi Worlds"
+          ],
+          "convergence_focus": "High historical falsification of pinned calendar dates across channeling, NDEs, and web lore; resilient Tier 1 mythic motif of transitional renewal after civilizational crisis.",
+          "key_source_ids": [
+            "src-ch-tuella-world-evacuation",
+            "src-ch-pleiadian-agenda",
+            "src-es-cayce-are-readings-archive",
+            "src-nd-brinkley-saved-by-light",
+            "src-nd-storm-my-descent-into-death",
+            "src-es-crowley-book-of-the-law",
+            "src-ch-oahspe",
+            "src-am-zoroastrian-bundahishn",
+            "src-am-poetic-edda",
+            "src-am-waters-book-of-hopi"
+          ],
+          "key_claim_ids": [
+            "clm-ch-046",
+            "clm-ch-051",
+            "clm-es-020",
+            "clm-es-050",
+            "clm-es-051",
+            "clm-nd-043",
+            "clm-nd-044",
+            "clm-am-051",
+            "clm-am-052"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "The Transition Horizon (2026–2033+): Harvest, 4th Density, New Earth, and Open Contact",
+          "summary": "Despite decades of missed dates, multiple living traditions converge rhetorically on the current decade as an inflection point for human consciousness and contact. This chapter compares those active forecasts side by side: Bashar's Open Contact window (2026–2033), Ra's 75,000-year planetary Harvest into fourth density, the Cassiopaean realm-border Wave, Dolores Cannon's and Coe's QHHT 'timeline split' into New Earth, Theosophy's intuitive sixth and seventh Root Races, Rudolf Steiner's Future Jupiter/Venus/Vulcan evolutionary stages, and Cayce's delayed opening of the Giza Hall of Records. It carefully distinguishes falsifiable contact predictions (like public Open Contact before 2033) from unfalsifiable internal shifts.",
+          "key_questions_explored": [
+            "Which contemporary horizon claims make clear, falsifiable public predictions (e.g., Bashar's 2026–2033 Open Contact window)?",
+            "How do gradual-evolution models (Theosophy, Steiner, Ra) differ from abrupt 'timeline split' / bifurcation models (Cannon, QHHT)?",
+            "What risk of psychological escapism accompanies outsourcing societal repair to an imminent cosmic Harvest or ET arrival?"
+          ],
+          "sections": [
+            "Section 7.1: Bashar's 2026–2033 Open Contact Window — Falsifiability Criteria",
+            "Section 7.2: Bifurcation vs. Gradual Shift — Ra's Harvest, Cassiopaea's Wave, and Cannon's New Earth",
+            "Section 7.3: Long-Arc Esoteric Futures — Theosophical Root Races, Steiner's Stages, and Giza",
+            "Section 7.4: Comparing Transition Models Without Date-Setting Fever"
+          ],
+          "convergence_focus": "Tier 2 convergence on 'imminent evolutionary threshold'; Tier 4 tension between collective gradual awakening, two-Earth bifurcation, and physical open-contact events.",
+          "key_source_ids": [
+            "src-ch-bashar-formula-seminars",
+            "src-ch-bashar-first-contact-doc",
+            "src-ch-bashar-org",
+            "src-ch-ra-material-book-1",
+            "src-ch-the-wave-series",
+            "src-nd-cannon-three-waves",
+            "src-nd-coe-qhht-archive",
+            "src-es-besant-leadbeater-man-whence",
+            "src-es-steiner-outline-esoteric-science",
+            "src-es-edgar-evans-cayce-atlantis"
+          ],
+          "key_claim_ids": [
+            "clm-ch-048",
+            "clm-ch-049",
+            "clm-ch-050",
+            "clm-nd-045",
+            "clm-es-048",
+            "clm-es-049",
+            "clm-es-052"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Disclosure Futures: Institutions, Secrecy, and Post-Disclosure Scenarios",
+          "summary": "Separate from cosmic prophecies, a tangible civic and policy transition is unfolding around UAP governance. This chapter examines Richard Dolan and Bryce Zabel's After Disclosure scenarios—from controlled trickle disclosure to sudden confirmation shock—alongside the Sol Foundation's existential policy agenda, Tim Burchett and congressional oversight pushes, the Schumer–Rounds UAPDA eminent-domain debates, and Steven Greer's zero-point-energy disclosure activism. It also audits the information ecosystem mediating the public's future view: contrasting verifiable FOIA document repositories (The Black Vault) with narrative-driven podcasts (Weaponized, Need to Know, Theories of Everything, New Thinking Allowed, The Why Files).",
+          "key_questions_explored": [
+            "How would confirmed non-human intelligence affect global religions, aerospace IP law, financial markets, and scientific institutions?",
+            "Why do FOIA-first researchers and narrative-first podcasters increasingly clash over standards of proof during disclosure cycles?",
+            "What distinguishes sober institutional oversight from apocalyptic or utopian disclosure hype?"
+          ],
+          "sections": [
+            "Section 8.1: After Disclosure Scenarios — Dolan, Zabel, and the Sol Foundation",
+            "Section 8.2: Legislative Momentum — UAPDA, Oversight Committees, and Secrecy Pushback",
+            "Section 8.3: Zero-Point Promises vs. National-Security Realpolitik",
+            "Section 8.4: The Modern Media Ecosystem — FOIA Archives vs. Narrative Podcasts & YouTube"
+          ],
+          "convergence_focus": "Practical policy convergence on the need for declassification transparency and independent scientific instrumentation regardless of whether NHI origins prove exotic or prosaic.",
+          "key_source_ids": [
+            "src-ufo-dolan-ad-after-disclosure",
+            "src-ufo-sol-foundation-symposium",
+            "src-ufo-uapda-schumer-rounds",
+            "src-ufo-greer-disclosure-book-2001",
+            "src-ufo-black-vault-archive",
+            "src-ml-weaponized-podcast",
+            "src-ml-need-to-know-podcast",
+            "src-ml-srs-78-tim-burchett",
+            "src-ml-theories-of-everything",
+            "src-ml-new-thinking-allowed",
+            "src-ml-the-why-files"
+          ],
+          "key_claim_ids": [
+            "clm-ml-045",
+            "clm-ml-046",
+            "clm-ml-052",
+            "clm-ufo-022",
+            "clm-ufo-048",
+            "clm-ufo-052"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Navigating Uncertainty: Epistemic Humility Across Five Books of Synthesis",
+          "summary": "The capstone chapter pulls together the entire five-volume project—from Göbekli Tepe and Atlantis to Quantum Idealism, NDEs, Prison Planet vs. Earth-as-School, UAP hearings, and 2026–2033 horizons. It presents a cross-series Tier 1–4 convergence ledger showing where independent traditions genuinely rhyme, where cultural borrowing drives apparent agreement, where scientific falsification decisively closes literal claims, and where irreconcilable contradictions remain live. Grounded in Robert Anton Wilson's reality-tunnel discipline and the Rigveda's humble agnosticism, it closes with an actionable Wave 2 research agenda for keeping curiosity sharp without surrendering critical judgment.",
+          "key_questions_explored": [
+            "Across all five books and nine core questions, which small cluster of motifs achieves genuine Tier 1 independent convergence?",
+            "Which major contradictions—such as Earth-as-School vs. Prison Planet, or ETH vs. Ultraterrestrial—refuse premature synthesis?",
+            "How can readers live thoughtfully inside radical uncertainty without sliding into cynicism or gullibility?"
+          ],
+          "sections": [
+            "Section 9.1: The Grand Convergence Ledger Across Books 1–5 (Tiers 1 to 4)",
+            "Section 9.2: Living Contradictions We Must Preserve Rather Than Flatten",
+            "Section 9.3: Epistemic Hygiene — Reality Tunnels, Steel-Manning, and Radical Humility",
+            "Section 9.4: Open Frontiers & Wave 2 Research Roadmap"
+          ],
+          "convergence_focus": "Master synthesis of all nine core questions across the entire 839-source, 410-claim catalog, ending on disciplined wonder rather than dogma.",
+          "key_source_ids": [
+            "src-ml-wilson-cosmic-trigger-1977",
+            "src-am-rigveda",
+            "src-ch-hanegraaff-new-age",
+            "src-ca-vallee-dimensions",
+            "src-nd-greyson-after",
+            "src-ml-kastrup-analytic-idealism-2024",
+            "src-ufo-dolan-ad-after-disclosure",
+            "src-ufo-black-vault-archive"
+          ],
+          "key_claim_ids": [
+            "clm-am-001",
+            "clm-ml-040",
+            "clm-ml-044",
+            "clm-ch-053",
+            "clm-ufo-032",
+            "clm-ml-052"
+          ]
+        }
+      ],
+      "key_entities": [
+        "ent-ml-john-titor",
+        "ent-ml-project-looking-glass",
+        "ent-ml-project-pegasus",
+        "ent-ml-chronovisor",
+        "ent-ml-uss-eldridge",
+        "ent-ml-camp-hero-montauk",
+        "ent-ml-j-rod",
+        "ent-rv-joseph-mcmoneagle",
+        "ent-rv-stargate-project",
+        "ent-rv-dean-radin",
+        "ent-rv-richard-wiseman",
+        "ent-rv-air",
+        "ent-ch-bashar",
+        "ent-ch-essassani",
+        "ent-ch-cassiopaeans",
+        "ent-ch-ra",
+        "ent-nd-dolores-cannon",
+        "ent-ufo-rendlesham-forest",
+        "ent-ufo-sol-foundation",
+        "ent-ufo-richard-dolan",
+        "ent-ufo-john-greenewald",
+        "ent-ml-reality-tunnels",
+        "ent-ml-curt-jaimungal",
+        "ent-ml-jeffrey-mishlove",
+        "ent-am-yggdrasil",
+        "ent-am-ahura-mazda"
+      ],
+      "research_gaps_and_next_steps": [
+        "Add primary peer-reviewed physics papers on closed timelike curves, quantum delayed-choice experiments, relational quantum mechanics (Rovelli), and thermodynamic arrows of time.",
+        "Build a live prospective tracker scoring Bashar's 2026–2033 Open Contact claims and major congressional UAP disclosure milestones as real dates pass.",
+        "Verify exact original archive timestamps and authorship forensics for John Titor (2000–2001) and early AboveTopSecret/Project Camelot threads.",
+        "Expand longitudinal scoring of Associative Remote Viewing (ARV) prediction markets using pre-registered independent auditing."
+      ]
+    }
+  ]
+}

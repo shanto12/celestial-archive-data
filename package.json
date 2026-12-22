@@ -1,0 +1,18 @@
+{
+  "name": "esoteric-cosmology-kg",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Structured comparative knowledge graph, archive, and static web platform mapping esoteric, channeling, remote viewing, UFO/NHI, ancient myth, afterlife, and modern cosmology traditions.",
+  "scripts": {
+    "validate:catalog": "node scripts/validate-catalog.mjs",
+    "build:index": "node scripts/build-wave1-index.mjs",
+    "validate:extractions": "node scripts/validate-extractions.mjs",
+    "build:graph": "node scripts/build-knowledge-graph.mjs",
+    "build:registries": "node scripts/build-registries.mjs",
+    "build:sqlite": "node scripts/build-sqlite-db.mjs",
+    "prepare:web": "node scripts/prepare-web-data.mjs",
+    "build:web": "npm --prefix web run build",
+    "build:all": "npm run validate:catalog && npm run build:index && npm run validate:extractions && npm run build:graph && npm run build:registries && npm run build:sqlite && npm run prepare:web && npm run build:web"
+  }
+}

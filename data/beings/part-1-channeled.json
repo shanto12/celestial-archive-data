@@ -1,0 +1,1581 @@
+{
+  "section": "channeled_beings",
+  "entries": [
+    {
+      "id": "bg-ch-ra",
+      "name": "Ra (Social Memory Complex)",
+      "aliases": [
+        "Humble Messengers of the Law of One"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "6th Density social memory complex, originally of Venus (claimed ~2.6 billion years ago); said to have contacted Egypt c. 11,000 years ago",
+      "channelers_or_mediums": [
+        "Carla Rueckert (with Don Elkins & Jim McCarty)"
+      ],
+      "active_years": "1981–1984 (106 sessions)",
+      "key_works": [
+        "The Ra Material / The Law of One, Books I–V",
+        "The Ra Contact: Teaching the Law of One"
+      ],
+      "core_teachings": "Presents a cosmology of seven densities, the Law of One (all is one), free will and the Law of Confusion, and polarization toward service to others or service to self for graduation into 4th density. Describes Earth's harvest and 'wanderers' incarnating from higher densities.",
+      "alleged_alignment": "Service to Others / Confederation of Planets",
+      "caveats": "Delivered by trance channeling under strict ritual protocols; internal consistency is praised by followers, but claims (Egyptian contact, harvest timelines) are not independently verifiable.",
+      "source_ids": [
+        "src-ch-ra-material-book-1",
+        "src-ch-ra-material-book-2",
+        "src-ch-ra-material-book-3",
+        "src-ch-ra-material-book-4",
+        "src-ch-ra-material-book-5",
+        "src-ch-ra-contact-2018",
+        "src-ch-lawofone-info"
+      ],
+      "entity_id": "ent-ch-ra"
+    },
+    {
+      "id": "bg-ch-confederation",
+      "name": "Confederation of Planets in the Service of the Infinite Creator",
+      "aliases": [
+        "Confederation",
+        "Intergalactic Confederation"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Collective of many social memory complexes (claimed)",
+      "channelers_or_mediums": [
+        "Carla Rueckert",
+        "Jim McCarty",
+        "L/L Research channels"
+      ],
+      "active_years": "1960s–present (L/L Research)",
+      "key_works": [
+        "Voices of the Confederation",
+        "Secrets of the UFO"
+      ],
+      "core_teachings": "Described as a federation of benevolent entities who offer guidance only when invited, respecting free will (the Law of Confusion). Umbrella for Ra, Q'uo, Hatonn, Latwii, Oxal, Nona and Laitos.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Umbrella term; membership varies by source and the term is also used in other contact traditions.",
+      "source_ids": [
+        "src-ch-voices-of-the-confederation",
+        "src-ch-llresearch-org",
+        "src-ch-ra-material-book-1"
+      ],
+      "entity_id": "ent-ch-confederation-of-planets"
+    },
+    {
+      "id": "bg-ch-quo",
+      "name": "Q'uo",
+      "aliases": [
+        "Quo"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Principle formed from the combined Ra, Latwii and Hatonn social memory complexes",
+      "channelers_or_mediums": [
+        "Carla Rueckert",
+        "Jim McCarty",
+        "Steve Tyman"
+      ],
+      "active_years": "1986–present (weekly L/L sessions)",
+      "key_works": [
+        "L/L Research Q'uo transcripts",
+        "The Aaron/Q'uo Dialogues"
+      ],
+      "core_teachings": "Answers seekers' questions on spiritual growth, polarity, catalyst and the Law of One, in a gentler conversational format than Ra.",
+      "alleged_alignment": "Service to Others / Confederation",
+      "caveats": "Formed after Carla's 1986 'Q'uo' transition; transcripts are group-channeled and archived by L/L Research.",
+      "source_ids": [
+        "src-ch-ll-quo-transcripts",
+        "src-ch-aaron-quo-dialogues",
+        "src-ch-llresearch-org"
+      ],
+      "entity_id": "ent-ch-quo"
+    },
+    {
+      "id": "bg-ch-hatonn",
+      "name": "Hatonn",
+      "aliases": [
+        "Hatonn of Alpha Centauri (claimed)"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Confederation entity, claimed 6th density-level, associated with Alpha Centauri / Pleiades in varied sources",
+      "channelers_or_mediums": [
+        "Don Elkins",
+        "Carla Rueckert",
+        "Jim McCarty",
+        "Gyeorgos Hatonn (separate lineage)"
+      ],
+      "active_years": "1950s–1980s (L/L), others later",
+      "key_works": [
+        "Secrets of the UFO",
+        "Voices of the Confederation"
+      ],
+      "core_teachings": "Offers messages on love, unity and the coming transition, focusing on balance and the Law of One.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Name is used by several unrelated channelers (including Phoenix Journals/Gyeorgos Ceres Hatonn); do not conflate.",
+      "source_ids": [
+        "src-ch-secrets-of-the-ufo",
+        "src-ch-voices-of-the-confederation",
+        "src-ch-ll-quo-transcripts"
+      ],
+      "entity_id": "ent-ch-hatonn"
+    },
+    {
+      "id": "bg-ch-latwii",
+      "name": "Latwii",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Social memory complex; 5th density of Confederation (claimed)",
+      "channelers_or_mediums": [
+        "Carla Rueckert",
+        "Jim McCarty"
+      ],
+      "active_years": "1970s–1980s, then through Q'uo",
+      "key_works": [
+        "L/L Research transcripts"
+      ],
+      "core_teachings": "Offers meditations and guidance on service and love, often with emphasis on learning compassion and humor.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Documented primarily in L/L archives.",
+      "source_ids": [
+        "src-ch-ll-quo-transcripts",
+        "src-ch-llresearch-org"
+      ],
+      "entity_id": "ent-ch-latwii"
+    },
+    {
+      "id": "bg-ch-oxal",
+      "name": "Oxal",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Confederation entity, said to be of the 5th density",
+      "channelers_or_mediums": [
+        "Carla Rueckert",
+        "Jim McCarty"
+      ],
+      "active_years": "1970s–1980s",
+      "key_works": [
+        "L/L Research transcripts"
+      ],
+      "core_teachings": "Speaks on practical spiritual living and the role of the seeker within Confederation guidance.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Limited public material beyond L/L archive.",
+      "source_ids": [
+        "src-ch-ll-quo-transcripts"
+      ],
+      "entity_id": "ent-ch-oxal"
+    },
+    {
+      "id": "bg-ch-nona",
+      "name": "Nona",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Confederation entity associated with L/L sessions",
+      "channelers_or_mediums": [
+        "Carla Rueckert"
+      ],
+      "active_years": "1970s–1980s",
+      "key_works": [
+        "L/L Research transcripts"
+      ],
+      "core_teachings": "Short guidance sessions on love, balance and the seeker's path as part of the Confederation message.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Sparse documentation; treat as minor L/L voice.",
+      "source_ids": [
+        "src-ch-ll-quo-transcripts"
+      ],
+      "entity_id": "ent-ch-nona"
+    },
+    {
+      "id": "bg-ch-laitos",
+      "name": "Laitos",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Confederation entity associated with L/L sessions",
+      "channelers_or_mediums": [
+        "Carla Rueckert",
+        "Jim McCarty"
+      ],
+      "active_years": "1970s–1980s",
+      "key_works": [
+        "L/L Research transcripts"
+      ],
+      "core_teachings": "Speaks on spiritual growth and sensitivity to subtle guidance within Law of One framework.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Sparse documentation; treat as minor L/L voice.",
+      "source_ids": [
+        "src-ch-ll-quo-transcripts"
+      ],
+      "entity_id": "ent-ch-laitos"
+    },
+    {
+      "id": "bg-ch-aaron",
+      "name": "Aaron",
+      "aliases": [
+        "Aaron (Barbara Brodsky)"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Non-physical teacher / teacher-guide, no claimed planet",
+      "channelers_or_mediums": [
+        "Barbara Brodsky"
+      ],
+      "active_years": "1980s–present",
+      "key_works": [
+        "The Aaron/Q'uo Dialogues",
+        "Aaron's Dharma teachings"
+      ],
+      "core_teachings": "Blends Buddhist insight meditation with metaphysical teaching and shares joint sessions with Q'uo.",
+      "alleged_alignment": "Service to Others / compassion-oriented",
+      "caveats": "Distinct from the Aaron of Israel Aaron channeler; verify specific sources.",
+      "source_ids": [
+        "src-ch-aaron-quo-dialogues",
+        "src-ml-aaron-abke"
+      ],
+      "entity_id": "ent-ch-aaron"
+    },
+    {
+      "id": "bg-ch-seth",
+      "name": "Seth",
+      "aliases": [
+        "Seth II",
+        "Energy Personality Essence no longer focused in physical reality"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "'Energy personality essence no longer focused in physical reality'; multi-incarnated consciousness",
+      "channelers_or_mediums": [
+        "Jane Roberts (recorded by Robert F. Butts)"
+      ],
+      "active_years": "1963–1984 (~1,500+ sessions)",
+      "key_works": [
+        "The Seth Material",
+        "Seth Speaks",
+        "The Nature of Personal Reality",
+        "The Unknown Reality"
+      ],
+      "core_teachings": "Beliefs create reality; consciousness exists in parallel/probable selves outside linear time; the point of power is the present; the self is multidimensional.",
+      "alleged_alignment": "Neutral / benevolent teacher",
+      "caveats": "Foundational for modern channeling. Roberts and Butts documented sessions; skeptics attribute content to dissociative creativity.",
+      "source_ids": [
+        "src-ch-seth-material-1970",
+        "src-ch-seth-speaks",
+        "src-ch-nature-of-personal-reality",
+        "src-ch-unknown-reality",
+        "src-ch-seth-center",
+        "src-ch-seth-early-sessions"
+      ],
+      "entity_id": "ent-ch-seth"
+    },
+    {
+      "id": "bg-ch-bashar",
+      "name": "Bashar",
+      "aliases": [
+        "Bashar of Essassani"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Future-human/ET civilization of Essassani from a parallel timeline of Earth's future (claimed)",
+      "channelers_or_mediums": [
+        "Darryl Anka"
+      ],
+      "active_years": "1983–present",
+      "key_works": [
+        "The New Metaphysics",
+        "Blueprint for Change",
+        "Quest for Truth",
+        "Bashar: Formula seminars"
+      ],
+      "core_teachings": "Follow your highest excitement with no insistence on outcome, with positive belief and 'formula' for creating reality; speaks of the Essassani and open contact.",
+      "alleged_alignment": "Positive / Service to Others",
+      "caveats": "Claims about timeline and Essassani unverifiable; popular teaching style 'follow your excitement'.",
+      "source_ids": [
+        "src-ch-bashar-org",
+        "src-ch-bashar-new-metaphysics",
+        "src-ch-bashar-blueprint",
+        "src-ch-bashar-quest-for-truth",
+        "src-ch-bashar-formula-seminars"
+      ],
+      "entity_id": "ent-ch-bashar"
+    },
+    {
+      "id": "bg-ch-essassani",
+      "name": "Essassani Civilization",
+      "aliases": [
+        "Essassani"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Claimed 'future Earth' civilization/ET culture, Bashar's people",
+      "channelers_or_mediums": [
+        "Darryl Anka"
+      ],
+      "active_years": "1983–present",
+      "key_works": [
+        "Blueprint for Change",
+        "The Masters of Limitation",
+        "Shards of a Shattered Mirror"
+      ],
+      "core_teachings": "Described as a post-integration civilization practicing open contact; offers model for human transition.",
+      "alleged_alignment": "Positive / Service to Others",
+      "caveats": "Known through Bashar only.",
+      "source_ids": [
+        "src-ch-bashar-blueprint",
+        "src-ch-bashar-org",
+        "src-ch-bashar-masters-of-limitation",
+        "src-ch-bashar-shards-mirror"
+      ],
+      "entity_id": "ent-ch-essassani"
+    },
+    {
+      "id": "bg-ch-abraham",
+      "name": "Abraham",
+      "aliases": [
+        "Abraham-Hicks"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Non-physical consciousness collective, 'Source energy' perspective",
+      "channelers_or_mediums": [
+        "Esther Hicks (with Jerry Hicks)"
+      ],
+      "active_years": "1986–present",
+      "key_works": [
+        "Ask and It Is Given",
+        "The Law of Attraction",
+        "The Vortex",
+        "Money, and the Law of Attraction"
+      ],
+      "core_teachings": "Law of Attraction: like attracts like; emotional guidance scale; deliberate creation through alignment with Source.",
+      "alleged_alignment": "Positive / Source-aligned",
+      "caveats": "Widely criticized for tying thought to outcomes; commercial seminars. Popularized in The Secret.",
+      "source_ids": [
+        "src-ch-abraham-hicks-site",
+        "src-ch-ask-and-it-is-given",
+        "src-ch-hicks-law-of-attraction",
+        "src-ch-hicks-deliberate-intent",
+        "src-ch-hicks-money-and-loa",
+        "src-ch-hicks-the-vortex"
+      ],
+      "entity_id": "ent-ch-abraham"
+    },
+    {
+      "id": "bg-ch-kryon",
+      "name": "Kryon",
+      "aliases": [
+        "Kryon of Magnetic Service"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Magnetic-service entity from outside the solar system working on Earth's grid (claimed)",
+      "channelers_or_mediums": [
+        "Lee Carroll"
+      ],
+      "active_years": "1989–present",
+      "key_works": [
+        "Kryon Book 1: The End Times",
+        "The Indigo Children",
+        "The Twelve Layers of DNA",
+        "The Gaia Effect"
+      ],
+      "core_teachings": "Earth's magnetic grid shift enables a new humanity; DNA is spiritually layered; 'new energy' and indigo/crystal children.",
+      "alleged_alignment": "Positive / Service to Others",
+      "caveats": "Controversial claims regarding DNA and science; broad New Age audience.",
+      "source_ids": [
+        "src-ch-kryon-com",
+        "src-ch-kryon-end-times",
+        "src-ch-kryon-early-books",
+        "src-ch-kryon-twelve-layers-dna",
+        "src-ch-kryon-indigo-children",
+        "src-ch-kryon-gaia-effect"
+      ],
+      "entity_id": "ent-ch-kryon"
+    },
+    {
+      "id": "bg-ch-pleiadians-marciniak",
+      "name": "Pleiadians (Marciniak)",
+      "aliases": [
+        "Bringers of the Dawn",
+        "Pleiadian Emissaries of Light"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Pleiades star system, human-descended 'family of light' (claimed)",
+      "channelers_or_mediums": [
+        "Barbara Marciniak"
+      ],
+      "active_years": "1988–present",
+      "key_works": [
+        "Bringers of the Dawn",
+        "Earth: Pleiadian Keys to the Living Library",
+        "Family of Light",
+        "Path of Empowerment"
+      ],
+      "core_teachings": "Humanity is a seeded 'Family of Light'; calls to reclaim sovereignty and challenge fear-based conditioning; discusses time/frequency shifts.",
+      "alleged_alignment": "Empowerment / Service to Self-Responsibility",
+      "caveats": "Dramatic claims; some content critical of 'authority' systems; unverified.",
+      "source_ids": [
+        "src-ch-bringers-of-the-dawn",
+        "src-ch-marciniak-earth",
+        "src-ch-marciniak-family-of-light",
+        "src-ch-marciniak-path-empowerment",
+        "src-ch-exp-marciniak-pleiadians-com"
+      ],
+      "entity_id": "ent-ch-pleiadians"
+    },
+    {
+      "id": "bg-ch-pleiadians-clow",
+      "name": "Pleiadians (Barbara Hand Clow)",
+      "aliases": [
+        "Pleiadian Agenda"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Pleiades, via Hand Clow's channeled cosmology",
+      "channelers_or_mediums": [
+        "Barbara Hand Clow"
+      ],
+      "active_years": "1990s–2000s",
+      "key_works": [
+        "The Pleiadian Agenda",
+        "Alchemy of Nine Dimensions",
+        "The Pleiadian Workbook"
+      ],
+      "core_teachings": "Presents a nine-dimension model and cycles of the Mayan calendar linked to Pleiadian guidance.",
+      "alleged_alignment": "Positive / Service to Others",
+      "caveats": "Distinct channeling stream from Marciniak's; blends Mayan calendar speculation.",
+      "source_ids": [
+        "src-ch-pleiadian-agenda",
+        "src-ch-alchemy-nine-dimensions",
+        "src-ch-pleiadian-workbook"
+      ],
+      "entity_id": "ent-ch-barbara-hand-clow"
+    },
+    {
+      "id": "bg-ch-family-of-taygeta",
+      "name": "Family of Taygeta (Aya, Neioh, Ikai)",
+      "aliases": [
+        "Judith & Kabamur",
+        "Taygeta Family"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Taygeta (Pleiades), claimed",
+      "channelers_or_mediums": [
+        "Judith / Kabamur and others"
+      ],
+      "active_years": "1990s–2010s",
+      "key_works": [
+        "Family of Taygeta: Shift"
+      ],
+      "core_teachings": "Messages on cosmic ascension and ET contact from Taygeta; entity names vary across sources.",
+      "alleged_alignment": "Positive / Service to Others",
+      "caveats": "Documentation is internet-based and uneven; names differ by source.",
+      "source_ids": [
+        "src-ml-r3-family-of-taygeta",
+        "src-cp-r3-family-of-taygeta-shift",
+        "src-is-r3-kabamur-taygeta-x"
+      ],
+      "entity_id": "ent-ml-r3-family-of-taygeta"
+    },
+    {
+      "id": "bg-ch-cassiopaeans",
+      "name": "Cassiopaeans",
+      "aliases": [
+        "The Cassiopaeans",
+        "Cassiopaea"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "6th density (claimed 'us in the future'), Cassiopaea",
+      "channelers_or_mediums": [
+        "Laura Knight-Jadczyk (via ouija / automatic writing, with Frank Scott)"
+      ],
+      "active_years": "1994–present",
+      "key_works": [
+        "The Wave",
+        "The Secret History of the World",
+        "Cassiopaean Transcripts"
+      ],
+      "core_teachings": "Describes 4th-density STS beings feeding on human suffering, hyperdimensional realities and cyclical cometary catastrophes.",
+      "alleged_alignment": "Service to Others (claims), warning of STS",
+      "caveats": "Obtained by ouija board and heavy interpretive layering; contested claims.",
+      "source_ids": [
+        "src-ch-cassiopaea-transcripts-org",
+        "src-ch-the-wave-series",
+        "src-ch-secret-history-world",
+        "src-ch-transcript-reader-c",
+        "src-ch-cassiopaea-com-hub"
+      ],
+      "entity_id": "ent-ch-cassiopaeans"
+    },
+    {
+      "id": "bg-ch-mythi",
+      "name": "Mythi (Krulians)",
+      "aliases": [
+        "Mythi",
+        "Captain Bill's Andromeda contact",
+        "Krulians"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Andromeda galaxy humanoid civilization (claimed)",
+      "channelers_or_mediums": [
+        "Captain Bill (Atlanticobr)"
+      ],
+      "active_years": "2000s–present",
+      "key_works": [
+        "Answers of an Alien from Andromeda"
+      ],
+      "core_teachings": "Q&A with an Andromedan entity on physical reality, planetary history and consciousness.",
+      "alleged_alignment": "Neutral / benevolent",
+      "caveats": "Originates online; veracity unverified.",
+      "source_ids": [
+        "src-ch-mythi-captain-bill",
+        "src-ch-mythi-archive-mirrors",
+        "src-ml-captain-bill-mythi"
+      ],
+      "entity_id": "ent-ch-mythi"
+    },
+    {
+      "id": "bg-ch-ramtha",
+      "name": "Ramtha",
+      "aliases": [
+        "Ramtha the Enlightened One"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "35,000-year-old Lemurian warrior who conquered Atlantis-era Onaeans and ascended (claimed)",
+      "channelers_or_mediums": [
+        "JZ Knight"
+      ],
+      "active_years": "1977–present",
+      "key_works": [
+        "Ramtha: The White Book",
+        "Ramtha School of Enlightenment"
+      ],
+      "core_teachings": "Consciousness creates reality; 'Blue Body' practice, disciplines to access the observer, and a critical posture to religion.",
+      "alleged_alignment": "Self-empowerment / Neutral",
+      "caveats": "Highly controversial; RSE school; legal and scientific criticism.",
+      "source_ids": [
+        "src-ch-ramtha-site",
+        "src-ch-ramtha-white-book"
+      ],
+      "entity_id": "ent-ch-ramtha"
+    },
+    {
+      "id": "bg-ch-michael",
+      "name": "Michael Entity",
+      "aliases": [
+        "Michael Teachings"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Collective of 1,050 fragments/essences, 'Michael' as cadre",
+      "channelers_or_mediums": [
+        "Chelsea Quinn Yarbro",
+        "Jose Stevens",
+        "others"
+      ],
+      "active_years": "1970s–present",
+      "key_works": [
+        "Messages from Michael",
+        "More Messages from Michael",
+        "Earth to Tao"
+      ],
+      "core_teachings": "Describes souls as essences with roles (server, priest, etc.), overleaves, and an incarnational cycle of seven souls ages.",
+      "alleged_alignment": "Positive / Neutral",
+      "caveats": "Teaching codified from Sarah Chambers' group; subtle variants among followers.",
+      "source_ids": [
+        "src-ch-michael-teachings-site",
+        "src-ch-messages-from-michael",
+        "src-ch-more-messages-michael",
+        "src-ch-earth-to-tao"
+      ],
+      "entity_id": "ent-ch-michael-entity"
+    },
+    {
+      "id": "bg-ch-elias",
+      "name": "Elias",
+      "aliases": [
+        "Elias (Mary Ennis)"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Non-physical essence, formerly of the Biblical figure Elijah (claimed)",
+      "channelers_or_mediums": [
+        "Mary Ann (Mary) Ennis (Mary Elias)"
+      ],
+      "active_years": "1995–present",
+      "key_works": [
+        "Elias Transcripts",
+        "Elias Web"
+      ],
+      "core_teachings": "Describes belief systems, 'shift in consciousness', and the nature of reality through 'Belief systems & tonal' concepts.",
+      "alleged_alignment": "Neutral / Educational",
+      "caveats": "Transcripts-based; internet archives.",
+      "source_ids": [
+        "src-ch-elias-forum",
+        "src-ch-elias-web"
+      ],
+      "entity_id": "ent-ch-elias"
+    },
+    {
+      "id": "bg-ch-lazaris",
+      "name": "Lazaris",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Non-physical consciousness of 'Lazaris' lacking a planet",
+      "channelers_or_mediums": [
+        "Jach Pursel"
+      ],
+      "active_years": "1974–present",
+      "key_works": [
+        "Lazaris Concept Synergy sessions"
+      ],
+      "core_teachings": "Emphasizes personal empowerment, self-love, and reality creation via imagination/meditation.",
+      "alleged_alignment": "Positive / Self-empowerment",
+      "caveats": "Commercial; broad popularity in the 1980s; unverified.",
+      "source_ids": [
+        "src-ch-lazaris-site"
+      ],
+      "entity_id": "ent-ch-lazaris"
+    },
+    {
+      "id": "bg-ch-emmanuel",
+      "name": "Emmanuel",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Non-physical teacher 'a being of light'",
+      "channelers_or_mediums": [
+        "Pat Rodegast",
+        "Judith Stanton"
+      ],
+      "active_years": "1970s–2000s",
+      "key_works": [
+        "Emmanuel's Book",
+        "Emmanuel's Book II",
+        "Emmanuel's Book III"
+      ],
+      "core_teachings": "Compassion-focused spirituality, forgiveness and the unity of all life.",
+      "alleged_alignment": "Positive / Compassion",
+      "caveats": "Book-based; low dogma.",
+      "source_ids": [
+        "src-ch-emmanuels-book-1",
+        "src-ch-emmanuels-book-2-3"
+      ],
+      "entity_id": "ent-ch-emmanuel"
+    },
+    {
+      "id": "bg-ch-orin-daben",
+      "name": "Orin & DaBen",
+      "aliases": [
+        "Orin",
+        "DaBen"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Non-physical teachers",
+      "channelers_or_mediums": [
+        "Sanaya Roman",
+        "Duane Packer"
+      ],
+      "active_years": "1978–present",
+      "key_works": [
+        "Opening to Channel",
+        "Living with Joy",
+        "Spiritual Growth"
+      ],
+      "core_teachings": "Teaches self-development, energy awareness, and how individuals can channel guides.",
+      "alleged_alignment": "Positive / Growth",
+      "caveats": "Training-oriented; commercial courses.",
+      "source_ids": [
+        "src-ch-opening-to-channel",
+        "src-ch-exp-roman-living-with-joy"
+      ],
+      "entity_id": "ent-ch-exp-orin"
+    },
+    {
+      "id": "bg-ch-hathors",
+      "name": "The Hathors",
+      "aliases": [
+        "Hathors (Tom Kenyon)"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Ascended civilization associated with Venus/Hathor energies (claimed)",
+      "channelers_or_mediums": [
+        "Tom Kenyon (with Judi Sion)"
+      ],
+      "active_years": "1990s–present",
+      "key_works": [
+        "The Hathor Material",
+        "Hathor Planetary Messages"
+      ],
+      "core_teachings": "Sound and frequency meditations; planetary messages on Earth changes and consciousness.",
+      "alleged_alignment": "Positive / Service to Others",
+      "caveats": "Sound-healing practice; claims untested.",
+      "source_ids": [
+        "src-ch-hathor-material",
+        "src-ch-exp-kenyon-official-site"
+      ],
+      "entity_id": "ent-ch-hathors"
+    },
+    {
+      "id": "bg-ch-arcturian-group",
+      "name": "The Arcturian Group (Tom Kenyon)",
+      "aliases": [
+        "Arcturians",
+        "Arcturian Anthology"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Arcturus star system, 5th density (claimed)",
+      "channelers_or_mediums": [
+        "Tom Kenyon",
+        "Patricia Cori"
+      ],
+      "active_years": "1990s–present",
+      "key_works": [
+        "The Arcturian Anthology",
+        "Connecting with the Arcturians"
+      ],
+      "core_teachings": "Ascension frameworks, planetary healing and Arcturian technology metaphors.",
+      "alleged_alignment": "Positive / Service to Others",
+      "caveats": "Multiple unrelated channels claim 'Arcturian' sources.",
+      "source_ids": [
+        "src-ch-exp-kenyon-arcturian-anthology",
+        "src-ch-exp-miller-connecting-arcturians",
+        "src-ch-exp-kenyon-official-site"
+      ],
+      "entity_id": "ent-ch-arcturian-council"
+    },
+    {
+      "id": "bg-ch-council-of-nine",
+      "name": "Council of Nine (The Nine)",
+      "aliases": [
+        "The Nine",
+        "Nine Principles",
+        "Tom"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Nine principle-entities of Egyptian divine ennead, speaking from the 'Spacecraft Nine' (claimed)",
+      "channelers_or_mediums": [
+        "Andrija Puharich",
+        "Phyllis Schlemmer",
+        "Uri Geller (context)"
+      ],
+      "active_years": "1952–1990s",
+      "key_works": [
+        "Briefing for the Landing on Planet Earth",
+        "Uri: A Journal of the Mystery of Uri Geller"
+      ],
+      "core_teachings": "Claims to guide human evolution with ties to Egyptian ennead, prophesy and ET contact.",
+      "alleged_alignment": "Neutral / Ambiguous",
+      "caveats": "Controversial; associated with Puharich's parapsychology and military interest.",
+      "source_ids": [
+        "src-ch-exp-holroyd-briefing-nine",
+        "src-ch-exp-puharich-uri-nine"
+      ],
+      "entity_id": "ent-ch-council-of-nine"
+    },
+    {
+      "id": "bg-ch-urantia",
+      "name": "Urantia Celestial Authors",
+      "aliases": [
+        "Melchizedeks",
+        "Midwayers",
+        "Orvonton personalities"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Celestial personalities of Orvonton, Havona and Paradise (claimed)",
+      "channelers_or_mediums": [
+        "Anonymous 'contact commission' (Sherman family circle)",
+        "Dr. William Sadler"
+      ],
+      "active_years": "1923–1955",
+      "key_works": [
+        "The Urantia Book"
+      ],
+      "core_teachings": "A vast cosmology of Paradise, the Trinity, local universe administration and a revised life of Jesus.",
+      "alleged_alignment": "Divine / Benevolent",
+      "caveats": "Origin and authorship disputed; Urantia Foundation promotes it as revelatory.",
+      "source_ids": [
+        "src-ch-urantia-book",
+        "src-ch-urantia-org"
+      ],
+      "entity_id": "ent-ch-urantia-foundation"
+    },
+    {
+      "id": "bg-ch-acim",
+      "name": "ACIM Voice (Inner Voice of Jesus)",
+      "aliases": [
+        "The Voice",
+        "Jesus (ACIM)"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Inner voice identified as Jesus",
+      "channelers_or_mediums": [
+        "Helen Schucman (scribe), William Thetford"
+      ],
+      "active_years": "1965–1972 dictation",
+      "key_works": [
+        "A Course in Miracles",
+        "A Course of Love"
+      ],
+      "core_teachings": "Reality is illusion; forgiveness undoes ego; miracles as shifts in perception.",
+      "alleged_alignment": "Love-oriented / Non-dual",
+      "caveats": "Christian-psychological; copyright disputes.",
+      "source_ids": [
+        "src-ch-acim-1976",
+        "src-ch-acim-circle-of-atonement",
+        "src-ch-course-of-love",
+        "src-ch-disappearance-of-universe"
+      ],
+      "entity_id": "ent-ch-helen-schucman"
+    },
+    {
+      "id": "bg-ch-jeshua",
+      "name": "Jeshua (Way of Mastery / Kribbe)",
+      "aliases": [
+        "Yeshua"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Presented as ascended Jesus/Yeshua ben Joseph",
+      "channelers_or_mediums": [
+        "Pamela Kribbe",
+        "Jayem Smith",
+        "Gina Lake"
+      ],
+      "active_years": "1990s–present",
+      "key_works": [
+        "The Way of Mastery",
+        "The Jeshua Channelings",
+        "The Jesus Trilogy"
+      ],
+      "core_teachings": "Love, forgiveness and Christ-consciousness as inherent state.",
+      "alleged_alignment": "Positive / Service to Others",
+      "caveats": "Different channelers produce different content; distinct from ACIM.",
+      "source_ids": [
+        "src-ch-exp-way-of-mastery",
+        "src-ch-exp-kribbe-jeshua-channelings",
+        "src-ch-exp-gina-lake-jesus-trilogy",
+        "src-ch-exp-christ-letters"
+      ],
+      "entity_id": "ent-ch-exp-jeshua-channeled"
+    },
+    {
+      "id": "bg-ch-tobias-adamus",
+      "name": "Tobias & Adamus Saint-Germain",
+      "aliases": [
+        "Crimson Circle"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Angelic/ascended masters (claimed)",
+      "channelers_or_mediums": [
+        "Geoffrey Hoppe"
+      ],
+      "active_years": "1999–present",
+      "key_works": [
+        "Crimson Circle Archive"
+      ],
+      "core_teachings": "Teaches Merabh meditations and 'Realization' of the Master.",
+      "alleged_alignment": "Positive / Sovereign",
+      "caveats": "Commercial membership; stylistic persona change in 2009.",
+      "source_ids": [
+        "src-ch-crimson-circle"
+      ],
+      "entity_id": "ent-ch-tobias-adamus"
+    },
+    {
+      "id": "bg-ch-white-eagle",
+      "name": "White Eagle",
+      "aliases": [
+        "White Eagle Lodge"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Spirit guide (Native American in appearance)",
+      "channelers_or_mediums": [
+        "Grace Cooke"
+      ],
+      "active_years": "1936–present",
+      "key_works": [
+        "The Quiet Mind",
+        "White Eagle Lodge Teachings"
+      ],
+      "core_teachings": "Spiritual teachings on love, reincarnation and healing.",
+      "alleged_alignment": "Positive",
+      "caveats": "British spiritualist tradition.",
+      "source_ids": [
+        "src-ch-exp-white-eagle-quiet-mind"
+      ],
+      "entity_id": "ent-ch-exp-white-eagle-silver-birch"
+    },
+    {
+      "id": "bg-ch-silver-birch",
+      "name": "Silver Birch",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Spirit guide, Native American in appearance",
+      "channelers_or_mediums": [
+        "Maurice Barbanell"
+      ],
+      "active_years": "1920–1981",
+      "key_works": [
+        "The Teachings of Silver Birch"
+      ],
+      "core_teachings": "Spiritualist teachings on survival, natural law and service.",
+      "alleged_alignment": "Positive",
+      "caveats": "Part of British Spiritualism.",
+      "source_ids": [
+        "src-ch-exp-silver-birch-teachings"
+      ],
+      "entity_id": "ent-ch-exp-white-eagle-silver-birch"
+    },
+    {
+      "id": "bg-ch-patience-worth",
+      "name": "Patience Worth",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Claimed 17th-century English woman spirit",
+      "channelers_or_mediums": [
+        "Pearl Curran (with Emily Hutchings)"
+      ],
+      "active_years": "1913–1937",
+      "key_works": [
+        "The Sorry Tale",
+        "Hope Trueblood"
+      ],
+      "core_teachings": "Poetry and novels via Ouija board and trance.",
+      "alleged_alignment": "Neutral",
+      "caveats": "Psychology case for dissociation; documented by Prince.",
+      "source_ids": [
+        "src-ch-exp-patience-worth-sorry-tale",
+        "src-ch-exp-prince-case-patience-worth"
+      ],
+      "entity_id": "ent-ch-exp-patience-worth"
+    },
+    {
+      "id": "bg-ch-guardian-alliance",
+      "name": "Guardian Alliance",
+      "aliases": [
+        "Emerald Covenant"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Alliance of galactic guardian beings (claimed)",
+      "channelers_or_mediums": [
+        "Dr. Michael Salla (context)",
+        "Various"
+      ],
+      "active_years": "2010s–present",
+      "key_works": [
+        "Emerald Covenant material"
+      ],
+      "core_teachings": "Messages about Earth's protection and a galactic Alliance.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Internet-sourced; diffuse.",
+      "source_ids": [
+        "src-ch-klimo-channeling"
+      ],
+      "entity_id": "ent-ch-exp-guardian-alliance"
+    },
+    {
+      "id": "bg-ch-wingmakers",
+      "name": "WingMakers / Lyricus",
+      "aliases": [
+        "Ancient Arrow Project"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Future humans leaving artifacts (claimed)",
+      "channelers_or_mediums": [
+        "James Mahu"
+      ],
+      "active_years": "1998–present",
+      "key_works": [
+        "Ancient Arrow Project"
+      ],
+      "core_teachings": "Narrative of a hidden site with artifacts and the 'Lyricus Teaching Order'.",
+      "alleged_alignment": "Positive",
+      "caveats": "Fiction/hoax claims exist.",
+      "source_ids": [
+        "src-ch-exp-wingmakers-archive"
+      ],
+      "entity_id": "ent-ch-exp-wingmakers-lyricus"
+    },
+    {
+      "id": "bg-ch-ashtar-command",
+      "name": "Ashtar Command",
+      "aliases": [
+        "Ashtar Galactic Command"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Space fleet commanded by Ashtar Sheran (claimed)",
+      "channelers_or_mediums": [
+        "George Van Tassel",
+        "Tuella"
+      ],
+      "active_years": "1952–present",
+      "key_works": [
+        "I Rode a Flying Saucer",
+        "Project: World Evacuation"
+      ],
+      "core_teachings": "Space fleet monitoring Earth with evacuation narratives.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Claim evolved in the UFO-religion milieu.",
+      "source_ids": [
+        "src-ch-van-tassel-i-rode",
+        "src-ch-tuella-world-evacuation",
+        "src-ml-r3-ashtar-command-crew"
+      ],
+      "entity_id": "ent-ch-ashtar-command"
+    },
+    {
+      "id": "bg-ch-galactic-federation",
+      "name": "Galactic Federation of Light",
+      "aliases": [
+        "GFL"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Alliance of benevolent star civilizations (claimed)",
+      "channelers_or_mediums": [
+        "Sheldan Nidle",
+        "Many"
+      ],
+      "active_years": "1990s–present",
+      "key_works": [
+        "You Are Becoming a Galactic Human",
+        "PAO Updates"
+      ],
+      "core_teachings": "Narrates an imminent first contact and abundance (NESARA).",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Predictions repeatedly unfulfilled.",
+      "source_ids": [
+        "src-ch-nidle-galactic-human",
+        "src-ch-nidle-paoweb"
+      ],
+      "entity_id": "ent-ch-galactic-federation"
+    },
+    {
+      "id": "bg-ch-sananda",
+      "name": "Sananda",
+      "aliases": [
+        "Sananda Kumara"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Ascended identity of Jesus in new-age lore",
+      "channelers_or_mediums": [
+        "Tuella",
+        "Many"
+      ],
+      "active_years": "1970s–present",
+      "key_works": [
+        "Project: World Evacuation"
+      ],
+      "core_teachings": "Space fleet-linked Christ messages.",
+      "alleged_alignment": "Service to Others",
+      "caveats": "Ashtar/Sananda lore.",
+      "source_ids": [
+        "src-ch-tuella-world-evacuation"
+      ],
+      "entity_id": "ent-ch-sananda"
+    },
+    {
+      "id": "bg-ch-hidden-hand",
+      "name": "Hidden Hand Lucifer Group Soul",
+      "aliases": [
+        "Hidden Hand"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Posited as a fallen/rebellious 'Lucifer' group soul (claimed)",
+      "channelers_or_mediums": [
+        "Anonymous"
+      ],
+      "active_years": "2008–2018",
+      "key_works": [
+        "Hidden Hand 2008"
+      ],
+      "core_teachings": "Internet leak-based narrative about hidden manipulators.",
+      "alleged_alignment": "Service to Self (alleged)",
+      "caveats": "Anonymous posts; unverified.",
+      "source_ids": [
+        "src-ml-hidden-hand-2008",
+        "src-ml-exp-wanttoknow-hidden-hand-comp"
+      ],
+      "entity_id": "ent-ml-hidden-hand"
+    },
+    {
+      "id": "bg-ch-eracidni",
+      "name": "Eracidni Murev Te",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Claimed contact (online narrative)",
+      "channelers_or_mediums": [
+        "Anonymous"
+      ],
+      "active_years": "2018",
+      "key_works": [
+        "Eracidni Murev Te 2018"
+      ],
+      "core_teachings": "Internet-origin message.",
+      "alleged_alignment": "Unclear",
+      "caveats": "Unverified.",
+      "source_ids": [
+        "src-ml-eracidni-murev-te-2018"
+      ],
+      "entity_id": "ent-ml-eracidni-murev-te"
+    },
+    {
+      "id": "bg-ch-paul-selig-guides",
+      "name": "The Guides (Paul Selig)",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Non-physical guides",
+      "channelers_or_mediums": [
+        "Paul Selig"
+      ],
+      "active_years": "2010–present",
+      "key_works": [
+        "I Am the Word",
+        "The Mastery of Self"
+      ],
+      "core_teachings": "Teaches that the self is divine and releasing identification with the ego.",
+      "alleged_alignment": "Positive",
+      "caveats": "Trilogy-based.",
+      "source_ids": [
+        "src-ch-paul-selig-guides"
+      ],
+      "entity_id": "ent-ch-the-guides-selig"
+    },
+    {
+      "id": "bg-ch-wendy-kennedy",
+      "name": "9D Pleiadian Collective (Wendy Kennedy)",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "9th-dimensional Pleiadian collective (claimed)",
+      "channelers_or_mediums": [
+        "Wendy Kennedy"
+      ],
+      "active_years": "2000s–present",
+      "key_works": [
+        "Higher Frequencies"
+      ],
+      "core_teachings": "Messages on ascension and self-empowerment.",
+      "alleged_alignment": "Positive",
+      "caveats": "Online-based.",
+      "source_ids": [
+        "src-ch-wendy-kennedy",
+        "src-ch-tuning-in-doc"
+      ],
+      "entity_id": "ent-ch-pleiadians"
+    },
+    {
+      "id": "bg-ch-scranton-arcturian",
+      "name": "9D Arcturian Council (Daniel Scranton)",
+      "aliases": [
+        "Arcturian Council"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "9th-dimensional Arcturian council (claimed)",
+      "channelers_or_mediums": [
+        "Daniel Scranton"
+      ],
+      "active_years": "2010s–present",
+      "key_works": [
+        "Daily transmissions"
+      ],
+      "core_teachings": "Daily messages on creator-hood and ascension.",
+      "alleged_alignment": "Positive",
+      "caveats": "Prolific; commercial.",
+      "source_ids": [
+        "src-ch-daniel-scranton"
+      ],
+      "entity_id": "ent-ch-arcturian-council"
+    },
+    {
+      "id": "bg-ch-lee-harris-z",
+      "name": "The Z's (Lee Harris)",
+      "aliases": [
+        "Zs"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Non-physical beings 'the Z's'",
+      "channelers_or_mediums": [
+        "Lee Harris"
+      ],
+      "active_years": "2000s–present",
+      "key_works": [
+        "Energy Updates"
+      ],
+      "core_teachings": "Monthly updates on cosmic energies.",
+      "alleged_alignment": "Positive",
+      "caveats": "Online updates.",
+      "source_ids": [
+        "src-ch-lee-harris-energy"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-nora-herold",
+      "name": "Pleiadian Collective (Nora Herold)",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Pleiadian collective (claimed)",
+      "channelers_or_mediums": [
+        "Nora Herold"
+      ],
+      "active_years": "2010s–present",
+      "key_works": [
+        "Transmissions"
+      ],
+      "core_teachings": "Guidance on star lineages.",
+      "alleged_alignment": "Positive",
+      "caveats": "Online.",
+      "source_ids": [
+        "src-ch-nora-herold"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-magenta-pixie",
+      "name": "White Winged Collective Consciousness of Nine",
+      "aliases": [
+        "Nine"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Nine collective (claimed)",
+      "channelers_or_mediums": [
+        "Magenta Pixie"
+      ],
+      "active_years": "2010s–present",
+      "key_works": [
+        "Channeled transmissions"
+      ],
+      "core_teachings": "Messages on unity and ascension.",
+      "alleged_alignment": "Positive",
+      "caveats": "Online.",
+      "source_ids": [
+        "src-ch-magenta-pixie"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-sasha-germane",
+      "name": "Sasha & Germane",
+      "aliases": [
+        "Pleiadian Sasha",
+        "Germane"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Pleiadian (Sasha) and Lyran/Germane (claimed)",
+      "channelers_or_mediums": [
+        "Lyssa Royal Holt"
+      ],
+      "active_years": "1980s–present",
+      "key_works": [
+        "Visitors from Within",
+        "Preparing for Contact",
+        "Prism of Lyra"
+      ],
+      "core_teachings": "Describes galactic heritage and ET contact scenarios.",
+      "alleged_alignment": "Positive",
+      "caveats": "Related to Pleiadian contact literature.",
+      "source_ids": [
+        "src-ch-lyssa-royal-contact-books",
+        "src-ch-prism-of-lyra"
+      ],
+      "entity_id": "ent-ch-lyssa-royal-holt"
+    },
+    {
+      "id": "bg-ch-sirian-council",
+      "name": "Sirian High Council",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Sirius (claimed)",
+      "channelers_or_mediums": [
+        "Patricia Cori"
+      ],
+      "active_years": "1990s–present",
+      "key_works": [
+        "The Cosmos of Soul",
+        "Atlantis Rising",
+        "No More Secrets, No More Lies"
+      ],
+      "core_teachings": "Concerns with Atlantis and cosmic mind.",
+      "alleged_alignment": "Positive",
+      "caveats": "Contested.",
+      "source_ids": [
+        "src-ch-exp-cori-cosmos-of-soul",
+        "src-ch-exp-cori-atlantis-rising",
+        "src-ch-exp-cori-no-more-secrets"
+      ],
+      "entity_id": "ent-ch-exp-sirian-high-council"
+    },
+    {
+      "id": "bg-ch-starseed-voice",
+      "name": "Starseed Voice (Ken Carey)",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Angelic/galactic 'Source' consciousness",
+      "channelers_or_mediums": [
+        "Ken Carey"
+      ],
+      "active_years": "1982–1990s",
+      "key_works": [
+        "The Starseed Transmissions",
+        "The Third Millennium"
+      ],
+      "core_teachings": "Message of planetary transformation.",
+      "alleged_alignment": "Positive",
+      "caveats": "Poetic prose.",
+      "source_ids": [
+        "src-ch-starseed-transmissions",
+        "src-ch-exp-carey-third-millennium"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-allies",
+      "name": "Allies of Humanity",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Claimed observers of humanity",
+      "channelers_or_mediums": [
+        "Marshall Vian Summers"
+      ],
+      "active_years": "1990s–present",
+      "key_works": [
+        "Allies of Humanity Briefings",
+        "New Message from God"
+      ],
+      "core_teachings": "Warnings regarding extraterrestrial intervention.",
+      "alleged_alignment": "Warning / Unclear",
+      "caveats": "Fearful framing.",
+      "source_ids": [
+        "src-ch-exp-allies-of-humanity",
+        "src-ch-exp-new-message-from-god"
+      ],
+      "entity_id": "ent-ch-exp-allies-of-humanity"
+    },
+    {
+      "id": "bg-ch-voyagers",
+      "name": "Voyagers / Azurite (Ashayana Deane)",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Claimed star contact",
+      "channelers_or_mediums": [
+        "Ashayana Deane"
+      ],
+      "active_years": "1990s–present",
+      "key_works": [
+        "Voyagers I",
+        "Voyagers II"
+      ],
+      "core_teachings": "Complex cosmology.",
+      "alleged_alignment": "Positive",
+      "caveats": "Highly controversial.",
+      "source_ids": [
+        "src-ch-exp-deane-voyagers-1",
+        "src-ch-exp-deane-voyagers-2"
+      ],
+      "entity_id": "ent-ch-exp-ashayana-deane"
+    },
+    {
+      "id": "bg-ch-telos",
+      "name": "Adama / Telos",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Lemurian city of Telos",
+      "channelers_or_mediums": [
+        "Aurelia Louise Jones"
+      ],
+      "active_years": "1990s",
+      "key_works": [
+        "Telos Trilogy"
+      ],
+      "core_teachings": "Inner-earth.",
+      "alleged_alignment": "Positive",
+      "caveats": "Unverified.",
+      "source_ids": [
+        "src-ch-exp-jones-telos-trilogy"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-helene-smith",
+      "name": "Martian Cycle (Hélène Smith)",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Mars (claimed)",
+      "channelers_or_mediums": [
+        "Hélène Smith"
+      ],
+      "active_years": "1890s",
+      "key_works": [
+        "From India to the Planet Mars"
+      ],
+      "core_teachings": "Martian language.",
+      "alleged_alignment": "Neutral",
+      "caveats": "Flournoy.",
+      "source_ids": [
+        "src-ch-exp-flournoy-helene-smith"
+      ],
+      "entity_id": "ent-ch-exp-helene-smith"
+    },
+    {
+      "id": "bg-ch-sophia-dragon",
+      "name": "Sophia Dragon Tribe",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Keycodes",
+      "channelers_or_mediums": [
+        "Stuart Wilson",
+        "Joanna Prentis"
+      ],
+      "active_years": "2010s",
+      "key_works": [
+        "The Sophia Code"
+      ],
+      "core_teachings": "Keycodes.",
+      "alleged_alignment": "Positive",
+      "caveats": "Unverified.",
+      "source_ids": [
+        "src-ch-sophia-code"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-magdalen",
+      "name": "Mary Magdalen (attributed)",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Attributed",
+      "channelers_or_mediums": [
+        "Tom Kenyon",
+        "Judi Sion"
+      ],
+      "active_years": "2000s",
+      "key_works": [
+        "The Magdalen Manuscript"
+      ],
+      "core_teachings": "Alchemy.",
+      "alleged_alignment": "Positive",
+      "caveats": "Unverified.",
+      "source_ids": [
+        "src-ch-magdalen-manuscript"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-matias",
+      "name": "Matías De Stefano (Rememberer)",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Self-reported memories",
+      "channelers_or_mediums": [
+        "Matías De Stefano"
+      ],
+      "active_years": "2010s",
+      "key_works": [
+        "Ater Tumti"
+      ],
+      "core_teachings": "Memories.",
+      "alleged_alignment": "Positive",
+      "caveats": "Self-reported.",
+      "source_ids": [
+        "src-ch-matias-de-stefano"
+      ],
+      "entity_id": "ent-ch-matias-de-stefano"
+    },
+    {
+      "id": "bg-ch-enoch",
+      "name": "Enoch / Metatron",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Angel",
+      "channelers_or_mediums": [
+        "J.J. Hurtak"
+      ],
+      "active_years": "1973",
+      "key_works": [
+        "The Keys of Enoch"
+      ],
+      "core_teachings": "Gene keys.",
+      "alleged_alignment": "Positive",
+      "caveats": "Controversial.",
+      "source_ids": [
+        "src-ch-keys-of-enoch"
+      ],
+      "entity_id": "ent-ch-enoch-metatron"
+    },
+    {
+      "id": "bg-ch-oahspe",
+      "name": "Oahspe Angels",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Angels",
+      "channelers_or_mediums": [
+        "John Ballou Newbrough"
+      ],
+      "active_years": "1881",
+      "key_works": [
+        "Oahspe"
+      ],
+      "core_teachings": "New Bible.",
+      "alleged_alignment": "Positive",
+      "caveats": "Automatic writing.",
+      "source_ids": [
+        "src-ch-oahspe"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-cwg",
+      "name": "Voice of CWG",
+      "aliases": [
+        "God (CWG)"
+      ],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "God",
+      "channelers_or_mediums": [
+        "Neale Donald Walsch"
+      ],
+      "active_years": "1992–",
+      "key_works": [
+        "Conversations with God"
+      ],
+      "core_teachings": "Dialogue.",
+      "alleged_alignment": "Positive",
+      "caveats": "Claims.",
+      "source_ids": [
+        "src-ch-cwg-trilogy",
+        "src-ch-cwg-followups"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-arten-pursah",
+      "name": "Arten & Pursah",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Ascended",
+      "channelers_or_mediums": [
+        "Gary Renard"
+      ],
+      "active_years": "2000s",
+      "key_works": [
+        "Disappearance of the Universe"
+      ],
+      "core_teachings": "ACIM.",
+      "alleged_alignment": "Positive",
+      "caveats": "Claims.",
+      "source_ids": [
+        "src-ch-disappearance-of-universe"
+      ],
+      "entity_id": null
+    },
+    {
+      "id": "bg-ch-aetherius",
+      "name": "Aetherius / Master Jesus",
+      "aliases": [],
+      "category": "channeled_being",
+      "claimed_origin_or_density": "Cosmic Masters",
+      "channelers_or_mediums": [
+        "George King"
+      ],
+      "active_years": "1954–",
+      "key_works": [
+        "Twelve Blessings",
+        "Nine Freedoms"
+      ],
+      "core_teachings": "Society.",
+      "alleged_alignment": "Positive",
+      "caveats": "Claims.",
+      "source_ids": [
+        "src-ch-twelve-blessings",
+        "src-ch-nine-freedoms",
+        "src-ch-aetherius-society"
+      ],
+      "entity_id": "ent-ch-aetherius-society"
+    }
+  ]
+}

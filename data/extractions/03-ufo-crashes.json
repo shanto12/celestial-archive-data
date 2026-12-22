@@ -1,0 +1,2563 @@
+{
+  "domain_id": "03-ufo-crashes",
+  "entity_dossiers": [
+    {
+      "entity_id": "ent-ufo-roswell-nm",
+      "name": "Roswell / Corona, New Mexico",
+      "entity_type": "location",
+      "aliases": [
+        "Foster Ranch debris field",
+        "Plains of San Agustin",
+        "Roswell Army Air Field (RAAF)"
+      ],
+      "origin_or_realm": "Chaves and Lincoln Counties, New Mexico, USA",
+      "role_and_alleged_intent": "Foundational modern UFO crash-retrieval site where a July 1947 military press release announced a 'captured flying disc' before rapid retraction.",
+      "detailed_profile": "In early July 1947, rancher W. W. 'Mack' Brazel reported metallic sticks, foil, and parchment-like debris on the J. B. Foster ranch northwest of Roswell, prompting Maj. Jesse Marcel of the 509th Bomb Group at Roswell Army Air Field to collect material. On July 8, 1947, public information officer Walter Haut issued a press release claiming RAAF had recovered a 'flying disc,' which Brig. Gen. Roger Ramey reversed hours later by displaying weather-balloon wreckage in Fort Worth, Texas. The incident remained largely obscure until 1980, when Charles Berlitz, William Moore, and Stanton Friedman revived witness testimony suggesting non-terrestrial materials and later claims of recovered bodies near Corona and the Plains of San Agustin. U.S. Air Force reports in 1995 and 1997 concluded the debris matched a classified Project Mogul acoustic balloon train (Flight #4) and attributed body stories to 1950s high-altitude anthropomorphic test dummies. Critics of the Air Force argue witnesses such as Jesse Marcel and Walter Haut described anomalous properties inconsistent with neoprene and balsa, while skeptics such as Karl Pflock and Kal Korff document shifting testimonies and outright fabrications among later secondary witnesses.",
+      "source_ids": [
+        "src-ufo-roswell-incident-berlitz-moore",
+        "src-ufo-roswell-crash-randle-schmitt",
+        "src-ufo-friedman-crash-at-corona",
+        "src-ufo-carey-schmitt-witness-roswell",
+        "src-ufo-usaf-roswell-1995",
+        "src-ufo-usaf-roswell-1997",
+        "src-ufo-pflock-roswell-2001",
+        "src-ufo-korff-roswell-1997"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-project-mogul",
+        "ent-ufo-wright-patterson",
+        "ent-ufo-stanton-friedman",
+        "ent-ufo-majestic-12"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Alien Interview (2008) fictionalized Roswell survivor framing",
+        "04-contact-abduction: Archetypal small-humanoid Grey imagery popularized via post-1980 Roswell lore"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-magenta-italy",
+      "name": "Magenta, Italy (1933 Site)",
+      "entity_type": "location",
+      "aliases": [
+        "Gabinetto RS/33 case",
+        "Lombardy 1933 crash"
+      ],
+      "origin_or_realm": "Magenta, Lombardy, Kingdom of Italy",
+      "role_and_alleged_intent": "Earliest modern state-level crash-retrieval allegation, cited by David Grusch in 2023 as involving Fascist Italy, the Vatican, and the United States.",
+      "detailed_profile": "According to dossiers compiled by Italian sociologist Roberto Pinotti and researcher Alfredo Lissoni beginning in the 1990s, a bell- or cigar-shaped craft allegedly crashed near Magenta, Lombardy, in April 1933. The anonymously mailed 'Fascist Files' claimed Benito Mussolini created a secret unit, Gabinetto RS/33 ('Ricerche Speciali'), reportedly involving Guglielmo Marconi, to store and study the object near Vergiate. The narrative gained global prominence in June 2023 when former U.S. intelligence officer David Grusch stated in media interviews that the U.S. eventually acquired a 1933 Italian craft through a back-channel involving the Vatican and the Office of Strategic Services (OSS) at the end of World War II. Archival historians and skeptics emphasize that the primary Fascist-era telegrams lack verified chain of custody, independent Italian state-archive corroboration, or forensic ink-and-paper authentication.",
+      "source_ids": [
+        "src-ufo-magenta-1933-pinotti",
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-coulthart-in-plain-sight"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-david-grusch",
+        "ent-ufo-roswell-nm"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Nazi bell (Die Glocke) and Axis-era advanced craft folklore",
+        "06-esotericism: Alleged Vatican secret archives holding pre-modern and non-human records"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-area-51-s4",
+      "name": "Area 51 / S-4 (Groom Lake & Papoose Lake)",
+      "entity_type": "location",
+      "aliases": [
+        "Dreamland",
+        "Homey Airport",
+        "Papoose Lake S-4"
+      ],
+      "origin_or_realm": "Nevada Test and Training Range, Lincoln County, Nevada, USA",
+      "role_and_alleged_intent": "Classified U.S. flight-test installation universally verified for Cold War black-budget aircraft and alleged in whistleblower lore to house non-human craft reverse-engineering bays.",
+      "detailed_profile": "Area 51 at Groom Lake is a confirmed, highly classified detachment of Edwards Air Force Base used since the 1950s to develop and test stealth and reconnaissance aircraft including the U-2, A-12 Oxcart, and F-117. Its association with extraterrestrial hardware solidified in 1989 when Bob Lazar claimed he worked at a concealed subterranean facility designated 'S-4' south of Area 51 near Papoose Lake, reverse-engineering nine disc-shaped craft including a 'sports model' powered by Element 115. Subsequent researchers and journalists verified the existence of Area 51 itself via declassified CIA histories, yet found no independent documentary proof of an underground hangar complex at Papoose Lake containing non-human vehicles. AARO's 2024 Historical Record Report concluded that many historical UFO reports in Nevada stemmed from unacknowledged testing of advanced U.S. aerospace prototypes.",
+      "source_ids": [
+        "src-ufo-lazar-dreamland-2019",
+        "src-ufo-aaro-historical-vol1-2024",
+        "src-ufo-cia-foia-collection",
+        "src-ufo-coulthart-in-plain-sight"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-bob-lazar",
+        "ent-ufo-element-115",
+        "ent-ufo-aaro"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Deep Underground Military Bases (DUMBs) and Secret Space Program folklore",
+        "02-remote-viewing: Remote-viewing targets centered on alleged subterranean facilities"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-skinwalker-ranch",
+      "name": "Skinwalker Ranch",
+      "entity_type": "location",
+      "aliases": [
+        "Sherman Ranch",
+        "UFO Ranch",
+        "Uintah Basin anomaly zone"
+      ],
+      "origin_or_realm": "Uintah Basin, Ballard, Utah, USA",
+      "role_and_alleged_intent": "Privately owned research property functioning as the primary field locus linking alleged UAP phenomena, poltergeist-like effects, and the DIA's AAWSAP program.",
+      "detailed_profile": "Located on approximately 512 acres in northeastern Utah, the ranch became famous in the late 1990s after Terry and Gwen Sherman reported cattle mutilations, glowing orbs, cryptid-like creatures, and poltergeist activity before selling the property to aerospace billionaire Robert Bigelow's National Institute for Discovery Science (NIDS). NIDS conducted multi-year instrumentation monitoring between 1996 and 2004, later chronicled by Colm Kelleher and George Knapp in 'Hunt for the Skinwalker' (2005). Observations at the ranch subsequently served as a catalyst for the Defense Intelligence Agency's $22 million AAWSAP contract (2008–2010), whose investigators reported 'hitchhiker effect' phenomena following personnel home. Critics and AARO reviews point out that neither NIDS nor AAWSAP published peer-reviewed, independently reproducible instrumental data demonstrating non-human portals or paranormal entities at the site.",
+      "source_ids": [
+        "src-ufo-kelleher-knapp-skinwalker",
+        "src-ufo-lacatski-skinwalkers-pentagon",
+        "src-ufo-lacatski-inside-covert-2023",
+        "src-ufo-aaro-historical-vol1-2024"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-aawsap",
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-diana-pasulka",
+        "ent-ufo-aaro"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: High-strangeness poltergeist and entity overlap with Chris Bledsoe's case",
+        "06-esotericism: Sacred/liminal geography and ritual portal motifs",
+        "02-remote-viewing: NIDS and Bigelow cross-pollination with former Stargate researchers"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-malmstrom-afb",
+      "name": "Malmstrom Air Force Base",
+      "entity_type": "location",
+      "aliases": [
+        "Echo Flight",
+        "Oscar Flight",
+        "341st Strategic Missile Wing"
+      ],
+      "origin_or_realm": "Cascade County, Montana, USA",
+      "role_and_alleged_intent": "Flagship Cold War case in the 'UFOs and Nukes' thesis alleging aerial anomalies disabled U.S. Minuteman ICBM launch readiness.",
+      "detailed_profile": "In March 1967, Malmstrom Air Force Base experienced two widely cited Minuteman I ICBM shutdown incidents—Echo Flight on March 16, 1967, when all ten missiles dropped off strategic alert, and a second reported outage at Oscar Flight around March 24, 1967. Former missile launch officers Robert Salas and Walter Figel later testified that security guards reported a glowing red-orange oval object hovering above the launch control facility gates just before the missiles went 'No-Go.' Investigative researcher Robert Hastings compiled dozens of corroborating Cold War witness accounts linking UAPs to nuclear silos and weapons storage depots across the United States and former Soviet Union. Official Air Force engineering reports attributed the Echo Flight outage to electromagnetic noise pulses in power cables, and skeptical analysts note that contemporary declassified logs for Oscar Flight do not unambiguously tie the shutdown to an aerial craft; nonetheless, Congress and AARO have received formal briefings on nuclear-site UAP witness testimony.",
+      "source_ids": [
+        "src-ufo-salas-faded-giant",
+        "src-ufo-hastings-ufos-and-nukes",
+        "src-ufo-hastings-website",
+        "src-ufo-aaro-historical-vol1-2024"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-rendlesham-forest",
+        "ent-ufo-aaro",
+        "ent-ufo-luis-elizondo"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Recurring nuclear-disarmament warning theme in contactee and school encounters (Ariel School, Ruwa)",
+        "01-channeling: Confederation warnings about planetary nuclear risk"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-rendlesham-forest",
+      "name": "Rendlesham Forest (RAF Bentwaters / Woodbridge)",
+      "entity_type": "location",
+      "aliases": [
+        "Britain's Roswell",
+        "Bentwaters incident",
+        "East Gate encounter"
+      ],
+      "origin_or_realm": "Suffolk, England, United Kingdom",
+      "role_and_alleged_intent": "Premier NATO nuclear-base UAP case documented by a signed USAF memorandum from Deputy Base Commander Lt. Col. Charles Halt.",
+      "detailed_profile": "Over several nights in late December 1980, U.S. Air Force security personnel stationed at RAF Woodbridge and RAF Bentwaters—twin bases widely understood to house NATO tactical nuclear weapons—reported unexplained lights descending into Rendlesham Forest. On January 13, 1981, Deputy Base Commander Lt. Col. Charles I. Halt submitted an official memorandum titled 'Unexplained Lights' to the UK Ministry of Defence describing a glowing metallic triangular object, broken tree limbs, three ground depressions, elevated background radiation readings, and beams of light directed near the weapons storage area. Later accounts by airman Jim Penniston expanded the narrative to include touching a craft bearing glyphs and allegedly receiving binary code later decoded as coordinates, claims disputed by other witnesses and researchers. Skeptics including Ian Ridpath and Brian Dunning attribute the initial sightings to the Orford Ness lighthouse beam, bright bolide meteors, and misidentified stars, while proponents emphasize Halt's audio tape and multi-witness military corroboration.",
+      "source_ids": [
+        "src-ufo-rendlesham-halt-memo",
+        "src-ufo-warren-left-at-east-gate",
+        "src-ufo-bruni-cant-tell-people",
+        "src-ufo-skeptoid-dunning",
+        "src-ufo-condign-report-uk-mod"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-malmstrom-afb",
+        "ent-ufo-richard-dolan"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Penniston's claimed telepathic/binary download mirroring abductee message motifs",
+        "08-modern-lore: Time-traveling future-human interpretation of the decoded binary text"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-colares-brazil",
+      "name": "Colares, Pará, Brazil",
+      "entity_type": "location",
+      "aliases": [
+        "Operation Prato",
+        "Operação Prato",
+        "Chupa-Chupa flap"
+      ],
+      "origin_or_realm": "Colares Island, Pará, Amazon Basin, Brazil",
+      "role_and_alleged_intent": "Rare state-documented military field investigation of alleged light-beam injuries attributed by residents to nocturnal aerial objects.",
+      "detailed_profile": "Between September and December 1977, residents of Colares Island and neighboring river towns in Pará reported luminous aerial objects firing intense beams of light that allegedly caused puncture marks, burns, anemia-like weakness, and acute panic—dubbed 'chupa-chupa' locally. In response, the Brazilian Air Force launched Operação Prato (Operation Saucer), executing primary field phases from October 20 to November 11 and November 25 to December 5, 1977, under Capt. Uyrangê Hollanda Lima. Declassified Brazilian military files later released under freedom-of-information laws contain hundreds of photographs, sketches, and log entries recording unusual nocturnal lights without issuing a definitive extraterrestrial verdict. In 1997, shortly before his death, Hollanda gave a detailed interview describing structured objects observed by his own team, though skeptical analysts attribute much of the panic to mass psychogenic stress, atmospheric plasma, or undisclosed military surveillance.",
+      "source_ids": [
+        "src-ufo-pratt-ufo-danger-zone",
+        "src-ufo-vallee-confrontations",
+        "src-ufo-aawsap-dirds-38"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-varginha-brazil",
+        "ent-ufo-garry-nolan"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Biological beam effects and apparent physiological sampling",
+        "05-ancient-myth: Regional Amazonian folklore of predatory nocturnal light entities"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-varginha-brazil",
+      "name": "Varginha, Minas Gerais, Brazil",
+      "entity_type": "location",
+      "aliases": [
+        "Brazil's Roswell",
+        "Varginha ET incident",
+        "1996 Minas Gerais case"
+      ],
+      "origin_or_realm": "Varginha, Minas Gerais, Brazil",
+      "role_and_alleged_intent": "Modern international crash-retrieval and live-occupant recovery narrative centered on civilian and hospital witness accounts from January 1996.",
+      "detailed_profile": "On January 20, 1996, three young women in Varginha reported encountering a frightened, crouching bipedal creature with dark oily skin, three cranial ridges, and red eyes near a vacant lot during heavy rain. Brazilian investigators Ubirajara Franco Rodrigues and Vitório Pacaccini—later followed internationally by Roger Leir and filmmaker James Fox—linked the sighting to rumors of an earlier crashed craft, unusual Brazilian Army truck movements, alleged medical custody, and the fatal infection of military police officer Marco Eli Chereze. An official 2010 Brazilian military inquiry concluded the women misidentified a local disabled man known as 'Mudinho' sheltering from rain and confused routine army vehicle maintenance with a covert operation. Notably, original investigator Rodrigues later stepped back from claiming certainty regarding extraterrestrial biology, while Fox's 2022 documentary 'Moment of Contact' renewed global attention by highlighting fresh witness and physician interviews.",
+      "source_ids": [
+        "src-ufo-varginha-leir-2005",
+        "src-ufo-moment-of-contact-2022",
+        "src-ufo-pratt-ufo-danger-zone"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-colares-brazil",
+        "ent-ufo-roswell-nm"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Non-human biological encounters distinct from classic pale Grey iconography"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-shag-harbour",
+      "name": "Shag Harbour, Nova Scotia",
+      "entity_type": "location",
+      "aliases": [
+        "Canada's Roswell",
+        "Shag Harbour 1967 USO"
+      ],
+      "origin_or_realm": "Shelburne County, Nova Scotia, Canada",
+      "role_and_alleged_intent": "Government-logged coastal water impact exemplifying the transmedium/USO recovery dossier within North American archives.",
+      "detailed_profile": "On the night of October 4, 1967, at least eleven civilian witnesses, commercial pilots, and Royal Canadian Mounted Police (RCMP) officers reported a glowing multi-light object descending steeply into the Atlantic Ocean off Shag Harbour. RCMP responders who arrived expecting a downed aircraft observed pale yellow foam and floating light across the harbor, prompting Canadian Coast Guard vessels and Royal Canadian Navy clearance divers to conduct an unsuccessful multi-day underwater search. Official Canadian Department of National Defence and RCMP records preserved the event as an 'unidentified' aerial impact rather than an aircraft accident or flare. Researchers Chris Styles and Don Ledger subsequently alleged the object traveled underwater toward the nearby Shelburne acoustic base, though independent historians caution that the Shelburne underwater-recovery addendum relies on disputed secondary testimony.",
+      "source_ids": [
+        "src-ufo-shag-harbour-dark-object",
+        "src-ufo-gallaudet-beneath-surface",
+        "src-ufo-leslie-kean-ufos"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-transmedium-uso",
+        "ent-ufo-leslie-kean"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Underwater NHI bases and transmedium craft speculations",
+        "02-remote-viewing: Maritime anomaly targets and submarine-corridor speculation"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-project-blue-book",
+      "name": "Project Blue Book",
+      "entity_type": "organization",
+      "aliases": [
+        "Project Sign (predecessor)",
+        "Project Grudge (predecessor)",
+        "ATIC UFO Study"
+      ],
+      "origin_or_realm": "U.S. Air Force, Wright-Patterson AFB, Dayton, Ohio, USA",
+      "role_and_alleged_intent": "Longest-running official public U.S. government UFO investigation (1952–1969), cataloging over twelve thousand reports while concluding no threat existed.",
+      "detailed_profile": "Following Projects Sign (1947–1949) and Grudge (1949–1951), the U.S. Air Force established Project Blue Book in 1952 under Capt. Edward J. Ruppelt to assess whether UFOs posed a national security threat and to analyze sighting data scientifically. Before closing on December 17, 1969 in the wake of the Condon Report, Blue Book archived 12,618 reports—officially classifying 701 as 'unidentified'—and concluded there was no evidence of extraterrestrial visitation or technology beyond contemporary human science. Former astronomical consultant J. Allen Hynek later broke publicly with the program, arguing it functioned largely as a public-relations filter that dismissed complex cases under strained prosaic labels while genuinely sensitive military reports were routed elsewhere. Declassified microfilms are housed at the National Archives (NARA) and mirrored in public FOIA repositories such as The Black Vault.",
+      "source_ids": [
+        "src-ufo-project-blue-book-nara",
+        "src-ufo-project-sign-grudge",
+        "src-ufo-ruppelt-ufo-report-1956",
+        "src-ufo-hynek-ufo-experience",
+        "src-ufo-condon-report-1968",
+        "src-ufo-black-vault-archive"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-wright-patterson",
+        "ent-ufo-j-allen-hynek",
+        "ent-ufo-robertson-panel",
+        "ent-ufo-condon-committee"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Archetypal template for claims of dual public-vs-classified tracking programs"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-robertson-panel",
+      "name": "Robertson Panel",
+      "entity_type": "organization",
+      "aliases": [
+        "CIA Scientific Advisory Panel on Unidentified Flying Objects",
+        "Durant Report"
+      ],
+      "origin_or_realm": "Central Intelligence Agency (OSI), Washington, D.C., USA",
+      "role_and_alleged_intent": "1953 CIA-convened physics panel recommending public debunking and training programs to prevent UFO reports from overloading Cold War air-defense channels.",
+      "detailed_profile": "Convened from January 14 to 17, 1953 by the CIA's Office of Scientific Intelligence following the July 1952 Washington, D.C. radar-visual sightings, the panel was chaired by Caltech physicist Howard P. Robertson and included Nobel laureate Luis Alvarez, Samuel Goudsmit, Lloyd Berkner, and Thornton Page. Reviewing selected military films and case summaries, the panel concluded UFOs presented no direct physical threat to national security. However, warning that enemy psychological warfare or mass hysteria could exploit the subject to clog air-defense reporting networks, the panel recommended an educational 'training and debunking' effort—including cooperation with mass media and monitoring civilian groups like NICAP—to strip UFOs of their 'aura of mystery.' Historians debate whether the recommendations reflected pragmatic Cold War communications hygiene or cemented a decades-long institutional stigma that deterred scientific and military reporting.",
+      "source_ids": [
+        "src-ufo-robertson-panel-1953",
+        "src-ufo-cia-foia-collection",
+        "src-ufo-dolan-national-security-v1",
+        "src-ufo-swords-powell-ufos-gov"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-project-blue-book",
+        "ent-ufo-richard-dolan",
+        "ent-ufo-nicap"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Institutional perception-management theories and modern stigma analysis"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-aawsap",
+      "name": "AAWSAP / BAASS",
+      "entity_type": "organization",
+      "aliases": [
+        "Advanced Aerospace Weapon System Applications Program",
+        "Bigelow Aerospace Advanced Space Studies",
+        "KONA BLUE origin team"
+      ],
+      "origin_or_realm": "Defense Intelligence Agency (DIA) contract with BAASS, Las Vegas, Nevada & Washington, D.C.",
+      "role_and_alleged_intent": "Classified $22 million DIA program (2008–2010) producing 38 speculative aerospace physics papers (DIRDs) and investigating high-strangeness phenomena at Skinwalker Ranch.",
+      "detailed_profile": "Initiated in 2008 through earmark support championed by Senate Majority Leader Harry Reid alongside Senators Daniel Inouye and Ted Stevens, AAWSAP was managed inside DIA by Dr. James Lacatski and contracted solely to Robert Bigelow's BAASS. The program built a large warehouse database of military and civilian UAP reports, deployed field teams to Skinwalker Ranch, and commissioned 38 Defense Intelligence Reference Documents (DIRDs) covering topics such as traversable wormholes, warp drives, negative energy, and metamaterials. After funding lapsed in 2010, officials briefly proposed transferring its portfolio into a prospective Department of Homeland Security Special Access Program dubbed 'KONA BLUE,' which was never executed and was later declassified by AARO in 2024 as evidence of internal advocacy rather than proof of recovered alien hardware. AAWSAP's broader legacy directly intersected with the Pentagon's smaller AATIP office and fueled both the 2017 New York Times exposé and skeptical pushback regarding conflict of interest and unverified paranormal claims.",
+      "source_ids": [
+        "src-ufo-lacatski-skinwalkers-pentagon",
+        "src-ufo-lacatski-inside-covert-2023",
+        "src-ufo-aawsap-dirds-38",
+        "src-ufo-aawsap-kona-blue",
+        "src-ufo-aaro-historical-vol1-2024",
+        "src-ufo-nyt-2017-aatip"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-skinwalker-ranch",
+        "ent-ufo-aatip",
+        "ent-ufo-hal-puthoff",
+        "ent-ufo-aaro",
+        "ent-ufo-luis-elizondo"
+      ],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Direct personnel overlap (Hal Puthoff, Eric Davis, Colm Kelleher) with Stargate/SAIC lineages",
+        "04-contact-abduction: Investigation of 'hitchhiker effect' overlapping contactee family clusters"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-aaro",
+      "name": "AARO (All-domain Anomaly Resolution Office)",
+      "entity_type": "organization",
+      "aliases": [
+        "AOIMSG (predecessor)",
+        "DoD UAP Resolution Office"
+      ],
+      "origin_or_realm": "Office of the Secretary of Defense, Pentagon, Arlington, Virginia, USA",
+      "role_and_alleged_intent": "Congressionally mandated DoD office tasked with investigating UAP reports across air, sea, space, and transmedium domains and auditing historical USG records.",
+      "detailed_profile": "Established by the Pentagon in July 2022 under inaugural director Dr. Sean Kirkpatrick (later succeeded by Dr. Jon Kosloski), AARO replaced the earlier UAPTF and AOIMSG to standardize military UAP reporting and sensor triage. On March 8, 2024, AARO released Volume I of its congressionally mandated 'Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena (UAP),' concluding it found no empirical evidence that any USG investigation, academic study, or official review had verified extraterrestrial technology or hidden reverse-engineering programs. The report attributed recurring crash-retrieval allegations to circular reporting among a small network of interconnected insiders, misidentified classified aerospace programs, and unexecuted proposals like KONA BLUE. Whistleblower advocates and several members of Congress criticized AARO's reliance on existing Title 10 clearances, alleged omissions regarding witness interviews, and multi-year delays in issuing the anticipated Volume II.",
+      "source_ids": [
+        "src-ufo-aaro-historical-vol1-2024",
+        "src-ufo-aawsap-kona-blue",
+        "src-ufo-house-hearing-2023",
+        "src-ufo-house-hearing-2024",
+        "src-ufo-uapda-schumer-rounds"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-uaptf",
+        "ent-ufo-aawsap",
+        "ent-ufo-david-grusch",
+        "ent-ufo-luis-elizondo",
+        "ent-ufo-immaculate-constellation"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Modern institutional focal point in the debate between skepticism and alleged USAP concealment"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-majestic-12",
+      "name": "Majestic 12 (MJ-12)",
+      "entity_type": "organization",
+      "aliases": [
+        "MJ-12",
+        "Majic 12",
+        "Operation Majestic-12"
+      ],
+      "origin_or_realm": "Alleged 1947 U.S. secret committee (contested leaked documents)",
+      "role_and_alleged_intent": "Central disputed lore element alleging President Harry S. Truman chartered a twelve-member committee to manage recovered alien craft and public secrecy.",
+      "detailed_profile": "In late 1984, film producer Jaime Shandera received an anonymous roll of 35mm film depicting an alleged 1952 Eisenhower Briefing Document (EBD) describing 'Operation Majestic-12,' a secret twelve-person group allegedly created by President Truman in September 1947 after Roswell. Proponents including Stanton Friedman argued the archival context and some historical references appeared authentic, while subsequent document batches (such as the Special Operations Manual SOM1-01) expanded the mythology across 1990s ufology. In 1988, after checking with the Air Force Office of Special Investigations, the FBI marked the submitted MJ-12 memorandum 'BOGUS' and closed its inquiry. Independent archival researchers—citing anachronistic formatting, forged Truman signatures copied from unrelated letters, and links to William Moore and Air Force OSI counterintelligence figure Richard Doty—widely treat the MJ-12 corpus as a hoax, disinformation operation, or mixed forgery.",
+      "source_ids": [
+        "src-ufo-fbi-majestic-12",
+        "src-ufo-friedman-top-secret-majic",
+        "src-ufo-vallee-revelations",
+        "src-ufo-pflock-roswell-2001",
+        "src-ufo-aaro-historical-vol1-2024"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-roswell-nm",
+        "ent-ufo-stanton-friedman",
+        "ent-ufo-jacques-vallee"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Prototype for Shadow Government / Breakaway cabal conspiracy literature",
+        "04-contact-abduction: Paul Bennewitz / Richard Doty psychological-operations overlap"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-immaculate-constellation",
+      "name": "Immaculate Constellation (ImCon)",
+      "entity_type": "organization",
+      "aliases": [
+        "ImCon",
+        "Alleged UAP Imagery USAP"
+      ],
+      "origin_or_realm": "Alleged Executive Branch Unacknowledged Special Access Program (USA)",
+      "role_and_alleged_intent": "Purported parent program allegedly consolidating high-resolution military UAP imagery and intelligence outside routine congressional oversight.",
+      "detailed_profile": "Immaculate Constellation entered the public record ahead of and during the November 13, 2024 House Oversight joint subcommittee hearing, when journalist Michael Shellenberger submitted an unclassified whistleblower report naming it as an unacknowledged special access program established in 2017 to centralize imagery and reports of anomalous craft. The Pentagon promptly denied having any record of a past or present Special Access Program with that name. In 2025, former national security metadata analyst Matthew Brown publicly identified himself on the 'Weaponized' podcast as the author of the report, describing accidentally encountering archived files referencing metallic spheres, black triangles, and alleged Russian-tracked anomalies. No independently verified declassified intelligence files or formal congressional confirmations have corroborated Brown's claims regarding ImCon's existence or operational scope.",
+      "source_ids": [
+        "src-ufo-immaculate-constellation-brown",
+        "src-ufo-house-hearing-2024",
+        "src-ufo-weaponized-podcast",
+        "src-ufo-age-of-disclosure-2025"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-aaro",
+        "ent-ufo-luis-elizondo",
+        "ent-ufo-david-grusch"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Continuity from MJ-12 and Wilson-Davis claims into 2024–2025 congressional filings"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-galileo-project",
+      "name": "The Galileo Project",
+      "entity_type": "organization",
+      "aliases": [
+        "Harvard Galileo Project",
+        "Galileo UAP Observatory Network"
+      ],
+      "origin_or_realm": "Harvard University, Cambridge, Massachusetts, USA",
+      "role_and_alleged_intent": "Open-data academic initiative seeking physical, reproducible technosignatures and calibrated UAP sensor data independent of classified military holdings.",
+      "detailed_profile": "Founded in 2021 by Harvard astrophysicist Avi Loeb following public interest in interstellar object 1I/'Oumuamua and the 2021 ODNI UAP report, the Galileo Project develops standardized multi-sensor ground observatories combining optical, infrared, acoustic, and radio-frequency arrays. Its mission explicitly bypasses anecdotal testimony and classified government secrecy in favor of peer-reviewed, open-source astronomical methodology capable of classifying aerial objects quantitatively. In parallel, Loeb led a 2023 Pacific Ocean expedition recovering microscopic spherules attributed to meteor CNEOS 2014-01-08, sparking vigorous peer-reviewed debate with planetary scientists and geochemists who argued the spherules could reflect terrestrial industrial coal ash or ordinary meteoritic ablation. As a scientific counterweight to both unverified disclosure lore and institutional silence, the project mirrors France's GEIPAN and civilian efforts like SCU in advocating transparent instrumentation.",
+      "source_ids": [
+        "src-ufo-galileo-project-harvard",
+        "src-ufo-galileo-jai-2023",
+        "src-ufo-nasa-uap-study-2023",
+        "src-ufo-geipan-cnes"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-avi-loeb",
+        "ent-ufo-geipan",
+        "ent-ufo-scu"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Debate between open academic technosignature science and insider whistleblower epistemologies"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-jacques-vallee",
+      "name": "Jacques Vallée",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Jacques F. Vallée",
+        "Dr. Jacques Vallée"
+      ],
+      "origin_or_realm": "France / United States (computer scientist, astrophysicist, venture capitalist)",
+      "role_and_alleged_intent": "Foundational theorist who reframed UFOs away from simple extraterrestrial spacecraft toward an interdimensional 'Control System' spanning folklore and modern encounters.",
+      "detailed_profile": "Trained in astrophysics in France and computer science at Northwestern University—where he contributed to early ARPANET-era network software—Jacques Vallée began collaborating closely with J. Allen Hynek in the 1960s. In landmark books including 'Passport to Magonia' (1969), 'The Invisible College' (1975), 'Dimensions' (1988), and 'Revelations' (1991), he documented structural parallels between modern UFO occupants, medieval fairy lore, and religious apparitions, proposing that an unknown intelligence operates a long-term psychological 'control system' rather than conducting simple interstellar visits. His multi-volume 'Forbidden Science' journals (1992–2025) chronicle decades of informal scientific networks, corporate/government inquiries, and warnings about human disinformation operations inside ufology. Vallée co-authored a 2022 peer-reviewed forensics paper with Garry Nolan on isotopic analysis of anomalous metals, yet also drew heavy 2023 criticism over his co-authored book 'Trinity: The Best-Kept Secret' (2021) when investigators flagged witness inconsistencies and a disputed metal bracket.",
+      "source_ids": [
+        "src-ufo-vallee-passport-magonia",
+        "src-ufo-vallee-invisible-college",
+        "src-ufo-vallee-dimensions",
+        "src-ufo-vallee-confrontations",
+        "src-ufo-vallee-revelations",
+        "src-ufo-vallee-forbidden-science",
+        "src-ufo-nolan-vallee-materials-2022",
+        "src-ufo-trinity-vallee-harris"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-ultraterrestrial-hypothesis",
+        "ent-ufo-j-allen-hynek",
+        "ent-ufo-garry-nolan",
+        "ent-ufo-diana-pasulka",
+        "ent-ufo-hal-puthoff"
+      ],
+      "cross_domain_parallels": [
+        "05-ancient-myth: Direct mapping of fairies, jinn, and sky beings onto modern UAP morphology",
+        "06-esotericism: Hermetic and Rosicrucian 'Invisible College' network metaphors",
+        "04-contact-abduction: Trickster, absurd, and symbolic elements in close encounters"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-david-grusch",
+      "name": "David Grusch",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "David Charles Grusch",
+        "Maj. David Grusch (Ret.)"
+      ],
+      "origin_or_realm": "United States (former USAF officer, NGA & NRO representative to UAPTF)",
+      "role_and_alleged_intent": "Primary modern intelligence-community whistleblower alleging multi-decade secret U.S. crash-retrieval programs and non-human biologics under oath.",
+      "detailed_profile": "A decorated Afghanistan combat veteran and former National Geospatial-Intelligence Agency / National Reconnaissance Office official who served as the NRO's liaison to the Pentagon's UAP Task Force, David Grusch filed an Intelligence Community Inspector General (ICIG) whistleblower complaint alleging unlawful withholding of UAP-related information from Congress. In June 2023 interviews with 'The Debrief' and NewsNation, and under oath before the House Oversight Subcommittee on July 26, 2023, Grusch stated that interviewees over four years told him the U.S. operates multi-decade crash-retrieval and reverse-engineering programs involving craft of non-human origin and 'non-human biologics,' while emphasizing his allegations were largely based on witness testimony rather than firsthand inspection of hardware. Asked about non-extraterrestrial frameworks, he invoked theoretical physics' 'holographic principle' to explain how higher-dimensional entities might project into lower-dimensional space. Grusch's disclosures catalyzed the bipartisan Schumer-Rounds UAP Disclosure Act, though AARO's March 2024 Volume I report rejected his core claims and critics note he has not publicly released verifiable physical evidence.",
+      "source_ids": [
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-house-hearing-2023",
+        "src-ufo-uapda-schumer-rounds",
+        "src-ufo-aaro-historical-vol1-2024",
+        "src-ufo-karl-nell-salt-2024",
+        "src-ufo-age-of-disclosure-2025"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-uaptf",
+        "ent-ufo-aaro",
+        "ent-ufo-magenta-italy",
+        "ent-ufo-ultraterrestrial-hypothesis"
+      ],
+      "cross_domain_parallels": [
+        "01-channeling: Higher-dimensional projection metaphors echoing density-transition frameworks",
+        "08-modern-lore: Catalyst for 2023–2026 mainstream disclosure media wave"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-luis-elizondo",
+      "name": "Luis Elizondo",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Lue Elizondo",
+        "Former AATIP Director"
+      ],
+      "origin_or_realm": "United States (former U.S. Army Counterintelligence / OUSDI official)",
+      "role_and_alleged_intent": "Key Pentagon insider who resigned in 2017 to push UAP national-security reporting into Congress and mainstream journalism.",
+      "detailed_profile": "Luis Elizondo spent decades in U.S. military counterintelligence and the Office of the Under Secretary of Defense for Intelligence before resigning in October 2017 to protest what he characterized as excessive secrecy and resistance to investigating anomalous aerial threats. His public emergence alongside the December 2017 'New York Times' exposé helped bring the Navy videos (FLIR1, Gimbal, GoFast) into official DoD acknowledgment in 2020 and led to the creation of UAPTF and AARO. In his 2024 memoir 'Imminent' and November 13, 2024 House Oversight testimony, Elizondo asserted that non-human intelligence has interacted with humanity for decades, endorsed claims of legacy crash-retrieval programs, and referenced remote-viewing experience. Official Pentagon spokespersons repeatedly contested the exact scope of his AATIP leadership title, and skeptical researchers including Mick West and Steven Greenstreet challenged both his sensor interpretations and past misidentified public photographs.",
+      "source_ids": [
+        "src-ufo-nyt-2017-aatip",
+        "src-ufo-elizondo-imminent-2024",
+        "src-ufo-house-hearing-2024",
+        "src-ufo-dod-navy-videos-2020",
+        "src-ufo-metabunk-mick-west",
+        "src-ufo-age-of-disclosure-2025"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-aatip",
+        "ent-ufo-uaptf",
+        "ent-ufo-aaro",
+        "ent-ufo-leslie-kean",
+        "ent-ufo-mick-west"
+      ],
+      "cross_domain_parallels": [
+        "02-remote-viewing: Elizondo's reported background and public discussion of Stargate-era remote viewing",
+        "04-contact-abduction: Assertions of domestic 'orb' phenomena inside his own residence"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-bob-lazar",
+      "name": "Bob Lazar",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Robert Scott Lazar",
+        "Dennis (pseudonym)"
+      ],
+      "origin_or_realm": "United States (technician, entrepreneur, 1989 S-4 whistleblower claimant)",
+      "role_and_alleged_intent": "Most polarizing crash-retrieval claimant, introducing Area 51/S-4, Element 115 gravity-wave propulsion, and the 'sports model' saucer into global lore.",
+      "detailed_profile": "In May 1989, initially appearing in silhouette under the pseudonym 'Dennis' with Las Vegas reporter George Knapp, Bob Lazar claimed he had been hired as a physicist at a secret underground site called S-4 near Area 51 to reverse-engineer extraterrestrial propulsion systems. Lazar described nine disc-shaped craft, focusing on a seamless 'sports model' powered by a stable isotope of un-synthesized Element 115 (later synthesized briefly as unstable moscovium in 2003) that allegedly generated gravity waves. Proponents cite his verified brief contractor work at Los Alamos National Laboratory, reported knowledge of hand-geometry scanners, and a 1989 desert sighting excursion. However, investigators—including pro-Roswell physicist Stanton Friedman—found no enrollment or graduation records for Lazar's claimed Master's degrees from MIT or Caltech, documenting instead coursework at Pierce College and prior legal troubles; Lazar maintained intelligence agencies erased his records. Lazar later revisited his account in the 2019 autobiography 'Dreamland' and remains a touchstone for modern reverse-engineering debates.",
+      "source_ids": [
+        "src-ufo-lazar-dreamland-2019",
+        "src-ufo-coulthart-in-plain-sight",
+        "src-ufo-weaponized-podcast",
+        "src-ufo-aaro-historical-vol1-2024"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-area-51-s4",
+        "ent-ufo-element-115",
+        "ent-ufo-stanton-friedman"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Archetypal template for gravity-propulsion and erased-identity insider narratives"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-richard-dolan",
+      "name": "Richard M. Dolan",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Richard Dolan",
+        "Intelligent Disclosure"
+      ],
+      "origin_or_realm": "United States (historian, author, publisher)",
+      "role_and_alleged_intent": "Leading historian of post-WWII UFO secrecy who formalized the 'Breakaway Civilization' framework connecting black-budget tech to institutional opacity.",
+      "detailed_profile": "Trained in history at Alfred University and the University of Rochester (where he was a Rhodes Scholar finalist studying Cold War strategy), Richard Dolan authored the influential multi-volume series 'UFOs and the National Security State' (2000/2002 and 2009). Drawing heavily on declassified CIA, FBI, and USAF records alongside military witness accounts, Dolan argued that national security institutions engaged in systematic secrecy from the 1940s onward—less as a single monolithic conspiracy than as an evolving web of compartmentalized bureaucracies and private defense contractors. Building on concepts from 'A.D. After Disclosure' (2012, co-authored with Bryce Zabel), he popularized the 'Breakaway Civilization' hypothesis: that decades of classified aerospace funding and possible non-human technology study could produce a technologically divergent elite operating parallel to public society. Critics contend the breakaway model extrapolates far beyond verifiable budgetary records and grants undue weight to contested insider narratives.",
+      "source_ids": [
+        "src-ufo-dolan-national-security-v1",
+        "src-ufo-dolan-national-security-v2",
+        "src-ufo-dolan-ad-after-disclosure",
+        "src-ufo-dolan-youtube"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-robertson-panel",
+        "ent-ufo-project-blue-book",
+        "ent-ufo-majestic-12"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Direct conceptual bridge to Secret Space Program (SSP) and hidden-elite lore",
+        "06-esotericism: Parallel to historic secret-society bifurcation motifs"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-diana-pasulka",
+      "name": "Diana Walsh Pasulka",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Diana Pasulka",
+        "D. W. Pasulka"
+      ],
+      "origin_or_realm": "University of North Carolina Wilmington, USA (professor of religious studies)",
+      "role_and_alleged_intent": "Religious-studies scholar documenting the emergence of a technologically inflected modern 'UFO religion' among scientists and aerospace insiders.",
+      "detailed_profile": "A historian of Catholicism and professor of religious studies at UNC Wilmington, Diana Walsh Pasulka originally studied archival miracle accounts, purgatory, and Marian apparitions before discovering striking parallels with contemporary UAP encounters. In 'American Cosmic' (2019) and 'Encounters' (2023), she chronicled fieldwork alongside pseudonymous aerospace scientists and inventors—most famously 'Tyler D.' (widely speculated online to be NASA-linked researcher Timothy Taylor) and 'James' (linked in public interviews to Garry Nolan)—framing their network as an informal modern 'Invisible College.' Pasulka examines how crash-site visits, alleged 'downloaded' technical inspirations, and religious belief systems co-evolve inside Silicon Valley and defense ecosystems without endorsing literal extraterrestrial certainty. Reviewers praise her ethnographic insight into belief formation, while skeptics caution against blurring scholarly observation with insider mythology during blindfolded desert site visits.",
+      "source_ids": [
+        "src-ufo-pasulka-american-cosmic",
+        "src-ufo-pasulka-encounters-2023",
+        "src-ufo-vallee-invisible-college",
+        "src-ufo-sol-foundation-symposium"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-garry-nolan",
+        "ent-ufo-skinwalker-ranch",
+        "ent-ufo-sol-foundation"
+      ],
+      "cross_domain_parallels": [
+        "06-esotericism: Catholic mysticism, Marian apparitions, and angelology compared to UAP encounters",
+        "01-channeling: 'Protocol' and intuitive scientific 'downloads' compared to trance channeling",
+        "04-contact-abduction: Chris Bledsoe case intersection"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-garry-nolan",
+      "name": "Garry P. Nolan",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Dr. Garry Nolan",
+        "Stanford Immunologist / Sol Co-founder"
+      ],
+      "origin_or_realm": "Stanford University School of Medicine, California, USA",
+      "role_and_alleged_intent": "Biomedical researcher analyzing alleged physiological effects in UAP experiencers, isotopic ratios in unusual metals, and co-founding The Sol Foundation.",
+      "detailed_profile": "A Stanford University professor of pathology and prolific biotech inventor, Garry Nolan entered public UAP research initially by DNA-sequencing the diminutive Atacama skeleton—concluding in peer-reviewed work that it was a human fetus with rare bone mutations rather than an alien. Subsequently consulted by intelligence-community personnel and CIA-linked researchers, Nolan investigated reported neurological injuries and basal-ganglia (caudate-putamen) density patterns among pilots and experiencers, describing the region as potentially correlated with intuition or susceptibility to anomalous stimuli. Alongside Jacques Vallée, he co-authored a 2022 paper in 'Progress in Aerospace Sciences' establishing forensic isotopic-analysis protocols for putative anomalous materials, and in 2023 co-founded The Sol Foundation to promote academic UAP policy research. Nolan publicly states he considers non-human intelligence '100 percent' likely to have visited Earth, a stance skeptics argue runs ahead of the still-unverified, peer-reviewed physical evidence.",
+      "source_ids": [
+        "src-ufo-nolan-vallee-materials-2022",
+        "src-ufo-sol-foundation-symposium",
+        "src-ufo-pasulka-american-cosmic",
+        "src-ufo-age-of-disclosure-2025"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-diana-pasulka",
+        "ent-ufo-sol-foundation",
+        "ent-ufo-colares-brazil"
+      ],
+      "cross_domain_parallels": [
+        "04-contact-abduction: Neuroimaging parallels across abductee and high-strangeness experiencer cohorts",
+        "02-remote-viewing: Proposed caudate-putamen anatomical correlates of psi/intuitive performance"
+      ]
+    },
+    {
+      "entity_id": "ent-ufo-mick-west",
+      "name": "Mick West",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Metabunk founder",
+        "Escaping the Rabbit Hole author"
+      ],
+      "origin_or_realm": "United Kingdom / United States (former video game programmer, science writer)",
+      "role_and_alleged_intent": "Most prominent modern technical skeptic providing open-source 3D reconstructions and optical-artifact hypotheses for Navy UAP videos.",
+      "detailed_profile": "A former co-founder of video game studio Neversoft and founder of the forensic debunking forum Metabunk, Mick West rose to prominence after the 2017–2020 releases of the U.S. Navy FLIR1, Gimbal, and GoFast videos. Applying trigonometry, camera-gimbal mechanics, parallax calculations, and open-source simulation tools (Sitrec), West argued that 'GoFast' moves near wind speed and appears fast due to parallax, 'Gimbal' rotates optically due to an infrared camera derotation mechanism tracking a distant jet glare, and 'FLIR1' represents loss of tracking lock on a receding aircraft. His analyses—detailed in 'Escaping the Rabbit Hole' (2018) and cited in mainstream journalism and NASA/AARO discussions—provide testable prosaic baselines for high-profile military cases. Critics including Navy pilot Ryan Graves, Commander David Fravor, and researchers at SCU counter that West downplays multi-sensor radar correlations and firsthand eyewitness kinematics absent from short public video clips.",
+      "source_ids": [
+        "src-ufo-metabunk-mick-west",
+        "src-ufo-dod-navy-videos-2020",
+        "src-ufo-nimitz-scu-report-2019",
+        "src-ufo-nasa-uap-study-2023"
+      ],
+      "related_entity_ids": [
+        "ent-ufo-luis-elizondo",
+        "ent-ufo-philip-klass",
+        "ent-ufo-scu"
+      ],
+      "cross_domain_parallels": [
+        "08-modern-lore: Epistemic skepticism contrasting witness memory and sensor artifacts against online myth-building"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ufo-001",
+      "core_question": "other-civilizations",
+      "topic_cluster": "roswell-1947-retrieval",
+      "claim_title": "Roswell 1947 Press Release Announced Captured Disc",
+      "claim_text": "On July 8, 1947, Roswell Army Air Field public information officer Walter Haut issued a press release stating the 509th Bomb Group had recovered a 'flying disc' from a nearby ranch. Later investigators including Berlitz, Moore, Friedman, Randle, and Schmitt argue Maj. Jesse Marcel Sr. and numerous witnesses described unusually lightweight, resilient foil and beam debris inconsistent with ordinary weather balloons. Subsequent compilations such as Haut's contested 2002 sealed affidavit expanded the narrative to assert intact craft and non-human bodies, though critics dispute late-life hearsay additions.",
+      "source_ids": [
+        "src-ufo-roswell-incident-berlitz-moore",
+        "src-ufo-roswell-crash-randle-schmitt",
+        "src-ufo-friedman-crash-at-corona",
+        "src-ufo-carey-schmitt-witness-roswell"
+      ],
+      "entity_ids": [
+        "ent-ufo-roswell-nm",
+        "ent-ufo-stanton-friedman"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Berlitz & Moore (1980), Ch. 1–4; Carey & Schmitt (2007), Walter Haut 2002 affidavit",
+      "agrees_with_hints": [
+        "clm-ufo-011",
+        "clm-ufo-020"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-002"
+      ]
+    },
+    {
+      "id": "clm-ufo-002",
+      "core_question": "civilization-management",
+      "topic_cluster": "roswell-1947-retrieval",
+      "claim_title": "USAF Attributes Roswell Debris to Project Mogul",
+      "claim_text": "Two U.S. Air Force reports issued in 1995 and 1997 concluded that no extraterrestrial craft crashed near Roswell in July 1947. The 1995 report identified the Foster Ranch debris as consistent with NYU/Air Force Project Mogul Flight #4, a classified acoustic balloon train designed to detect Soviet nuclear tests using neoprene balloons, balsa sticks, and radar-target tape. The 1997 follow-up attributed later reports of small non-human bodies to Cold War high-altitude anthropomorphic test dummies and parachute accidents from the 1950s misremembered alongside 1947 events.",
+      "source_ids": [
+        "src-ufo-usaf-roswell-1995",
+        "src-ufo-usaf-roswell-1997",
+        "src-ufo-pflock-roswell-2001",
+        "src-ufo-korff-roswell-1997"
+      ],
+      "entity_ids": [
+        "ent-ufo-roswell-nm",
+        "ent-ufo-project-mogul"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "USAF, The Roswell Report: Fact Versus Fiction (1995); Case Closed (1997)",
+      "agrees_with_hints": [
+        "clm-ufo-019"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-001",
+        "clm-ufo-020"
+      ]
+    },
+    {
+      "id": "clm-ufo-003",
+      "core_question": "human-history",
+      "topic_cluster": "magenta-1933-rs33",
+      "claim_title": "Magenta 1933 Fascist RS/33 Retrieval Allegation",
+      "claim_text": "Italian researchers Roberto Pinotti and Alfredo Lissoni present anonymously mailed 'Fascist Files' alleging a bell- or cigar-shaped craft crashed near Magenta, Lombardy, in April 1933, prompting Benito Mussolini to establish the secret Gabinetto RS/33. In 2023, whistleblower David Grusch publicly corroborated hearing that a 1933 Italian craft was later transferred to the United States via Vatican and OSS channels near the end of World War II. Critics note the documents lack authenticated provenance in verified Italian state archives.",
+      "source_ids": [
+        "src-ufo-magenta-1933-pinotti",
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-coulthart-in-plain-sight"
+      ],
+      "entity_ids": [
+        "ent-ufo-magenta-italy",
+        "ent-ufo-david-grusch"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Pinotti & Lissoni Italian Fascist Files (1996–2023); Grusch NewsNation interview (June 2023)",
+      "agrees_with_hints": [
+        "clm-ufo-020"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-004",
+      "core_question": "other-civilizations",
+      "topic_cluster": "trinity-1945-crash",
+      "claim_title": "Trinity 1945 Crash Narrative Near Atomic Site",
+      "claim_text": "In 'Trinity: The Best-Kept Secret' (2021), Jacques Vallée and Paola Harris report interviews with Jose Padilla and Remigio Baca describing an August 1945 crash of an avocado-shaped object near San Antonio, New Mexico, roughly a month after the Trinity nuclear test. The witnesses claimed they observed small non-human occupants and retrieved a metallic bracket before military teams cordoned the site. Proponents cite the timing as evidence of non-human monitoring of early nuclear detonations.",
+      "source_ids": [
+        "src-ufo-trinity-vallee-harris",
+        "src-ufo-vallee-forbidden-science"
+      ],
+      "entity_ids": [
+        "ent-ufo-jacques-vallee"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Vallée & Harris, Trinity: The Best-Kept Secret (2021)",
+      "agrees_with_hints": [
+        "clm-ufo-028"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-005"
+      ]
+    },
+    {
+      "id": "clm-ufo-005",
+      "core_question": "human-history",
+      "topic_cluster": "trinity-1945-crash",
+      "claim_title": "Archival Critique Disputes Trinity 1945 Witness Account",
+      "claim_text": "In May 2023, investigative journalist Douglas Dean Johnson published a multi-part archival review concluding the 1945 Trinity UFO crash story contains severe biographical, chronological, and documentary contradictions in Padilla's and Baca's prior statements. Independent analysts further identified the metallic bracket showcased as alleged crash hardware as a common mid-century terrestrial windmill mounting part. These critiques prompted substantial skepticism even among researchers sympathetic to broader UAP investigation.",
+      "source_ids": [
+        "src-ufo-trinity-vallee-harris",
+        "src-ufo-basterfield-blog",
+        "src-ufo-randle-blog"
+      ],
+      "entity_ids": [
+        "ent-ufo-jacques-vallee"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Douglas Dean Johnson, 'Crash Story' series (May 2023); Basterfield & Randle blog reviews",
+      "agrees_with_hints": [
+        "clm-ufo-019"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-004"
+      ]
+    },
+    {
+      "id": "clm-ufo-006",
+      "core_question": "human-history",
+      "topic_cluster": "aztec-1948-hoax",
+      "claim_title": "Aztec 1948 Narrative Originated With Fraudsters",
+      "claim_text": "Frank Scully's 1950 bestseller 'Behind the Flying Saucers' popularized the first major American crash-retrieval story, claiming an intact saucer and small bodies were recovered near Aztec, New Mexico, in 1948. In 1952, True magazine journalist J. P. Cahn traced Scully's primary informants to Silas Newton and Leo GeBauer, who were later convicted of fraud in an unrelated 'doodlebug' oil-detector scheme. While Scott and Suzanne Ramsey (2016) sought to rehabilitate Aztec using FBI correspondence such as the 1950 Hottel memo, mainstream UFO historians and skeptics largely regard the case as a confidence-game hoax.",
+      "source_ids": [
+        "src-ufo-scully-behind-flying-saucers",
+        "src-ufo-ramsey-aztec-incident",
+        "src-ufo-fbi-hottel-memo",
+        "src-ufo-skeptoid-dunning"
+      ],
+      "entity_ids": [
+        "ent-ufo-roswell-nm"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "Scully (1950); FBI Vault Guy Hottel Memo (March 22, 1950); Ramsey et al. (2016)",
+      "agrees_with_hints": [
+        "clm-ufo-019"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-007",
+      "core_question": "other-civilizations",
+      "topic_cluster": "classic-crash-cases",
+      "claim_title": "Kingman 1953 Affidavit Alleges Desert Disc Recovery",
+      "claim_text": "In 1973, researcher Raymond Fowler obtained a signed affidavit from an engineer using the pseudonym 'Fritz Werner'—later identified as Arthur G. Stancil—claiming he was flown near Kingman, Arizona, in May 1953 to estimate the impact velocity of a partially buried 30-foot metallic disc. Stancil reported seeing a deceased roughly four-foot occupant inside a nearby tent while military teams secured the craft. Researchers verified Stancil's engineering credentials, though no declassified military retrieval log corroborates the single-witness event.",
+      "source_ids": [
+        "src-ufo-kingman-1953-fowler",
+        "src-ufo-stringfield-situation-red"
+      ],
+      "entity_ids": [],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Raymond E. Fowler, 'Fritz Werner' signed affidavit (1973/1977)",
+      "agrees_with_hints": [
+        "clm-ufo-001"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-008",
+      "core_question": "civilization-management",
+      "topic_cluster": "classic-crash-cases",
+      "claim_title": "Kecksburg 1965 Fireball Drew Rapid Military Cordon",
+      "claim_text": "On December 9, 1965, a bright daylight fireball crossed six U.S. states and Ontario before witnesses near Kecksburg, Pennsylvania, reported an acorn-shaped metallic object with unusual markings resting in the woods. Researcher Stan Gordon collected decades of local testimonies describing rapid state-police and military cordons followed by flatbed removal, often nicknamed 'Pennsylvania's Roswell.' Official agencies attributed the sky event to a natural bolide meteor or possible Soviet Cosmos 96 satellite debris, though later orbital checks disputed the Cosmos 96 match.",
+      "source_ids": [
+        "src-ufo-kecksburg-1965-gordon",
+        "src-ufo-leslie-kean-ufos",
+        "src-ufo-skeptoid-dunning"
+      ],
+      "entity_ids": [
+        "ent-ufo-kecksburg-pa"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Stan Gordon Kecksburg Case Archive (1965–present)",
+      "agrees_with_hints": [],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-009",
+      "core_question": "other-civilizations",
+      "topic_cluster": "transmedium-uso",
+      "claim_title": "Shag Harbour 1967 Logged as Unidentified Impact",
+      "claim_text": "On October 4, 1967, civilians, pilots, and RCMP officers witnessed a glowing object descend into coastal waters off Shag Harbour, Nova Scotia, leaving yellow foam and triggering a multi-day Canadian maritime search. Unlike many alleged crashes, official Canadian Department of National Defence and RCMP records formally classify the impact as 'unidentified' rather than a known aircraft crash. Subsequent claims of a joint U.S.-Canadian underwater base recovery near Shelburne remain disputed secondary lore.",
+      "source_ids": [
+        "src-ufo-shag-harbour-dark-object",
+        "src-ufo-gallaudet-beneath-surface"
+      ],
+      "entity_ids": [
+        "ent-ufo-shag-harbour",
+        "ent-ufo-transmedium-uso"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "Ledger & Styles, Dark Object (2001); Canadian DND/RCMP Shag Harbour files (1967)",
+      "agrees_with_hints": [
+        "clm-ufo-039"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-010",
+      "core_question": "other-civilizations",
+      "topic_cluster": "varginha-1996-brazil",
+      "claim_title": "Varginha 1996 Splits Witnesses and Military Inquiry",
+      "claim_text": "In January 1996 in Varginha, Brazil, three young women reported seeing a small, dark, three-ridged bipedal creature after rumored crash activity and military truck deployments, later linked by Roger Leir and James Fox to claims of captured beings and U.S. transport assistance. An official 2010 Brazilian military inquiry concluded the women mistook a local disabled man ('Mudinho') sheltering in the rain and misread routine army logistics. Original investigator Ubirajara Franco Rodrigues later retreated from extraterrestrial certainty, leaving the case sharply polarized.",
+      "source_ids": [
+        "src-ufo-varginha-leir-2005",
+        "src-ufo-moment-of-contact-2022"
+      ],
+      "entity_ids": [
+        "ent-ufo-varginha-brazil"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Leir (2005); Fox, Moment of Contact (2022); 2010 Brazilian military inquiry",
+      "agrees_with_hints": [],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-011",
+      "core_question": "human-history",
+      "topic_cluster": "early-modern-lore",
+      "claim_title": "Aurora 1897 Airship Dispatch Reflects Hoax Tradition",
+      "claim_text": "An April 19, 1897 'Dallas Morning News' dispatch by S. E. Haydon claimed a mystery airship struck Judge J. S. Proctor's windmill in Aurora, Texas, killing a pilot 'not an inhabitant of this world' allegedly buried in the local cemetery. Historians generally interpret the article as a frontier tall tale written during the 1897 American airship wave to generate publicity for a declining town, and ground-penetrating radar surveys produced no verified non-human remains.",
+      "source_ids": [
+        "src-ufo-aurora-1897-haydon",
+        "src-ufo-vallee-passport-magonia"
+      ],
+      "entity_ids": [
+        "ent-ufo-jacques-vallee"
+      ],
+      "epistemic_category": "historical_text",
+      "citation_reference": "S. E. Haydon, Dallas Morning News (April 19, 1897)",
+      "agrees_with_hints": [
+        "clm-ufo-032"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-012",
+      "core_question": "civilization-management",
+      "topic_cluster": "official-programs-cold-war",
+      "claim_title": "Project Sign Split Over Interplanetary Estimate",
+      "claim_text": "Established at Wright-Patterson AFB in 1947, Project Sign was the U.S. Air Force's first structured UFO inquiry before transitioning into Project Grudge in 1949. According to former Project Blue Book chief Edward Ruppelt's 1956 memoir, Sign analysts prepared a 1948 'Estimate of the Situation' favoring an interplanetary explanation before senior command ordered it rejected and destroyed. Because no original archival copy survives in declassified holdings, historians treat the Estimate's exact text cautiously.",
+      "source_ids": [
+        "src-ufo-project-sign-grudge",
+        "src-ufo-ruppelt-ufo-report-1956"
+      ],
+      "entity_ids": [
+        "ent-ufo-project-blue-book",
+        "ent-ufo-wright-patterson"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "NARA USAF Sign/Grudge Records (1947–1951); Ruppelt (1956), Ch. 3",
+      "agrees_with_hints": [
+        "clm-ufo-013"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-013",
+      "core_question": "civilization-management",
+      "topic_cluster": "official-programs-cold-war",
+      "claim_title": "Project Blue Book Left 701 Cases Unidentified",
+      "claim_text": "Between 1952 and December 1969, Project Blue Book cataloged 12,618 sighting reports, concluding that UFOs posed no national security threat and offered no proof of extraterrestrial craft, yet leaving 701 cases officially labeled 'unidentified.' Former scientific consultant J. Allen Hynek contended Blue Book operated largely as a public-relations filter that assigned weak prosaic labels to puzzling military reports. Historians note that genuine anomalies lacking quick explanations remained scattered across Air Force microfilms at NARA.",
+      "source_ids": [
+        "src-ufo-project-blue-book-nara",
+        "src-ufo-hynek-ufo-experience",
+        "src-ufo-swords-powell-ufos-gov"
+      ],
+      "entity_ids": [
+        "ent-ufo-project-blue-book",
+        "ent-ufo-j-allen-hynek"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "NARA Project Blue Book summary stats (1952–1969); Hynek (1972)",
+      "agrees_with_hints": [
+        "clm-ufo-014",
+        "clm-ufo-015"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-014",
+      "core_question": "civilization-management",
+      "topic_cluster": "official-stigma-policy",
+      "claim_title": "Robertson Panel Recommended Public Debunking Program",
+      "claim_text": "Following the 1952 Washington, D.C. radar-visual sightings, a CIA-convened panel chaired by Howard P. Robertson met in January 1953 and judged UFOs no direct physical threat. Warning that adversary exploitation or public fascination could clog air-defense reporting networks, the panel recommended a coordinated 'training and debunking' program and monitoring of civilian groups such as NICAP. Scholars debate whether this policy constituted routine Cold War communications defense or institutionalized long-term stigma.",
+      "source_ids": [
+        "src-ufo-robertson-panel-1953",
+        "src-ufo-cia-foia-collection",
+        "src-ufo-dolan-national-security-v1"
+      ],
+      "entity_ids": [
+        "ent-ufo-robertson-panel",
+        "ent-ufo-nicap",
+        "ent-ufo-richard-dolan"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CIA OSI Scientific Advisory Panel Report (Jan 14–17, 1953)",
+      "agrees_with_hints": [
+        "clm-ufo-015",
+        "clm-ufo-036"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-015",
+      "core_question": "civilization-management",
+      "topic_cluster": "official-stigma-policy",
+      "claim_title": "Condon Report Ended Air Force UFO Inquiry",
+      "claim_text": "The University of Colorado's 1968 'Scientific Study of Unidentified Flying Objects,' led by physicist Edward U. Condon, concluded further extensive study of UFOs could not be justified in the expectation of advancing science, prompting the USAF to terminate Project Blue Book in 1969. Critics including James E. McDonald and J. Allen Hynek noted that roughly one-third of the report's own detailed case studies remained unexplained and cited the controversial 'Trick Memo' suggesting the study's predetermined negative posture.",
+      "source_ids": [
+        "src-ufo-condon-report-1968",
+        "src-ufo-hynek-ufo-experience",
+        "src-ufo-swords-powell-ufos-gov"
+      ],
+      "entity_ids": [
+        "ent-ufo-condon-committee",
+        "ent-ufo-project-blue-book",
+        "ent-ufo-j-allen-hynek"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "Condon Report, Univ. of Colorado (1968–1969); Swords & Powell (2012)",
+      "agrees_with_hints": [
+        "clm-ufo-013",
+        "clm-ufo-014"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-016",
+      "core_question": "other-civilizations",
+      "topic_cluster": "international-official-studies",
+      "claim_title": "France's COMETA and GEIPAN Keep Files Open",
+      "claim_text": "France's state space agency CNES has operated a continuous public UAP investigation desk since 1977 (GEIPAN since 2005), releasing classified-free case files and categorizing a small persistent fraction as 'Type D' unexplained. Separately, the 1999 COMETA Report—authored by retired French generals, engineers, and aerospace officials—concluded that the extraterrestrial hypothesis represented the 'least improbable' explanation for select well-documented cases, while emphasizing it was not an official French government position.",
+      "source_ids": [
+        "src-ufo-geipan-cnes",
+        "src-ufo-cometa-report-1999",
+        "src-ufo-leslie-kean-ufos"
+      ],
+      "entity_ids": [
+        "ent-ufo-geipan",
+        "ent-ufo-leslie-kean"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "CNES/GEIPAN public archive (1977–present); COMETA Report (1999)",
+      "agrees_with_hints": [
+        "clm-ufo-017",
+        "clm-ufo-044"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-017",
+      "core_question": "other-civilizations",
+      "topic_cluster": "modern-government-reports",
+      "claim_title": "ODNI 2021 Report Logged 143 Unexplained UAP",
+      "claim_text": "On June 25, 2021, the Office of the Director of National Intelligence released its UAPTF preliminary assessment examining 144 military reports between 2004 and 2021. The office could explain only one incident (a large deflating balloon), noted 18 reports describing unusual movement patterns or flight characteristics requiring further analysis, and explicitly cited flight-safety and national-security risks while remaining agnostic on foreign adversary versus non-human origins.",
+      "source_ids": [
+        "src-ufo-odni-uaptf-2021",
+        "src-ufo-dod-navy-videos-2020"
+      ],
+      "entity_ids": [
+        "ent-ufo-uaptf"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "ODNI, Preliminary Assessment: Unidentified Aerial Phenomena (June 25, 2021)",
+      "agrees_with_hints": [
+        "clm-ufo-016",
+        "clm-ufo-018"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-018",
+      "core_question": "civilization-management",
+      "topic_cluster": "modern-government-reports",
+      "claim_title": "NASA 2023 Panel Found No Extraterrestrial Proof",
+      "claim_text": "NASA's Unidentified Anomalous Phenomena Independent Study Team released its final report in September 2023 concluding there is no evidence that UAP are extraterrestrial in origin, citing a chronic shortage of calibrated, high-resolution scientific data. Rather than dismissing the topic, the panel recommended destigmatizing pilot reporting, leveraging NASA Earth-observing satellites and AI triage, and appointing a dedicated Director of UAP Research.",
+      "source_ids": [
+        "src-ufo-nasa-uap-study-2023",
+        "src-ufo-nasa-uap-portal"
+      ],
+      "entity_ids": [
+        "ent-ufo-galileo-project"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "NASA UAP Independent Study Team Final Report (Sept 14, 2023)",
+      "agrees_with_hints": [
+        "clm-ufo-019",
+        "clm-ufo-044"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-020"
+      ]
+    },
+    {
+      "id": "clm-ufo-019",
+      "core_question": "civilization-management",
+      "topic_cluster": "aaro-historical-vol1",
+      "claim_title": "AARO Vol. 1 Rejected Secret Alien Programs",
+      "claim_text": "On March 8, 2024, the DoD's All-domain Anomaly Resolution Office released Volume I of its congressionally mandated Historical Record Report covering 1945 onward. AARO concluded there is no empirical evidence that any U.S. government investigation or review confirmed extraterrestrial technology, off-world materials, or hidden reverse-engineering programs, attributing persistent allegations to circular reporting among a small network of believers and confusion with classified U.S. aerospace testing. AARO's anticipated Volume II experienced extended delays through 2025–2026 amid classification reviews.",
+      "source_ids": [
+        "src-ufo-aaro-historical-vol1-2024",
+        "src-ufo-aawsap-kona-blue"
+      ],
+      "entity_ids": [
+        "ent-ufo-aaro",
+        "ent-ufo-aawsap"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "DoD AARO, Historical Record Report, Vol. I (March 8, 2024)",
+      "agrees_with_hints": [
+        "clm-ufo-002",
+        "clm-ufo-018",
+        "clm-ufo-045"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-001",
+        "clm-ufo-020",
+        "clm-ufo-021",
+        "clm-ufo-026"
+      ]
+    },
+    {
+      "id": "clm-ufo-020",
+      "core_question": "other-civilizations",
+      "topic_cluster": "grusch-whistleblower-2023",
+      "claim_title": "Grusch Testified U.S. Holds Non-Human Biologics",
+      "claim_text": "Under oath before the House Oversight Subcommittee on National Security, the Border, and Foreign Affairs on July 26, 2023, former NRO/UAPTF representative David Grusch testified he was informed by multiple officials over four years of multi-decade crash-retrieval and reverse-engineering programs possessing intact craft and 'non-human biologics.' Grusch emphasized he did not claim to have personally inspected the craft and directed lawmakers to classified SCIF briefings for names, locations, and documentary leads. Critics emphasize that secondhand testimony without publicly produced physical artifacts falls short of verification.",
+      "source_ids": [
+        "src-ufo-house-hearing-2023",
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-karl-nell-salt-2024"
+      ],
+      "entity_ids": [
+        "ent-ufo-david-grusch",
+        "ent-ufo-uaptf"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "House Oversight Subcommittee Hearing (July 26, 2023); The Debrief (June 5, 2023)",
+      "agrees_with_hints": [
+        "clm-ufo-001",
+        "clm-ufo-003",
+        "clm-ufo-021",
+        "clm-ufo-023"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-002",
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-021",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "grusch-whistleblower-2023",
+      "claim_title": "Grusch Cited Holographic Principle for Interdimensionality",
+      "claim_text": "Asked during his July 26, 2023 House testimony to clarify 'non-human' versus extraterrestrial origins, David Grusch referenced theoretical physics' 'holographic principle' to explain how higher-dimensional entities or craft might project into lower three-dimensional space like a 3D object casting a 2D shadow. His remarks reframed public disclosure discourse around interdimensional or ultraterrestrial hypotheses rather than purely classical interstellar travel. Theoretical physicists and science commentators debated whether the reference accurately reflected AdS/CFT holography or functioned as an informal metaphor.",
+      "source_ids": [
+        "src-ufo-house-hearing-2023",
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-puthoff-ultraterrestrial-2022"
+      ],
+      "entity_ids": [
+        "ent-ufo-david-grusch",
+        "ent-ufo-ultraterrestrial-hypothesis"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "House Oversight Hearing transcript (July 26, 2023), Q&A with Rep. Eric Burlison",
+      "agrees_with_hints": [
+        "clm-ufo-032",
+        "clm-ufo-034"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-022",
+      "core_question": "civilization-management",
+      "topic_cluster": "congressional-legislation",
+      "claim_title": "Schumer-Rounds UAPDA Sought Eminent Domain Review",
+      "claim_text": "Attached to S.2226 (the FY2024 NDAA) by Senate Majority Leader Chuck Schumer and Senator Mike Rounds, the Unidentified Anomalous Phenomena Disclosure Act (UAPDA) was modeled on the 1992 JFK Assassination Records Collection Act and repeatedly used the phrase 'non-human intelligence.' Its original text proposed a nine-member presidential review board and federal eminent domain over recovered technologies held by private contractors. House-Senate conference negotiations stripped both the independent review board and eminent-domain clauses from the enacted FY2024 bill, leaving weaker archival mandates that lawmakers sought to revive in subsequent NDAA cycles.",
+      "source_ids": [
+        "src-ufo-uapda-schumer-rounds",
+        "src-ufo-house-hearing-2023",
+        "src-ufo-house-hearing-2024"
+      ],
+      "entity_ids": [
+        "ent-ufo-aaro",
+        "ent-ufo-david-grusch"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "S.2226 Schumer-Rounds Amendment (FY2024 NDAA) & FY2025 NDAA reintroduction",
+      "agrees_with_hints": [
+        "clm-ufo-020",
+        "clm-ufo-023"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-023",
+      "core_question": "civilization-management",
+      "topic_cluster": "nov-2024-hearing",
+      "claim_title": "Nov 2024 Hearing Spotlighted Oversight and ImCon",
+      "claim_text": "At the joint House Oversight subcommittee hearing 'Unidentified Anomalous Phenomena: Exposing the Truth' on November 13, 2024, witnesses Luis Elizondo, Rear Adm. (Ret.) Tim Gallaudet, former NASA official Michael Gold, and journalist Michael Shellenberger testified on government opacity and national security risks. Shellenberger entered an unclassified whistleblower report alleging an unacknowledged special access program named 'Immaculate Constellation' collected high-resolution UAP imagery outside congressional oversight, which the Pentagon immediately denied existed. The hearing underscored growing tension between legislative oversight demands and executive classification barriers.",
+      "source_ids": [
+        "src-ufo-house-hearing-2024",
+        "src-ufo-immaculate-constellation-brown",
+        "src-ufo-elizondo-imminent-2024",
+        "src-ufo-gallaudet-beneath-surface"
+      ],
+      "entity_ids": [
+        "ent-ufo-luis-elizondo",
+        "ent-ufo-immaculate-constellation",
+        "ent-ufo-aaro"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "House Oversight Joint Subcommittees Hearing (Nov 13, 2024); Shellenberger ImCon filing",
+      "agrees_with_hints": [
+        "clm-ufo-020",
+        "clm-ufo-024",
+        "clm-ufo-026"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-024",
+      "core_question": "other-civilizations",
+      "topic_cluster": "2024-2025-whistleblowers",
+      "claim_title": "Karl Nell Asserted Non-Human Intelligence Certainty",
+      "claim_text": "At the SALT iConnections conference in New York in May 2024, retired Army Colonel and former UAP Task Force executive Karl Nell publicly stated there is 'zero doubt' that non-human intelligence exists and has interacted with humanity, attributing his confidence to decades of high-level defense roles and corroboration of Paul Hellyer, Haim Eshed, and David Grusch. Because Nell did not release supporting classified evidence, skeptics categorized the address as strong personal opinion rather than verifiable proof.",
+      "source_ids": [
+        "src-ufo-karl-nell-salt-2024",
+        "src-ufo-age-of-disclosure-2025"
+      ],
+      "entity_ids": [
+        "ent-ufo-david-grusch",
+        "ent-ufo-uaptf"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Col. Karl Nell Keynote, SALT iConnections NY (May 2024)",
+      "agrees_with_hints": [
+        "clm-ufo-020",
+        "clm-ufo-023"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-025",
+      "core_question": "civilization-management",
+      "topic_cluster": "2024-2025-whistleblowers",
+      "claim_title": "2025 Disclosures Expanded Crash and Psionic Claims",
+      "claim_text": "In January 2025, veteran Jake Barber appeared on NewsNation alleging direct involvement in helicopter crash-retrieval operations—including an 'egg-shaped' object—and announced the privately funded Skywatcher initiative combining instrumentation with alleged psionic summoning protocols. Shortly afterward, Dan Farah's SXSW 2025 documentary 'The Age of Disclosure' featured 34 former and current U.S. officials asserting long-standing concealment of non-human intelligence, while former analyst Matthew Brown identified himself as author of the Immaculate Constellation report. Skeptics noted that none of these 2025 releases supplied independently audited hardware or reproducible flight telemetry.",
+      "source_ids": [
+        "src-ufo-jake-barber-skywatcher-2025",
+        "src-ufo-age-of-disclosure-2025",
+        "src-ufo-immaculate-constellation-brown",
+        "src-ufo-weaponized-podcast"
+      ],
+      "entity_ids": [
+        "ent-ufo-immaculate-constellation",
+        "ent-ufo-luis-elizondo"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "NewsNation Barber report (Jan 2025); The Age of Disclosure (2025); Weaponized #74–#76",
+      "agrees_with_hints": [
+        "clm-ufo-023",
+        "clm-ufo-034"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-026",
+      "core_question": "civilization-management",
+      "topic_cluster": "wilson-davis-memo",
+      "claim_title": "Wilson-Davis Memo Describes Denied Contractor USAP",
+      "claim_text": "Dated October 16, 2002 and surfaced from the estate of Apollo 14 astronaut Edgar Mitchell in 2019, the typed 'EWD Notes'—widely called the Wilson-Davis memo—record physicist Eric W. Davis's alleged conversation with former DIA Director Vice Adm. Thomas R. Wilson. According to the memo, Wilson learned of a contractor-held reverse-engineering program involving 'intact craft not of this earth' and was refused access by program gatekeepers; Rep. Mike Gallagher entered the memo into the Congressional Record during the May 17, 2022 House UAP hearing without vouching for its truth. Wilson has publicly denied the meeting occurred, while Davis has declined to authenticate or refute the leaked document.",
+      "source_ids": [
+        "src-ufo-wilson-davis-memo",
+        "src-ufo-house-hearing-2022",
+        "src-ufo-coulthart-in-plain-sight"
+      ],
+      "entity_ids": [
+        "ent-ufo-aaro",
+        "ent-ufo-aawsap"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "EWD Notes (Oct 16, 2002); House Intel UAP Hearing Record (May 17, 2022)",
+      "agrees_with_hints": [
+        "clm-ufo-020",
+        "clm-ufo-023",
+        "clm-ufo-036"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-027",
+      "core_question": "civilization-management",
+      "topic_cluster": "military-encounters-nimitz",
+      "claim_title": "2004 Nimitz Tic Tac Encounter Combined Radar and Visuals",
+      "claim_text": "During November 2004 training exercises off southern California, USS Princeton radar operators tracked anomalous aerial targets dropping rapidly from above 80,000 feet to sea level before interceptors including Cmdr. David Fravor and Lt. Cmdr. Alex Dietrich visually reported a white, wingless, roughly 40-foot 'Tic Tac' craft executing abrupt maneuvers. A 2019 forensic study by the Scientific Coalition for UAP Studies (SCU) estimated accelerations far exceeding known human aircraft envelopes, and the DoD formally released the companion FLIR1 video in April 2020. Skeptics argue public sensor clips lack full raw radar files and could still involve spoofing, optical tracking glitches, or classified test platforms.",
+      "source_ids": [
+        "src-ufo-nimitz-scu-report-2019",
+        "src-ufo-dod-navy-videos-2020",
+        "src-ufo-house-hearing-2023",
+        "src-ufo-metabunk-mick-west"
+      ],
+      "entity_ids": [
+        "ent-ufo-scu",
+        "ent-ufo-mick-west"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "SCU Nimitz Forensic Report (2019); DoD Navy Video Release (April 27, 2020)",
+      "agrees_with_hints": [
+        "clm-ufo-017"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-045"
+      ]
+    },
+    {
+      "id": "clm-ufo-028",
+      "core_question": "civilization-management",
+      "topic_cluster": "ufos-and-nukes",
+      "claim_title": "Malmstrom 1967 Outages Linked to Aerial Anomalies",
+      "claim_text": "On March 16, 1967, all ten Minuteman I ICBMs at Malmstrom AFB's Echo Flight simultaneously went offline ('No-Go'), followed roughly a week later by another reported outage near Oscar Flight. Launch officers including Robert Salas and researcher Robert Hastings document guards reporting glowing red-orange aerial objects near missile silos just prior to shutdowns, framing nuclear weapons monitoring as a central pattern of UAP behavior. Official USAF investigations attributed the Echo Flight failure to electrical noise pulses in launch cabling, and critics debate the completeness of Oscar Flight logs.",
+      "source_ids": [
+        "src-ufo-salas-faded-giant",
+        "src-ufo-hastings-ufos-and-nukes",
+        "src-ufo-hastings-website"
+      ],
+      "entity_ids": [
+        "ent-ufo-malmstrom-afb"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Salas & Klotz, Faded Giant (2005); Hastings, UFOs and Nukes (2008)",
+      "agrees_with_hints": [
+        "clm-ufo-004",
+        "clm-ufo-029"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-029",
+      "core_question": "other-civilizations",
+      "topic_cluster": "rendlesham-1980",
+      "claim_title": "Halt Memo Documented 1980 Rendlesham Forest Lights",
+      "claim_text": "In an official January 13, 1981 memorandum sent to the UK Ministry of Defence, RAF Woodbridge Deputy Base Commander Lt. Col. Charles I. Halt described late-December 1980 sightings of a glowing metallic triangular object, ground indentations, broken limbs, elevated radiation readings, and light beams directed near base weapons storage facilities. Defenders cite Halt's contemporary audio tape and multiple airmen, whereas skeptical investigators like Brian Dunning and Ian Ridpath explain the sightings via the Orford Ness lighthouse beam, bright meteors, and misidentified stars.",
+      "source_ids": [
+        "src-ufo-rendlesham-halt-memo",
+        "src-ufo-warren-left-at-east-gate",
+        "src-ufo-bruni-cant-tell-people",
+        "src-ufo-skeptoid-dunning"
+      ],
+      "entity_ids": [
+        "ent-ufo-rendlesham-forest"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "Lt. Col. Charles I. Halt Memorandum, 'Unexplained Lights' (Jan 13, 1981)",
+      "agrees_with_hints": [
+        "clm-ufo-028"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-030",
+      "core_question": "time-travel-future",
+      "topic_cluster": "rendlesham-1980",
+      "claim_title": "Rendlesham Binary Code Spurs Future-Human Theory",
+      "claim_text": "Years after the December 1980 Rendlesham incident, USAF airman Jim Penniston claimed that touching the landed craft imparted a stream of binary digits into his memory, which he later recorded in a notebook and had decoded into geographic coordinates and phrases referencing 'exploration of humanity.' Some modern commentators cite the episode alongside extratempestrial hypotheses proposing UAPs are future human time travelers. Skeptics point out that the binary notebook surfaced decades after 1980, lacks contemporaneous corroboration, and resembles retrofitted lore.",
+      "source_ids": [
+        "src-ufo-warren-left-at-east-gate",
+        "src-ufo-bruni-cant-tell-people",
+        "src-ufo-skeptoid-dunning",
+        "src-ufo-puthoff-ultraterrestrial-2022"
+      ],
+      "entity_ids": [
+        "ent-ufo-rendlesham-forest",
+        "ent-ufo-ultraterrestrial-hypothesis"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Warren & Robbins (1997); later Penniston binary disclosures",
+      "agrees_with_hints": [
+        "clm-ufo-033"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-031",
+      "core_question": "earth-history",
+      "topic_cluster": "colares-operation-prato",
+      "claim_title": "Operation Prato Logged 1977 Amazon Light-Beam Cases",
+      "claim_text": "Between October 20 and December 5, 1977, the Brazilian Air Force conducted two core field phases of Operação Prato on Colares Island, Pará, investigating resident reports of nocturnal aerial lights firing beams alleged to leave burns and puncture wounds. Declassified military files preserve hundreds of photographs, sketches, and eyewitness logs, and mission commander Capt. Uyrangê Hollanda later described structured luminous objects observed firsthand. Skeptics emphasize the lack of verified alien physical samples and note psychological contagion during intense local rumor waves.",
+      "source_ids": [
+        "src-ufo-pratt-ufo-danger-zone",
+        "src-ufo-vallee-confrontations"
+      ],
+      "entity_ids": [
+        "ent-ufo-colares-brazil",
+        "ent-ufo-jacques-vallee"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "Brazilian Air Force Operação Prato files (1977); Pratt (1996); Vallée (1990)",
+      "agrees_with_hints": [
+        "clm-ufo-043"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-032",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "vallee-control-system",
+      "claim_title": "Vallée Views UFOs as Folklore-Spanning Control System",
+      "claim_text": "In 'Passport to Magonia' (1969) and 'Dimensions' (1988), Jacques Vallée argued that close-encounter narratives share identical structural motifs—abductions, small beings, gifts of food, altered time, and absurd messages—with medieval European fairy lore, medieval sky-ships, and religious apparitions. He proposed the 'Control System' hypothesis: that a persistent non-human or ultraterrestrial intelligence stages culturally adapted displays to subtly shape human belief systems over centuries, rather than representing simple extraterrestrial explorers in nuts-and-bolts rockets.",
+      "source_ids": [
+        "src-ufo-vallee-passport-magonia",
+        "src-ufo-vallee-dimensions",
+        "src-ufo-vallee-invisible-college"
+      ],
+      "entity_ids": [
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-ultraterrestrial-hypothesis"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Vallée, Passport to Magonia (1969); Dimensions (1988)",
+      "agrees_with_hints": [
+        "clm-ufo-021",
+        "clm-ufo-033",
+        "clm-ufo-042"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-033",
+      "core_question": "time-travel-future",
+      "topic_cluster": "ultraterrestrial-models",
+      "claim_title": "Puthoff Taxonomy Maps Ultraterrestrial Origins",
+      "claim_text": "In his 2022 'Journal of Cosmology' paper 'Ultraterrestrial Models,' physicist Hal Puthoff cataloged multiple non-standard hypotheses for UAP origins beyond simple distant-star travelers. His framework explicitly lists cryptoterrestrials (hidden Earth-based or oceanic civilizations), interdimensional/higher-dimensional visitors, extratempestrials (future humans or time travelers), and isolated off-planet breakaway lineages as testable theoretical categories. Skeptics point out that expanding hypotheses without decisive empirical evidence risks unfalsifiability.",
+      "source_ids": [
+        "src-ufo-puthoff-ultraterrestrial-2022",
+        "src-ufo-vallee-dimensions"
+      ],
+      "entity_ids": [
+        "ent-ufo-hal-puthoff",
+        "ent-ufo-ultraterrestrial-hypothesis",
+        "ent-ufo-jacques-vallee"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Hal Puthoff, 'Ultraterrestrial Models,' Journal of Cosmology Vol. 29 (2022)",
+      "agrees_with_hints": [
+        "clm-ufo-021",
+        "clm-ufo-030",
+        "clm-ufo-032"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-034",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "aawsap-high-strangeness",
+      "claim_title": "AAWSAP Investigators Described Contagious Hitchhiker Effect",
+      "claim_text": "In 'Skinwalkers at the Pentagon' (2021) and 'Inside the U.S. Government Covert UFO Program' (2023), DIA official James Lacatski, Colm Kelleher, and George Knapp reported that some AAWSAP personnel visiting Skinwalker Ranch subsequently experienced poltergeist-like disturbances, shadowy entities, and glowing orbs inside their own homes—dubbing the pattern the 'hitchhiker effect.' The authors framed UAP as a spectrum spanning structured aerospace craft and subjective paranormal phenomena. Critics note the claims rest on anecdotal insider accounts rather than controlled laboratory replication.",
+      "source_ids": [
+        "src-ufo-lacatski-skinwalkers-pentagon",
+        "src-ufo-lacatski-inside-covert-2023",
+        "src-ufo-kelleher-knapp-skinwalker"
+      ],
+      "entity_ids": [
+        "ent-ufo-aawsap",
+        "ent-ufo-skinwalker-ranch"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Lacatski, Kelleher & Knapp, Skinwalkers at the Pentagon (2021)",
+      "agrees_with_hints": [
+        "clm-ufo-025",
+        "clm-ufo-032"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-035",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "aawsap-dirds",
+      "claim_title": "AAWSAP Commissioned 38 Exotic Physics DIRDs",
+      "claim_text": "Between 2009 and 2010, DIA's AAWSAP contract produced 38 Defense Intelligence Reference Documents (DIRDs) authored by academic and defense physicists including Hal Puthoff, Eric Davis, and Miguel Alcubierre. Topics included traversable wormholes, warp drives, negative mass propulsion, invisibility cloaking, and anomalous aerospace bio-effects, released largely through FOIA requests between 2018 and 2022. Analysts emphasize that the DIRDs are theoretical literature reviews projecting speculative physics rather than proof of operational non-human craft.",
+      "source_ids": [
+        "src-ufo-aawsap-dirds-38",
+        "src-ufo-lacatski-inside-covert-2023",
+        "src-ufo-black-vault-archive"
+      ],
+      "entity_ids": [
+        "ent-ufo-aawsap",
+        "ent-ufo-hal-puthoff"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "DIA AAWSAP DIRD Series (2009–2010, FOIA releases 2018–2022)",
+      "agrees_with_hints": [
+        "clm-ufo-033"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-036",
+      "core_question": "civilization-management",
+      "topic_cluster": "breakaway-civilization",
+      "claim_title": "Dolan Formulated the Breakaway Civilization Thesis",
+      "claim_text": "In 'UFOs and the National Security State' (2000–2009) and 'A.D. After Disclosure' (2012), historian Richard Dolan argued that post-WWII black-budget secrecy and alleged reverse-engineering could generate a technologically divergent 'Breakaway Civilization' operating apart from public society. Rather than portraying a seamless global cabal, Dolan depicts competing compartmentalized military and corporate factions hoarding breakthroughs in propulsion and energy. Critics argue historical budget evidence supports conventional stealth aerospace programs rather than a parallel secret civilization.",
+      "source_ids": [
+        "src-ufo-dolan-national-security-v1",
+        "src-ufo-dolan-national-security-v2",
+        "src-ufo-dolan-ad-after-disclosure"
+      ],
+      "entity_ids": [
+        "ent-ufo-richard-dolan",
+        "ent-ufo-robertson-panel"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Dolan & Zabel, A.D. After Disclosure (2012); Dolan Vol. 1–2",
+      "agrees_with_hints": [
+        "clm-ufo-014",
+        "clm-ufo-026"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-037",
+      "core_question": "other-civilizations",
+      "topic_cluster": "lazar-s4-claims",
+      "claim_title": "Bob Lazar Described S-4 Craft and Element 115",
+      "claim_text": "Beginning in May 1989, Bob Lazar claimed he worked at a secret underground facility called S-4 near Area 51/Papoose Lake examining nine disc-shaped craft, focusing on a 'sports model' allegedly propelled by gravity waves generated by a stable isotope of Element 115. Although moscovium (element 115) was later synthesized briefly in particle accelerators in 2003, no stable isotope has been verified, and Lazar's public story introduced Area 51 into global pop culture.",
+      "source_ids": [
+        "src-ufo-lazar-dreamland-2019",
+        "src-ufo-coulthart-in-plain-sight"
+      ],
+      "entity_ids": [
+        "ent-ufo-bob-lazar",
+        "ent-ufo-area-51-s4",
+        "ent-ufo-element-115"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Lazar, Dreamland (2019); KLAS-TV interviews (May 1989)",
+      "agrees_with_hints": [],
+      "contradicts_hints": [
+        "clm-ufo-038"
+      ]
+    },
+    {
+      "id": "clm-ufo-038",
+      "core_question": "human-history",
+      "topic_cluster": "lazar-s4-claims",
+      "claim_title": "Investigators Disputed Lazar's MIT and Caltech Degrees",
+      "claim_text": "Investigations by journalists and physicists—including Stanton Friedman—found no enrollment records, transcripts, theses, yearbooks, or faculty recollections substantiating Bob Lazar's claims of Master's degrees from MIT and Caltech. Available public records documented technician-level training at Pierce College alongside verified brief contractor work at Los Alamos, leading skeptics and many UFO historians to reject his physics credentials while Lazar alleged intelligence agencies erased his records.",
+      "source_ids": [
+        "src-ufo-lazar-dreamland-2019",
+        "src-ufo-aaro-historical-vol1-2024",
+        "src-ufo-metabunk-mick-west"
+      ],
+      "entity_ids": [
+        "ent-ufo-bob-lazar",
+        "ent-ufo-stanton-friedman"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Stanton Friedman credential review (1990s); AARO Vol. I (2024)",
+      "agrees_with_hints": [
+        "clm-ufo-019"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-037"
+      ]
+    },
+    {
+      "id": "clm-ufo-039",
+      "core_question": "earth-history",
+      "topic_cluster": "transmedium-uso",
+      "claim_title": "Gallaudet Emphasized Undersea UAP/USO Blind Spots",
+      "claim_text": "In his 2024 Sol Foundation white paper 'Beneath the Surface' and November 2024 House testimony, retired Navy Rear Adm. and former NOAA administrator Tim Gallaudet argued that U.S. defense and scientific agencies neglect transmedium Unidentified Submersible Objects (USOs) entering and exiting the world's oceans. Citing cases from Shag Harbour (1967) to modern Navy encounters off California, he called for integrating oceanographic sensing into national UAP policy.",
+      "source_ids": [
+        "src-ufo-gallaudet-beneath-surface",
+        "src-ufo-house-hearing-2024",
+        "src-ufo-shag-harbour-dark-object"
+      ],
+      "entity_ids": [
+        "ent-ufo-transmedium-uso",
+        "ent-ufo-shag-harbour",
+        "ent-ufo-sol-foundation"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Gallaudet, Sol Foundation White Paper Vol. 1, No. 1 (2024)",
+      "agrees_with_hints": [
+        "clm-ufo-009",
+        "clm-ufo-017"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-040",
+      "core_question": "human-history",
+      "topic_cluster": "mj12-disinformation",
+      "claim_title": "FBI Declared Submitted MJ-12 Documents Bogus",
+      "claim_text": "After researchers submitted leaked 1952 Eisenhower Briefing Documents depicting a secret 'Majestic 12' committee allegedly chartered by President Truman in 1947, the Air Force Office of Special Investigations checked with the FBI in 1988. The FBI stamped the memorandum 'BOGUS' and closed its investigation, and archival analysts later cited pasted-over Truman signatures and anachronistic formatting. Despite Stanton Friedman's defense of select pages, researchers including Jacques Vallée warn MJ-12 illustrates active hoaxing or counterintelligence disinformation inside ufology.",
+      "source_ids": [
+        "src-ufo-fbi-majestic-12",
+        "src-ufo-friedman-top-secret-majic",
+        "src-ufo-vallee-revelations",
+        "src-ufo-aaro-historical-vol1-2024"
+      ],
+      "entity_ids": [
+        "ent-ufo-majestic-12",
+        "ent-ufo-stanton-friedman",
+        "ent-ufo-jacques-vallee"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "FBI Vault MJ-12 File (1988–1994); Vallée, Revelations (1991)",
+      "agrees_with_hints": [
+        "clm-ufo-019",
+        "clm-ufo-041"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-041",
+      "core_question": "human-history",
+      "topic_cluster": "mj12-disinformation",
+      "claim_title": "Project Serpo Surfaced as Unverified Online Lore",
+      "claim_text": "In late 2005, anonymous emails posted to a UFO mailing list described 'Project Serpo,' an alleged 1965–1978 secret human-exchange program sending twelve U.S. military personnel to a planet in the Zeta Reticuli system following Roswell. Investigative researchers tracing the release linked it to veteran disinformation-era narratives rather than primary government records, and no authentic archival evidence corroborates the story.",
+      "source_ids": [
+        "src-ufo-project-serpo-lore",
+        "src-ufo-vallee-revelations"
+      ],
+      "entity_ids": [
+        "ent-ufo-majestic-12",
+        "ent-ufo-roswell-nm"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Project Serpo anonymous mailing-list release (2005–2007)",
+      "agrees_with_hints": [
+        "clm-ufo-040"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-042",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "pasulka-modern-religion",
+      "claim_title": "Pasulka Identifies Emerging Tech-Inflected UFO Religion",
+      "claim_text": "In 'American Cosmic' (2019) and 'Encounters' (2023), religious-studies scholar Diana Walsh Pasulka documents how aerospace scientists, Silicon Valley inventors, and media narratives transform ambiguous UAP experiences into a nascent global belief system echoing historic Catholic miracles and Marian apparitions. Rather than asserting whether non-human intelligences exist literally, she highlights how 'Invisible College' insiders interpret intuitive technical insights as communications from a higher order, reshaping cultural concepts of meaning and transcendence.",
+      "source_ids": [
+        "src-ufo-pasulka-american-cosmic",
+        "src-ufo-pasulka-encounters-2023",
+        "src-ufo-vallee-invisible-college"
+      ],
+      "entity_ids": [
+        "ent-ufo-diana-pasulka",
+        "ent-ufo-garry-nolan",
+        "ent-ufo-jacques-vallee"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Pasulka, American Cosmic (2019); Encounters (2023)",
+      "agrees_with_hints": [
+        "clm-ufo-032",
+        "clm-ufo-048"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-043",
+      "core_question": "other-civilizations",
+      "topic_cluster": "nolan-materials-biology",
+      "claim_title": "Nolan and Vallée Defined Forensic Material Protocols",
+      "claim_text": "In a 2022 peer-reviewed paper in 'Progress in Aerospace Sciences,' Stanford immunologist Garry Nolan and Jacques Vallée (with colleagues) outlined rigorous isotopic-ratio and mass-spectrometry workflows to distinguish genuine anomalous alloys from ordinary industrial slag or terrestrial composites. Nolan also separately discussed investigating unusual caudate-putamen brain structures and reported physiological injuries among select military experiencers. Critics caution that analytical protocols themselves do not prove any recovered specimen is manufactured off-world.",
+      "source_ids": [
+        "src-ufo-nolan-vallee-materials-2022",
+        "src-ufo-sol-foundation-symposium"
+      ],
+      "entity_ids": [
+        "ent-ufo-garry-nolan",
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-sol-foundation"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Nolan, Vallée, Jiang & Lemke, Progress in Aerospace Sciences (2022)",
+      "agrees_with_hints": [
+        "clm-ufo-031",
+        "clm-ufo-044"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-044",
+      "core_question": "other-civilizations",
+      "topic_cluster": "galileo-open-science",
+      "claim_title": "Galileo Project Seeks Open-Source Technosignatures",
+      "claim_text": "Founded in 2021 by Harvard astrophysicist Avi Loeb, the Galileo Project deploys multi-modal ground observatories combining optical, infrared, radio, and acoustic sensors to collect transparent, peer-reviewable data on aerial anomalies without relying on classified military archives. While Loeb's separate 2023 recovery of Pacific Ocean metallic spherules drew sharp criticism from geochemists proposing terrestrial coal-ash or meteoritic origins, the observatory methodology aligns with NASA's 2023 call for calibrated open instrumentation.",
+      "source_ids": [
+        "src-ufo-galileo-project-harvard",
+        "src-ufo-galileo-jai-2023",
+        "src-ufo-nasa-uap-study-2023"
+      ],
+      "entity_ids": [
+        "ent-ufo-galileo-project",
+        "ent-ufo-avi-loeb"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Loeb et al., Journal for Astronomical Instrumentation (2023)",
+      "agrees_with_hints": [
+        "clm-ufo-016",
+        "clm-ufo-018",
+        "clm-ufo-043"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-045",
+      "core_question": "civilization-management",
+      "topic_cluster": "skeptical-optical-analysis",
+      "claim_title": "Mick West Models Navy Videos as Optical Artifacts",
+      "claim_text": "Applying 3D line-of-sight reconstructions and infrared gimbal mechanics on Metabunk and in 'Escaping the Rabbit Hole' (2018), skeptic Mick West argues the three Pentagon-released Navy videos have prosaic explanations: 'GoFast' moves near wind speed with strong parallax, 'Gimbal' reflects derotation optics around a distant jet engine glare, and 'FLIR1' shows tracking loss on a receding aircraft. Navy pilot Ryan Graves, Cmdr. David Fravor, and SCU analysts dispute his conclusions for discounting radar tracks and eyewitness geometry.",
+      "source_ids": [
+        "src-ufo-metabunk-mick-west",
+        "src-ufo-dod-navy-videos-2020",
+        "src-ufo-nimitz-scu-report-2019"
+      ],
+      "entity_ids": [
+        "ent-ufo-mick-west",
+        "ent-ufo-scu",
+        "ent-ufo-luis-elizondo"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "West, Escaping the Rabbit Hole (2018); Metabunk Sitrec reconstructions",
+      "agrees_with_hints": [
+        "clm-ufo-019",
+        "clm-ufo-046"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-027"
+      ]
+    },
+    {
+      "id": "clm-ufo-046",
+      "core_question": "human-history",
+      "topic_cluster": "skeptical-classic-tradition",
+      "claim_title": "Menzel and Klass Attributed Sightings to Natural Causes",
+      "claim_text": "Mid-century Harvard astrophysicist Donald Menzel ('Flying Saucers,' 1953) and aviation journalist Philip J. Klass ('UFOs Explained,' 1974) anchored the rigorous skeptical counter-tradition in ufology. They attributed landmark radar-visual waves and sightings to temperature inversions, plasma phenomena, balloons, celestial bodies, misperception, and hoaxes—with Klass formulating his famous 'skeptic's curse' observing that decades of claims rarely produced a verifiable physical specimen.",
+      "source_ids": [
+        "src-ufo-menzel-flying-saucers",
+        "src-ufo-klass-ufos-explained-1974"
+      ],
+      "entity_ids": [
+        "ent-ufo-philip-klass",
+        "ent-ufo-mick-west"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Menzel (1953); Klass, UFOs Explained (1974)",
+      "agrees_with_hints": [
+        "clm-ufo-019",
+        "clm-ufo-045"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-001",
+        "clm-ufo-013"
+      ]
+    },
+    {
+      "id": "clm-ufo-047",
+      "core_question": "other-civilizations",
+      "topic_cluster": "corso-roswell-tech",
+      "claim_title": "Corso Claimed Roswell Seeded Modern Microelectronics",
+      "claim_text": "In his 1997 memoir 'The Day After Roswell,' retired U.S. Army Lt. Col. Philip J. Corso claimed he led a Pentagon Foreign Technology desk in 1961–1962 that discreetly seeded allegedly recovered Roswell hardware—yielding fiber optics, integrated circuits, lasers, and Kevlar—into American defense contractors. Historians of technology overwhelmingly reject the claim, documenting independent public scientific lineages for every cited invention well before 1961, and critics highlight factual errors throughout the memoir.",
+      "source_ids": [
+        "src-ufo-corso-day-after-roswell",
+        "src-ufo-aaro-historical-vol1-2024"
+      ],
+      "entity_ids": [
+        "ent-ufo-roswell-nm",
+        "ent-ufo-aaro"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Corso & Birnes, The Day After Roswell (1997); AARO Vol. I (2024)",
+      "agrees_with_hints": [
+        "clm-ufo-001"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-002",
+        "clm-ufo-019"
+      ]
+    },
+    {
+      "id": "clm-ufo-048",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "disclosure-human-meaning",
+      "claim_title": "Sol Foundation Frames UAP as Existential Policy Challenge",
+      "claim_text": "Launched at Stanford University in 2023 by Garry Nolan, Peter Skafish, and colleagues, the Sol Foundation convenes academics, former intelligence officials, religious scholars, and policymakers to assess how verified non-human intelligence would transform human religion, law, governance, and collective identity. Even without consensus on physical proof, participants argue society lacks institutional readiness for the ontological shock of non-human contact.",
+      "source_ids": [
+        "src-ufo-sol-foundation-symposium",
+        "src-ufo-gallaudet-beneath-surface",
+        "src-ufo-pasulka-encounters-2023"
+      ],
+      "entity_ids": [
+        "ent-ufo-sol-foundation",
+        "ent-ufo-garry-nolan",
+        "ent-ufo-diana-pasulka"
+      ],
+      "epistemic_category": "secondary_analysis",
+      "citation_reference": "Sol Foundation Inaugural Stanford Symposium (Nov 2023)",
+      "agrees_with_hints": [
+        "clm-ufo-042"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-049",
+      "core_question": "earth-history",
+      "topic_cluster": "international-crash-lore",
+      "claim_title": "Dalnegorsk 1986 Left Metallic Droplets on Height 611",
+      "claim_text": "On January 29, 1986, residents near Dalnegorsk in the Soviet Far East observed a glowing red fireball descend and impact Height 611, after which local investigators collected unusual metallic droplets, glassy slag, and fine woven filaments. While some proponents cite the residue as evidence of exotic aerospace manufacture, independent metallurgical reviewers attribute the materials to terrestrial industrial alloys or meteoritic/slag contamination rather than confirmed off-world fabrication.",
+      "source_ids": [
+        "src-ufo-coyame-dalnegorsk-cases",
+        "src-ufo-nolan-vallee-materials-2022"
+      ],
+      "entity_ids": [
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-garry-nolan"
+      ],
+      "epistemic_category": "modern_online_lore",
+      "citation_reference": "Dalnegorsk Height 611 comparative dossier (1986–2007)",
+      "agrees_with_hints": [
+        "clm-ufo-043"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-050",
+      "core_question": "dimensions-densities",
+      "topic_cluster": "condign-uk-mod",
+      "claim_title": "UK Condign Report Proposed Atmospheric Buoyant Plasmas",
+      "claim_text": "Completed in 2000 and declassified in 2006, the UK Ministry of Defence's Project Condign report reviewed thousands of British UAP sightings and concluded no evidence supported alien spacecraft or hostile threats. Instead, it proposed that a small subset of vivid, rapidly moving reports—and even certain close-encounter physiological sensations—could stem from rare buoyant atmospheric plasmas interacting with electromagnetic fields and human neural perception, offering a naturalistic physical model for high-strangeness sightings.",
+      "source_ids": [
+        "src-ufo-condign-report-uk-mod"
+      ],
+      "entity_ids": [
+        "ent-ufo-rendlesham-forest"
+      ],
+      "epistemic_category": "government_declassified",
+      "citation_reference": "UK MoD DI55, Project Condign Report (2000; declassified 2006)",
+      "agrees_with_hints": [
+        "clm-ufo-046"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-020"
+      ]
+    },
+    {
+      "id": "clm-ufo-051",
+      "core_question": "other-civilizations",
+      "topic_cluster": "belgian-wave-phoenix",
+      "claim_title": "Belgian Wave and Phoenix Lights Highlighted Mass Witnesses",
+      "claim_text": "Two landmark mass-sighting waves—the 1989–1990 Belgian Triangle Wave investigated by SOBEPS with Royal Belgian Air Force F-16 radar tracks, and the March 13, 1997 Phoenix Lights V-formation witnessed by thousands across Arizona—cemented modern black-triangle iconography. Official explanations cited high-altitude military flares (for the later 10 p.m. Phoenix video) and atmospheric radar artifacts or classified stealth prototypes (for Belgium), while proponents point to earlier silent low-altitude flyovers witnessed across cities.",
+      "source_ids": [
+        "src-ufo-belgian-wave-sobeps",
+        "src-ufo-phoenix-lights-kitei",
+        "src-ufo-leslie-kean-ufos"
+      ],
+      "entity_ids": [
+        "ent-ufo-leslie-kean"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "SOBEPS Vols. 1–2 (1991–1994); Kitei (2004); Kean (2010)",
+      "agrees_with_hints": [
+        "clm-ufo-016"
+      ],
+      "contradicts_hints": []
+    },
+    {
+      "id": "clm-ufo-052",
+      "core_question": "purpose-of-life",
+      "topic_cluster": "disclosure-ethics",
+      "claim_title": "Early Disclosure Activists Framed UAP as Zero-Point Promise",
+      "claim_text": "At the May 9, 2001 National Press Club event in Washington, D.C., physician Steven Greer's Disclosure Project presented over twenty former military, aviation, and intelligence witnesses calling for congressional hearings on alleged non-human craft and suppressed energy technologies. Supporters praised the event for gathering credible historical voices years before the 2017 resurgence, whereas critics and mainstream ufologists faulted later unverified claims of CE-5 extraterrestrial summoning and alleged 'zero-point' energy conspiracies.",
+      "source_ids": [
+        "src-ufo-greer-npc-2001",
+        "src-ufo-greer-disclosure-book-2001",
+        "src-ufo-the-phenomenon-2020"
+      ],
+      "entity_ids": [
+        "ent-ufo-project-blue-book"
+      ],
+      "epistemic_category": "witness_testimony",
+      "citation_reference": "Disclosure Project National Press Club Press Conference (May 9, 2001)",
+      "agrees_with_hints": [
+        "clm-ufo-020",
+        "clm-ufo-048"
+      ],
+      "contradicts_hints": [
+        "clm-ufo-019"
+      ]
+    }
+  ],
+  "cosmology_models": [
+    {
+      "id": "cosmo-ufo-vallee-control-system",
+      "tradition_name": "Vallée Multiverse / Control System Hypothesis",
+      "source_ids": [
+        "src-ufo-vallee-passport-magonia",
+        "src-ufo-vallee-invisible-college",
+        "src-ufo-vallee-dimensions",
+        "src-ufo-vallee-revelations"
+      ],
+      "spacetime_framework": "Non-linear multiverse/information-theoretic space in which phenomena manifest physically as temporary projections while acting as a long-term cybernetic thermostat modulating human culture and belief across epochs.",
+      "layers": [
+        {
+          "level": "1",
+          "name": "Physical Trace & Hardware Layer",
+          "description": "Measurable electromagnetic disruptions, radar returns, ground indentations, and occasional metallic residues displaying seemingly anachronistic physical properties.",
+          "comparable_to": [
+            "Empirical UAP sensor data",
+            "04-contact-abduction: Landing-trace encounters"
+          ]
+        },
+        {
+          "level": "2",
+          "name": "Socio-Cultural Interface (Symbolic Mask)",
+          "description": "Culturally tailored imagery—sky-ships in antiquity, fairies in medieval Europe, Marian visions, and technological saucers post-1947—disguising an underlying intelligence.",
+          "comparable_to": [
+            "05-ancient-myth: Folklore fairies, jinn & angels",
+            "06-esotericism: Apparitional symbolism"
+          ]
+        },
+        {
+          "level": "3",
+          "name": "Cybernetic Control Loop & Disinformation Noise",
+          "description": "Absurd, paradoxical, and self-contradictory messages—compounded by human intelligence manipulation—that nudge human consciousness and social myths without delivering definitive proof.",
+          "comparable_to": [
+            "08-modern-lore: Trickster archetype & simulation hints",
+            "01-channeling: Distortion/noise filtering"
+          ]
+        },
+        {
+          "level": "4",
+          "name": "Interdimensional / Coexisting Source Realm",
+          "description": "Hypothesized non-local or parallel reality orthogonal to standard 3D+time interstellar distance, rendering classic rocket-based ET models inadequate.",
+          "comparable_to": [
+            "01-channeling: Higher densities",
+            "06-esotericism: Subtle planes / Magonia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ufo-grusch-holographic-nhi",
+      "tradition_name": "Grusch / Holographic-Interdimensional NHI Frame",
+      "source_ids": [
+        "src-ufo-house-hearing-2023",
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-puthoff-ultraterrestrial-2022"
+      ],
+      "spacetime_framework": "Higher-dimensional bulk spacetime conceptualized through an analogy to theoretical physics' holographic principle (higher-D structures projecting shadows into 3D+1 spacetime), broadening NHI beyond simple exoplanet travelers.",
+      "layers": [
+        {
+          "level": "1",
+          "name": "Observed 3D+1 Projection & Biologics",
+          "description": "Intact or crashed artifacts and alleged 'non-human biologics' recovered in terrestrial spacetime, interacting with human military defense and intelligence structures.",
+          "comparable_to": [
+            "03-ufo-crashes: Classic crash-retrieval dossiers"
+          ]
+        },
+        {
+          "level": "2",
+          "name": "Boundary / Lower-Dimensional Interface",
+          "description": "Metaphorical analog of a 2D surface encoding a 3D object, explaining how anomalous vehicles might exhibit instantaneous acceleration, transmedium transitions, or sudden appearance/disappearance.",
+          "comparable_to": [
+            "02-remote-viewing: Non-local target access",
+            "08-modern-lore: Holographic universe theories"
+          ]
+        },
+        {
+          "level": "3",
+          "name": "Higher-Dimensional Bulk / Ultraterrestrial Origin",
+          "description": "Unobserved spatial or temporal dimensions—alongside Puthoff's parallel cryptoterrestrial and extratempestrial categories—housing intelligent agents not limited to light-speed interstellar transit.",
+          "comparable_to": [
+            "01-channeling: Multi-density cosmology",
+            "07-afterlife-nde: Non-local consciousness realms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ufo-aawsap-high-strangeness",
+      "tradition_name": "AAWSAP / BAASS High-Strangeness Continuum",
+      "source_ids": [
+        "src-ufo-lacatski-skinwalkers-pentagon",
+        "src-ufo-lacatski-inside-covert-2023",
+        "src-ufo-kelleher-knapp-skinwalker",
+        "src-ufo-aawsap-dirds-38"
+      ],
+      "spacetime_framework": "Unified anomalous-phenomena spectrum proposing that structured aerospace craft, exotic spacetime physics (wormholes, warp metrics), biological injuries, and domestic poltergeist events represent linked manifestations of a single intelligence.",
+      "layers": [
+        {
+          "level": "1",
+          "name": "Defense Aerospace & Kinetic Domain",
+          "description": "High-performance luminous orbs, discs, and military encounters (e.g., Nimitz 2004) analyzed through classical radar/sensor frameworks and DIRD propulsion papers.",
+          "comparable_to": [
+            "03-ufo-crashes: Military UAP encounters"
+          ]
+        },
+        {
+          "level": "2",
+          "name": "Physiological & Neuro-Biological Effects",
+          "description": "Reported burns, radiation-like symptoms, immunological shifts, and neural anomalies observed in witnesses near Skinwalker Ranch and historical cases like Colares.",
+          "comparable_to": [
+            "04-contact-abduction: Physical trace & medical injury reports"
+          ]
+        },
+        {
+          "level": "3",
+          "name": "Contagious 'Hitchhiker' & Poltergeist Layer",
+          "description": "Alleged transfer of orbs, shadowy humanoid figures, and household disturbances from hotspot sites (Skinwalker Ranch) to investigators' families.",
+          "comparable_to": [
+            "04-contact-abduction: Chris Bledsoe high-strangeness cluster",
+            "07-afterlife-nde: Parapsychological haunting motifs"
+          ]
+        },
+        {
+          "level": "4",
+          "name": "Exotic Spacetime & Portal Mechanics",
+          "description": "Speculative DIRD-modeled traversable wormholes, negative-energy metric engineering, and localized reality distortions theorized to connect disparate habitats.",
+          "comparable_to": [
+            "02-remote-viewing: Non-local psi mechanics",
+            "06-esotericism: Liminal sacred geography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cosmo-ufo-dolan-breakaway",
+      "tradition_name": "Dolan Breakaway Civilization Model",
+      "source_ids": [
+        "src-ufo-dolan-national-security-v1",
+        "src-ufo-dolan-national-security-v2",
+        "src-ufo-dolan-ad-after-disclosure"
+      ],
+      "spacetime_framework": "Terrestrial-socio-technological bifurcation model situated inside Cold War and post-Cold War geopolitics, where extreme classification creates a parallel, vastly more advanced hidden civilization alongside public humanity.",
+      "layers": [
+        {
+          "level": "1",
+          "name": "Public Consensus Reality & Legacy Science",
+          "description": "Open universities, public media, congressional committees, and conventional energy/transportation infrastructure operating under historical stigma since the 1953 Robertson Panel.",
+          "comparable_to": [
+            "Mainstream historiography & NASA/academic study"
+          ]
+        },
+        {
+          "level": "2",
+          "name": "National Security Buffer & Perception Management",
+          "description": "Compartmentalized intelligence offices, classification walls, contractor NDAs, and historical debunking narratives that insulate black programs from democratic oversight.",
+          "comparable_to": [
+            "08-modern-lore: Deep-state / gatekeeper tropes"
+          ]
+        },
+        {
+          "level": "3",
+          "name": "Unacknowledged Special Access Programs (USAPs)",
+          "description": "Hypothesized decades-long defense-contractor enclaves funded by 'dark money' investigating exotic propulsion, metamaterials, or allegedly recovered non-human hardware.",
+          "comparable_to": [
+            "03-ufo-crashes: Wilson-Davis & ImCon allegations"
+          ]
+        },
+        {
+          "level": "4",
+          "name": "Divergent Breakaway Civilization",
+          "description": "Theoretical end-state in which a secretive subset of human elites possesses revolutionary aerospace, energy, and information capabilities generations ahead of public society—potentially interacting directly with NHI.",
+          "comparable_to": [
+            "08-modern-lore: Secret Space Program (SSP) folklore"
+          ]
+        }
+      ]
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "tl-ufo-001",
+      "era_bucket": "modern-era",
+      "date_label": "April 19, 1897",
+      "sort_order": 1897.3,
+      "title": "Aurora, Texas Mystery Airship Crash Account",
+      "description": "Local correspondent S. E. Haydon published a 'Dallas Morning News' dispatch claiming a mystery airship struck Judge J. S. Proctor's windmill in Aurora, Texas, killing a non-terrestrial pilot buried in the town cemetery. Historians largely regard the piece as a publicity hoax during the 1897 airship wave.",
+      "tradition": "Early American airship lore",
+      "source_ids": [
+        "src-ufo-aurora-1897-haydon"
+      ],
+      "entity_ids": []
+    },
+    {
+      "id": "tl-ufo-002",
+      "era_bucket": "modern-era",
+      "date_label": "April 1933",
+      "sort_order": 1933.3,
+      "title": "Alleged Magenta, Italy / Gabinetto RS/33 Retrieval",
+      "description": "Italian dossiers compiled in the 1990s allege a bell- or cigar-shaped object crashed near Magenta, Lombardy, prompting Benito Mussolini to create the secret RS/33 unit. In 2023 David Grusch cited a 1933 Italian craft allegedly transferred later to the U.S., though the anonymously mailed documents lack verified state-archive provenance.",
+      "tradition": "European pre-Roswell crash lore",
+      "source_ids": [
+        "src-ufo-magenta-1933-pinotti",
+        "src-ufo-debrief-grusch-2023"
+      ],
+      "entity_ids": [
+        "ent-ufo-magenta-italy",
+        "ent-ufo-david-grusch"
+      ]
+    },
+    {
+      "id": "tl-ufo-003",
+      "era_bucket": "modern-era",
+      "date_label": "August 1945",
+      "sort_order": 1945.6,
+      "title": "Alleged Trinity / San Antonio, New Mexico Crash",
+      "description": "Jacques Vallée and Paola Harris (2021) documented claims by Jose Padilla and Remigio Baca of an avocado-shaped object crashing near San Antonio, NM, weeks after the Trinity atomic test. In May 2023, Douglas Dean Johnson and other analysts challenged the story over witness discrepancies and a disputed windmill-bracket artifact.",
+      "tradition": "Pre-Roswell crash claim",
+      "source_ids": [
+        "src-ufo-trinity-vallee-harris",
+        "src-ufo-basterfield-blog"
+      ],
+      "entity_ids": [
+        "ent-ufo-jacques-vallee"
+      ]
+    },
+    {
+      "id": "tl-ufo-004",
+      "era_bucket": "modern-era",
+      "date_label": "June 24, 1947",
+      "sort_order": 1947.48,
+      "title": "Kenneth Arnold Mount Rainier Sighting",
+      "description": "Private pilot Kenneth Arnold reported nine crescent-shaped objects flying in formation at extreme estimated speed near Mount Rainier, Washington, describing their motion as 'like a saucer would if you skipped it across water.' Press headlines coined 'flying saucers,' launching the modern public UFO era.",
+      "tradition": "Modern aviation sighting",
+      "source_ids": [
+        "src-ufo-kenneth-arnold-1947",
+        "src-ufo-ruppelt-ufo-report-1956"
+      ],
+      "entity_ids": [
+        "ent-ufo-project-blue-book"
+      ]
+    },
+    {
+      "id": "tl-ufo-005",
+      "era_bucket": "modern-era",
+      "date_label": "July 8, 1947",
+      "sort_order": 1947.52,
+      "title": "Roswell Army Air Field Press Release & Retraction",
+      "description": "Roswell Army Air Field issued a press release stating it had captured a 'flying disc' before Brig. Gen. Roger Ramey displayed weather-balloon debris the next day in Fort Worth. Revived in 1980 by Berlitz, Moore, and Friedman, the event remains contested between non-human crash proponents and USAF Project Mogul reports (1995, 1997).",
+      "tradition": "Crash-retrieval canon",
+      "source_ids": [
+        "src-ufo-roswell-incident-berlitz-moore",
+        "src-ufo-usaf-roswell-1995",
+        "src-ufo-usaf-roswell-1997"
+      ],
+      "entity_ids": [
+        "ent-ufo-roswell-nm",
+        "ent-ufo-project-mogul"
+      ]
+    },
+    {
+      "id": "tl-ufo-006",
+      "era_bucket": "modern-era",
+      "date_label": "1948–1952",
+      "sort_order": 1948.2,
+      "title": "Aztec Claim, Scully Book & Fraud Exposure",
+      "description": "Frank Scully's 1950 bestseller 'Behind the Flying Saucers' popularized an alleged March 1948 saucer crash near Aztec, New Mexico, coinciding with the 1950 FBI Guy Hottel memo. Journalist J. P. Cahn exposed Scully's primary informants in 1952 as con men later convicted of fraud.",
+      "tradition": "Early crash-retrieval lore / debunking",
+      "source_ids": [
+        "src-ufo-scully-behind-flying-saucers",
+        "src-ufo-fbi-hottel-memo",
+        "src-ufo-ramsey-aztec-incident"
+      ],
+      "entity_ids": []
+    },
+    {
+      "id": "tl-ufo-007",
+      "era_bucket": "modern-era",
+      "date_label": "January 14–17, 1953",
+      "sort_order": 1953.04,
+      "title": "CIA Robertson Panel ('Training and Debunking')",
+      "description": "Following the 1952 Washington, D.C. radar-visual wave, a CIA scientific panel chaired by Howard P. Robertson concluded UFOs posed no direct threat but urged a public 'training and debunking' program and monitoring of civilian groups to prevent air-defense channel overload. Historians cite the panel as foundational to institutional UFO stigma.",
+      "tradition": "U.S. intelligence policy",
+      "source_ids": [
+        "src-ufo-robertson-panel-1953",
+        "src-ufo-dolan-national-security-v1"
+      ],
+      "entity_ids": [
+        "ent-ufo-robertson-panel",
+        "ent-ufo-nicap"
+      ]
+    },
+    {
+      "id": "tl-ufo-008",
+      "era_bucket": "modern-era",
+      "date_label": "May 1953",
+      "sort_order": 1953.38,
+      "title": "Alleged Kingman, Arizona Disc Recovery",
+      "description": "In a 1973 affidavit collected by Raymond Fowler, engineer Arthur G. Stancil ('Fritz Werner') claimed he assessed the impact velocity of a partially buried metallic disc and saw a small deceased occupant near Kingman, Arizona in May 1953. No declassified military documentation corroborates the single-witness story.",
+      "tradition": "Crash-retrieval testimony",
+      "source_ids": [
+        "src-ufo-kingman-1953-fowler",
+        "src-ufo-stringfield-situation-red"
+      ],
+      "entity_ids": []
+    },
+    {
+      "id": "tl-ufo-009",
+      "era_bucket": "modern-era",
+      "date_label": "December 9, 1965",
+      "sort_order": 1965.94,
+      "title": "Kecksburg, Pennsylvania Fireball & Cordon",
+      "description": "A daylight fireball crossed six U.S. states and Ontario before witnesses near Kecksburg reported an acorn-shaped metallic object and rapid military cordon. Official theories cited a bolide meteor or Soviet Cosmos 96 debris, both questioned by local researchers led by Stan Gordon.",
+      "tradition": "Crash-retrieval testimony",
+      "source_ids": [
+        "src-ufo-kecksburg-1965-gordon"
+      ],
+      "entity_ids": [
+        "ent-ufo-kecksburg-pa"
+      ]
+    },
+    {
+      "id": "tl-ufo-010",
+      "era_bucket": "modern-era",
+      "date_label": "March 16 & 24, 1967",
+      "sort_order": 1967.21,
+      "title": "Malmstrom AFB Minuteman Missile Shutdowns",
+      "description": "All ten Minuteman I ICBMs at Malmstrom AFB's Echo Flight dropped off strategic alert on March 16, 1967, followed by reported Oscar Flight anomalies near March 24 amid guard accounts of glowing aerial objects. USAF engineering cited power-line noise pulses, whereas Robert Salas and Robert Hastings link the events to UFO nuclear monitoring.",
+      "tradition": "Nuclear-nexus military encounters",
+      "source_ids": [
+        "src-ufo-salas-faded-giant",
+        "src-ufo-hastings-ufos-and-nukes"
+      ],
+      "entity_ids": [
+        "ent-ufo-malmstrom-afb"
+      ]
+    },
+    {
+      "id": "tl-ufo-011",
+      "era_bucket": "modern-era",
+      "date_label": "October 4, 1967",
+      "sort_order": 1967.76,
+      "title": "Shag Harbour, Nova Scotia Water Impact",
+      "description": "Civilians, pilots, and RCMP officers watched a lit object enter coastal waters off Shag Harbour, leaving yellow foam and triggering an official maritime search. Canadian Department of National Defence records formally log the incident as an 'unidentified' impact.",
+      "tradition": "Official transmedium / USO record",
+      "source_ids": [
+        "src-ufo-shag-harbour-dark-object",
+        "src-ufo-gallaudet-beneath-surface"
+      ],
+      "entity_ids": [
+        "ent-ufo-shag-harbour",
+        "ent-ufo-transmedium-uso"
+      ]
+    },
+    {
+      "id": "tl-ufo-012",
+      "era_bucket": "modern-era",
+      "date_label": "1968–1969",
+      "sort_order": 1969.96,
+      "title": "Condon Report & Closure of Project Blue Book",
+      "description": "The University of Colorado's 1968 Condon Report recommended ending official scientific pursuit of UFOs, leading the USAF to terminate Project Blue Book on December 17, 1969 after cataloging 12,618 cases (701 unidentified). Critics including J. Allen Hynek attacked the report's methodology and internal bias.",
+      "tradition": "Official U.S. investigation milestone",
+      "source_ids": [
+        "src-ufo-condon-report-1968",
+        "src-ufo-project-blue-book-nara",
+        "src-ufo-hynek-ufo-experience"
+      ],
+      "entity_ids": [
+        "ent-ufo-condon-committee",
+        "ent-ufo-project-blue-book",
+        "ent-ufo-j-allen-hynek"
+      ]
+    },
+    {
+      "id": "tl-ufo-013",
+      "era_bucket": "modern-era",
+      "date_label": "Oct–Dec 1977",
+      "sort_order": 1977.8,
+      "title": "Operation Prato / Colares, Brazil",
+      "description": "The Brazilian Air Force deployed Operação Prato under Capt. Uyrangê Hollanda (core phases Oct 20–Nov 11 and Nov 25–Dec 5, 1977) to investigate nocturnal lights allegedly burning residents on Colares Island, Pará. Declassified military files retain hundreds of photos and sketches without an extraterrestrial verdict.",
+      "tradition": "South American military investigation",
+      "source_ids": [
+        "src-ufo-pratt-ufo-danger-zone",
+        "src-ufo-vallee-confrontations"
+      ],
+      "entity_ids": [
+        "ent-ufo-colares-brazil",
+        "ent-ufo-jacques-vallee"
+      ]
+    },
+    {
+      "id": "tl-ufo-014",
+      "era_bucket": "modern-era",
+      "date_label": "December 1980",
+      "sort_order": 1980.98,
+      "title": "Rendlesham Forest Incident & Halt Memo",
+      "description": "USAF personnel at twin NATO nuclear bases RAF Bentwaters/Woodbridge reported luminous objects in Rendlesham Forest, documented in Deputy Commander Lt. Col. Charles Halt's January 13, 1981 memorandum. Skeptics cite the Orford Ness lighthouse and meteors, while proponents highlight radiation logs and multi-witness testimony.",
+      "tradition": "NATO nuclear-base encounter",
+      "source_ids": [
+        "src-ufo-rendlesham-halt-memo",
+        "src-ufo-bruni-cant-tell-people",
+        "src-ufo-skeptoid-dunning"
+      ],
+      "entity_ids": [
+        "ent-ufo-rendlesham-forest"
+      ]
+    },
+    {
+      "id": "tl-ufo-015",
+      "era_bucket": "modern-era",
+      "date_label": "1988–1989",
+      "sort_order": 1989.38,
+      "title": "FBI MJ-12 'BOGUS' Ruling & Bob Lazar S-4 Debut",
+      "description": "In 1988 the FBI stamped submitted Majestic 12 briefing documents 'BOGUS' following Air Force OSI checks. Months later in May 1989, Bob Lazar went public in Las Vegas claiming he reverse-engineered Element 115-powered discs at Area 51/S-4, sparking lasting disputes over unverified MIT/Caltech credentials.",
+      "tradition": "Disputed leaks & whistleblower era",
+      "source_ids": [
+        "src-ufo-fbi-majestic-12",
+        "src-ufo-lazar-dreamland-2019"
+      ],
+      "entity_ids": [
+        "ent-ufo-majestic-12",
+        "ent-ufo-bob-lazar",
+        "ent-ufo-area-51-s4"
+      ]
+    },
+    {
+      "id": "tl-ufo-016",
+      "era_bucket": "modern-era",
+      "date_label": "January 20, 1996",
+      "sort_order": 1996.05,
+      "title": "Varginha, Minas Gerais Incident",
+      "description": "Three young women in Varginha, Brazil reported encountering a small crouching bipedal creature amid rumors of crashed debris and military convoys. A 2010 Brazilian military inquiry attributed the sighting to a local disabled man sheltering from rain, while James Fox's 2022 documentary revived crash-retrieval claims.",
+      "tradition": "Modern South American crash lore",
+      "source_ids": [
+        "src-ufo-varginha-leir-2005",
+        "src-ufo-moment-of-contact-2022"
+      ],
+      "entity_ids": [
+        "ent-ufo-varginha-brazil"
+      ]
+    },
+    {
+      "id": "tl-ufo-017",
+      "era_bucket": "modern-era",
+      "date_label": "November 2004",
+      "sort_order": 2004.87,
+      "title": "USS Nimitz 'Tic Tac' Carrier Group Encounter",
+      "description": "Navy F/A-18 pilots including Cmdr. David Fravor and radar crews aboard USS Princeton tracked and visually engaged a wingless white 'Tic Tac' object off San Diego, accompanied by the FLIR1 infrared clip. Later officially released by the DoD in 2020, the encounter remains fiercely debated between SCU kinematics studies and optical-artifact skeptics.",
+      "tradition": "Modern military sensor encounter",
+      "source_ids": [
+        "src-ufo-nimitz-scu-report-2019",
+        "src-ufo-dod-navy-videos-2020",
+        "src-ufo-metabunk-mick-west"
+      ],
+      "entity_ids": [
+        "ent-ufo-scu",
+        "ent-ufo-mick-west"
+      ]
+    },
+    {
+      "id": "tl-ufo-018",
+      "era_bucket": "modern-era",
+      "date_label": "2017–2021",
+      "sort_order": 2017.96,
+      "title": "NYT AATIP Exposé, Navy Videos & ODNI UAPTF Report",
+      "description": "The December 16, 2017 'New York Times' report revealed the Pentagon's AATIP effort and Luis Elizondo's resignation, catalyzing DoD release of three Navy videos (2020) and the June 2021 ODNI/UAPTF assessment leaving 143 of 144 incidents unexplained. Harvard's Galileo Project also launched in 2021 to seek open-source technosignatures.",
+      "tradition": "Modern institutional resurgence",
+      "source_ids": [
+        "src-ufo-nyt-2017-aatip",
+        "src-ufo-dod-navy-videos-2020",
+        "src-ufo-odni-uaptf-2021",
+        "src-ufo-galileo-project-harvard"
+      ],
+      "entity_ids": [
+        "ent-ufo-aatip",
+        "ent-ufo-uaptf",
+        "ent-ufo-luis-elizondo",
+        "ent-ufo-avi-loeb"
+      ]
+    },
+    {
+      "id": "tl-ufo-019",
+      "era_bucket": "modern-era",
+      "date_label": "July 26, 2023",
+      "sort_order": 2023.56,
+      "title": "Grusch, Fravor & Graves House Hearing & UAPDA Push",
+      "description": "Former intelligence officer David Grusch testified under oath alongside Cmdr. David Fravor and Ryan Graves before the House Oversight Subcommittee, alleging hidden crash-retrieval programs and 'non-human biologics' while referencing the holographic principle. Congress subsequently debated the Schumer-Rounds UAPDA (S.2226), stripping its eminent-domain and review-board clauses from the final FY2024 NDAA.",
+      "tradition": "Congressional whistleblower era",
+      "source_ids": [
+        "src-ufo-house-hearing-2023",
+        "src-ufo-debrief-grusch-2023",
+        "src-ufo-uapda-schumer-rounds",
+        "src-ufo-nasa-uap-study-2023"
+      ],
+      "entity_ids": [
+        "ent-ufo-david-grusch",
+        "ent-ufo-uaptf"
+      ]
+    },
+    {
+      "id": "tl-ufo-020",
+      "era_bucket": "modern-era",
+      "date_label": "2024–2026",
+      "sort_order": 2024.87,
+      "title": "AARO Vol. 1, Nov 2024 Hearing & 2025 Whistleblowers",
+      "description": "On March 8, 2024 AARO issued Historical Record Report Vol. I rejecting evidence of alien craft (with Vol. II delayed into 2025–2026), followed by the November 13, 2024 House hearing featuring Elizondo, Gallaudet, Gold, and Shellenberger's 'Immaculate Constellation' filing. Early 2025 brought Jake Barber's Skywatcher claims, Matthew Brown identifying himself as the ImCon author, and Dan Farah's documentary 'The Age of Disclosure.'",
+      "tradition": "Contemporary oversight & counter-claims",
+      "source_ids": [
+        "src-ufo-aaro-historical-vol1-2024",
+        "src-ufo-house-hearing-2024",
+        "src-ufo-immaculate-constellation-brown",
+        "src-ufo-jake-barber-skywatcher-2025",
+        "src-ufo-age-of-disclosure-2025"
+      ],
+      "entity_ids": [
+        "ent-ufo-aaro",
+        "ent-ufo-immaculate-constellation",
+        "ent-ufo-luis-elizondo"
+      ]
+    }
+  ],
+  "recursive_deep_dives": [
+    {
+      "id": "rh-ufo-001",
+      "title": "Disinformation Ecosystems in Ufology: MJ-12, Paul Bennewitz & Project Serpo",
+      "level": 5,
+      "summary": "Examining how forged or counterintelligence-tainted documents—from the 1984 Majestic 12 film rolls stamped 'BOGUS' by the FBI (1988) to Air Force OSI interactions with Albuquerque businessman Paul Bennewitz and the anonymous 2005 Project Serpo mailing-list saga—became foundational pillars of modern crash-retrieval lore. Comparing Jacques Vallée's warning in 'Revelations' (1991) against AARO's 2024 'circular reporting' thesis reveals structural vulnerabilities common to both insider communities and skeptical dismissals. The deep dive highlights the urgent archival distinction between verified declassified provenance and mythogenic leaks circulating across ufology and abduction networks.",
+      "newly_discovered_sources": [
+        "Greg Bishop, Project Beta: The Story of Paul Bennewitz, National Security, and the Creation of a Modern UFO Myth (2005)",
+        "Mark Pilkington, Mirage Men: An Adventure into Paranoia, Espionage, Psychological Warfare, and UFOs (2010)",
+        "FBI Vault Release — Majestic 12 Memorandum Verification Correspondence (1988)"
+      ],
+      "linked_domains": [
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-majestic-12",
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-stanton-friedman",
+        "ent-ufo-aaro"
+      ]
+    },
+    {
+      "id": "rh-ufo-002",
+      "title": "AAWSAP's 'Hitchhiker Effect' & KONA BLUE vs. AARO Historical Vol. I",
+      "level": 5,
+      "summary": "Tracing the documentary bridge from Robert Bigelow's NIDS monitoring at Skinwalker Ranch (1996–2004) into the DIA's $22M AAWSAP contract (2008–2010), its 38 theoretical DIRDs, and the unexecuted 2011 DHS SAP proposal 'KONA BLUE' declassified by AARO in 2024. The sharp epistemological clash between AAWSAP veterans describing contagious 'hitchhiker' poltergeist effects and AARO concluding KONA BLUE merely recycled speculative proposals illustrates how the exact same paper trail yields opposing interpretations. Cross-domain overlaps with former Stargate remote viewers and Chris Bledsoe's case underscore a shared intelligence-adjacent ecosystem linking psi, apparitions, and aerospace anomalies.",
+      "newly_discovered_sources": [
+        "DHS / AARO Declassified KONA BLUE Prospective SAP Proposal Annex (2011, released 2024)",
+        "Steven Greenstreet, New York Post 'The Basement Office' investigative reviews of AAWSAP/AATIP",
+        "Chris Bledsoe, UFO of God: The Extraordinary True Story of Chris Bledsoe (2023)"
+      ],
+      "linked_domains": [
+        "02-remote-viewing",
+        "03-ufo-crashes",
+        "04-contact-abduction",
+        "06-esotericism"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-aawsap",
+        "ent-ufo-skinwalker-ranch",
+        "ent-ufo-aaro",
+        "ent-ufo-hal-puthoff"
+      ]
+    },
+    {
+      "id": "rh-ufo-003",
+      "title": "From the 1953 Robertson Panel to Modern Congressional Stigma Architecture",
+      "level": 5,
+      "summary": "Following the unbroken institutional arc from the January 1953 CIA Robertson Panel's 'training and debunking' recommendation through the 1968 Condon Report and Project Blue Book's closure (1969) to modern legislative pushback under the 2023–2025 Schumer-Rounds UAPDA. Scholars debate whether early Cold War perception management was a prudent defense against Soviet saturation of radar reporting or established a self-reinforcing taboo that drove pilots, scientists, and whistleblowers away from transparent study for seventy years. Comparing Richard Dolan's national-security historiography against NASA's 2023 call to destigmatize reporting clarifies why both skeptics and disclosure advocates criticize opaque classification.",
+      "newly_discovered_sources": [
+        "Gerald K. Haines, 'CIA's Role in the Study of UFOs, 1947–90,' Studies in Intelligence (1997)",
+        "Edward U. Condon study internal correspondence ('Trick Memo' by Robert Low, August 1966)",
+        "FY2024 & FY2025 NDAA UAP Disclosure Act Legislative Conference Reports"
+      ],
+      "linked_domains": [
+        "03-ufo-crashes",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-robertson-panel",
+        "ent-ufo-condon-committee",
+        "ent-ufo-project-blue-book",
+        "ent-ufo-richard-dolan"
+      ]
+    },
+    {
+      "id": "rh-ufo-004",
+      "title": "The Nuclear-Weapons & Transmedium Nexus: Malmstrom, Shag Harbour & Rendlesham",
+      "level": 5,
+      "summary": "Synthesizing Cold War military records across nuclear-capable sites (Malmstrom AFB 1967, RAF Bentwaters/Woodbridge 1980) with maritime unidentified impacts (Shag Harbour 1967) and Rear Adm. Tim Gallaudet's 2024 undersea blind-spot thesis. Comparing Robert Hastings's extensive witness database against official USAF electrical-noise explanations and skeptical lighthouse/bolide reconstructions tests whether UAPs genuinely target nuclear arsenals and oceanic corridors or whether heightened observer vigilance at strategic installations drives disproportionate anomalous reporting. Parallels with nuclear warnings in abduction accounts (e.g., Ariel School) and channeled corpora link military intelligence lore directly to broader eschatological themes.",
+      "newly_discovered_sources": [
+        "USAF Boeing Technical Engineering Analysis of Malmstrom Echo Flight Shutdown (1967)",
+        "Ian Ridpath, 'The Rendlesham Forest UFO Case' critical archive & lighthouse reconstructions",
+        "Rear Adm. Tim Gallaudet, Sol Foundation policy briefings on NOAA/Navy transmedium data (2024)"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "03-ufo-crashes",
+        "04-contact-abduction"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-malmstrom-afb",
+        "ent-ufo-rendlesham-forest",
+        "ent-ufo-shag-harbour",
+        "ent-ufo-transmedium-uso"
+      ]
+    },
+    {
+      "id": "rh-ufo-005",
+      "title": "The Wilson-Davis Memo & Immaculate Constellation: Paper Trails vs. Institutional Denials",
+      "level": 5,
+      "summary": "Comparing two landmark leaked-document controversies—the October 16, 2002 Wilson-Davis memo surfaced from Edgar Mitchell's estate (entered into the Congressional Record in May 2022) and the 2024–2025 Immaculate Constellation report authored by Matthew Brown. Both allege stove-piped, contractor-shielded or executive-branch UAP programs operating outside routine congressional oversight, and both met categorical denials from named officials (Vice Adm. Thomas Wilson and the DoD press office). Tracing authentication criteria—estate provenance, Congressional Record insertion, and classification barriers—exposes why modern oversight hearings repeatedly stall between sworn whistleblower assertions and unfalsifiable 'no record exists' responses.",
+      "newly_discovered_sources": [
+        "House Permanent Select Committee on Intelligence UAP Hearing Transcript (May 17, 2022 — Rep. Mike Gallagher questioning)",
+        "Congressional Record Filing: Michael Shellenberger 'Immaculate Constellation' Report (Nov 13, 2024)",
+        "DoD Public Affairs Denials Regarding 'Immaculate Constellation' SAP (Oct–Nov 2024)"
+      ],
+      "linked_domains": [
+        "03-ufo-crashes",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-immaculate-constellation",
+        "ent-ufo-aaro",
+        "ent-ufo-david-grusch",
+        "ent-ufo-luis-elizondo"
+      ]
+    },
+    {
+      "id": "rh-ufo-006",
+      "title": "The Modern 'Invisible College': Pasulka, Vallée, Nolan & Open Technosignature Science",
+      "level": 5,
+      "summary": "Contrasting two competing contemporary epistemologies inside elite UAP studies: the informal 'Invisible College' documented by Diana Walsh Pasulka ('American Cosmic,' 'Encounters')—where scientists describe intuitive technical 'downloads,' religious parallels to Marian apparitions, and private access to alleged artifacts—versus the open-data, peer-review instrumentation model championed by Avi Loeb's Galileo Project, NASA's 2023 panel, and France's GEIPAN. Mapping how Garry Nolan straddles both spaces (forensic isotopic papers alongside high-level insider consultations) clarifies the boundary between scientific discovery, sociology of belief, and esoteric revelation.",
+      "newly_discovered_sources": [
+        "Peter Sturrock, The UFO Enigma: A New Review of the Physical Evidence (1999)",
+        "Atacama Skeleton genomic analysis — Bhattacharya, Nolan et al., Genome Research (2018)",
+        "Geochemical critiques of CNEOS 2014-01-08 Pacific spherules (Gallardo, Desch et al., 2023–2024)"
+      ],
+      "linked_domains": [
+        "01-channeling",
+        "03-ufo-crashes",
+        "06-esotericism"
+      ],
+      "linked_entity_ids": [
+        "ent-ufo-diana-pasulka",
+        "ent-ufo-jacques-vallee",
+        "ent-ufo-garry-nolan",
+        "ent-ufo-galileo-project"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4770 @@
+{
+  "domain_id": "14-alchemy-sound-healing",
+  "domain_name": "Alchemy, Sacred Sound, Archaeoacoustics, Energy Medicine & Spontaneous Remission",
+  "level2_subjects": [
+    {
+      "id": "alchemical-primary-texts",
+      "name": "Classical Alchemical & Hermetic Texts",
+      "description": "Primary alchemical, Hermetic and emblem-book sources (Turba Philosophorum, Splendor Solis, Mutus Liber, Atalanta Fugiens, Paracelsus, Flamel tradition, Fulcanelli) describing the Magnum Opus as simultaneous laboratory and soul transformation.",
+      "core_questions_addressed": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "human-history",
+        "purpose-of-life"
+      ]
+    },
+    {
+      "id": "alchemy-scholarship-psychology",
+      "name": "Alchemy Scholarship, Chymistry & Depth Psychology",
+      "description": "Modern historiography (Newman, Principe, Dobbs), Newton's chymical manuscripts, Jungian psychological alchemy, Traditionalist readings (Burckhardt), Hauck and Ormus/monoatomic-gold claims with chemistry critiques.",
+      "core_questions_addressed": [
+        "human-history",
+        "purpose-of-life",
+        "civilization-management"
+      ]
+    },
+    {
+      "id": "harmonic-cosmos-cymatics",
+      "name": "Harmony of the Spheres & Cymatics",
+      "description": "Pythagorean/Platonic musica universalis, Boethius, Kepler's Harmonices Mundi, Chladni figures, Faraday crispations and Hans Jenny's Cymatics: sound as pattern-former of matter and cosmos.",
+      "core_questions_addressed": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "purpose-of-life"
+      ]
+    },
+    {
+      "id": "archaeoacoustics",
+      "name": "Archaeoacoustics & Sacred Architecture",
+      "description": "Measured acoustic resonances of Hal Saflieni Hypogeum, Newgrange, Stonehenge, Chavin de Huantar, painted caves and the Great Pyramid; Coral Castle levitation lore.",
+      "core_questions_addressed": [
+        "earth-history",
+        "human-history",
+        "other-civilizations"
+      ]
+    },
+    {
+      "id": "nada-brahma-sound-practice",
+      "name": "Nada Brahma, Mantra, Overtone & Frequency Lore",
+      "description": "Vedic/Tantric sound-creation doctrine, mantra and overtone chanting, Sufi sound mysticism, Solfeggio and 432 Hz lore with acoustic-historical fact-checks, binaural beats and Hemi-Sync.",
+      "core_questions_addressed": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "purpose-of-life"
+      ]
+    },
+    {
+      "id": "spontaneous-remission-placebo",
+      "name": "Spontaneous Remission, Placebo & Mind-Body Medicine",
+      "description": "IONS remission bibliography, Radical Remission, Benedetti/Kaptchuk placebo neurobiology, Benson, Cousins, Siegel, Lipton, Pert, Ornish, Spiegel and psychoneuroimmunology.",
+      "core_questions_addressed": [
+        "purpose-of-life",
+        "afterlife",
+        "human-history"
+      ]
+    },
+    {
+      "id": "biofield-energy-healing",
+      "name": "Biofield, Reiki, Therapeutic Touch & Qigong Trials",
+      "description": "Proponent frameworks and blinded clinical evidence on Reiki, Therapeutic Touch (Emily Rosa 1998), qigong, pranic healing and distant healing.",
+      "core_questions_addressed": [
+        "dimensions-densities",
+        "purpose-of-life",
+        "afterlife"
+      ]
+    },
+    {
+      "id": "radionics-water-fringe",
+      "name": "Radionics, Psionics & Water-Memory Fringe Claims",
+      "description": "Abrams, Hieronymus, De La Warr, Drown, Rife, plant-perception lore, Masaru Emoto water-crystal claims and Benveniste water memory with regulatory/scientific critiques.",
+      "core_questions_addressed": [
+        "dimensions-densities",
+        "civilization-management",
+        "purpose-of-life"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-al-turba-philosophorum",
+      "title": "Turba Philosophorum (Assembly of the Philosophers)",
+      "type": "book",
+      "authors_or_channels": [
+        "Anonymous (Arabic origin",
+        "Latin translation c. 12th c.)",
+        "ed. Julius Ruska 1931"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 10th c. Arabic; Latin 12th c.",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life"
+      ],
+      "summary": "Dialogue of pre-Socratic \"philosophers\" debating the nature of the stone; among the earliest Latin alchemical authorities, cited by Jung, Maier and Newton.",
+      "key_concepts": [
+        "assembly of sages",
+        "prima materia",
+        "dissolution and coagulation"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Pseudo-historical cast of Greek sages attached to an Arabic-derived text; dating and authorship are layered."
+    },
+    {
+      "id": "src-al-splendor-solis",
+      "title": "Splendor Solis (Harley MS 3469)",
+      "type": "book",
+      "authors_or_channels": [
+        "Attrib. Salomon Trismosin"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1532-1535 (British Library MS)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "Illuminated 16th-c. German treatise with 22 miniatures of the seven-stage alchemical process, the most celebrated alchemical picture cycle.",
+      "key_concepts": [
+        "22 miniatures",
+        "seven flasks",
+        "solar gold as perfected spirit"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Attribution to Trismosin is traditional; Trismosin as a historical person is doubtful."
+    },
+    {
+      "id": "src-al-mutus-liber",
+      "title": "Mutus Liber (The Silent Book)",
+      "type": "book",
+      "authors_or_channels": [
+        "\"Altus\" (pseudonym)",
+        "published La Rochelle"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1677",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "purpose-of-life",
+        "human-history"
+      ],
+      "summary": "Fifteen-plate wordless alchemical book depicting a couple performing the Great Work with dew, laboratory and celestial symbols.",
+      "key_concepts": [
+        "wordless emblem sequence",
+        "dew collection",
+        "laboratory and oratory"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Author unknown; interpretations (including the Jungian and practical-chemical) diverge."
+    },
+    {
+      "id": "src-al-atalanta-fugiens",
+      "title": "Atalanta Fugiens (Michael Maier, Oppenheim edition)",
+      "type": "book",
+      "authors_or_channels": [
+        "Michael Maier",
+        "engravings Matthaeus Merian"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1617-1618",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "purpose-of-life",
+        "origin-of-universe"
+      ],
+      "summary": "Emblem book of 50 engravings, epigrams and three-voice musical fugues unifying alchemy, mythology and music into an audible Magnum Opus.",
+      "key_concepts": [
+        "emblem plus fugue",
+        "Atalanta-Hippomenes",
+        "Rosicrucian milieu"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Maier's Rosicrucian sympathies and the musical function are debated by historians."
+    },
+    {
+      "id": "src-al-furnace-and-fugue",
+      "title": "Furnace and Fugue: A Digital Edition of Michael Maier's Atalanta fugiens (1618)",
+      "type": "website",
+      "authors_or_channels": [
+        "Donna Bilak",
+        "Tara Nummedal (eds.)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2020",
+      "url": "https://www.furnaceandfugue.org",
+      "url_verified": true,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Open-access University of Virginia Press edition with translations, performances of the 50 fugues and scholarly essays.",
+      "key_concepts": [
+        "digital edition",
+        "recorded fugues",
+        "early modern print culture"
+      ],
+      "notable_cross_links": [
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Scholarly edition, not a primary text."
+    },
+    {
+      "id": "src-al-emerald-tablet",
+      "title": "Tabula Smaragdina (Emerald Tablet) in Kitab Sirr al-Khaliqa",
+      "type": "book",
+      "authors_or_channels": [
+        "Pseudo-Apollonius of Tyana",
+        "Latin traditions via Hortulanus"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 8th-9th c. Arabic",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism",
+        "05-ancient-myth"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "origin-of-universe",
+        "dimensions-densities"
+      ],
+      "summary": "Terse Hermetic text (\"as above, so below\") appearing first in Arabic, foundational axiom of Western alchemy and Hermetic cosmology.",
+      "key_concepts": [
+        "as above so below",
+        "one thing",
+        "macrocosm-microcosm"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "05-ancient-myth: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Attributed to legendary Hermes Trismegistus; earliest witnesses are medieval Arabic, not ancient Egyptian."
+    },
+    {
+      "id": "src-al-pseudo-geber-summa",
+      "title": "Summa Perfectionis Magisterii",
+      "type": "book",
+      "authors_or_channels": [
+        "Pseudo-Geber (probably Paul of Taranto)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "late 13th c.",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Corpuscular-sulfur-mercury theory of metals in Latin, long attributed to Jabir ibn Hayyan, influencing Newton and Boyle-era chymistry.",
+      "key_concepts": [
+        "sulfur-mercury theory",
+        "corpuscular matter",
+        "metallic transmutation"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Newman showed the work is a Latin composition not a translation of Jabir."
+    },
+    {
+      "id": "src-al-jabirian-corpus",
+      "title": "Jabirian Corpus (Kitab al-Mizan and related works)",
+      "type": "book",
+      "authors_or_channels": [
+        "Attributed to Jabir ibn Hayyan",
+        "Paul Kraus 1942-43 studies"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 9th-10th c.",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "human-history",
+        "civilization-management"
+      ],
+      "summary": "Large Arabic corpus on the balance of letters and elements, mineral theory and elixirs that shaped medieval alchemy.",
+      "key_concepts": [
+        "science of balance",
+        "elixir",
+        "letter-numerology"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Compositions of multiple authors across generations; Kraus's dating is debated."
+    },
+    {
+      "id": "src-al-zosimos-visions",
+      "title": "Visions of Zosimos of Panopolis",
+      "type": "book",
+      "authors_or_channels": [
+        "Zosimos of Panopolis"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 300 CE",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism",
+        "05-ancient-myth"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife"
+      ],
+      "summary": "Earliest extensive Greco-Egyptian alchemical dream-visions of sacrificial dismemberment and transformation, central to Jung's alchemical psychology.",
+      "key_concepts": [
+        "dream of the priest",
+        "dismemberment",
+        "Greco-Egyptian chemeia"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "05-ancient-myth: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Fragmentary Greek manuscripts; Jung's psychological reading is interpretive."
+    },
+    {
+      "id": "src-al-corpus-hermeticum",
+      "title": "Corpus Hermeticum (Copenhaver translation)",
+      "type": "book",
+      "authors_or_channels": [
+        "Hermes Trismegistus (pseudonymous)",
+        "trans. Brian P. Copenhaver"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1992 (texts c. 100-300 CE)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism",
+        "05-ancient-myth"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "origin-of-universe",
+        "afterlife",
+        "purpose-of-life"
+      ],
+      "summary": "Greco-Egyptian Hermetic dialogues (Poimandres etc.) on cosmic creation through Nous and Logos and human ascent through spheres.",
+      "key_concepts": [
+        "Poimandres",
+        "Nous",
+        "ascent through planetary spheres"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "05-ancient-myth: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Pseudo-Egyptian attribution; Renaissance Ficino reception inflated its antiquity."
+    },
+    {
+      "id": "src-al-rosarium-philosophorum",
+      "title": "Rosarium Philosophorum",
+      "type": "book",
+      "authors_or_channels": [
+        "Anonymous"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1550 (Frankfurt)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Twenty-woodcut alchemical series of king and queen's union, dissolution and rebirth; Jung's Psychology of the Transference template.",
+      "key_concepts": [
+        "king and queen",
+        "coniunctio",
+        "mercurial fountain"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Edition-based; symbolism read with psychological overlay."
+    },
+    {
+      "id": "src-al-paracelsus-selected",
+      "title": "Paracelsus: Selected Writings; The Hermetic and Alchemical Writings (A.E. Waite)",
+      "type": "book",
+      "authors_or_channels": [
+        "Paracelsus (Theophrastus von Hohenheim)",
+        "ed. Jolande Jacobi 1951",
+        "trans. A.E. Waite 1894"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1520s-1541; eds. 1894/1951",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "purpose-of-life",
+        "civilization-management"
+      ],
+      "summary": "Paracelsian iatrochemistry: tria prima (salt, sulfur, mercury), archeus, doctrine of signatures and the physician-alchemist as healer.",
+      "key_concepts": [
+        "tria prima",
+        "archeus",
+        "spagyrics"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Many works attributed to Paracelsus are pseudepigraphic; modern editions are selective."
+    },
+    {
+      "id": "src-al-pagel-paracelsus",
+      "title": "Paracelsus: An Introduction to Philosophical Medicine in the Era of the Renaissance",
+      "type": "book",
+      "authors_or_channels": [
+        "Walter Pagel"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1958",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "human-history"
+      ],
+      "summary": "Standard historical study placing Paracelsus between medieval Neoplatonism and early chemical medicine.",
+      "key_concepts": [
+        "philosophical medicine",
+        "Renaissance Hermeticism"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Academic monograph; emphasis on Paracelsus's theology."
+    },
+    {
+      "id": "src-al-flamel-hieroglyphicall-figures",
+      "title": "Exposition of the Hieroglyphicall Figures (attributed to Nicolas Flamel)",
+      "type": "book",
+      "authors_or_channels": [
+        "Pseudo-Flamel",
+        "English trans. 1624"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "French 1612; English 1624",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Pseudonymous 17th-c. tract recounting Flamel's purchase of the Book of Abraham the Jew and his transmutation; the root of the Flamel legend.",
+      "key_concepts": [
+        "Book of Abraham the Jew",
+        "philosopher's stone legend"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Historical Flamel (c. 1330-1418) was a Paris scrivener; the alchemical biography emerged centuries after his death."
+    },
+    {
+      "id": "src-al-kahn-alchimie-paracelsisme",
+      "title": "Alchimie et paracelsisme en France a la fin de la Renaissance (1567-1625)",
+      "type": "book",
+      "authors_or_channels": [
+        "Didier Kahn"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2007",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Magisterial study of French alchemy including the fabrication of the Flamel legend and pseudepigraphy.",
+      "key_concepts": [
+        "pseudepigraphy",
+        "Flamel legend",
+        "French Paracelsianism"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Specialist French monograph."
+    },
+    {
+      "id": "src-al-philalethes-starkey",
+      "title": "Eirenaeus Philalethes (George Starkey) - Introitus apertus and Secrets Revealed",
+      "type": "book",
+      "authors_or_channels": [
+        "George Starkey (as \"Philalethes\")"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1650s-1669",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Anglo-American chymist's cryptic works on the philosophical mercury and star regulus, the main practical text Newton annotated.",
+      "key_concepts": [
+        "philosophical mercury",
+        "star regulus",
+        "Philalethes"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Identification of Philalethes with Starkey established by Newman (1994)."
+    },
+    {
+      "id": "src-al-fulcanelli-mystery-cathedrals",
+      "title": "Le Mystere des Cathedrales (Mystery of the Cathedrals)",
+      "type": "book",
+      "authors_or_channels": [
+        "Fulcanelli (pseudonym)",
+        "intro by Eugene Canseliet"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1926",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "earth-history",
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Reads Gothic cathedral sculpture as encoded alchemical instruction (the \"phonetic cabala\"), launching the modern Fulcanelli legend.",
+      "key_concepts": [
+        "phonetic cabala",
+        "Gothic as alchemical book",
+        "Notre-Dame"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Fulcanelli's identity is unproven (Canseliet, Champagne, Schwaller de Lubicz proposed); claims of Atom-Age transmutation warnings are lore."
+    },
+    {
+      "id": "src-al-fulcanelli-dwellings",
+      "title": "Les Demeures Philosophales (Dwellings of the Philosophers)",
+      "type": "book",
+      "authors_or_channels": [
+        "Fulcanelli",
+        "Eugene Canseliet"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1929",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemical-primary-texts",
+      "secondary_domains": [
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Decodes Renaissance French houses (Lallemant, Cardinal Chateau) as alchemical hieroglyphs of the Great Work.",
+      "key_concepts": [
+        "Hotel Lallemant",
+        "house symbolism",
+        "dry way"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Classical Alchemical & Hermetic Texts"
+      ],
+      "controversies_or_caveats": "Same pseudonym problem; heavy reliance on pun-based etymology."
+    },
+    {
+      "id": "src-al-newton-chymistry-project",
+      "title": "The Chymistry of Isaac Newton",
+      "type": "website",
+      "authors_or_channels": [
+        "William R. Newman (ed.)",
+        "Indiana University"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1990s-present",
+      "url": "https://webapp1.dlib.indiana.edu/newton/",
+      "url_verified": true,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Open digital edition with transcriptions and images of about one million words of Newton's alchemical manuscripts.",
+      "key_concepts": [
+        "Newton chymistry",
+        "manuscript transcription",
+        "Keynes MSS"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Collaborative scholarly archive."
+    },
+    {
+      "id": "src-al-newman-atoms-alchemy",
+      "title": "Atoms and Alchemy: Chymistry and the Experimental Origins of the Scientific Revolution",
+      "type": "book",
+      "authors_or_channels": [
+        "William R. Newman"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2006",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Argues alchemy was a proto-chemical experimental enterprise that fed corpuscular matter theory.",
+      "key_concepts": [
+        "corpuscularianism",
+        "alchemy as chymistry"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Academic thesis contesting purely mystical readings."
+    },
+    {
+      "id": "src-al-newman-newton-alchemist",
+      "title": "Newton the Alchemist: Science, Enigma, and the Quest for Nature's \"Secret Fire\"",
+      "type": "book",
+      "authors_or_channels": [
+        "William R. Newman"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2019",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "Reconstructs Newton's alchemical laboratory practice and experimental reasoning.",
+      "key_concepts": [
+        "star regulus",
+        "secret fire",
+        "Newton lab notes"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Mainstream historian's corrective to occult portraits."
+    },
+    {
+      "id": "src-al-dobbs-janus-faced-genius",
+      "title": "The Janus Faces of Genius: The Role of Alchemy in Newton's Thought",
+      "type": "book",
+      "authors_or_channels": [
+        "Betty Jo Teeter Dobbs"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1991",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "origin-of-universe"
+      ],
+      "summary": "Contends alchemy and active principles shaped Newton's gravitation and cosmology.",
+      "key_concepts": [
+        "active principles",
+        "Newton's alchemy"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Dobbs's thesis (alchemy to gravity) is contested by Newman/Principe."
+    },
+    {
+      "id": "src-al-principe-secrets-alchemy",
+      "title": "The Secrets of Alchemy",
+      "type": "book",
+      "authors_or_channels": [
+        "Lawrence M. Principe"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2013",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "06-esotericism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life",
+        "civilization-management"
+      ],
+      "summary": "Authoritative history of alchemy distinguishing historical chrysopoeia from 19th-c. occultist and psychological reinventions.",
+      "key_concepts": [
+        "chrysopoeia",
+        "chymistry",
+        "laboratory reconstruction"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Argues against \"spiritual-only\" alchemy; contested by Jungian authors."
+    },
+    {
+      "id": "src-al-jung-psychology-alchemy",
+      "title": "Psychology and Alchemy (Collected Works 12)",
+      "type": "book",
+      "authors_or_channels": [
+        "C. G. Jung"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1944 (Eng. 1953)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "06-esotericism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife"
+      ],
+      "summary": "Reads alchemical symbolism as projection of the individuation process, anchoring analytical psychology in Hermetic imagery.",
+      "key_concepts": [
+        "individuation",
+        "projection",
+        "prima materia as Self"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Jung's thesis that alchemists projected psyche is a modern interpretation; criticized by Principe."
+    },
+    {
+      "id": "src-al-jung-mysterium-coniunctionis",
+      "title": "Mysterium Coniunctionis (Collected Works 14)",
+      "type": "book",
+      "authors_or_channels": [
+        "C. G. Jung (with Marie-Louise von Franz)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1955-1956",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "06-esotericism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife",
+        "dimensions-densities"
+      ],
+      "summary": "Jung's late summa on the coniunctio of opposites, unus mundus and synchronicity as alchemical-psychic unity.",
+      "key_concepts": [
+        "coniunctio",
+        "unus mundus",
+        "sol and luna"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Metaphysical extension of Jung's psychology; not historical alchemy."
+    },
+    {
+      "id": "src-al-burckhardt-alchemy",
+      "title": "Alchemy: Science of the Cosmos, Science of the Soul",
+      "type": "book",
+      "authors_or_channels": [
+        "Titus Burckhardt"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1960 (Eng. 1967)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "Traditionalist (Perennialist) reading of alchemy as spiritual path of microcosmic purification mirroring cosmic cycles.",
+      "key_concepts": [
+        "Traditionalism",
+        "microcosm",
+        "spiritual alchemy"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Perennialist stance contested by historians; critiqued by Principe."
+    },
+    {
+      "id": "src-al-eliade-forge-crucible",
+      "title": "The Forge and the Crucible",
+      "type": "book",
+      "authors_or_channels": [
+        "Mircea Eliade"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1956 (Eng. 1962)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "purpose-of-life"
+      ],
+      "summary": "History of religions study linking smiths, miners and alchemists as masters of time, accelerating nature's maturation.",
+      "key_concepts": [
+        "smith lore",
+        "sacred metallurgy"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Comparative speculation; later archaeology challenges some theories."
+    },
+    {
+      "id": "src-al-hauck-emerald-tablet",
+      "title": "The Emerald Tablet: Alchemy for Personal Transformation",
+      "type": "book",
+      "authors_or_channels": [
+        "Dennis William Hauck"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1999",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "06-esotericism",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "purpose-of-life",
+        "origin-of-universe"
+      ],
+      "summary": "Modern spiritual-alchemy synthesis translating the Emerald Tablet into psychological stages of Nigredo to Rubedo.",
+      "key_concepts": [
+        "personal transformation",
+        "seven operations"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Popular syncretic work; not peer-reviewed history."
+    },
+    {
+      "id": "src-al-yates-rosicrucian-enlightenment",
+      "title": "The Rosicrucian Enlightenment",
+      "type": "book",
+      "authors_or_channels": [
+        "Frances A. Yates"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1972",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "civilization-management"
+      ],
+      "summary": "Places Maier, Fludd and the Rosicrucian manifestos in early 17th-c. political-spiritual reform.",
+      "key_concepts": [
+        "Rosicrucians",
+        "Palatinate"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Yates's political reading disputed."
+    },
+    {
+      "id": "src-al-hudson-ormus-monoatomic",
+      "title": "David Radius Hudson, lectures on Ormus / Monoatomic Elements (as in Drunvalo Melchizedek, Ancient Secret of the Flower of Life Vol. 2)",
+      "type": "lecture_series",
+      "authors_or_channels": [
+        "David Hudson",
+        "Drunvalo Melchizedek"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1994-2000",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "06-esotericism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "purpose-of-life",
+        "civilization-management"
+      ],
+      "summary": "Claims white powder of rhodium/iridium \"monoatomic\" platinum-group metals is high-spin superconducting, exotic matter and a spiritual elixir.",
+      "key_concepts": [
+        "monoatomic gold",
+        "Ormus",
+        "ORMEs"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Mainstream chemistry finds no evidence for monoatomic exotic states; Hudson claim irreproducible."
+    },
+    {
+      "id": "src-al-ormus-chemistry-critiques",
+      "title": "Chemistry critiques of Ormus / monoatomic gold claims",
+      "type": "website",
+      "authors_or_channels": [
+        "Various chemists and science communicators (aggregate)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2000s-2020s",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "alchemy-scholarship-psychology",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Collected rebuttals: white powders are mostly sea-salt precipitates (magnesium hydroxide, etc.), and \"monoatomic\" is a misuse of terms.",
+      "key_concepts": [
+        "magnesium hydroxide",
+        "high-spin claims",
+        "no peer-review"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Alchemy Scholarship, Chymistry & Depth Psychology"
+      ],
+      "controversies_or_caveats": "Aggregate of informal critiques rather than single study."
+    },
+    {
+      "id": "src-al-plato-timaeus",
+      "title": "Timaeus",
+      "type": "book",
+      "authors_or_channels": [
+        "Plato"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 360 BCE",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Demiurge constructs the World Soul from harmonic ratios (1:2:3:4:8:9:27); astronomy is musical proportion.",
+      "key_concepts": [
+        "World Soul",
+        "harmonic ratios",
+        "Demiurge"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Philosophical myth, not empirical acoustics."
+    },
+    {
+      "id": "src-al-iamblichus-life-pythagoras",
+      "title": "On the Pythagorean Life (Iamblichus) and Porphyry's Life of Pythagoras",
+      "type": "book",
+      "authors_or_channels": [
+        "Iamblichus",
+        "Porphyry"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 300 CE",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life"
+      ],
+      "summary": "Late antique biographies with the story of Pythagoras discovering consonances via smiths' hammers and hearing the music of the spheres.",
+      "key_concepts": [
+        "hammer story",
+        "Pythagorean healing music",
+        "spheres"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Written ~800 years after Pythagoras; hammer-weights story is physically impossible."
+    },
+    {
+      "id": "src-al-burkert-lore-science-pythagoreanism",
+      "title": "Lore and Science in Ancient Pythagoreanism",
+      "type": "book",
+      "authors_or_channels": [
+        "Walter Burkert"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1972",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "05-ancient-myth"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Critical source analysis showing mathematical and acoustic harmonics probably post-date Pythagoras.",
+      "key_concepts": [
+        "Pythagoras historicity",
+        "Philolaus"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Academic; controversial among Pythagorean revivalists."
+    },
+    {
+      "id": "src-al-boethius-de-institutione-musica",
+      "title": "De Institutione Musica",
+      "type": "book",
+      "authors_or_channels": [
+        "Boethius"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 500 CE",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life",
+        "human-history"
+      ],
+      "summary": "Transmitted the tripartite division: musica mundana, humana and instrumentalis, framing harmony as cosmic, bodily and audible order.",
+      "key_concepts": [
+        "musica mundana",
+        "musica humana",
+        "musica instrumentalis"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Translation of Greek sources; vast medieval influence."
+    },
+    {
+      "id": "src-al-kepler-harmonices-mundi",
+      "title": "Harmonices Mundi (Harmony of the World)",
+      "type": "book",
+      "authors_or_channels": [
+        "Johannes Kepler"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1619",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "06-esotericism",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe",
+        "earth-history",
+        "purpose-of-life"
+      ],
+      "summary": "Book V announces the Third Law of planetary motion and assigns musical intervals to planetary angular velocities.",
+      "key_concepts": [
+        "third law",
+        "planetary intervals",
+        "geometric harmony"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Mathematical astronomy blended with Neoplatonic harmonic mysticism; the \"music\" is conceptual, not audible."
+    },
+    {
+      "id": "src-al-fludd-utriusque-cosmi",
+      "title": "Utriusque Cosmi Historia (with the divine monochord)",
+      "type": "book",
+      "authors_or_channels": [
+        "Robert Fludd"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1617-1621",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "origin-of-universe",
+        "dimensions-densities"
+      ],
+      "summary": "Hermetic-Rosicrucian cosmos structured by the Divine Monochord, matching spheres to musical intervals.",
+      "key_concepts": [
+        "divine monochord",
+        "macrocosm and microcosm"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Kepler's polemic with Fludd shows contemporary critique."
+    },
+    {
+      "id": "src-al-godwin-harmony-spheres",
+      "title": "The Harmony of the Spheres: A Sourcebook of the Pythagorean Tradition in Music",
+      "type": "book",
+      "authors_or_channels": [
+        "Joscelyn Godwin"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1993",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life"
+      ],
+      "summary": "Anthology of texts from Plato to Kepler and Fludd on cosmic harmonics.",
+      "key_concepts": [
+        "sourcebook",
+        "tuning lore"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Editorial selection with sympathetic stance."
+    },
+    {
+      "id": "src-al-mcclain-myth-invariance",
+      "title": "The Myth of Invariance: The Origin of the Gods, Mathematics and Music from the Rg Veda to Plato",
+      "type": "book",
+      "authors_or_channels": [
+        "Ernest G. McClain"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1976",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe",
+        "human-history"
+      ],
+      "summary": "Argues tuning-theory number structures underlie Vedic, Biblical and Platonic myths.",
+      "key_concepts": [
+        "tuning mathematics",
+        "Rg Veda numbers"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Speculative; minority reading."
+    },
+    {
+      "id": "src-al-chladni-entdeckungen",
+      "title": "Entdeckungen ueber die Theorie des Klanges (Discoveries on the Theory of Sound)",
+      "type": "book",
+      "authors_or_channels": [
+        "Ernst F. F. Chladni"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1787",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe"
+      ],
+      "summary": "Chladni figures: sand on vibrating plates forming nodal patterns, founding experimental acoustics.",
+      "key_concepts": [
+        "nodal lines",
+        "standing waves"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Physical acoustics, not mystical in itself."
+    },
+    {
+      "id": "src-al-faraday-crispations",
+      "title": "On a Peculiar Class of Acoustical Figures (Phil. Trans.)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Michael Faraday"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1831",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe"
+      ],
+      "summary": "Explains crispations in fluids on vibrating plates, now known as Faraday waves.",
+      "key_concepts": [
+        "Faraday waves",
+        "crispations"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Physics paper cited in cymatics."
+    },
+    {
+      "id": "src-al-jenny-cymatics",
+      "title": "Cymatics: A Study of Wave Phenomena and Vibration (Kymatik)",
+      "type": "book",
+      "authors_or_channels": [
+        "Hans Jenny"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1967 vol 1; 1974 vol 2",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "harmonic-cosmos-cymatics",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Photographs of sand, liquids and powders organized by sound into forms resembling shells, cells and mandalas; coined \"cymatics\".",
+      "key_concepts": [
+        "tonoscope",
+        "form from vibration",
+        "periodic ordering"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Harmony of the Spheres & Cymatics"
+      ],
+      "controversies_or_caveats": "Compelling imagery; not proof that sound creates biological form or cosmos."
+    },
+    {
+      "id": "src-al-devereux-stone-age-soundtracks",
+      "title": "Stone Age Soundtracks: The Acoustic Archaeology of Ancient Sites",
+      "type": "book",
+      "authors_or_channels": [
+        "Paul Devereux"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2001",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Popular synthesis of measured resonant frequencies at Neolithic chambered monuments (Wayland's Smithy, Newgrange, Hal Saflieni) and caves.",
+      "key_concepts": [
+        "resonance",
+        "chambered cairns",
+        "sound archaeology"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Interpretation of intent is speculative; measurements valid but sample small."
+    },
+    {
+      "id": "src-al-jahn-devereux-1996",
+      "title": "Acoustical resonances of assorted ancient structures (JASA 99:649); Antiquity 70:665",
+      "type": "paper",
+      "authors_or_channels": [
+        "Robert G. Jahn",
+        "Paul Devereux",
+        "Michael Ibison"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1996",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies",
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "PEAR-lab measurement of low-frequency resonances (95-120 Hz) in sites including Newgrange and Wayland's Smithy.",
+      "key_concepts": [
+        "110 Hz",
+        "Helmholtz resonance",
+        "megalithic chambers"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Small sample; whether ancients intended resonance is unproven."
+    },
+    {
+      "id": "src-al-watson-keating-1999",
+      "title": "Architecture and sound: an acoustic analysis of megalithic monuments in prehistoric Britain (Antiquity 73)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Aaron Watson",
+        "David Keating"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1999",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Acoustic survey of Neolithic British monuments showing resonant, echo-rich design correlating with ritual use.",
+      "key_concepts": [
+        "echoes",
+        "standing waves",
+        "ritual soundscape"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Correlation not intention."
+    },
+    {
+      "id": "src-al-cook-pajot-leuchter-2008",
+      "title": "Ancient Architectural Acoustic Resonance Patterns and Regional Variations (Time and Mind 1:1)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Ian A. Cook",
+        "Sarah M. Pajot",
+        "Robert M. Leuchter"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2008",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "human-history",
+        "earth-history"
+      ],
+      "summary": "Found chambers in Malta, Ireland, England resonate near 110-112 Hz; 110 Hz exposure alters prefrontal activity in EEG.",
+      "key_concepts": [
+        "110 Hz",
+        "Hypogeum Oracle Room",
+        "EEG lateralization"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Small samples; EEG study of 30 participants; resonance may be incidental."
+    },
+    {
+      "id": "src-al-eneix-archaeoacoustics",
+      "title": "Archaeoacoustics: The Archaeology of Sound (Malta 2014 conference proceedings)",
+      "type": "book",
+      "authors_or_channels": [
+        "Linda Eneix (ed.)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2014",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "OTS Foundation proceedings including Hal Saflieni Hypogeum acoustics and global sites.",
+      "key_concepts": [
+        "Hypogeum",
+        "conference papers"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Variable rigor across contributors."
+    },
+    {
+      "id": "src-al-scarre-lawson-archaeoacoustics",
+      "title": "Archaeoacoustics",
+      "type": "book",
+      "authors_or_channels": [
+        "Chris Scarre",
+        "Graeme Lawson (eds.)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2006",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history",
+        "earth-history"
+      ],
+      "summary": "McDonald Institute collection formalizing the discipline of archaeoacoustics with cave, monument and music case studies.",
+      "key_concepts": [
+        "sound archaeology",
+        "method"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Academic."
+    },
+    {
+      "id": "src-al-abel-chavin-acoustics-2008",
+      "title": "On the acoustics of the underground galleries of ancient Chavin de Huantar, Peru (Acoustics 08)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Jonathan S. Abel",
+        "John W. Rick",
+        "Patty Huang",
+        "Miriam A. Kolar",
+        "Julius O. Smith",
+        "John Chowning"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2008",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "10-psychedelics-shamanism",
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "human-history",
+        "earth-history"
+      ],
+      "summary": "Stanford/CCRMA measurements of pututu shell trumpet reverberation in Chavin galleries designed for sonic disorientation.",
+      "key_concepts": [
+        "pututu",
+        "gallery acoustics",
+        "ritual sound"
+      ],
+      "notable_cross_links": [
+        "10-psychedelics-shamanism: related themes",
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Intent inference is partly hypothetical."
+    },
+    {
+      "id": "src-al-reznikoff-sound-resonance",
+      "title": "Sound resonance in prehistoric times: a study of Paleolithic painted caves and rocks (Acoustics 08)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Iegor Reznikoff"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2008",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "human-history",
+        "earth-history"
+      ],
+      "summary": "Shows painted points in caves correlate with strong resonance points, proposing sound-guided ritual.",
+      "key_concepts": [
+        "painted caves",
+        "resonance points"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Statistical correlation is debated (Fazenda et al. 2017)."
+    },
+    {
+      "id": "src-al-till-songs-of-stones",
+      "title": "Songs of the Stones: An Investigation into the Acoustic Culture of Stonehenge (IASPM@Journal 4(2))",
+      "type": "paper",
+      "authors_or_channels": [
+        "Rupert Till"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2014",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Reviews Stonehenge acoustics via scale models and replica, noting reverberation and echo consistent with ritual use.",
+      "key_concepts": [
+        "Stonehenge replica",
+        "reverberation"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Models of reconstructed monument; speculation on use."
+    },
+    {
+      "id": "src-al-balezin-great-pyramid-em",
+      "title": "Electromagnetic properties of the Great Pyramid: First multipole resonances and energy concentration (J. Appl. Phys. 124)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Mikhail Balezin",
+        "Konstantin Ladutenko",
+        "Pavel Belov",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2018",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "earth-history"
+      ],
+      "summary": "ITMO team calculated that the Great Pyramid can concentrate radio-frequency electromagnetic energy at resonances (~250 m wavelength).",
+      "key_concepts": [
+        "pyramid resonance",
+        "nanophotonics"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Theoretical calculation; did not prove ancient intent; widely popularized as \"energy\"."
+    },
+    {
+      "id": "src-al-king-chamber-acoustic-studies",
+      "title": "Giza King's Chamber acoustic resonance claims (John Stuart Reid, Tom Danley and others)",
+      "type": "website",
+      "authors_or_channels": [
+        "John Stuart Reid",
+        "Tom Danley",
+        "others"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2000s-2010s",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "archaeological_anomaly",
+      "core_questions": [
+        "earth-history",
+        "other-civilizations"
+      ],
+      "summary": "Claimed resonances of the granite King's Chamber and sarcophagus at tones near 438 Hz and low bass; subject of Egyptian Sonics popularization.",
+      "key_concepts": [
+        "King's Chamber",
+        "sarcophagus",
+        "resonant frequency"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "Frequencies reported inconsistently; no peer-reviewed intent evidence; lore overshadow data."
+    },
+    {
+      "id": "src-al-leedskalnin-magnetic-current",
+      "title": "Magnetic Current and A Book in Every Home",
+      "type": "book",
+      "authors_or_channels": [
+        "Edward Leedskalnin"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1936; 1945",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "archaeoacoustics",
+      "secondary_domains": [
+        "11-megaliths-anomalies",
+        "08-modern-lore"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "earth-history",
+        "human-history"
+      ],
+      "summary": "Latvian-American builder of Coral Castle publishes terse pamphlets on magnetic currents and \"perpetual motion holders\"; lore says he levitated coral blocks with sound.",
+      "key_concepts": [
+        "Coral Castle",
+        "magnetic current"
+      ],
+      "notable_cross_links": [
+        "11-megaliths-anomalies: related themes",
+        "08-modern-lore: related themes",
+        "14-alchemy-sound-healing: Archaeoacoustics & Sacred Architecture"
+      ],
+      "controversies_or_caveats": "No sound-levitation claim is in his writings; levitation is later lore; builder used leverage and tripods."
+    },
+    {
+      "id": "src-al-berendt-nada-brahma",
+      "title": "Nada Brahma: The World is Sound (Nada Brahma: Die Welt ist Klang)",
+      "type": "book",
+      "authors_or_channels": [
+        "Joachim-Ernst Berendt"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1983 (Eng. 1987)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Jazz critic's synthesis of Indian nada yoga, harmonics, ethnomusicology and cosmology: \"In the beginning was sound\".",
+      "key_concepts": [
+        "Nada Brahma",
+        "harmonic series",
+        "ear as primary sense"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Popular syncretism; mixes metaphor and physics."
+    },
+    {
+      "id": "src-al-mandukya-upanishad",
+      "title": "Mandukya Upanishad (AUM)",
+      "type": "book",
+      "authors_or_channels": [
+        "Vedic tradition",
+        "Gaudapada Karika"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 500 BCE-200 CE",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe",
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Sacred syllable AUM correlates with waking, dream, deep-sleep and turiya, anchoring sound-as-ground-of-consciousness.",
+      "key_concepts": [
+        "AUM",
+        "turiya",
+        "four states"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "06-esotericism: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Dating of Upanishads is approximate."
+    },
+    {
+      "id": "src-al-sangita-ratnakara",
+      "title": "Sangita Ratnakara",
+      "type": "book",
+      "authors_or_channels": [
+        "Sarngadeva"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "13th c.",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "05-ancient-myth"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life"
+      ],
+      "summary": "Defines nada (unstruck anahata and struck ahata) as the cosmic source of music and the human body's sound chakras.",
+      "key_concepts": [
+        "anahata nada",
+        "ahata nada",
+        "raga"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Classical Indian musicological text."
+    },
+    {
+      "id": "src-al-inayat-khan-mysticism-sound",
+      "title": "The Mysticism of Sound and Music",
+      "type": "book",
+      "authors_or_channels": [
+        "Hazrat Inayat Khan"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1923-1996 ed.",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "Sufi master's teachings on sound as the origin of manifestation and healing power of music.",
+      "key_concepts": [
+        "Sufi sound",
+        "Saut-e-Sarmad"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Spiritual teaching; not empirical."
+    },
+    {
+      "id": "src-al-kalyani-om-fmri-2011",
+      "title": "Neurohemodynamic correlates of OM chanting: A pilot fMRI study (Int J Yoga 4:3)",
+      "type": "paper",
+      "authors_or_channels": [
+        "B. G. Kalyani",
+        "G. Venkatasubramanian",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2011",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "Found limbic deactivation during OM chanting compared with control, suggesting calming vagal-mediated effects.",
+      "key_concepts": [
+        "OM chanting",
+        "limbic deactivation",
+        "fMRI"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Pilot study (n=12); not tested against alternate vocalization controls thoroughly."
+    },
+    {
+      "id": "src-al-bernardi-rosary-mantra-2001",
+      "title": "Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms (BMJ 323)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Luciano Bernardi",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2001",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Mantra and Ave Maria at about six breaths a minute synchronised cardiorespiratory rhythms and improved baroreflex.",
+      "key_concepts": [
+        "6 breaths per minute",
+        "baroreflex"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Mechanism is slow breathing, not sound content."
+    },
+    {
+      "id": "src-al-levin-edgerton-tuva",
+      "title": "The Throat Singers of Tuva (Scientific American 281(3))",
+      "type": "paper",
+      "authors_or_channels": [
+        "Theodore C. Levin",
+        "Michael E. Edgerton"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1999",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "05-ancient-myth"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Acoustic analysis of khoomei overtone singing, producing two simultaneous pitches via tongue and vocal-tract filters.",
+      "key_concepts": [
+        "overtone singing",
+        "khoomei"
+      ],
+      "notable_cross_links": [
+        "05-ancient-myth: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Descriptive acoustics."
+    },
+    {
+      "id": "src-al-gyuto-tantric-harmonics",
+      "title": "Tibetan Tantric Choir: Freedom Chants from the Roof of the World (Gyuto Monks) ",
+      "type": "documentary",
+      "authors_or_channels": [
+        "Gyuto Monks Tantric Choir (Rykodisc recording)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1989",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "06-esotericism",
+        "10-psychedelics-shamanism"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife"
+      ],
+      "summary": "Gyuto monks chant a bass tone with audible third harmonic overtone; used in tantric ritual.",
+      "key_concepts": [
+        "Gyuto chant",
+        "third harmonic",
+        "tantra"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "10-psychedelics-shamanism: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Recording; interpretive claims about healing lack evidence."
+    },
+    {
+      "id": "src-al-horowitz-solfeggio-codes",
+      "title": "Healing Codes for the Biological Apocalypse",
+      "type": "book",
+      "authors_or_channels": [
+        "Leonard G. Horowitz",
+        "Joseph S. Puleo"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1999",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "08-modern-lore"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "purpose-of-life",
+        "civilization-management"
+      ],
+      "summary": "Claims six \"Solfeggio frequencies\" (396, 417, 528, 639, 741, 852 Hz) from the Book of Numbers hide a divine code; 528 Hz as DNA repair \"Love\" tone.",
+      "key_concepts": [
+        "Solfeggio",
+        "528 Hz",
+        "numerology"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "08-modern-lore: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Medieval Guidonian solfege had no frequencies; the six-tone set was devised by Puleo; no peer-reviewed evidence of DNA repair."
+    },
+    {
+      "id": "src-al-guido-micrologus",
+      "title": "Micrologus and hymn Ut queant laxis (origin of solfege syllables)",
+      "type": "book",
+      "authors_or_channels": [
+        "Guido of Arezzo",
+        "Paul the Deacon (hymn)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "c. 1026",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Guido's hexachord system uses syllables ut-re-mi-fa-sol-la from John the Baptist hymn; pitches are relative, not absolute frequencies.",
+      "key_concepts": [
+        "hexachord",
+        "solmization"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Fact-check source against Solfeggio frequency claims."
+    },
+    {
+      "id": "src-al-haynes-history-performing-pitch",
+      "title": "A History of Performing Pitch: The Story of \"A\"",
+      "type": "book",
+      "authors_or_channels": [
+        "Bruce Haynes"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2002",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "08-modern-lore"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Documents that pitch standards varied from about 392 to 466 Hz across eras; A=432 was one of many; Verdi's 1884 petition favored 432.",
+      "key_concepts": [
+        "pitch standards",
+        "Verdi"
+      ],
+      "notable_cross_links": [
+        "08-modern-lore: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Academic fact-check for 432 Hz lore."
+    },
+    {
+      "id": "src-al-schiller-tuning-manual",
+      "title": "A Manual on the Rudiments of Tuning and Registration",
+      "type": "book",
+      "authors_or_channels": [
+        "Schiller Institute (LaRouche movement)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1992",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "08-modern-lore"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "civilization-management",
+        "purpose-of-life"
+      ],
+      "summary": "Promotes Verdi tuning (C=256, A=432) as natural and claims 440 Hz distorts singing.",
+      "key_concepts": [
+        "Verdi tuning",
+        "C 256"
+      ],
+      "notable_cross_links": [
+        "08-modern-lore: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Political movement source; Italian decree 1884 was not obeyed widely."
+    },
+    {
+      "id": "src-al-calamassi-432-2019",
+      "title": "Music tuned to 440 Hz versus 432 Hz and the health effects: a double-blind cross-over pilot study (Explore 15:283)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Diletta Calamassi",
+        "Gian Pomponi"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2019",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Small double-blind crossover (n=33) found lower heart rate in 432 Hz condition, no other significant difference.",
+      "key_concepts": [
+        "432 Hz",
+        "heart rate"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Pilot; not replicated."
+    },
+    {
+      "id": "src-al-iso-16-a440",
+      "title": "ISO 16: Acoustics - Standard tuning frequency (1955/1975)",
+      "type": "declassified_doc",
+      "authors_or_channels": [
+        "International Organization for Standardization",
+        "London conference 1939"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1939/1955",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "08-modern-lore"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "historical_text",
+      "core_questions": [
+        "civilization-management"
+      ],
+      "summary": "A=440 Hz standardised after 1939 London conference; common \"Nazi/Rockefeller plot\" claims are unsupported.",
+      "key_concepts": [
+        "A440",
+        "standardization"
+      ],
+      "notable_cross_links": [
+        "08-modern-lore: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Fact-check against conspiracy narrative."
+    },
+    {
+      "id": "src-al-oster-auditory-beats",
+      "title": "Auditory Beats in the Brain (Scientific American 229(4))",
+      "type": "paper",
+      "authors_or_channels": [
+        "Gerald Oster"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1973",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "dimensions-densities"
+      ],
+      "summary": "Reviewed H. W. Dove's 1839 discovery of binaural beats and brainstem origin of the percept.",
+      "key_concepts": [
+        "binaural beats",
+        "superior olive"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Early review; not therapeutic evidence."
+    },
+    {
+      "id": "src-al-garcia-argibay-2019",
+      "title": "Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis (Psychol Res 83)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Manuel Garcia-Argibay",
+        "Miguel Santed",
+        "Jose Reales"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2019",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Meta-analysis finding small-to-medium effects on memory, attention, anxiety and pain with notable heterogeneity.",
+      "key_concepts": [
+        "meta-analysis",
+        "anxiety"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Variable study quality."
+    },
+    {
+      "id": "src-al-atwater-hemi-sync",
+      "title": "Accessing anomalous states of consciousness with a binaural beat technology (J Sci Explor 11)",
+      "type": "paper",
+      "authors_or_channels": [
+        "F. Holmes Atwater"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1997",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "13-mysticism-astral-energy",
+        "07-afterlife-nde"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "dimensions-densities",
+        "afterlife"
+      ],
+      "summary": "Monroe Institute researcher reports EEG coherence and altered states with Hemi-Sync; proponent study.",
+      "key_concepts": [
+        "Hemi-Sync",
+        "Gateway",
+        "frequency following"
+      ],
+      "notable_cross_links": [
+        "02-remote-viewing: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "07-afterlife-nde: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Self-published context, small sample."
+    },
+    {
+      "id": "src-al-cia-gateway-process",
+      "title": "Analysis and Assessment of Gateway Process (CIA-RDP96-00788R001700210016-5)",
+      "type": "declassified_doc",
+      "authors_or_channels": [
+        "Wayne M. McDonnell, Lt. Col. US Army, for INSCOM"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1983",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "02-remote-viewing",
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "dimensions-densities",
+        "time-travel-future"
+      ],
+      "summary": "Army intelligence review of Monroe Institute Gateway method framing consciousness as holographic energy; declassified 2003.",
+      "key_concepts": [
+        "Gateway Process",
+        "hologram analogy"
+      ],
+      "notable_cross_links": [
+        "02-remote-viewing: related themes",
+        "12-consciousness-physics: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Speculative theoretical document; not evidence of efficacy."
+    },
+    {
+      "id": "src-al-rauscher-mozart-effect-1993",
+      "title": "Music and spatial task performance (Nature 365:611) and Pietschnig 2010 meta-analysis",
+      "type": "paper",
+      "authors_or_channels": [
+        "Frances Rauscher",
+        "Gordon Shaw",
+        "Katherine Ky"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1993",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "nada-brahma-sound-practice",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Initial Mozart-effect claim of transient spatial reasoning gain; meta-analysis finds negligible effect after bias correction.",
+      "key_concepts": [
+        "Mozart effect",
+        "publication bias"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Nada Brahma, Mantra, Overtone & Frequency Lore"
+      ],
+      "controversies_or_caveats": "Pop-culture inflation (Don Campbell 1997)."
+    },
+    {
+      "id": "src-al-oregan-hirshberg-spontaneous-remission",
+      "title": "Spontaneous Remission: An Annotated Bibliography",
+      "type": "book",
+      "authors_or_channels": [
+        "Brendan O'Regan",
+        "Caryle Hirshberg"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1993",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "07-afterlife-nde"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife",
+        "human-history"
+      ],
+      "summary": "IONS compendium indexing 3,500+ references from 800+ journals on unexplained disease remission, with 1,000+ summarized cases.",
+      "key_concepts": [
+        "spontaneous remission",
+        "remission database"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "07-afterlife-nde: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Case-report literature; not incidence data; verification of original diagnosis varies."
+    },
+    {
+      "id": "src-al-turner-radical-remission",
+      "title": "Radical Remission: Surviving Cancer Against All Odds",
+      "type": "book",
+      "authors_or_channels": [
+        "Kelly A. Turner"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2014",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife"
+      ],
+      "summary": "Interviews and analysis of 1,000+ cases identifying nine factors (diet, intuition, social support, spiritual connection).",
+      "key_concepts": [
+        "radical remission",
+        "nine factors"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Self-reported cases; some may have had conventional treatment."
+    },
+    {
+      "id": "src-al-everson-cole-regression",
+      "title": "Spontaneous Regression of Cancer",
+      "type": "book",
+      "authors_or_channels": [
+        "Tilden C. Everson",
+        "Warren H. Cole"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1966",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Surveyed 176 documented cases of spontaneous cancer regression before the modern era.",
+      "key_concepts": [
+        "regression"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Pre-modern diagnostics."
+    },
+    {
+      "id": "src-al-challis-stam-regression",
+      "title": "The spontaneous regression of cancer: a review of cases from 1900 to 1987 (Acta Oncol 29)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Gordon B. Challis",
+        "Henk J. Stam"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1990",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Reviewed 741 cases with mechanisms such as immune response, hormones, infection and tumor-induced angiogenesis changes.",
+      "key_concepts": [
+        "immune mechanism",
+        "hormone"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Biological focus."
+    },
+    {
+      "id": "src-al-kucerova-regression-infection",
+      "title": "Spontaneous regression of tumour and the role of microbial infection (Cancer Cell Int 16:21)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Lucia Kucerova",
+        "Zuzana Cervinkova"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2016",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "human-history"
+      ],
+      "summary": "Reviews infection-linked regressions (Coley, erysipelas, BCG), supporting immune-activation explanations.",
+      "key_concepts": [
+        "Coley toxins",
+        "immune activation"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Review."
+    },
+    {
+      "id": "src-al-benedetti-placebo-effects",
+      "title": "Placebo Effects: Understanding the Mechanisms in Health and Disease (2nd ed.)",
+      "type": "book",
+      "authors_or_channels": [
+        "Fabrizio Benedetti"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2014 (1st 2008)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "Neurobiological account: opioid, cannabinoid, dopamine and cholecystokinin pathways mediate expectation-based analgesia and motor improvement.",
+      "key_concepts": [
+        "expectation",
+        "endogenous opioids",
+        "nocebo"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Placebo effects are strongest on subjective symptoms; do not cure tumours."
+    },
+    {
+      "id": "src-al-benedetti-neurobiological-2005",
+      "title": "Neurobiological mechanisms of the placebo effect (J Neurosci 25:10390)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Fabrizio Benedetti",
+        "Helen S. Mayberg",
+        "Tor D. Wager",
+        "Christian S. Stohler",
+        "Jon-Kar Zubieta"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2005",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Review of placebo mechanisms in pain, depression and Parkinson disease.",
+      "key_concepts": [
+        "dopamine release",
+        "opioid"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Review."
+    },
+    {
+      "id": "src-al-levine-naloxone-1978",
+      "title": "The mechanism of placebo analgesia (Lancet 2:654)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Jon D. Levine",
+        "Newton C. Gordon",
+        "Howard L. Fields"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1978",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Naloxone blocked placebo analgesia in dental pain, demonstrating endogenous opioid involvement.",
+      "key_concepts": [
+        "naloxone",
+        "placebo analgesia"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Classic study."
+    },
+    {
+      "id": "src-al-kaptchuk-open-label-2010",
+      "title": "Placebos without deception: A randomized controlled trial in irritable bowel syndrome (PLoS ONE 5:e15591)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Ted J. Kaptchuk",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2010",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Open-label placebo \"pills\" improved IBS symptoms versus no-treatment controls.",
+      "key_concepts": [
+        "open-label placebo",
+        "ritual"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Small trial (n=80)."
+    },
+    {
+      "id": "src-al-kaptchuk-miller-2015",
+      "title": "Placebo effects in medicine (NEJM 373:8)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Ted J. Kaptchuk",
+        "Franklin G. Miller"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2015",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Perspective distinguishing placebo response from placebo effect, ritual and therapeutic encounter.",
+      "key_concepts": [
+        "therapeutic encounter",
+        "PiPS"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Perspective piece."
+    },
+    {
+      "id": "src-al-hrobjartsson-gotzsche-2010",
+      "title": "Placebo interventions for all clinical conditions (Cochrane)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Asbjorn Hrobjartsson",
+        "Peter C. Gotzsche"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2010",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Cochrane review of 202 trials finding placebo effects mostly small and concentrated on subjective outcomes (pain, nausea).",
+      "key_concepts": [
+        "Cochrane",
+        "subjective outcomes"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Counterpoint to inflated placebo claims."
+    },
+    {
+      "id": "src-al-moseley-sham-surgery-2002",
+      "title": "A controlled trial of arthroscopic surgery for osteoarthritis of the knee (NEJM 347:81)",
+      "type": "paper",
+      "authors_or_channels": [
+        "J. Bruce Moseley",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2002",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Sham surgery performed as well as debridement and lavage, a landmark demonstration of surgical placebo.",
+      "key_concepts": [
+        "sham surgery",
+        "knee"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Single trial."
+    },
+    {
+      "id": "src-al-benson-relaxation-response",
+      "title": "The Relaxation Response",
+      "type": "book",
+      "authors_or_channels": [
+        "Herbert Benson",
+        "Miriam Z. Klipper"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1975",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "06-esotericism",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Physiological hypometabolic state induced by mantra-based repetition countering stress.",
+      "key_concepts": [
+        "relaxation response",
+        "mantra",
+        "hypometabolic"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Popularized; later work on gene expression."
+    },
+    {
+      "id": "src-al-cousins-anatomy-of-illness",
+      "title": "Anatomy of an Illness as Perceived by the Patient",
+      "type": "book",
+      "authors_or_channels": [
+        "Norman Cousins"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1979",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Cousins's account of recovering from ankylosing spondylitis with vitamin C and laughter.",
+      "key_concepts": [
+        "laughter",
+        "self-healing"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Anecdotal single case; diagnosis disputed."
+    },
+    {
+      "id": "src-al-siegel-love-medicine-miracles",
+      "title": "Love, Medicine and Miracles",
+      "type": "book",
+      "authors_or_channels": [
+        "Bernie S. Siegel"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1986",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "07-afterlife-nde"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife"
+      ],
+      "summary": "Surgeon's support-group-based advocacy of exceptional cancer patients and attitude's role in healing.",
+      "key_concepts": [
+        "exceptional patients",
+        "mindset"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "07-afterlife-nde: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Evidence for survival effect is weak; risk of blame."
+    },
+    {
+      "id": "src-al-lipton-biology-of-belief",
+      "title": "The Biology of Belief: Unleashing the Power of Consciousness, Matter and Miracles",
+      "type": "book",
+      "authors_or_channels": [
+        "Bruce H. Lipton"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2005",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "purpose-of-life",
+        "origin-of-universe",
+        "dimensions-densities"
+      ],
+      "summary": "Claims cell membrane as the \"brain\" and beliefs control gene expression via epigenetics.",
+      "key_concepts": [
+        "epigenetics",
+        "cell membrane"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Molecular biologists note misinterpretation; consciousness-to-gene links are overstated."
+    },
+    {
+      "id": "src-al-lipton-critiques",
+      "title": "Critiques of The Biology of Belief (science-based medicine commentary)",
+      "type": "website",
+      "authors_or_channels": [
+        "Various science communicators (aggregate)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2008-2020s",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Reviews note Lipton misrepresents epigenetics and cell-membrane signalling.",
+      "key_concepts": [
+        "epigenetics",
+        "critique"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Aggregate; author attribution is unspecific."
+    },
+    {
+      "id": "src-al-pert-molecules-of-emotion",
+      "title": "Molecules of Emotion: The Science Behind Mind-Body Medicine",
+      "type": "book",
+      "authors_or_channels": [
+        "Candace B. Pert"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1997",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Neuroscientist recounts opiate receptor discovery and proposes neuropeptides as an \"information molecule\" network linking mind and body.",
+      "key_concepts": [
+        "neuropeptides",
+        "bodymind"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Receptor science valid (Pert and Snyder 1973); the extrapolation to \"emotion molecules\" is speculative."
+    },
+    {
+      "id": "src-al-ader-cohen-1975",
+      "title": "Behaviorally conditioned immunosuppression (Psychosom Med 37:333)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Robert Ader",
+        "Nicholas Cohen"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1975",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Taste-aversion conditioning with cyclophosphamide produced conditioned immunosuppression, founding psychoneuroimmunology.",
+      "key_concepts": [
+        "psychoneuroimmunology",
+        "conditioning"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Animal study."
+    },
+    {
+      "id": "src-al-ornish-lifestyle-heart-1990",
+      "title": "Can lifestyle changes reverse coronary heart disease? (Lancet 336:129)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Dean Ornish",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1990",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Lifestyle Heart Trial: intensive diet, meditation, exercise reversed atherosclerosis in 82% of experimental patients.",
+      "key_concepts": [
+        "Lifestyle Heart Trial",
+        "meditation"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Small sample; multimodal intervention."
+    },
+    {
+      "id": "src-al-spiegel-1989-lancet",
+      "title": "Effect of psychosocial treatment on survival of patients with metastatic breast cancer (Lancet 2:888)",
+      "type": "paper",
+      "authors_or_channels": [
+        "David Spiegel",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1989",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife"
+      ],
+      "summary": "Supportive-expressive therapy appeared to double survival; the later 2007 replication did not confirm survival benefit.",
+      "key_concepts": [
+        "psychosocial survival",
+        "replication"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Spiegel et al. (Cancer 2007) null result is crucial."
+    },
+    {
+      "id": "src-al-wager-atlas-2015",
+      "title": "The neuroscience of placebo effects: connecting context, learning and health (Nat Rev Neurosci 16:403)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Tor D. Wager",
+        "Lauren Y. Atlas"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2015",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "spontaneous-remission-placebo",
+      "secondary_domains": [
+        "12-consciousness-physics"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Integrative model of expectation, learning and context shaping placebo brain circuits.",
+      "key_concepts": [
+        "vmPFC",
+        "learning"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "14-alchemy-sound-healing: Spontaneous Remission, Placebo & Mind-Body Medicine"
+      ],
+      "controversies_or_caveats": "Review."
+    },
+    {
+      "id": "src-al-rosa-therapeutic-touch-jama-1998",
+      "title": "A Close Look at Therapeutic Touch (JAMA 279:1005)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Linda Rosa",
+        "Emily Rosa",
+        "Larry Sarner",
+        "Stephen Barrett"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1998",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "S",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Twenty-one TT practitioners detected the investigator's hand over their palm only 44% of 280 trials, no better than chance.",
+      "key_concepts": [
+        "Emily Rosa",
+        "blinding",
+        "energy field detection"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Authors included skeptic activists; defenders cite non-ecological setting."
+    },
+    {
+      "id": "src-al-krieger-therapeutic-touch",
+      "title": "The Therapeutic Touch: How to Use Your Hands to Help or to Heal",
+      "type": "book",
+      "authors_or_channels": [
+        "Dolores Krieger"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1979",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "06-esotericism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Nursing-academic originator of Therapeutic Touch, teaching \"human energy field\" assessment and rebalancing.",
+      "key_concepts": [
+        "human energy field",
+        "nursing"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Founding claims not supported by Rosa test."
+    },
+    {
+      "id": "src-al-petter-reiki-usui",
+      "title": "The Original Reiki Handbook of Dr. Mikao Usui",
+      "type": "book",
+      "authors_or_channels": [
+        "Frank Arjava Petter",
+        "Mikao Usui"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1999",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "06-esotericism"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "Presents Usui Reiki Ryoho hand-healing method and lineage.",
+      "key_concepts": [
+        "Reiki",
+        "Usui"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Usui historiography contested; Hawayo Takata's account differs."
+    },
+    {
+      "id": "src-al-lee-pittler-ernst-reiki-2008",
+      "title": "Effects of reiki in clinical practice: a systematic review of randomised clinical trials (Int J Clin Pract 62:947)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Myeong Soo Lee",
+        "Max H. Pittler",
+        "Edzard Ernst"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2008",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Reviewed nine trials: insufficient evidence that Reiki is effective for any condition.",
+      "key_concepts": [
+        "Reiki",
+        "systematic review"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Trials low quality; later reviews similar."
+    },
+    {
+      "id": "src-al-jonas-crawford-healing-intention",
+      "title": "Healing, Intention and Energy Medicine",
+      "type": "book",
+      "authors_or_channels": [
+        "Wayne B. Jonas",
+        "Cindy C. Crawford (eds.)"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2003",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "Edited volume on proponent/skeptic studies of healing intention and biofield.",
+      "key_concepts": [
+        "intention",
+        "energy medicine"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Mixed quality; editors are advocates for evaluation."
+    },
+    {
+      "id": "src-al-rubik-biofield-hypothesis",
+      "title": "The Biofield Hypothesis: Its biophysical basis and role in medicine (J Altern Complement Med 8:703)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Beverly Rubik"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2002",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Proposes the biofield as an organizing electromagnetic field regulating homeostasis.",
+      "key_concepts": [
+        "biofield",
+        "coherence"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Hypothesis, no direct detection of \"healer fields\"."
+    },
+    {
+      "id": "src-al-jain-biofield-science-2015",
+      "title": "Biofield Science and Healing: An Emerging Frontier in Medicine (Glob Adv Health Med 4 suppl)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Shamini Jain",
+        "Rauni King",
+        "Rollin McCraty",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2015",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Consensus-style frontier review: definitions of biofield and research agenda.",
+      "key_concepts": [
+        "biofield therapies",
+        "research agenda"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Advocacy-aligned."
+    },
+    {
+      "id": "src-al-jahnke-qigong-taichi-2010",
+      "title": "A comprehensive review of health benefits of qigong and tai chi (Am J Health Promot 24:e1)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Roger Jahnke",
+        "Linda Larkey",
+        "Carol Rogers",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2010",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Review of 77 RCTs on qigong/tai chi showing benefits for bone density, cardio and balance.",
+      "key_concepts": [
+        "qigong",
+        "tai chi"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Gentle exercise effect; external qi not isolated."
+    },
+    {
+      "id": "src-al-choa-pranic-healing",
+      "title": "Miracles Through Pranic Healing",
+      "type": "book",
+      "authors_or_channels": [
+        "Choa Kok Sui"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1990",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "06-esotericism"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Presents no-touch \"energy\" cleansing and energising of aura/chakras from Master Choa.",
+      "key_concepts": [
+        "pranic healing",
+        "aura scanning"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "No controlled evidence; compare Rosa test."
+    },
+    {
+      "id": "src-al-astin-distant-healing-2000",
+      "title": "The efficacy of distant healing: a systematic review of randomized trials (Ann Intern Med 132:903)",
+      "type": "paper",
+      "authors_or_channels": [
+        "John A. Astin",
+        "Elaine Harkness",
+        "Edzard Ernst"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2000",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Reviewed 23 trials; 57% positive but authors cautioned about methodology.",
+      "key_concepts": [
+        "distant healing",
+        "prayer"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Heterogeneous; replication issues."
+    },
+    {
+      "id": "src-al-benson-step-trial-2006",
+      "title": "Study of the Therapeutic Effects of Intercessory Prayer (STEP) in cardiac bypass patients (Am Heart J 151:934)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Herbert Benson",
+        "et al."
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2006",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "biofield-energy-healing",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "A",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life",
+        "afterlife"
+      ],
+      "summary": "1,802 patients: intercessory prayer had no effect; those told prayer was certain showed more complications.",
+      "key_concepts": [
+        "intercessory prayer",
+        "nocebo"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Biofield, Reiki, Therapeutic Touch & Qigong Trials"
+      ],
+      "controversies_or_caveats": "Large RCT; null."
+    },
+    {
+      "id": "src-al-abrams-new-concepts",
+      "title": "New Concepts in Diagnosis and Treatment",
+      "type": "book",
+      "authors_or_channels": [
+        "Albert Abrams"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1916",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "06-esotericism"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "dimensions-densities",
+        "civilization-management"
+      ],
+      "summary": "San Francisco physician's \"electronic reactions of Abrams\" and oscillophone, root of radionics.",
+      "key_concepts": [
+        "ERA",
+        "Dynamizer",
+        "oscilloclast"
+      ],
+      "notable_cross_links": [
+        "06-esotericism: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Scientific American 1924 investigation found the devices unreliable; AMA called it fraud."
+    },
+    {
+      "id": "src-al-sciam-abrams-investigation-1924",
+      "title": "Abrams electronic reactions investigation (Scientific American / JAMA)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Committee of Scientific American",
+        "AMA"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1924",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "civilization-management"
+      ],
+      "summary": "Blinded tests with pathology samples found Abrams's diagnoses unreproducible.",
+      "key_concepts": [
+        "blinded test",
+        "fraud assessment"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Primary account of regulatory-scientific critique."
+    },
+    {
+      "id": "src-al-hieronymus-patent-radionics",
+      "title": "Eloptic energy and Hieronymus Machine patent (US Patent 2,482,773, 1949)",
+      "type": "declassified_doc",
+      "authors_or_channels": [
+        "T. Galen Hieronymus"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1949",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "dimensions-densities"
+      ],
+      "summary": "Only US patent granted for radionic analysis of \"eloptic\" emanations from materials.",
+      "key_concepts": [
+        "eloptic energy",
+        "patent"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Granted despite weak science; not endorsement."
+    },
+    {
+      "id": "src-al-de-la-warr-delawarr-laboratories",
+      "title": "De La Warr Laboratories and the Black Box 1950s-1960 Hansen trial",
+      "type": "website",
+      "authors_or_channels": [
+        "George de la Warr",
+        "Marjorie de la Warr",
+        "Delawarr Laboratories"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1950s-1960",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "esoteric_treatise",
+      "core_questions": [
+        "dimensions-densities",
+        "civilization-management"
+      ],
+      "summary": "British radionic cameras and instruments; 1960 Raymond Hansen civil case tested the cameras against fraud claims.",
+      "key_concepts": [
+        "radionic camera",
+        "Oxford"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Court did not endorse; no scientific demonstration."
+    },
+    {
+      "id": "src-al-drown-radio-vision-fda",
+      "title": "Ruth Drown radio-vision/ radionics prosecution (US v. Drown, 1951)",
+      "type": "declassified_doc",
+      "authors_or_channels": [
+        "Ruth B. Drown",
+        "US FDA / Los Angeles courts"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1951",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "civilization-management"
+      ],
+      "summary": "Chiropractor Ruth Drown's devices were deemed fraudulent; FDA and Calif. cases led to her conviction.",
+      "key_concepts": [
+        "radionics",
+        "FDA enforcement"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Regulatory case history."
+    },
+    {
+      "id": "src-al-lynes-cancer-cure-that-worked",
+      "title": "The Cancer Cure That Worked: Fifty Years of Suppression (Royal Rife)",
+      "type": "book",
+      "authors_or_channels": [
+        "Barry Lynes"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1987",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "08-modern-lore"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "civilization-management"
+      ],
+      "summary": "Promotes Royal Rife's microscope/frequency machine claims and a suppression narrative.",
+      "key_concepts": [
+        "Rife frequencies",
+        "suppression"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "08-modern-lore: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "No verified cures; Rife's microscope claims unreplicated."
+    },
+    {
+      "id": "src-al-tompkins-bird-secret-life-plants",
+      "title": "The Secret Life of Plants",
+      "type": "book",
+      "authors_or_channels": [
+        "Peter Tompkins",
+        "Christopher Bird"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1973",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "08-modern-lore"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "dimensions-densities",
+        "purpose-of-life"
+      ],
+      "summary": "Popularized Backster plant-polygraph, plant sentience and music-effects claims; Horowitz (Science 1975) failed to replicate Backster.",
+      "key_concepts": [
+        "Backster effect",
+        "plant music"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "08-modern-lore: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Horowitz et al. 1975 failed to replicate."
+    },
+    {
+      "id": "src-al-emoto-messages-from-water",
+      "title": "Messages from Water (Hado Kyoikusha) / The Hidden Messages in Water",
+      "type": "book",
+      "authors_or_channels": [
+        "Masaru Emoto"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1999 (Eng. 2004)",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "13-mysticism-astral-energy",
+        "08-modern-lore"
+      ],
+      "priority_tier": "C",
+      "epistemic_category": "modern_online_lore",
+      "core_questions": [
+        "purpose-of-life",
+        "dimensions-densities"
+      ],
+      "summary": "Photographed frozen water crystals after exposure to words, music and prayers, claiming beautiful vs. malformed patterns.",
+      "key_concepts": [
+        "water crystals",
+        "hado",
+        "intention"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "08-modern-lore: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Not published in journals; critics note selection and non-blinded photographers."
+    },
+    {
+      "id": "src-al-radin-emoto-water-2006",
+      "title": "Double-blind test of the effects of distant intention on water crystal formation (Explore 2:408)",
+      "type": "paper",
+      "authors_or_channels": [
+        "Dean Radin",
+        "Gail Hayssen",
+        "Masaru Emoto",
+        "Takashige Kizu"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "2006",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "empirical_parapsychology",
+      "core_questions": [
+        "purpose-of-life"
+      ],
+      "summary": "Group intention directed at frozen water produced a rating difference (p = .001) in blind crystal assessment.",
+      "key_concepts": [
+        "intention",
+        "water crystal"
+      ],
+      "notable_cross_links": [
+        "12-consciousness-physics: related themes",
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Proponent study; no independent replication; other statistical concerns."
+    },
+    {
+      "id": "src-al-maddox-benveniste-1988",
+      "title": "High-dilution experiments a delusion (Nature 334:287) and Davenas et al. (Nature 333:816)",
+      "type": "paper",
+      "authors_or_channels": [
+        "John Maddox",
+        "James Randi",
+        "Walter W. Stewart",
+        "Elisabeth Davenas",
+        "Jacques Benveniste"
+      ],
+      "purported_source_entity": null,
+      "year_or_span": "1988",
+      "url": null,
+      "url_verified": false,
+      "level2_subject_id": "radionics-water-fringe",
+      "secondary_domains": [
+        "13-mysticism-astral-energy"
+      ],
+      "priority_tier": "B",
+      "epistemic_category": "secondary_analysis",
+      "core_questions": [
+        "origin-of-universe",
+        "purpose-of-life"
+      ],
+      "summary": "Benveniste's water-memory basophil data published, then investigated by Maddox's team that found no reproducibility.",
+      "key_concepts": [
+        "water memory",
+        "ultra-dilution"
+      ],
+      "notable_cross_links": [
+        "13-mysticism-astral-energy: related themes",
+        "14-alchemy-sound-healing: Radionics, Psionics & Water-Memory Fringe Claims"
+      ],
+      "controversies_or_caveats": "Notable case of a failed replication."
+    }
+  ],
+  "seed_entities": [
+    {
+      "id": "ent-al-magnum-opus",
+      "name": "Magnum Opus (Great Work)",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Opus Magnum",
+        "Great Work"
+      ],
+      "primary_sources": [
+        "src-al-splendor-solis",
+        "src-al-rosarium-philosophorum",
+        "src-al-jung-psychology-alchemy"
+      ],
+      "brief_description": "Alchemical four-stage process (nigredo, albedo, citrinitas, rubedo) read both as laboratory operation and inner transformation."
+    },
+    {
+      "id": "ent-al-philosophers-stone",
+      "name": "Philosopher's Stone",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Lapis philosophorum",
+        "Elixir"
+      ],
+      "primary_sources": [
+        "src-al-turba-philosophorum",
+        "src-al-principe-secrets-alchemy",
+        "src-al-newman-atoms-alchemy"
+      ],
+      "brief_description": "Hypothetical agent of metallic transmutation and medicine; also symbol of the perfected Self."
+    },
+    {
+      "id": "ent-al-prima-materia",
+      "name": "Prima Materia",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "First matter",
+        "Chaos"
+      ],
+      "primary_sources": [
+        "src-al-emerald-tablet",
+        "src-al-jung-psychology-alchemy"
+      ],
+      "brief_description": "Undifferentiated starting substance of the work, equated by Jung with the unconscious."
+    },
+    {
+      "id": "ent-al-hermes-trismegistus",
+      "name": "Hermes Trismegistus",
+      "entity_type": "mythological_being",
+      "aliases": [
+        "Thrice-Great Hermes",
+        "Thoth-Hermes"
+      ],
+      "primary_sources": [
+        "src-al-corpus-hermeticum",
+        "src-al-emerald-tablet"
+      ],
+      "brief_description": "Legendary sage credited with Hermetic and alchemical revelation."
+    },
+    {
+      "id": "ent-al-paracelsus",
+      "name": "Paracelsus",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Theophrastus von Hohenheim"
+      ],
+      "primary_sources": [
+        "src-al-paracelsus-selected",
+        "src-al-pagel-paracelsus"
+      ],
+      "brief_description": "Swiss physician-alchemist (1493-1541) who founded iatrochemistry and the tria prima."
+    },
+    {
+      "id": "ent-al-michael-maier",
+      "name": "Michael Maier",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Michael Meier"
+      ],
+      "primary_sources": [
+        "src-al-atalanta-fugiens",
+        "src-al-furnace-and-fugue",
+        "src-al-yates-rosicrucian-enlightenment"
+      ],
+      "brief_description": "Physician and Rosicrucian-adjacent alchemist (1569-1622), author of Atalanta Fugiens."
+    },
+    {
+      "id": "ent-al-nicolas-flamel",
+      "name": "Nicolas Flamel",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Pseudo-Flamel"
+      ],
+      "primary_sources": [
+        "src-al-flamel-hieroglyphicall-figures",
+        "src-al-kahn-alchimie-paracelsisme"
+      ],
+      "brief_description": "Historical Paris scrivener (d. 1418) and legendary alchemist created by 17th-century pseudepigraphy."
+    },
+    {
+      "id": "ent-al-isaac-newton",
+      "name": "Isaac Newton",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Newton the alchemist"
+      ],
+      "primary_sources": [
+        "src-al-newton-chymistry-project",
+        "src-al-newman-newton-alchemist",
+        "src-al-dobbs-janus-faced-genius"
+      ],
+      "brief_description": "Physicist who left ~1 million words of alchemical manuscripts."
+    },
+    {
+      "id": "ent-al-william-r-newman",
+      "name": "William R. Newman",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-newman-atoms-alchemy",
+        "src-al-newton-chymistry-project"
+      ],
+      "brief_description": "Indiana University historian of chymistry and editor of the Chymistry of Isaac Newton."
+    },
+    {
+      "id": "ent-al-lawrence-principe",
+      "name": "Lawrence M. Principe",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-principe-secrets-alchemy"
+      ],
+      "brief_description": "Johns Hopkins chemist-historian who reconstructs alchemical experiments and critiques occult revisionism."
+    },
+    {
+      "id": "ent-al-carl-jung",
+      "name": "Carl Gustav Jung",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "C. G. Jung"
+      ],
+      "primary_sources": [
+        "src-al-jung-psychology-alchemy",
+        "src-al-jung-mysterium-coniunctionis"
+      ],
+      "brief_description": "Swiss psychiatrist who interpreted alchemy as individuation symbolism."
+    },
+    {
+      "id": "ent-al-fulcanelli",
+      "name": "Fulcanelli",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Fulcanelli the Adept"
+      ],
+      "primary_sources": [
+        "src-al-fulcanelli-mystery-cathedrals",
+        "src-al-fulcanelli-dwellings"
+      ],
+      "brief_description": "Pseudonymous 20th-century French alchemical author; identity unknown."
+    },
+    {
+      "id": "ent-al-titus-burckhardt",
+      "name": "Titus Burckhardt",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-burckhardt-alchemy"
+      ],
+      "brief_description": "Swiss Traditionalist writer on alchemy as spiritual path."
+    },
+    {
+      "id": "ent-al-dennis-hauck",
+      "name": "Dennis William Hauck",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-hauck-emerald-tablet"
+      ],
+      "brief_description": "Modern spiritual-alchemy author and founder of International Alchemy Guild."
+    },
+    {
+      "id": "ent-al-david-hudson-ormus",
+      "name": "David Radius Hudson / Ormus",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "ORMEs",
+        "Monoatomic gold"
+      ],
+      "primary_sources": [
+        "src-al-hudson-ormus-monoatomic",
+        "src-al-ormus-chemistry-critiques"
+      ],
+      "brief_description": "Arizona cotton farmer-turned-promoter of monoatomic platinum-group claims and the Ormus movement."
+    },
+    {
+      "id": "ent-al-pythagoras",
+      "name": "Pythagoras",
+      "entity_type": "researcher_or_channel",
+      "aliases": [
+        "Pythagoreans"
+      ],
+      "primary_sources": [
+        "src-al-iamblichus-life-pythagoras",
+        "src-al-burkert-lore-science-pythagoreanism",
+        "src-al-plato-timaeus"
+      ],
+      "brief_description": "Semi-legendary 6th-century BCE sage credited with harmonic ratios and music of the spheres."
+    },
+    {
+      "id": "ent-al-musica-universalis",
+      "name": "Musica Universalis",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Harmony of the Spheres"
+      ],
+      "primary_sources": [
+        "src-al-boethius-de-institutione-musica",
+        "src-al-kepler-harmonices-mundi",
+        "src-al-godwin-harmony-spheres"
+      ],
+      "brief_description": "Doctrine that celestial motions embody musical ratios."
+    },
+    {
+      "id": "ent-al-johannes-kepler",
+      "name": "Johannes Kepler",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-kepler-harmonices-mundi"
+      ],
+      "brief_description": "Astronomer who published planetary laws and harmonic correspondences in 1619."
+    },
+    {
+      "id": "ent-al-robert-fludd",
+      "name": "Robert Fludd",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-fludd-utriusque-cosmi"
+      ],
+      "brief_description": "English Hermetic physician and Kepler rival."
+    },
+    {
+      "id": "ent-al-ernst-chladni",
+      "name": "Ernst Chladni",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-chladni-entdeckungen"
+      ],
+      "brief_description": "Physicist who revealed vibrational nodal patterns in 1787."
+    },
+    {
+      "id": "ent-al-hans-jenny",
+      "name": "Hans Jenny",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-jenny-cymatics"
+      ],
+      "brief_description": "Swiss physician-researcher who coined and photographed cymatics."
+    },
+    {
+      "id": "ent-al-cymatics",
+      "name": "Cymatics",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Kymatik"
+      ],
+      "primary_sources": [
+        "src-al-jenny-cymatics",
+        "src-al-chladni-entdeckungen",
+        "src-al-faraday-crispations"
+      ],
+      "brief_description": "Study of visible vibrational patterns in matter."
+    },
+    {
+      "id": "ent-al-paul-devereux",
+      "name": "Paul Devereux",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-devereux-stone-age-soundtracks",
+        "src-al-jahn-devereux-1996"
+      ],
+      "brief_description": "Researcher of archaeoacoustics and earth mysteries."
+    },
+    {
+      "id": "ent-al-archaeoacoustics",
+      "name": "Archaeoacoustics",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Sound archaeology"
+      ],
+      "primary_sources": [
+        "src-al-scarre-lawson-archaeoacoustics",
+        "src-al-devereux-stone-age-soundtracks"
+      ],
+      "brief_description": "Study of sound in archaeological contexts."
+    },
+    {
+      "id": "ent-al-hal-saflieni-hypogeum",
+      "name": "Hal Saflieni Hypogeum",
+      "entity_type": "location",
+      "aliases": [
+        "Oracle Room",
+        "Malta Hypogeum"
+      ],
+      "primary_sources": [
+        "src-al-cook-pajot-leuchter-2008",
+        "src-al-eneix-archaeoacoustics",
+        "src-al-devereux-stone-age-soundtracks"
+      ],
+      "brief_description": "Maltese Neolithic underground temple-necropolis with a 110 Hz resonance."
+    },
+    {
+      "id": "ent-al-newgrange",
+      "name": "Newgrange",
+      "entity_type": "location",
+      "aliases": [
+        "Brú na Bóinne"
+      ],
+      "primary_sources": [
+        "src-al-jahn-devereux-1996",
+        "src-al-watson-keating-1999"
+      ],
+      "brief_description": "Irish passage tomb resonating near 110 Hz and solstice-aligned."
+    },
+    {
+      "id": "ent-al-stonehenge",
+      "name": "Stonehenge",
+      "entity_type": "location",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-till-songs-of-stones"
+      ],
+      "brief_description": "Stone circle studied through acoustic scale models."
+    },
+    {
+      "id": "ent-al-chavin-de-huantar",
+      "name": "Chavín de Huántar",
+      "entity_type": "location",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-abel-chavin-acoustics-2008"
+      ],
+      "brief_description": "Andean ceremonial site with galleries tuned for pututu horn effects."
+    },
+    {
+      "id": "ent-al-great-pyramid-kings-chamber",
+      "name": "Great Pyramid King's Chamber",
+      "entity_type": "location",
+      "aliases": [
+        "Khufu pyramid"
+      ],
+      "primary_sources": [
+        "src-al-king-chamber-acoustic-studies",
+        "src-al-balezin-great-pyramid-em"
+      ],
+      "brief_description": "Granite chamber subject of resonance claims."
+    },
+    {
+      "id": "ent-al-coral-castle",
+      "name": "Coral Castle / Edward Leedskalnin",
+      "entity_type": "location",
+      "aliases": [
+        "Rock Gate Park"
+      ],
+      "primary_sources": [
+        "src-al-leedskalnin-magnetic-current"
+      ],
+      "brief_description": "Florida coral monument; sound-levitation lore."
+    },
+    {
+      "id": "ent-al-joachim-ernst-berendt",
+      "name": "Joachim-Ernst Berendt",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-berendt-nada-brahma"
+      ],
+      "brief_description": "German music writer who popularized Nada Brahma."
+    },
+    {
+      "id": "ent-al-nada-brahma",
+      "name": "Nada Brahma",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Sound is God",
+        "Shabda Brahman"
+      ],
+      "primary_sources": [
+        "src-al-berendt-nada-brahma",
+        "src-al-sangita-ratnakara",
+        "src-al-mandukya-upanishad"
+      ],
+      "brief_description": "Indic doctrine of sound as the creative principle."
+    },
+    {
+      "id": "ent-al-om-aum",
+      "name": "OM / AUM",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Pranava"
+      ],
+      "primary_sources": [
+        "src-al-mandukya-upanishad",
+        "src-al-kalyani-om-fmri-2011"
+      ],
+      "brief_description": "Primordial syllable of Indic cosmology."
+    },
+    {
+      "id": "ent-al-solfeggio-frequencies",
+      "name": "Solfeggio Frequencies",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "528 Hz",
+        "Love frequency"
+      ],
+      "primary_sources": [
+        "src-al-horowitz-solfeggio-codes",
+        "src-al-guido-micrologus"
+      ],
+      "brief_description": "Modern six-tone numerological set claimed to be ancient."
+    },
+    {
+      "id": "ent-al-432-hz-tuning",
+      "name": "432 Hz / Verdi Tuning",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "A432",
+        "Verdi pitch"
+      ],
+      "primary_sources": [
+        "src-al-haynes-history-performing-pitch",
+        "src-al-schiller-tuning-manual",
+        "src-al-calamassi-432-2019"
+      ],
+      "brief_description": "Alternative tuning with natural-harmony claims."
+    },
+    {
+      "id": "ent-al-binaural-beats",
+      "name": "Binaural Beats / Hemi-Sync",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Hemi-Sync",
+        "Brainwave entrainment"
+      ],
+      "primary_sources": [
+        "src-al-oster-auditory-beats",
+        "src-al-garcia-argibay-2019",
+        "src-al-atwater-hemi-sync"
+      ],
+      "brief_description": "Auditory beat perception used for state alteration."
+    },
+    {
+      "id": "ent-al-monroe-institute",
+      "name": "Monroe Institute",
+      "entity_type": "organization",
+      "aliases": [
+        "Robert Monroe"
+      ],
+      "primary_sources": [
+        "src-al-atwater-hemi-sync",
+        "src-al-cia-gateway-process"
+      ],
+      "brief_description": "Virginia organization developing Hemi-Sync and Gateway Voyage."
+    },
+    {
+      "id": "ent-al-spontaneous-remission",
+      "name": "Spontaneous / Radical Remission",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Spontaneous regression"
+      ],
+      "primary_sources": [
+        "src-al-oregan-hirshberg-spontaneous-remission",
+        "src-al-turner-radical-remission",
+        "src-al-challis-stam-regression"
+      ],
+      "brief_description": "Unexplained or unexpectedly complete disease resolution."
+    },
+    {
+      "id": "ent-al-institute-of-noetic-sciences",
+      "name": "Institute of Noetic Sciences (IONS)",
+      "entity_type": "organization",
+      "aliases": [
+        "IONS"
+      ],
+      "primary_sources": [
+        "src-al-oregan-hirshberg-spontaneous-remission"
+      ],
+      "brief_description": "Research institute founded 1973 by Edgar Mitchell; sponsor of remission project."
+    },
+    {
+      "id": "ent-al-kelly-turner",
+      "name": "Kelly A. Turner",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-turner-radical-remission"
+      ],
+      "brief_description": "Oncology social worker and researcher of radical remission."
+    },
+    {
+      "id": "ent-al-fabrizio-benedetti",
+      "name": "Fabrizio Benedetti",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-benedetti-placebo-effects",
+        "src-al-benedetti-neurobiological-2005"
+      ],
+      "brief_description": "Turin neuroscientist of placebo/nocebo."
+    },
+    {
+      "id": "ent-al-ted-kaptchuk",
+      "name": "Ted Kaptchuk",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-kaptchuk-open-label-2010",
+        "src-al-kaptchuk-miller-2015"
+      ],
+      "brief_description": "Harvard researcher of ritual and open-label placebo."
+    },
+    {
+      "id": "ent-al-placebo-effect",
+      "name": "Placebo / Nocebo Effect",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Expectation response"
+      ],
+      "primary_sources": [
+        "src-al-benedetti-placebo-effects",
+        "src-al-hrobjartsson-gotzsche-2010",
+        "src-al-moseley-sham-surgery-2002"
+      ],
+      "brief_description": "Response to context and expectation rather than active ingredient."
+    },
+    {
+      "id": "ent-al-herbert-benson",
+      "name": "Herbert Benson",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-benson-relaxation-response",
+        "src-al-benson-step-trial-2006"
+      ],
+      "brief_description": "Cardiologist who defined the relaxation response."
+    },
+    {
+      "id": "ent-al-bruce-lipton",
+      "name": "Bruce Lipton",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-lipton-biology-of-belief",
+        "src-al-lipton-critiques"
+      ],
+      "brief_description": "Cell biologist turned belief-biology popularizer."
+    },
+    {
+      "id": "ent-al-candace-pert",
+      "name": "Candace Pert",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-pert-molecules-of-emotion"
+      ],
+      "brief_description": "Co-discoverer of the opiate receptor."
+    },
+    {
+      "id": "ent-al-biofield",
+      "name": "Biofield",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Human energy field",
+        "Subtle energy"
+      ],
+      "primary_sources": [
+        "src-al-rubik-biofield-hypothesis",
+        "src-al-jain-biofield-science-2015",
+        "src-al-krieger-therapeutic-touch"
+      ],
+      "brief_description": "Hypothesized field of energy surrounding living bodies."
+    },
+    {
+      "id": "ent-al-emily-rosa",
+      "name": "Emily Rosa",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-rosa-therapeutic-touch-jama-1998"
+      ],
+      "brief_description": "Child author of the 1998 JAMA TT experiment."
+    },
+    {
+      "id": "ent-al-reiki",
+      "name": "Reiki",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Usui Reiki Ryoho"
+      ],
+      "primary_sources": [
+        "src-al-petter-reiki-usui",
+        "src-al-lee-pittler-ernst-reiki-2008"
+      ],
+      "brief_description": "Japanese palm-healing practice."
+    },
+    {
+      "id": "ent-al-qigong",
+      "name": "Qigong",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Qi gong"
+      ],
+      "primary_sources": [
+        "src-al-jahnke-qigong-taichi-2010"
+      ],
+      "brief_description": "Chinese breath, movement and meditation practice."
+    },
+    {
+      "id": "ent-al-albert-abrams",
+      "name": "Albert Abrams",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-abrams-new-concepts",
+        "src-al-sciam-abrams-investigation-1924"
+      ],
+      "brief_description": "Physician who invented radionic diagnosis."
+    },
+    {
+      "id": "ent-al-radionics",
+      "name": "Radionics / Psionics",
+      "entity_type": "mechanism_or_concept",
+      "aliases": [
+        "Eloptic energy"
+      ],
+      "primary_sources": [
+        "src-al-hieronymus-patent-radionics",
+        "src-al-de-la-warr-delawarr-laboratories",
+        "src-al-drown-radio-vision-fda"
+      ],
+      "brief_description": "Device-mediated distant diagnosis and healing."
+    },
+    {
+      "id": "ent-al-masaru-emoto",
+      "name": "Masaru Emoto",
+      "entity_type": "researcher_or_channel",
+      "aliases": [],
+      "primary_sources": [
+        "src-al-emoto-messages-from-water",
+        "src-al-radin-emoto-water-2006"
+      ],
+      "brief_description": "Japanese author of water-crystal claims."
+    }
+  ],
+  "rabbit_hole_leads": [
+    {
+      "topic": "Hudson's Ormus vs. the periodic table",
+      "why_interesting": "The monoatomic-gold narrative blends real platinum-group chemistry with spiritual cosmology; reconstructing what the white powders actually contain tests alchemy-as-science claims.",
+      "suggested_next_sources": [
+        "Principe, The Secrets of Alchemy (2013)",
+        "Hudson lectures (Phoenix 1994)"
+      ]
+    },
+    {
+      "topic": "Mutus Liber and the Atalanta fugues: is alchemy an audible art?",
+      "why_interesting": "Maier's fugues turn emblems into three-voice music; whether alchemists used sound ritually links alchemy and cymatics.",
+      "suggested_next_sources": [
+        "Furnace and Fugue digital edition",
+        "Godwin, Harmony of the Spheres"
+      ]
+    },
+    {
+      "topic": "The Hypogeum 110 Hz resonance and prefrontal EEG",
+      "why_interesting": "Cook et al. report 110 Hz alters EEG; replication and intent inference are open questions.",
+      "suggested_next_sources": [
+        "Cook, Pajot, Leuchter 2008",
+        "Eneix 2014 proceedings"
+      ]
+    },
+    {
+      "topic": "Pythagorean hammer legend vs. physics",
+      "why_interesting": "Iamblichus's smith story is physically false yet founded harmonic science; trace the Greek acoustic sources.",
+      "suggested_next_sources": [
+        "Burkert 1972",
+        "Nicomachus Manual of Harmonics"
+      ]
+    },
+    {
+      "topic": "Chavin pututu acoustics and altered states",
+      "why_interesting": "Galleries shape horn sound to disorient pilgrims, tying archaeoacoustics to shamanic domain.",
+      "suggested_next_sources": [
+        "Abel et al. 2008",
+        "Rick (Chavin excavations)"
+      ]
+    },
+    {
+      "topic": "Solfeggio 528 Hz origin story",
+      "why_interesting": "Puleo's derivation via Book of Numbers numerology; compare with Guido hexachord history.",
+      "suggested_next_sources": [
+        "Horowitz & Puleo 1999",
+        "Guido, Micrologus"
+      ]
+    },
+    {
+      "topic": "Verdi A=432 petition and the 1939 London A=440 conference",
+      "why_interesting": "Separating real pitch history from the \"Nazi/Rockefeller conspiracy\" narrative.",
+      "suggested_next_sources": [
+        "Haynes 2002",
+        "ISO 16"
+      ]
+    },
+    {
+      "topic": "Spontaneous remission case audits",
+      "why_interesting": "Audit original diagnoses and mechanisms (immune, infection, hormonal) in O'Regan & Hirshberg's 3,500 references.",
+      "suggested_next_sources": [
+        "Challis & Stam 1990",
+        "Kucerova & Cervinkova 2016"
+      ]
+    },
+    {
+      "topic": "Placebo neurobiology vs. \"biology of belief\" claims",
+      "why_interesting": "Compare Benedetti pathway data with Lipton's epigenetic extrapolations.",
+      "suggested_next_sources": [
+        "Benedetti 2014",
+        "Lipton critiques"
+      ]
+    },
+    {
+      "topic": "Open-label placebo and ritual",
+      "why_interesting": "Kaptchuk's honest placebos question whether deception is necessary and what ritual contributes.",
+      "suggested_next_sources": [
+        "Kaptchuk 2010",
+        "Kaptchuk & Miller 2015"
+      ]
+    },
+    {
+      "topic": "Therapeutic Touch after Emily Rosa",
+      "why_interesting": "Follow rebuttals, replications and nursing-school adoption after the 1998 JAMA study.",
+      "suggested_next_sources": [
+        "JAMA letters vol. 280",
+        "Krieger 1979"
+      ]
+    },
+    {
+      "topic": "Radionics regulatory history: Abrams, Drown, Hieronymus",
+      "why_interesting": "Trace how FDA, AMA and patent offices handled radionic devices.",
+      "suggested_next_sources": [
+        "Sciam 1924 report",
+        "FDA Drown case"
+      ]
+    },
+    {
+      "topic": "Emoto water crystals and blinded replication",
+      "why_interesting": "Assess whether any properly blinded, independent replication exists beyond Radin 2006.",
+      "suggested_next_sources": [
+        "Radin et al. 2006",
+        "Emoto 1999"
+      ]
+    },
+    {
+      "topic": "Coral Castle sound levitation provenance",
+      "why_interesting": "Trace when the \"sound levitation\" claim attached to Leedskalnin and compare with his Magnetic Current pamphlet.",
+      "suggested_next_sources": [
+        "Leedskalnin 1945",
+        "Coral Castle Museum records"
+      ]
+    }
+  ]
+}

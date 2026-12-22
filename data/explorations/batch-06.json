@@ -1,0 +1,357 @@
+{
+  "batch_id": "batch-06",
+  "category": "Civilizational Cycles, Time & Meta-Mysteries",
+  "topics": [
+    {
+      "id": "exp-29-yugas-precession-catastrophism",
+      "number": 29,
+      "slug": "exp-29-yugas-precession-catastrophism",
+      "category": "Civilizational Cycles, Time & Meta-Mysteries",
+      "question": "Do the Yugas, the precession of the equinoxes and recurring solar or pole-shift catastrophes describe one real civilizational cycle, or are they separate traditions that have been merged?",
+      "short_title": "Yugas, Precession & Catastrophism",
+      "why_it_emerged": "Channeled, esoteric and alternative-archaeology sources all describe ages that rise and fall. Each one ties the turning of the ages to a cosmic clock, and then to a catastrophe that erased an earlier high culture. The same few texts keep being cited across domains.",
+      "corpus_consensus": "Most of the corpus treats a cyclical, catastrophe-punctuated human past as plausible or likely. Its sources differ on the mechanism: a Sun-linked precessional cycle, comet impact, solar outburst or crustal shift. Mainstream geoscience accepts the Younger Dryas climate event and precession. It rejects a single dated global cataclysm that wiped out an advanced civilization.",
+      "who_said_what": [
+        {
+          "voice": "Sri Yukteswar",
+          "domain_id": "05-ancient-myth",
+          "take": "Rejects the traditional 4.3-million-year yugas. He proposes a roughly 24,000-year cycle tied to the precession of the equinoxes and to the Sun's motion, and places us in the ascending Dwapara age.",
+          "source_id": "src-am-yukteswar-holy-science"
+        },
+        {
+          "voice": "Santillana & von Dechend",
+          "domain_id": "05-ancient-myth",
+          "take": "Argue that myths worldwide encode precessional astronomy in the language of mills, ages and cosmic pillars. They read myth as a technical archive.",
+          "source_id": "src-am-hamlets-mill"
+        },
+        {
+          "voice": "John Godwin",
+          "domain_id": "06-esotericism",
+          "take": "Surveys occult and traditional cycle doctrines linking Atlantis, ages and recurring cataclysm.",
+          "source_id": "src-es-exp-godwin-atlantis-cycles"
+        },
+        {
+          "voice": "Graham Hancock",
+          "domain_id": "05-ancient-myth",
+          "take": "Proposes a lost Ice Age civilization destroyed around 12,800 years ago, with mythic flood traditions and astronomical alignments as the evidence.",
+          "source_id": "src-am-hancock-magicians"
+        },
+        {
+          "voice": "Firestone et al.",
+          "domain_id": "05-ancient-myth",
+          "take": "Present the hypothesis that an extraterrestrial impact triggered the Younger Dryas cooling and megafaunal losses.",
+          "source_id": "src-am-firestone-ydih-2007"
+        },
+        {
+          "voice": "Holliday et al.",
+          "domain_id": "05-ancient-myth",
+          "take": "Rebut the impact hypothesis point by point. They find the markers are not reproducible or have mundane explanations.",
+          "source_id": "src-am-holliday-ydih-2023"
+        },
+        {
+          "voice": "Flint Dibble",
+          "domain_id": "11-megaliths-anomalies",
+          "take": "In debate with Hancock, argues archaeology shows continuous human development with no lost civilization.",
+          "source_id": "src-ma-flint-dibble-debate"
+        }
+      ],
+      "key_agreements": [
+        "Human history is not linear progress; it has ages.",
+        "Precession is the favored candidate for a cosmic clock.",
+        "The Younger Dryas is a pivotal boundary event."
+      ],
+      "key_contradictions": [
+        "Yukteswar's cycle is about 24,000 years, but the Puranic yugas run for millions of years.",
+        "An impact (Firestone) and a solar outburst (Schoch) are rival causes for the same event.",
+        "The geoscience mainstream disputes both mechanisms and sees no lost advanced culture."
+      ],
+      "external_context": "Precession (about 25,772 years) is established astronomy. Yukteswar's coupling of it to the Sun's motion has no astronomical support. The Younger Dryas impact hypothesis remains contested in peer-reviewed literature. Geomagnetic excursions occur, but whole-crust pole shifts are rejected geophysically, and no evidence of an advanced global civilization has been accepted.",
+      "linked_domains": [
+        "05-ancient-myth",
+        "06-esotericism",
+        "11-megaliths-anomalies"
+      ],
+      "linked_entity_ids": [
+        "ent-am-yugas",
+        "ent-am-precession",
+        "ent-am-ydih",
+        "ent-am-graham-hancock",
+        "ent-am-robert-schoch"
+      ],
+      "cited_source_ids": [
+        "src-am-firestone-ydih-2007",
+        "src-am-hamlets-mill",
+        "src-am-hancock-magicians",
+        "src-am-holliday-ydih-2023",
+        "src-am-yukteswar-holy-science",
+        "src-es-exp-godwin-atlantis-cycles",
+        "src-ma-flint-dibble-debate"
+      ]
+    },
+    {
+      "id": "exp-30-synchronicity-responsive-cosmos",
+      "number": 30,
+      "slug": "exp-30-synchronicity-responsive-cosmos",
+      "category": "Civilizational Cycles, Time & Meta-Mysteries",
+      "question": "Is meaningful coincidence evidence of a responsive, mind-like cosmos, and can it be cultivated or steered?",
+      "short_title": "Synchronicity & the Responsive Cosmos",
+      "why_it_emerged": "Contact, psychedelic and esoteric narratives all report meaningful coincidences that cluster around an experience. The sources interpret them in different ways: as an archetypal link between mind and matter, as the work of an intelligence, or as pattern-seeking.",
+      "corpus_consensus": "Sources agree that meaningful coincidences are real as experiences and that they follow attention and emotional state. They disagree on whether they come from psyche-matter unity (Jung and Pauli), a coincidence-controlling agency (Lilly's ECCO) or the observer's reality tunnel (Wilson). Mainstream science treats them as apophenia and the law of large numbers.",
+      "who_said_what": [
+        {
+          "voice": "Carl Jung",
+          "domain_id": "06-esotericism",
+          "take": "Defines synchronicity as an acausal connecting principle, in which a psychic state and an outer event are linked by meaning.",
+          "source_id": "src-es-r4-jung-synchronicity"
+        },
+        {
+          "voice": "Jung & Pauli",
+          "domain_id": "12-consciousness-physics",
+          "take": "Work out a shared psychophysical framework in which matter and psyche are two aspects of one reality (unus mundus).",
+          "source_id": "src-cp-pauli-jung-letters-2001"
+        },
+        {
+          "voice": "John C. Lilly",
+          "domain_id": "10-psychedelics-shamanism",
+          "take": "Describes ECCO, a cosmic bureaucracy that arranges coincidences, and says it was revealed under ketamine and isolation.",
+          "source_id": "src-ps-lilly-scientist-ecco"
+        },
+        {
+          "voice": "Robert Anton Wilson",
+          "domain_id": "06-esotericism",
+          "take": "Treats coincidence as a training ground for model agnosticism. He records Sirius and 23 synchronicities without committing to a metaphysics.",
+          "source_id": "src-es-exp-raw-cosmic-trigger"
+        },
+        {
+          "voice": "Richard Tarnas",
+          "domain_id": "06-esotericism",
+          "take": "Argues that planetary cycles correlate with archetypal themes in history, and that this is a form of synchronicity.",
+          "source_id": "src-es-r4-tarnas-cosmos-and-psyche"
+        },
+        {
+          "voice": "James Redfield",
+          "domain_id": "06-esotericism",
+          "take": "Popularizes coincidence as guidance. In his account, attention to it raises energy and opens an evolving path.",
+          "source_id": "src-es-r4-redfield-celestine-prophecy"
+        },
+        {
+          "voice": "Mike Clelland",
+          "domain_id": "13-mysticism-astral-energy",
+          "take": "Documents owl and synchronicity motifs in abductee accounts.",
+          "source_id": "src-my-clelland-messengers"
+        }
+      ],
+      "key_agreements": [
+        "Coincidence clusters around intense experience and altered states.",
+        "Attention and meaning-making are part of the mechanism.",
+        "The phenomenon has been reported for far longer than any theory of it."
+      ],
+      "key_contradictions": [
+        "Jung stays agnostic about agency. Lilly posits an intelligent office.",
+        "Wilson holds that belief is optional and tentative. Redfield offers a confident cosmology.",
+        "Tarnas wants astrological correlations to count as empirical. Statisticians see no signal."
+      ],
+      "external_context": "Statisticians cite the law of truly large numbers and confirmation bias. Pauli's collaboration with Jung is real history. Tarnas's correlations have not been replicated under blinded conditions. Lilly's ECCO came out of ketamine sessions and is not an empirical claim.",
+      "linked_domains": [
+        "06-esotericism",
+        "10-psychedelics-shamanism",
+        "12-consciousness-physics",
+        "13-mysticism-astral-energy"
+      ],
+      "linked_entity_ids": [
+        "ent-es-r4-synchronicity",
+        "ent-ca-exp-carl-jung",
+        "ent-cp-wolfgang-pauli",
+        "ent-ps-john-c-lilly",
+        "ent-ps-ecco",
+        "ent-es-exp-robert-anton-wilson",
+        "ent-es-r4-richard-tarnas"
+      ],
+      "cited_source_ids": [
+        "src-cp-pauli-jung-letters-2001",
+        "src-es-exp-raw-cosmic-trigger",
+        "src-es-r4-jung-synchronicity",
+        "src-es-r4-redfield-celestine-prophecy",
+        "src-es-r4-tarnas-cosmos-and-psyche",
+        "src-my-clelland-messengers",
+        "src-ps-lilly-scientist-ecco"
+      ]
+    },
+    {
+      "id": "exp-31-breakaway-civ-exotic-propulsion",
+      "number": 31,
+      "slug": "exp-31-breakaway-civ-exotic-propulsion",
+      "category": "Civilizational Cycles, Time & Meta-Mysteries",
+      "question": "How much of the secret-space-program and breakaway-civilization narrative survives contact with the documented physics and the paper trail?",
+      "short_title": "Breakaway Civilizations & Exotic Propulsion",
+      "why_it_emerged": "UFO crash lore implies recovered or independently developed technology. A parallel documented thread exists: the AAWSAP DIRD papers on propulsion, Navy patents and warp-metric theory. Narrators then extend it to a hidden space fleet.",
+      "corpus_consensus": "The sources agree that the government studied exotic propulsion in an official capacity. They do not agree that anyone built a working craft. Documented material (DIRDs, patents, theoretical papers) is consistent with speculation. Secret-space-program claims rest on testimony and have been undermined by court records and critical audits.",
+      "who_said_what": [
+        {
+          "voice": "Richard Dolan",
+          "domain_id": "08-modern-lore",
+          "take": "Argues that a covert, compartmentalized elite has diverged from the public world, using the term breakaway civilization.",
+          "source_id": "src-ml-dolan-breakaway-civilization-2016"
+        },
+        {
+          "voice": "Hal Puthoff",
+          "domain_id": "12-consciousness-physics",
+          "take": "Wrote a DIRD on advanced propulsion via spacetime metric engineering. His earlier work derives gravity from zero-point fluctuations.",
+          "source_id": "src-cp-puthoff-dird-metric-engineering-2010"
+        },
+        {
+          "voice": "Eric Davis",
+          "domain_id": "12-consciousness-physics",
+          "take": "Authored the DIRD on traversable wormholes and negative energy. He treats them as theoretical possibilities that are physically unproven.",
+          "source_id": "src-cp-davis-dird-wormholes-2009"
+        },
+        {
+          "voice": "Salvatore Pais",
+          "domain_id": "12-consciousness-physics",
+          "take": "His Navy patent describes an inertial mass reduction craft. The patent is a legal document and not evidence of a demonstrated device.",
+          "source_id": "src-cp-pais-navy-patent-2018"
+        },
+        {
+          "voice": "Alcubierre",
+          "domain_id": "12-consciousness-physics",
+          "take": "The 1994 metric shows that general relativity permits a warp bubble, but it requires negative energy.",
+          "source_id": "src-cp-alcubierre-warp-drive-1994"
+        },
+        {
+          "voice": "AAWSAP DIRDs",
+          "domain_id": "03-ufo-crashes",
+          "take": "The 38 commissioned papers are the documented core. They are speculative physics and technology-forecast studies and contain no evidence of a built craft.",
+          "source_id": "src-ufo-aawsap-dirds-38"
+        },
+        {
+          "voice": "Corey Goode record",
+          "domain_id": "08-modern-lore",
+          "take": "Federal litigation records show how this SSP testimony was handled in court.",
+          "source_id": "src-ml-corey-goode-ssp-lawsuit"
+        }
+      ],
+      "key_agreements": [
+        "Official interest in exotic propulsion is documented.",
+        "Warp metrics are mathematically permitted.",
+        "The SSP is documented only by testimony."
+      ],
+      "key_contradictions": [
+        "Patent and DIRD authors do not claim a working craft, while SSP narrators say there are fleets.",
+        "Alcubierre's original metric needs negative energy, while later work (Lentz 2021, Bobrick & Martire) claims to avoid it, and that claim is contested.",
+        "Dolan's thesis is an inference. Goode's claims are testimony that has not been corroborated."
+      ],
+      "external_context": "A patent's existence does not show that a device works. Warp metrics need energy beyond anything available. The Pais patents have not been independently replicated. Solar Warden and similar names have no primary-document support.",
+      "linked_domains": [
+        "03-ufo-crashes",
+        "08-modern-lore",
+        "12-consciousness-physics"
+      ],
+      "linked_entity_ids": [
+        "ent-ml-breakaway-civilization",
+        "ent-ufo-richard-dolan",
+        "ent-rv-hal-puthoff",
+        "ent-cp-eric-davis",
+        "ent-cp-alcubierre-warp-metric",
+        "ent-cp-miguel-alcubierre",
+        "ent-ml-solar-warden",
+        "ent-ufo-aawsap"
+      ],
+      "cited_source_ids": [
+        "src-cp-alcubierre-warp-drive-1994",
+        "src-cp-davis-dird-wormholes-2009",
+        "src-cp-pais-navy-patent-2018",
+        "src-cp-puthoff-dird-metric-engineering-2010",
+        "src-ml-corey-goode-ssp-lawsuit",
+        "src-ml-dolan-breakaway-civilization-2016",
+        "src-ufo-aawsap-dirds-38"
+      ]
+    },
+    {
+      "id": "exp-32-epistemology-of-contact",
+      "number": 32,
+      "slug": "exp-32-epistemology-of-contact",
+      "category": "Civilizational Cycles, Time & Meta-Mysteries",
+      "question": "How can genuine anomalies be separated from hoaxes, disinformation, motivated belief and delusion, and what does each failure mode look like in the corpus?",
+      "short_title": "Epistemology of Contact",
+      "why_it_emerged": "The corpus is full of documented deception, from MJ-12 papers to counterintelligence stories, and also real anomalies and sincere witnesses. Any reader has to sort them.",
+      "corpus_consensus": "There is wide agreement that forgery, deliberate disinformation and group belief dynamics are real and have shaped the field. Even sympathetic scholars accept that this does not rule out an anomalous core. They disagree on where the line falls and on whether belief should be studied as a religion.",
+      "who_said_what": [
+        {
+          "voice": "Leon Festinger",
+          "domain_id": "08-modern-lore",
+          "take": "Shows that disconfirmed prophecy can intensify commitment to the group.",
+          "source_id": "src-ml-r3-festinger-when-prophecy-fails-1956"
+        },
+        {
+          "voice": "Mark Pilkington",
+          "domain_id": "03-ufo-crashes",
+          "take": "Documents how Air Force counterintelligence agents fed false UFO stories to believers.",
+          "source_id": "src-ufo-exp-pilkington-mirage-men-2010"
+        },
+        {
+          "voice": "FBI Vault",
+          "domain_id": "03-ufo-crashes",
+          "take": "The MJ-12 file shows that the Bureau treated the documents as bogus.",
+          "source_id": "src-ufo-fbi-majestic-12"
+        },
+        {
+          "voice": "Stanton Friedman",
+          "domain_id": "03-ufo-crashes",
+          "take": "Defends MJ-12 documents as authentic. He is the main proponent of that case.",
+          "source_id": "src-ufo-friedman-top-secret-majic"
+        },
+        {
+          "voice": "Beres, Remski & Walker",
+          "domain_id": "08-modern-lore",
+          "take": "Describe how New Age and conspiracy culture merge into conspirituality.",
+          "source_id": "src-ml-r3-beres-remski-walker-conspirituality-2023"
+        },
+        {
+          "voice": "Diana Pasulka",
+          "domain_id": "03-ufo-crashes",
+          "take": "Examines the religious dimension of UFO belief and technological insiders.",
+          "source_id": "src-ufo-pasulka-american-cosmic"
+        },
+        {
+          "voice": "Jeffrey Kripal",
+          "domain_id": "06-esotericism",
+          "take": "Argues for taking anomalous experience seriously without reducing it to either belief or debunking.",
+          "source_id": "src-es-r4-kripal-how-to-think-impossibly"
+        }
+      ],
+      "key_agreements": [
+        "Disinformation and forgery are documented.",
+        "Belief dynamics shape communities.",
+        "Debunking does not prove the absence of a real phenomenon."
+      ],
+      "key_contradictions": [
+        "Friedman defends MJ-12 and the FBI file treats it as a hoax.",
+        "Pilkington sees manipulation by officials, while Pasulka and Kripal see a religious or hermeneutic process.",
+        "Conspirituality scholars see harm, whereas Kripal wants experience taken seriously."
+      ],
+      "external_context": "Festinger's study has been criticized for observer involvement. MJ-12 documents are widely considered forgeries by historians and document examiners. Doty's role in the AFOSI disinformation is documented mainly in Pilkington's work. Epistemic hygiene means weighting documentary over testimonial evidence and asking who gains.",
+      "linked_domains": [
+        "03-ufo-crashes",
+        "06-esotericism",
+        "08-modern-lore"
+      ],
+      "linked_entity_ids": [
+        "ent-cp-r3-leon-festinger",
+        "ent-ufo-majestic-12",
+        "ent-am-r3-conspirituality-dualism",
+        "ent-ml-exp-diana-pasulka",
+        "ent-ca-exp-jeffrey-kripal",
+        "ent-ufo-diana-pasulka"
+      ],
+      "cited_source_ids": [
+        "src-es-r4-kripal-how-to-think-impossibly",
+        "src-ml-r3-beres-remski-walker-conspirituality-2023",
+        "src-ml-r3-festinger-when-prophecy-fails-1956",
+        "src-ufo-exp-pilkington-mirage-men-2010",
+        "src-ufo-fbi-majestic-12",
+        "src-ufo-friedman-top-secret-majic",
+        "src-ufo-pasulka-american-cosmic"
+      ]
+    }
+  ]
+}
